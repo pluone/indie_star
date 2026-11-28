@@ -1,16 +1,92 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-11-28T12:36:41.525Z",
-    "statsSyncedAt": "2026-11-28T12:36:41.525Z",
-    "upstreamSha": "55aba2214c3e77d26acdadebb01280e113afcb90",
+    "contentSyncedAt": "2026-11-28T19:26:57.176Z",
+    "statsSyncedAt": "2026-11-28T19:26:57.176Z",
+    "upstreamSha": "d1eacf5b24820702b37f0aaa7d08de674f3005ad",
     "counts": {
-      "main": 1565,
+      "main": 1569,
       "game": 193,
-      "programmer": 476,
-      "total": 2234
+      "programmer": 477,
+      "total": 2239
     }
   },
   "main": [
+    {
+      "slug": "b5eebcb2f6d3",
+      "board": "main",
+      "name": "CSV 两表对账样例",
+      "intro": "给需要核对订单与支付结算的门店使用。网页免登录，可用虚构数据筛出金额差、重复编号和只在一侧的记录，点开即可查看原表行号。处理自己的表格可选 ¥39 的 Windows 离线工具（Python 3.10+ 图形界面版，人工交付），文件在本机处理",
+      "introMarkdown": "给需要核对订单与支付结算的门店使用。网页免登录，可用虚构数据筛出金额差、重复编号和只在一侧的记录，点开即可查看原表行号。处理自己的表格可选 ¥39 的 Windows 离线工具（Python 3.10+ 图形界面版，人工交付），文件在本机处理",
+      "status": "live",
+      "date": "2026-11-29",
+      "url": "https://csv-reconcile-preview.pages.dev/",
+      "author": "leehkui",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/leehkui"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "cb91438b6504",
+      "board": "main",
+      "name": "出海汇",
+      "intro": "找外贸工具就来出海汇：B2B客户开发、跨境电商建站、物流报关、汇率换算、HS编码查询、外贸单证生成等实用工具与网站一站式汇总，按分类免费查询",
+      "introMarkdown": "找外贸工具就来出海汇：B2B客户开发、跨境电商建站、物流报关、汇率换算、HS编码查询、外贸单证生成等实用工具与网站一站式汇总，按分类免费查询",
+      "status": "live",
+      "date": "2026-11-29",
+      "url": "https://tradehubkit.com",
+      "author": "koltluo",
+      "authorLinks": [
+        {
+          "label": "网站",
+          "url": "https://tradehubkit.com"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ff0a7873fc4b",
+      "board": "main",
+      "name": "Loftbound",
+      "intro": "免费的信鸽航程计算器。选择两个城市或输入放飞点与鸽舍的坐标，就能查空距、试算飞行时间。有实飞记录也可以把里程和耗时换算为每分钟米数或码数。英文网页，计算免登录",
+      "introMarkdown": "免费的信鸽航程计算器。选择两个城市或输入放飞点与鸽舍的坐标，就能查空距、试算飞行时间。有实飞记录也可以把里程和耗时换算为每分钟米数或码数。英文网页，计算免登录",
+      "status": "live",
+      "date": "2026-11-29",
+      "url": "https://loftbound.com/",
+      "author": "ali-fuu",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ali-fuu"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "008764073059",
+      "board": "main",
+      "name": "NeoPan 网盘批量管理工具",
+      "intro": "夸克/百度/迅雷/UC 网盘的批量转存、批量重命名、批量分享、链接转换、自动同步，Windows/macOS 桌面应用，免费下载试用",
+      "introMarkdown": "夸克/百度/迅雷/UC 网盘的批量转存、批量重命名、批量分享、链接转换、自动同步，Windows/macOS 桌面应用，免费下载试用",
+      "status": "live",
+      "date": "2026-11-29",
+      "url": "https://neopan.cn",
+      "author": "huzi03",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/huzi03"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "67435f6c29f5",
       "board": "main",
@@ -6438,8 +6514,8 @@
       "slug": "5aba8c717237",
       "board": "main",
       "name": "知周 ZhiZhou",
-      "intro": "八字和紫微斗数排盘网站，按出生地经度、均时差和各地历史夏令时自动换算真太阳时，免登录排盘；可免费生成 AI 写的命盘报告，前两节免费读，全文 US$9.90，有简繁两版",
-      "introMarkdown": "八字和紫微斗数排盘网站，按出生地经度、均时差和各地历史夏令时自动换算真太阳时，免登录排盘；可免费生成 AI 写的命盘报告，前两节免费读，全文 US$9.90，有简繁两版 - [真太阳时换算器](https://zhizhou.app/true-solar)",
+      "intro": "八字、紫微斗数、易经本命卦三套对照的排盘网站。按出生地经度、均时差和各地历史夏令时自动换算真太阳时，排盘免登录、由程序按历法计算；留邮箱即可免费生成完整报告、前两节免费读，解锁全文按次付费（价格见 价格页），首单 7 天内不满意可全额退款，有简繁两版",
+      "introMarkdown": "八字、紫微斗数、易经本命卦三套对照的排盘网站。按出生地经度、均时差和各地历史夏令时自动换算真太阳时，排盘免登录、由程序按历法计算；留邮箱即可免费生成完整报告、前两节免费读，解锁全文按次付费（价格见 [价格页](https://zhizhou.app/pricing)），首单 7 天内不满意可全额退款，有简繁两版 - [真太阳时换算器](https://zhizhou.app/true-solar)",
       "status": "live",
       "date": "2026-10-29",
       "url": "https://zhizhou.app/",
@@ -33048,6 +33124,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "cdd8b9af23d6",
+      "board": "programmer",
+      "name": "上线搭子 Lite",
+      "intro": "本地运行的 App 提审预检工具，给出权限、订阅等常见问题的代码位置；另可定位国区 AI 声明需要核对的模型和分享入口。两个 Python 脚本免费开源，无需注册或上传项目，可装进编程 Agent",
+      "introMarkdown": "本地运行的 App 提审预检工具，给出权限、订阅等常见问题的代码位置；另可定位国区 AI 声明需要核对的模型和分享入口。两个 Python 脚本免费开源，无需注册或上传项目，可装进编程 Agent - [国区与海外模型同时出现时的可运行示例](https://github.com/mclamee/ship-buddy/tree/master/examples/china-filing)",
+      "status": "live",
+      "date": "2026-11-29",
+      "url": "https://github.com/mclamee/ship-buddy",
+      "author": "上线搭子",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mclamee"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "d65b24ddbd8b",
       "board": "programmer",
