@@ -1,16 +1,68 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-11-28T19:26:57.176Z",
-    "statsSyncedAt": "2026-11-28T19:26:57.176Z",
-    "upstreamSha": "d1eacf5b24820702b37f0aaa7d08de674f3005ad",
+    "contentSyncedAt": "2026-11-29T00:46:35.435Z",
+    "statsSyncedAt": "2026-11-29T00:46:35.435Z",
+    "upstreamSha": "fbcbb4dea8ce8bdd1ebd922c1cfa2ab04560d168",
     "counts": {
-      "main": 1569,
+      "main": 1564,
       "game": 193,
-      "programmer": 477,
-      "total": 2239
+      "programmer": 478,
+      "total": 2235
     }
   },
   "main": [
+    {
+      "slug": "e70482f31e63",
+      "board": "main",
+      "name": "千流短剧生成预算",
+      "intro": "填入封面张数、镜头时长、生成次数和最终采用数，按千流费率估算整批开支和重拍后每个采用镜头的视频费用，免注册，可打印预算",
+      "introMarkdown": "填入封面张数、镜头时长、生成次数和最终采用数，按千流费率估算整批开支和重拍后每个采用镜头的视频费用，免注册，可打印预算",
+      "status": "live",
+      "date": "2026-11-29",
+      "url": "https://qianliu-api-tools.deed.page/",
+      "author": "千流 API",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xiaodilj-dev"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "1fb22afa11a0",
+      "board": "main",
+      "name": "会员比比",
+      "intro": "免费免登录的国内会员与海外 AI 订阅比价小站，按到手月价排序，附续费刺客雷达、联合卡计算器与到期日历（.ics）",
+      "introMarkdown": "免费免登录的国内会员与海外 AI 订阅比价小站，按到手月价排序，附续费刺客雷达、联合卡计算器与到期日历（.ics）",
+      "status": "live",
+      "date": "2026-11-29",
+      "url": "https://vip.quova.me/",
+      "author": "mooska",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/banshilinghun"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "41958a664922",
+      "board": "main",
+      "name": "轻档PDF",
+      "intro": "纯浏览器本地处理的免费 PDF 工具，不上传文件，支持发票拼版、证件水印、合同对比、脱敏、中文 OCR、压缩与 Office 互转",
+      "introMarkdown": "纯浏览器本地处理的免费 PDF 工具，不上传文件，支持发票拼版、证件水印、合同对比、脱敏、中文 OCR、压缩与 Office 互转 - [更多介绍](https://pdfpackage.cn/story)",
+      "status": "live",
+      "date": "2026-11-29",
+      "url": "https://pdfpackage.cn/",
+      "author": "离线程序君",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "b5eebcb2f6d3",
       "board": "main",
@@ -29399,143 +29451,6 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "965bca2e61b6",
-      "board": "main",
-      "name": "Upscale image",
-      "intro": "增强和放大图像",
-      "introMarkdown": "增强和放大图像",
-      "status": "live",
-      "date": "2025-12-29",
-      "url": "https://upscale-image.org/",
-      "author": "jiyifeng(重庆) -",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b62ec2943f1d",
-      "board": "main",
-      "name": "FeiHub",
-      "intro": "公开的飞书文档搜索，已收录包括：垂直小店、Gemini、AI产品、Claude Code、CPS、Sora、AI工作流、AI视频、AI短剧、AI漫剧、AI漫画、YouTube、小红书电商、电商选品、AI自媒体、n8n、私域运营、B站好物、外卖推客、RPA等 6000+的知识文档。",
-      "introMarkdown": "公开的飞书文档搜索，已收录包括：垂直小店、Gemini、AI产品、Claude Code、CPS、Sora、AI工作流、AI视频、AI短剧、AI漫剧、AI漫画、YouTube、小红书电商、电商选品、AI自媒体、n8n、私域运营、B站好物、外卖推客、RPA等 6000+的知识文档。",
-      "status": "live",
-      "date": "2025-12-28",
-      "url": "https://feihub.top",
-      "author": "StarCityBro",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2224b0737784",
-      "board": "main",
-      "name": "fuckpua",
-      "intro": "用 AI 帮助识别和抵抗情感操控与PUA套路、提供分析和练习工具的心理防护平台",
-      "introMarkdown": "用 AI 帮助识别和抵抗情感操控与PUA套路、提供分析和练习工具的心理防护平台",
-      "status": "live",
-      "date": "2025-12-28",
-      "url": "https://www.saynopua.com",
-      "author": "Albert-Weasker",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Albert-Weasker"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "403696d8150b",
-      "board": "main",
-      "name": "WhatsMyName",
-      "intro": "OSINT 用户名搜索与可用性检查工具，可实时扫描 700+ 平台，验证账号存在与数字足迹（匿名、不记录搜索历史）。",
-      "introMarkdown": "OSINT 用户名搜索与可用性检查工具，可实时扫描 700+ 平台，验证账号存在与数字足迹（匿名、不记录搜索历史）。",
-      "status": "live",
-      "date": "2025-12-26",
-      "url": "https://www.whatsmyname.cc/",
-      "author": "LeeYuze",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/LeeYuze"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5cff53de72c8",
-      "board": "main",
-      "name": "外链管理系统",
-      "intro": "SEO外链管理系统",
-      "introMarkdown": "SEO外链管理系统",
-      "status": "live",
-      "date": "2025-12-26",
-      "url": "https://backlink.dreamthere.cn",
-      "author": "菩提尘埃",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/waterlines"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "551258004bb5",
-      "board": "main",
-      "name": "FlowSpeech",
-      "intro": "文本转语音，声音接近人类",
-      "introMarkdown": "文本转语音，声音接近人类",
-      "status": "live",
-      "date": "2025-12-26",
-      "url": "https://flowspeech.io",
-      "author": "菩提尘埃",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/waterlines"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7cea1bc2cf5d",
-      "board": "main",
-      "name": "Nano Banana Pro",
-      "intro": "AI 图像与视频生成平台，支持精准区域编辑、照片修复、风格转换、多图融合、角色一致性保持及视频生成",
-      "introMarkdown": "AI 图像与视频生成平台，支持精准区域编辑、照片修复、风格转换、多图融合、角色一致性保持及视频生成",
-      "status": "live",
-      "date": "2025-12-24",
-      "url": "https://nanobanana.co/zh",
-      "author": "nanobanana-co",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/nanobanana-co"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "788fd81241e2",
-      "board": "main",
-      "name": "Graffiti generator",
-      "intro": "AI 街头涂鸦艺术生成器（基于 Nano Banana Pro）",
-      "introMarkdown": "AI 街头涂鸦艺术生成器（基于 Nano Banana Pro）",
-      "status": "live",
-      "date": "2025-12-24",
-      "url": "https://www.graffitigenerators.com/",
-      "author": "Rock",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -33124,6 +33039,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "9f717915248c",
+      "board": "programmer",
+      "name": "DIALECTIC Agent Kit",
+      "intro": "零依赖 Python 的多 Agent 防幻觉护栏，逐字核对 ±4 行源码真引文，多位侦察 Agent 收敛时跳过冗余辩论，另带 Git 祖先防泄露与 Prompt 规则 CI 体检 — 免费开源",
+      "introMarkdown": "零依赖 Python 的多 Agent 防幻觉护栏，逐字核对 ±4 行源码真引文，多位侦察 Agent 收敛时跳过冗余辩论，另带 Git 祖先防泄露与 Prompt 规则 CI 体检 — 免费开源 - [在线自测](https://stylefuse.top/agent-audit/)",
+      "status": "live",
+      "date": "2026-11-29",
+      "url": "https://github.com/Tomsabay/dialectic-agent-kit",
+      "author": "Tomsabay",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Tomsabay"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "cdd8b9af23d6",
       "board": "programmer",
