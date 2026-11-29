@@ -1,16 +1,73 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-11-29T08:46:53.055Z",
-    "statsSyncedAt": "2026-11-29T08:46:53.055Z",
-    "upstreamSha": "127cd4c4a447f3d8689635517555e4662aa33cdb",
+    "contentSyncedAt": "2026-11-29T14:56:49.732Z",
+    "statsSyncedAt": "2026-11-29T14:56:49.732Z",
+    "upstreamSha": "4f85888a8a207b5c76c31e49e91f699534da8412",
     "counts": {
-      "main": 1556,
+      "main": 1552,
       "game": 193,
-      "programmer": 482,
-      "total": 2231
+      "programmer": 484,
+      "total": 2229
     }
   },
   "main": [
+    {
+      "slug": "2ab0a3b5bb96",
+      "board": "main",
+      "name": "TokenyTab",
+      "intro": "AI 原生 Chrome/Edge 新标签页与侧边栏扩展，内置 58 个免额外 API Key 的网站工具，直接复用浏览器登录态搜索资讯，或驱动 Photopea 修图、iLoveIMG 去背景，跑通陌生网站后还能沉淀为可复用工具；支持卡片网格、实时天气动态壁纸、一句话生成小组件、本地知识库与文件夹挂载，纯本地运行、自带模型 Key，MIT 开源免费",
+      "introMarkdown": "AI 原生 Chrome/Edge 新标签页与侧边栏扩展，内置 58 个免额外 API Key 的网站工具，直接复用浏览器登录态搜索资讯，或驱动 Photopea 修图、iLoveIMG 去背景，跑通陌生网站后还能沉淀为可复用工具；支持卡片网格、实时天气动态壁纸、一句话生成小组件、本地知识库与文件夹挂载，纯本地运行、自带模型 Key，MIT 开源免费 - [安装包下载](https://github.com/tokeny-ai/TokenyTab/releases/latest)",
+      "status": "live",
+      "date": "2026-11-29",
+      "url": "https://github.com/tokeny-ai/TokenyTab",
+      "author": "tokeny-ai",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tokeny-ai"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "1cbcb752848a",
+      "board": "main",
+      "name": "Vivida",
+      "intro": "面向普通用户的 Windows 图片浏览器，支持文件夹缩略图浏览、多格式预览和照片地图",
+      "introMarkdown": "面向普通用户的 Windows 图片浏览器，支持文件夹缩略图浏览、多格式预览和照片地图",
+      "status": "live",
+      "date": "2026-11-29",
+      "url": "https://vivida.fynxlab.com/",
+      "author": "z4none",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/z4none"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "fe686dfae2b5",
+      "board": "main",
+      "name": "Leise",
+      "intro": "Mac 语音输入，按右 Option 键开口说（点一下开始、再点一下结束，或按住说、松手停），字边说边写进光标处，任何 App 都能用；识别在 Mac 本机完成，录音不出 Mac，装好后断网也能用；中文夹英文直接说，不用切换；支持 10 种语言，界面有简体中文；目前个人使用免费，工作场合使用需要商业授权，无需注册；不开源（Apple 芯片，macOS 14.4 及以上）",
+      "introMarkdown": "Mac 语音输入，按右 Option 键开口说（点一下开始、再点一下结束，或按住说、松手停），字边说边写进光标处，任何 App 都能用；识别在 Mac 本机完成，录音不出 Mac，装好后断网也能用；中文夹英文直接说，不用切换；支持 10 种语言，界面有简体中文；目前个人使用免费，工作场合使用需要商业授权，无需注册；不开源（Apple 芯片，macOS 14.4 及以上）",
+      "status": "live",
+      "date": "2026-11-29",
+      "url": "https://leiseapp.com/zh/",
+      "author": "Leise 团队",
+      "authorLinks": [
+        {
+          "label": "网站",
+          "url": "https://leiseapp.com/zh/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "cf7c73f8b956",
       "board": "main",
@@ -134,6 +191,44 @@
       "status": "live",
       "date": "2026-11-29",
       "url": "https://stylefuse.top/rent-guard/",
+      "author": "Tomsabay",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Tomsabay"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "94cfdc522c88",
+      "board": "main",
+      "name": "裁员赔偿精算 LaborGuard",
+      "intro": "签字前避坑工具，输入月均薪、司龄、离职情形、未休年假与公司报价，按《劳动合同法》算清 N/N+1/2N 应拿总额和公司少算的差额，支持当地 3 倍社平封顶换算；可直接上传 Word、PDF 协议或粘贴文本，在本地内存标红 15 类陷阱并附法条依据与 HR 沟通话术。赔偿精算与前 3 条陷阱免费，完整报告 ¥9.90 解锁",
+      "introMarkdown": "签字前避坑工具，输入月均薪、司龄、离职情形、未休年假与公司报价，按《劳动合同法》算清 N/N+1/2N 应拿总额和公司少算的差额，支持当地 3 倍社平封顶换算；可直接上传 Word、PDF 协议或粘贴文本，在本地内存标红 15 类陷阱并附法条依据与 HR 沟通话术。赔偿精算与前 3 条陷阱免费，完整报告 ¥9.90 解锁",
+      "status": "live",
+      "date": "2026-11-29",
+      "url": "https://stylefuse.top/labor-guard/",
+      "author": "Tomsabay",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Tomsabay"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "71bc74249de4",
+      "board": "main",
+      "name": "消费维权 RefundShield",
+      "intro": "消费维权文书工具，按《食安法》《消法》算清退一赔三、退一赔十的法定赔付，覆盖外卖异物、网购假货、预付卡拒退、快递丢件等 7 类纠纷，并按消费渠道定位对应市场监管局与 12315 / 12326 / 12305 通道；赔付测算、监管路由与第 1 轮话术前 3 步取证要点免费，完整投诉举报书与第 2、3 轮话术 ¥9.90 解锁",
+      "introMarkdown": "消费维权文书工具，按《食安法》《消法》算清退一赔三、退一赔十的法定赔付，覆盖外卖异物、网购假货、预付卡拒退、快递丢件等 7 类纠纷，并按消费渠道定位对应市场监管局与 12315 / 12326 / 12305 通道；赔付测算、监管路由与第 1 轮话术前 3 步取证要点免费，完整投诉举报书与第 2、3 轮话术 ¥9.90 解锁",
+      "status": "live",
+      "date": "2026-11-29",
+      "url": "https://stylefuse.top/refund-shield/",
       "author": "Tomsabay",
       "authorLinks": [
         {
@@ -650,7 +745,7 @@
         }
       ],
       "likes": 0,
-      "comments": 1
+      "comments": 2
     },
     {
       "slug": "3d9910381513",
@@ -669,7 +764,7 @@
         }
       ],
       "likes": 0,
-      "comments": 1
+      "comments": 2
     },
     {
       "slug": "7452e8af1d0b",
@@ -29145,177 +29240,6 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "6fe75714b5cd",
-      "board": "main",
-      "name": "BMM",
-      "intro": "你的专属书签管家，含管理员系统、用户系统，支持 AI 自动整理书签、标签，可自行部署",
-      "introMarkdown": "你的专属书签管家，含管理员系统、用户系统，支持 AI 自动整理书签、标签，可自行部署",
-      "status": "live",
-      "date": "2026-01-13",
-      "url": "https://bmm.lccl.cc",
-      "author": "Y80",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Y80"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "781ebad274d2",
-      "board": "main",
-      "name": "蒲公英",
-      "intro": "反社交、无痕迹的极简表达平台，提供没有账号、没有互动、不留痕迹的平台，能低负担地表达想法，实现“说出来就放下”的需求，而非建立关系或社交联系",
-      "introMarkdown": "反社交、无痕迹的极简表达平台，提供没有账号、没有互动、不留痕迹的平台，能低负担地表达想法，实现“说出来就放下”的需求，而非建立关系或社交联系",
-      "status": "live",
-      "date": "2026-01-13",
-      "url": "https://www.pugongying.ink/",
-      "author": "Albert-Weasker",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Albert-Weasker"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a400119a8ac9",
-      "board": "main",
-      "name": "Videoeditai.app",
-      "intro": "人工智能视频编辑平台，可通过文本提示转换视频内容，添加/删除对象，生成新相机角度，应用风格转移，修改照明",
-      "introMarkdown": "人工智能视频编辑平台，可通过文本提示转换视频内容，添加/删除对象，生成新相机角度，应用风格转移，修改照明",
-      "status": "live",
-      "date": "2026-01-13",
-      "url": "https://videoeditai.app/",
-      "author": "詹姆斯 周",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/nanobanana-co"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7efaff6c3f56",
-      "board": "main",
-      "name": "Subnet Mask Cheatsheet",
-      "intro": "子网掩码速查表和网络计算工具网站，提供 CIDR 计算器、IP 地址查询、VLSM 计算器等实用工具。",
-      "introMarkdown": "子网掩码速查表和网络计算工具网站，提供 CIDR 计算器、IP 地址查询、VLSM 计算器等实用工具。",
-      "status": "live",
-      "date": "2026-01-12",
-      "url": "https://subnetmaskcheatsheet.com/",
-      "author": "BC",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/cwingho"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3ce023250cbc",
-      "board": "main",
-      "name": "Seedream 4.0 生成和编辑 Image Studio",
-      "intro": "最多上传 10 张图片或从提示开始。混合、增强和动画——所有这些都由 Seedream 4.0 的多模态模型提供支持。",
-      "introMarkdown": "最多上传 10 张图片或从提示开始。混合、增强和动画——所有这些都由 Seedream 4.0 的多模态模型提供支持。",
-      "status": "live",
-      "date": "2026-01-12",
-      "url": "https://seedream4.me/",
-      "author": "zongguowu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zongguowu"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "38b153dbd3cb",
-      "board": "main",
-      "name": "toolrain.com",
-      "intro": "AI导航站，可免费提交，收录处理快",
-      "introMarkdown": "AI导航站，可免费提交，收录处理快",
-      "status": "live",
-      "date": "2026-01-12",
-      "url": "https://toolrain.com/",
-      "author": "hydemei",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hydemei"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9817a1517240",
-      "board": "main",
-      "name": "免费 AI 视频生成器 Sora 2",
-      "intro": "即刻创建逼真视频",
-      "introMarkdown": "即刻创建逼真视频",
-      "status": "live",
-      "date": "2026-01-12",
-      "url": "https://aisora2.com/",
-      "author": "businesszh",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/businesszh"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5bb6bbb55b70",
-      "board": "main",
-      "name": "RepoReaper",
-      "intro": "Github AI 代码审计探员（基于 DeepSeek），面向计算机学生和初学者的源码阅读教育工具",
-      "introMarkdown": "Github AI 代码审计探员（基于 DeepSeek），面向计算机学生和初学者的源码阅读教育工具",
-      "status": "live",
-      "date": "2026-01-09",
-      "url": "https://www.realdexter.com/",
-      "author": "tzzp1224",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/tzzp1224"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "22135ff4d69c",
-      "board": "main",
-      "name": "上码 (Upma)",
-      "intro": "静态网站托管平台，专为国内开发者打造，支持 React / Vue / Next.js 一键部署与 CDN 全球加速",
-      "introMarkdown": "静态网站托管平台，专为国内开发者打造，支持 React / Vue / Next.js 一键部署与 CDN 全球加速",
-      "status": "live",
-      "date": "2026-01-09",
-      "url": "https://upma.cn/",
-      "author": "wo-zx",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/wo-zx"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -32904,6 +32828,39 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "acf97cea5930",
+      "board": "programmer",
+      "name": "Windows CMake 缓存检查工具包",
+      "intro": "本地检查 CMake 缓存里的源码目录、生成器和目标平台，用于排查移动源码或切换工具链后复用旧构建目录的报错。PowerShell 版 ¥49 一次购买，输出 JSON，不修改工程文件；另有免费的单文件 HTML 检查源码目录",
+      "introMarkdown": "本地检查 CMake 缓存里的源码目录、生成器和目标平台，用于排查移动源码或切换工具链后复用旧构建目录的报错。PowerShell 版 ¥49 一次购买，输出 JSON，不修改工程文件；另有免费的单文件 HTML 检查源码目录",
+      "status": "live",
+      "date": "2026-11-29",
+      "url": "https://github.com/ZZray/windows-cmake-cache-toolkit",
+      "author": "ZZray",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ZZray"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ab6d898c5595",
+      "board": "programmer",
+      "name": "会话凭据转换器",
+      "intro": "浏览器会话格式整理工具，把本人已授权且有效的 ChatGPT 会话 JSON 整理为 Cookie-Editor 可导入格式；按项目说明在本地处理，无需额外注册，不会恢复失效会话，跨设备、跨网络登录未验证",
+      "introMarkdown": "浏览器会话格式整理工具，把本人已授权且有效的 ChatGPT 会话 JSON 整理为 Cookie-Editor 可导入格式；按项目说明在本地处理，无需额外注册，不会恢复失效会话，跨设备、跨网络登录未验证 - [更多介绍](https://anagnoraxis.com/builds/session-cookie-converter/)",
+      "status": "live",
+      "date": "2026-11-29",
+      "url": "https://anagnoraxis.com/tools/session-cookie/",
+      "author": "Anagnoraxis",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "9f717915248c",
       "board": "programmer",
