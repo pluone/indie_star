@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-11-30T06:06:42.889Z",
-    "statsSyncedAt": "2026-11-30T06:06:42.889Z",
-    "upstreamSha": "5eb6d1418274d1473b2f9c2f36d1bae8246ac52d",
+    "contentSyncedAt": "2026-11-30T06:56:58.817Z",
+    "statsSyncedAt": "2026-11-30T06:56:58.817Z",
+    "upstreamSha": "ce1a042158c41784a9e7f15f340001d503287d33",
     "counts": {
-      "main": 1556,
+      "main": 1551,
       "game": 193,
       "programmer": 485,
-      "total": 2234
+      "total": 2229
     }
   },
   "main": [
+    {
+      "slug": "f2eceda9a4b8",
+      "board": "main",
+      "name": "PDF Fan",
+      "intro": "免注册在线 PDF 工具箱，可合并、拆分、压缩 PDF，也能预览缩略图，在指定位置插入漏扫的页面，再检查页序后下载；插页和排序在浏览器处理原 PDF",
+      "introMarkdown": "免注册在线 PDF 工具箱，可合并、拆分、压缩 PDF，也能预览缩略图，在指定位置插入漏扫的页面，再检查页序后下载；插页和排序在浏览器处理原 PDF",
+      "status": "live",
+      "date": "2026-11-30",
+      "url": "https://pdf.fan/",
+      "author": "zenoven",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zenoven"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ba7fa8bd2d8e",
+      "board": "main",
+      "name": "轻点工具箱",
+      "intro": "在浏览器里把报名照片压到指定 KB、转换图片格式或制作二维码；压图时可以先对照原图，核对字节数和像素尺寸，再下载",
+      "introMarkdown": "在浏览器里把报名照片压到指定 KB、转换图片格式或制作二维码；压图时可以先对照原图，核对字节数和像素尺寸，再下载",
+      "status": "live",
+      "date": "2026-11-30",
+      "url": "https://qdcto.com/?utm_source=indie_list&utm_medium=referral&utm_campaign=tool_directory",
+      "author": "zzcode",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zzcode"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "58c8ad173314",
       "board": "main",
@@ -6319,8 +6357,8 @@
       "slug": "a89e605de154",
       "board": "main",
       "name": "LumaView",
-      "intro": "macOS 轻量看图工具，直接浏览文件夹、缩放旋转、查看 EXIF 和多页 PDF；免费、MIT 开源，macOS 12+，通用版 DMG 约 2.5 MB",
-      "introMarkdown": "macOS 轻量看图工具，直接浏览文件夹、缩放旋转、查看 EXIF 和多页 PDF；免费、MIT 开源，macOS 12+，通用版 DMG 约 2.5 MB - [源码与下载](https://github.com/ixiehao/LumaView)",
+      "intro": "macOS 轻量看图工具，直接浏览文件夹、缩放旋转、查看 EXIF 和多页 PDF；免费、MIT 开源，macOS 12+，提供 Apple 芯片和 Intel 两种 DMG",
+      "introMarkdown": "macOS 轻量看图工具，直接浏览文件夹、缩放旋转、查看 EXIF 和多页 PDF；免费、MIT 开源，macOS 12+，提供 Apple 芯片和 Intel 两种 DMG - [源码与下载](https://github.com/ixiehao/LumaView)",
       "status": "live",
       "date": "2026-11-02",
       "url": "https://ixiehao.github.io/LumaView/",
@@ -29175,143 +29213,6 @@
         {
           "label": "博客",
           "url": "https://pixsprout.com/posts"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "49a4cc836fe3",
-      "board": "main",
-      "name": "MaxVideoAI",
-      "intro": "多模型 AI 视频生成平台（文生视频 / 图生视频），提供公开的模型页面、提示词参考和示例，用于探索不同的视频生成模型。",
-      "introMarkdown": "多模型 AI 视频生成平台（文生视频 / 图生视频），提供公开的模型页面、提示词参考和示例，用于探索不同的视频生成模型。",
-      "status": "live",
-      "date": "2026-01-16",
-      "url": "https://maxvideoai.com/",
-      "author": "Adrien Millot",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/camgraphe"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0298555a99cc",
-      "board": "main",
-      "name": "Square Face Generator",
-      "intro": "致敬 Flash 时代的在线像素头像生成器，支持将设计的头像导出为 3D 纸模 (Papercraft) PDF 图纸",
-      "introMarkdown": "致敬 Flash 时代的在线像素头像生成器，支持将设计的头像导出为 3D 纸模 (Papercraft) PDF 图纸 - [更多介绍](https://squareface.app/generators/square-face-papercraft-generator)",
-      "status": "live",
-      "date": "2026-01-16",
-      "url": "https://squareface.app",
-      "author": "Hugh",
-      "authorLinks": [
-        {
-          "label": "博客",
-          "url": "https://squareface.app/blog"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3819e01eb2ce",
-      "board": "main",
-      "name": "Karmic Tail Calculator",
-      "intro": "基于命运矩阵体系的在线计算器，解析用户的业力尾巴与阿卡纳能量",
-      "introMarkdown": "基于命运矩阵体系的在线计算器，解析用户的业力尾巴与阿卡纳能量 - [更多介绍](https://karmictail.com/blog/what-is-my-karmic-tail)",
-      "status": "live",
-      "date": "2026-01-16",
-      "url": "https://karmictail.com",
-      "author": "Jack",
-      "authorLinks": [
-        {
-          "label": "博客",
-          "url": "https://karmictail.com/blog"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9b89fab6c286",
-      "board": "main",
-      "name": "Speaking Time Calculator",
-      "intro": "估算文本/演讲稿时长的小工具，无需注册，只需粘贴文本或输入字数，然后设置语速即可",
-      "introMarkdown": "估算文本/演讲稿时长的小工具，无需注册，只需粘贴文本或输入字数，然后设置语速即可",
-      "status": "live",
-      "date": "2026-01-16",
-      "url": "https://speakingtimecalculator.org",
-      "author": "upup熊猫",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/pandaupup"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "63a60d1edbe7",
-      "board": "main",
-      "name": "AI人像移除工具",
-      "intro": "从照片中移除不需要的人像，基于 Nano Banana 模型",
-      "introMarkdown": "从照片中移除不需要的人像，基于 Nano Banana 模型",
-      "status": "live",
-      "date": "2026-01-15",
-      "url": "https://nanobananaeditor.cc/zh/remove-person-from-photo",
-      "author": "xingstarx",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xingstarx"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b504eedaa57e",
-      "board": "main",
-      "name": "BabyFilter AI",
-      "intro": "将用户上传的人物照转换为小时候的照片",
-      "introMarkdown": "将用户上传的人物照转换为小时候的照片",
-      "status": "live",
-      "date": "2026-01-15",
-      "url": "https://babyfilter.art",
-      "author": "ChenCong91",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ChenCong91"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e120731d1972",
-      "board": "main",
-      "name": "图片工具箱",
-      "intro": "全平台支持的在线图片处理工具集，涵盖压缩、裁剪、AI 抠图、背景替换、格式转换与水印功能",
-      "introMarkdown": "全平台支持的在线图片处理工具集，涵盖压缩、裁剪、AI 抠图、背景替换、格式转换与水印功能",
-      "status": "live",
-      "date": "2026-01-15",
-      "url": "https://tools.jvxiao.cn",
-      "author": "jvxiao",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jvxiao"
-        },
-        {
-          "label": "博客",
-          "url": "https://jvxiao.cn"
         }
       ],
       "likes": 0,
