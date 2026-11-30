@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-11-29T14:56:49.732Z",
-    "statsSyncedAt": "2026-11-29T14:56:49.732Z",
-    "upstreamSha": "4f85888a8a207b5c76c31e49e91f699534da8412",
+    "contentSyncedAt": "2026-11-30T00:37:15.531Z",
+    "statsSyncedAt": "2026-11-30T00:37:15.531Z",
+    "upstreamSha": "097a1ed183e5c6f894df0088d9680d0633640ea6",
     "counts": {
-      "main": 1552,
+      "main": 1553,
       "game": 193,
       "programmer": 484,
-      "total": 2229
+      "total": 2230
     }
   },
   "main": [
+    {
+      "slug": "56509701ddbc",
+      "board": "main",
+      "name": "内在星球",
+      "intro": "中文趣味性格测试，做 24 个情境选择，生成自己的星球和星格卡；朋友之间可以交换星号、互访和留言。答题与生成免费，星球临时保留一小时，长期保存和收藏内容可选付费（19.9 元）",
+      "introMarkdown": "中文趣味性格测试，做 24 个情境选择，生成自己的星球和星格卡；朋友之间可以交换星号、互访和留言。答题与生成免费，星球临时保留一小时，长期保存和收藏内容可选付费（19.9 元）",
+      "status": "live",
+      "date": "2026-11-30",
+      "url": "https://innerplanet.top/?from=creator&utm_source=indie_list&utm_campaign=first50",
+      "author": "内在星球项目组",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yunming021-bot"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "2ab0a3b5bb96",
       "board": "main",
