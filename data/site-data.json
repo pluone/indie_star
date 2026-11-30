@@ -1,16 +1,87 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-11-30T06:56:58.817Z",
-    "statsSyncedAt": "2026-11-30T06:56:58.817Z",
-    "upstreamSha": "ce1a042158c41784a9e7f15f340001d503287d33",
+    "contentSyncedAt": "2026-11-30T13:11:30.348Z",
+    "statsSyncedAt": "2026-11-30T13:11:30.348Z",
+    "upstreamSha": "89d9a091d49aed9865d84fbf443a3fda51d60e73",
     "counts": {
-      "main": 1551,
+      "main": 1547,
       "game": 193,
-      "programmer": 485,
-      "total": 2229
+      "programmer": 486,
+      "total": 2226
     }
   },
   "main": [
+    {
+      "slug": "9d0066163392",
+      "board": "main",
+      "name": "轻录 QingLu",
+      "intro": "约 271 KiB 的离线安卓录屏工具，用硬件编码录制手机或平板画面，悬浮胶囊可查看时长和两步确认停录，录像保存在本机",
+      "introMarkdown": "约 271 KiB 的离线安卓录屏工具，用硬件编码录制手机或平板画面，悬浮胶囊可查看时长和两步确认停录，录像保存在本机 - [源码（MIT）](https://github.com/jiusi1-cpu/QingLu)",
+      "status": "live",
+      "date": "2026-11-30",
+      "url": "https://github.com/jiusi1-cpu/QingLu/releases/tag/v1.1.0",
+      "author": "jiusi1-cpu",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jiusi1-cpu"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9f7329289828",
+      "board": "main",
+      "name": "Common Room 預約平台",
+      "intro": "在香港搜索派对房、活动场地、酒店、游船和私人餐饮空间，可在线预订支持即时确认的酒店或联系场地经营者",
+      "introMarkdown": "在香港搜索派对房、活动场地、酒店、游船和私人餐饮空间，可在线预订支持即时确认的酒店或联系场地经营者",
+      "status": "live",
+      "date": "2026-11-30",
+      "url": "https://www.common-room.hk",
+      "author": "Common Room 团队",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yingyeung575"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "bde024566818",
+      "board": "main",
+      "name": "LifeBadges",
+      "intro": "人生成就收藏网站，把旅行、学习、关系与成长中的重要时刻，变成专属勋章。浏览人生图鉴、收藏成就，生成并分享专属海报",
+      "introMarkdown": "人生成就收藏网站，把旅行、学习、关系与成长中的重要时刻，变成专属勋章。浏览人生图鉴、收藏成就，生成并分享专属海报",
+      "status": "live",
+      "date": "2026-11-30",
+      "url": "https://www.lifebadges.online/",
+      "author": "Yinevg",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "bacc4f6d6553",
+      "board": "main",
+      "name": "Find Remote Jobs",
+      "intro": "全球纯远程职位聚合与降噪平台。整合国内外数十个招聘渠道与数百家企业官网信源，前置剔除伪远程、中介代招及限制海外属地的无效职位，提供英文职位中文精译与重点速览，免注册直达雇主官方投递入口",
+      "introMarkdown": "全球纯远程职位聚合与降噪平台。整合国内外数十个招聘渠道与数百家企业官网信源，前置剔除伪远程、中介代招及限制海外属地的无效职位，提供英文职位中文精译与重点速览，免注册直达雇主官方投递入口",
+      "status": "live",
+      "date": "2026-11-30",
+      "url": "https://findremote.online/",
+      "author": "JJ",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/JJsAIhub"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "f2eceda9a4b8",
       "board": "main",
@@ -6870,8 +6941,8 @@
       "slug": "fced20abb2b9",
       "board": "main",
       "name": "Pixsolo",
-      "intro": "为 iOS / Android 开发者设计应用商店上架截图的网页工具，打开浏览器即用、无需安装",
-      "introMarkdown": "为 iOS / Android 开发者设计应用商店上架截图的网页工具，打开浏览器即用、无需安装 - [更多介绍](https://www.pixsolo.com/)",
+      "intro": "在线图片设计平台，核心工具是四步做出 App Store / Google Play 上架截图的 App截图套装（150+ 款设备外壳，目前免费导出）；另有 AI 抠图、AI 消除、AI 替换等 8 个 AI 图片工具，以及图片工具箱、设备样机、视频转GIF 等免费的基础工具，需登录",
+      "introMarkdown": "在线图片设计平台，核心工具是四步做出 App Store / Google Play 上架截图的 App截图套装（150+ 款设备外壳，目前免费导出）；另有 AI 抠图、AI 消除、AI 替换等 8 个 AI 图片工具，以及图片工具箱、设备样机、视频转GIF 等免费的基础工具，需登录 - [更多介绍](https://www.pixsolo.com/)",
       "status": "live",
       "date": "2026-10-29",
       "url": "https://www.pixsolo.com/",
@@ -29090,133 +29161,6 @@
       "authorLinks": [],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "20acf735554a",
-      "board": "main",
-      "name": "音频转文字",
-      "intro": "即时将音频转换为文字",
-      "introMarkdown": "即时将音频转换为文字",
-      "status": "live",
-      "date": "2026-01-19",
-      "url": "https://transcribetotext.org/",
-      "author": "peekaboo",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "96be208606be",
-      "board": "main",
-      "name": "Image To STL",
-      "intro": "将图像转换为 STL 文件以进行3D打印",
-      "introMarkdown": "将图像转换为 STL 文件以进行3D打印",
-      "status": "live",
-      "date": "2026-01-19",
-      "url": "https://imagetostl.io",
-      "author": "JoyX",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0a6217611c04",
-      "board": "main",
-      "name": "Cowork Skills",
-      "intro": "收集 Claude Cowork Prompt 模板",
-      "introMarkdown": "收集 Claude Cowork Prompt 模板",
-      "status": "live",
-      "date": "2026-01-19",
-      "url": "https://www.cowork-skills.com/",
-      "author": "Johnson Zou",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "84265a0a3baf",
-      "board": "main",
-      "name": "Figma 打印工具落地页",
-      "intro": "导出 CMYK 色彩模式、出血位、300 DPI 的可直接用于印刷的 PDF 文件",
-      "introMarkdown": "导出 CMYK 色彩模式、出血位、300 DPI 的可直接用于印刷的 PDF 文件",
-      "status": "live",
-      "date": "2026-01-19",
-      "url": "https://www.printery.app/",
-      "author": "Johnson Zou",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b27be8f62946",
-      "board": "main",
-      "name": "Square Face Icon Generator",
-      "intro": "生成方形脸图标工具",
-      "introMarkdown": "生成方形脸图标工具",
-      "status": "live",
-      "date": "2026-01-19",
-      "url": "https://www.squarefaceicongenerator.co/",
-      "author": "Johnson Zou",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4b3116779775",
-      "board": "main",
-      "name": "sotavideoai.com",
-      "intro": "最新的 AI 视频生成模型，创建具有同步音频、对话和效果的逼真且物理准确的视频。",
-      "introMarkdown": "最新的 AI 视频生成模型，创建具有同步音频、对话和效果的逼真且物理准确的视频。",
-      "status": "live",
-      "date": "2026-01-17",
-      "url": "https://sotavideoai.com/",
-      "author": "James zhou",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/nanobanana-co"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "19379cec3991",
-      "board": "main",
-      "name": "Img2Img.net",
-      "intro": "AI 图像到图像生成器，支持多种艺术风格转换，如吉卜力、赛博朋克、油画等。",
-      "introMarkdown": "AI 图像到图像生成器，支持多种艺术风格转换，如吉卜力、赛博朋克、油画等。",
-      "status": "live",
-      "date": "2026-01-17",
-      "url": "https://img-2-img.net/",
-      "author": "wufuliang561",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/wufuliang561"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a04c16fce6a1",
-      "board": "main",
-      "name": "pixsprout.com",
-      "intro": "专注于生成复古橡皮印章效果的 AI 工具，支持文字生成印章、图片转印章及自动去底",
-      "introMarkdown": "专注于生成复古橡皮印章效果的 AI 工具，支持文字生成印章、图片转印章及自动去底 - [更多介绍](https://pixsprout.com/image-to-stamp)",
-      "status": "live",
-      "date": "2026-01-17",
-      "url": "https://pixsprout.com/text-to-stamp",
-      "author": "Hugh",
-      "authorLinks": [
-        {
-          "label": "博客",
-          "url": "https://pixsprout.com/posts"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -32805,6 +32749,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "5e6e03a54edc",
+      "board": "programmer",
+      "name": "微澜 Latentide",
+      "intro": "多模型 API 网关，一个 Key 同时兼容 OpenAI Chat Completions、Responses 与 Anthropic Messages 协议，按量付费无月费，价目公开、每次调用可逐笔对账",
+      "introMarkdown": "多模型 API 网关，一个 Key 同时兼容 OpenAI Chat Completions、Responses 与 Anthropic Messages 协议，按量付费无月费，价目公开、每次调用可逐笔对账 - [公开横评](https://github.com/latentide/claude-api-relay-compare)",
+      "status": "live",
+      "date": "2026-11-30",
+      "url": "https://latentide.com/?utm_source=gh-cn-indie&utm_medium=directory&utm_campaign=presence-2026-12",
+      "author": "微澜 Latentide 团队",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/latentide"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "99a3bfe99ce7",
       "board": "programmer",
