@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-11-30T04:12:15.741Z",
-    "statsSyncedAt": "2026-11-30T04:12:15.741Z",
-    "upstreamSha": "039bdb48b29486576ea152bf9730fe3e587aca8e",
+    "contentSyncedAt": "2026-11-30T06:06:42.889Z",
+    "statsSyncedAt": "2026-11-30T06:06:42.889Z",
+    "upstreamSha": "5eb6d1418274d1473b2f9c2f36d1bae8246ac52d",
     "counts": {
       "main": 1556,
       "game": 193,
-      "programmer": 484,
-      "total": 2233
+      "programmer": 485,
+      "total": 2234
     }
   },
   "main": [
@@ -32904,6 +32904,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "99a3bfe99ce7",
+      "board": "programmer",
+      "name": "llm-gateway-bench",
+      "intro": "OpenAI 兼容 LLM 网关的黑盒评测命令行工具，测首字延迟、吞吐、成功率和相对官方价的价格倍数，并探测假流式、用量虚报、上下文截断，Node.js 实现、零依赖，MIT 开源",
+      "introMarkdown": "OpenAI 兼容 LLM 网关的黑盒评测命令行工具，测首字延迟、吞吐、成功率和相对官方价的价格倍数，并探测假流式、用量虚报、上下文截断，Node.js 实现、零依赖，MIT 开源 - [更多介绍](https://cuihuan.github.io/llm-gateway-bench/)",
+      "status": "live",
+      "date": "2026-11-30",
+      "url": "https://github.com/cuihuan/llm-gateway-bench",
+      "author": "cuihuan",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/cuihuan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "acf97cea5930",
       "board": "programmer",
