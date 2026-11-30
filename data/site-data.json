@@ -1,16 +1,73 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-11-30T02:23:08.903Z",
-    "statsSyncedAt": "2026-11-30T02:23:08.903Z",
-    "upstreamSha": "097a1ed183e5c6f894df0088d9680d0633640ea6",
+    "contentSyncedAt": "2026-11-30T04:12:15.741Z",
+    "statsSyncedAt": "2026-11-30T04:12:15.741Z",
+    "upstreamSha": "039bdb48b29486576ea152bf9730fe3e587aca8e",
     "counts": {
-      "main": 1553,
+      "main": 1556,
       "game": 193,
       "programmer": 484,
-      "total": 2230
+      "total": 2233
     }
   },
   "main": [
+    {
+      "slug": "58c8ad173314",
+      "board": "main",
+      "name": "命书",
+      "intro": "八字命理网站。填生日先出一张命帖：一幅公有领域的古画、四句判词、每多少人里有一个和你同一页、哪些名人和你同一幅画；再说几件你过去某一年的事，对不对由你自己点。可以把链接发到群里「开一桌」，每人填生辰入席，看谁是这一桌的贵人、谁和谁最较劲；还有 2027 年签和两个人的合盘",
+      "introMarkdown": "八字命理网站。填生日先出一张命帖：一幅公有领域的古画、四句判词、每多少人里有一个和你同一页、哪些名人和你同一幅画；再说几件你过去某一年的事，对不对由你自己点。可以把链接发到群里「开一桌」，每人填生辰入席，看谁是这一桌的贵人、谁和谁最较劲；还有 2027 年签和两个人的合盘",
+      "status": "live",
+      "date": "2026-11-30",
+      "url": "https://mingshu.billpwchan.art/?ref=1c7",
+      "author": "Bill Chan",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/billpwchan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "58e0ad2a13c0",
+      "board": "main",
+      "name": "公益影像档案馆",
+      "intro": "纯公益中外经典公益广告在线存档库，收录 1986–2026 年 175 部（中国 55 / 世界 120）短片与 124 部中文字幕，提供 12·2 交通安全日和中小学全官方班会片单及映后讨论题，免费、免注册、无广告",
+      "introMarkdown": "纯公益中外经典公益广告在线存档库，收录 1986–2026 年 175 部（中国 55 / 世界 120）短片与 124 部中文字幕，提供 12·2 交通安全日和中小学全官方班会片单及映后讨论题，免费、免注册、无广告 - [12·2 交通安全专题](https://psa-archive.pages.dev/topics/jiaotong-anquan?utm_source=indie_list)",
+      "status": "live",
+      "date": "2026-11-30",
+      "url": "https://psa-archive.pages.dev/?utm_source=indie_list",
+      "author": "wqe1212",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/wqe1212"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "22db46d4b074",
+      "board": "main",
+      "name": "Dere Quiz",
+      "intro": "动漫 dere 类型测试（免费），16 个情境选择两分钟出结果，给出 10 种 dere 类型的透明百分比、可保存分享的 PNG 卡片，以及每种类型的动漫指南",
+      "introMarkdown": "动漫 dere 类型测试（免费），16 个情境选择两分钟出结果，给出 10 种 dere 类型的透明百分比、可保存分享的 PNG 卡片，以及每种类型的动漫指南",
+      "status": "live",
+      "date": "2026-11-30",
+      "url": "https://dere-quiz.com",
+      "author": "Wujie Li",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/wujieli0207"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "56509701ddbc",
       "board": "main",
