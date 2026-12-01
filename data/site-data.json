@@ -1,16 +1,49 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-11-30T13:11:30.348Z",
-    "statsSyncedAt": "2026-11-30T13:11:30.348Z",
-    "upstreamSha": "89d9a091d49aed9865d84fbf443a3fda51d60e73",
+    "contentSyncedAt": "2026-12-01T02:36:45.815Z",
+    "statsSyncedAt": "2026-12-01T02:36:45.815Z",
+    "upstreamSha": "bf4670a603da9efee04f56d33c3e4b92312855fe",
     "counts": {
-      "main": 1547,
+      "main": 1550,
       "game": 193,
-      "programmer": 486,
-      "total": 2226
+      "programmer": 487,
+      "total": 2230
     }
   },
   "main": [
+    {
+      "slug": "747a79100a10",
+      "board": "main",
+      "name": "LobbyClip",
+      "intro": "双人 AI 短视频工具，上传两张照片生成 Hotel Lobby 主题视频；每日开放时段内提供终身一次的 3 秒 480p 免费预览，付费积分包 4.99 美元起，无需订阅",
+      "introMarkdown": "双人 AI 短视频工具，上传两张照片生成 Hotel Lobby 主题视频；每日开放时段内提供终身一次的 3 秒 480p 免费预览，付费积分包 4.99 美元起，无需订阅",
+      "status": "live",
+      "date": "2026-12-01",
+      "url": "https://www.lobbyclip.com/",
+      "author": "jimmysenior",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jimmysenior"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "355d7552be28",
+      "board": "main",
+      "name": "FreeAI Go",
+      "intro": "免费 AI 工具导航与比较网站，按任务和免费使用方式筛选 30 款工具，覆盖 10 类任务；最多同时比较 3 款并下载候选清单，基础浏览和比较无需注册",
+      "introMarkdown": "免费 AI 工具导航与比较网站，按任务和免费使用方式筛选 30 款工具，覆盖 10 类任务；最多同时比较 3 款并下载候选清单，基础浏览和比较无需注册",
+      "status": "live",
+      "date": "2026-11-30",
+      "url": "https://www.freeaigo.com/",
+      "author": "jimmysenior",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "9d0066163392",
       "board": "main",
@@ -193,6 +226,20 @@
           "url": "https://github.com/yunming021-bot"
         }
       ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c43f14a86b5d",
+      "board": "main",
+      "name": "Face Rating Test",
+      "intro": "AI 颜值测试网页（英文界面），传一张正脸自拍，免费看满分 100 的总分和对称、三庭、五眼、比例、眼部五项分数，测量线直接画在照片上；按离参考脸常见范围的远近打分，不套黄金比例；免费测试在浏览器本地计算，照片不上传、无需注册；完整文字报告一次性 $14.99，不订阅",
+      "introMarkdown": "AI 颜值测试网页（英文界面），传一张正脸自拍，免费看满分 100 的总分和对称、三庭、五眼、比例、眼部五项分数，测量线直接画在照片上；按离参考脸常见范围的远近打分，不套黄金比例；免费测试在浏览器本地计算，照片不上传、无需注册；完整文字报告一次性 $14.99，不订阅 - [打分方法](https://faceratingtest.com/methodology/)",
+      "status": "live",
+      "date": "2026-11-30",
+      "url": "https://faceratingtest.com/",
+      "author": "Face Rating Test Team",
+      "authorLinks": [],
       "likes": 0,
       "comments": 0
     },
@@ -32749,6 +32796,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "272da09b7b7f",
+      "board": "programmer",
+      "name": "ca-cra-gst34-hst-qst-quick-method-cli",
+      "intro": "加拿大 CRA GST34 / HST（含新斯科舍省 14%）与魁北克 QST FPZ-500-V 命令行计算与核对工具，支持 50% 餐饮及 $37K 乘用车 ITC 上限、RC4058 Quick Method 对比、$30K 小供应商阈值监控、BN Luhn 校验与 $0.00 借贷平衡总账分录；Node.js 零依赖、43 项自动化测试、MIT 开源",
+      "introMarkdown": "加拿大 CRA GST34 / HST（含新斯科舍省 14%）与魁北克 QST FPZ-500-V 命令行计算与核对工具，支持 50% 餐饮及 $37K 乘用车 ITC 上限、RC4058 Quick Method 对比、$30K 小供应商阈值监控、BN Luhn 校验与 $0.00 借贷平衡总账分录；Node.js 零依赖、43 项自动化测试、MIT 开源 - [在线工作台](https://canadagst.hanzilla.co)",
+      "status": "live",
+      "date": "2026-12-01",
+      "url": "https://github.com/hanzili/ca-cra-gst34-hst-qst-quick-method-cli",
+      "author": "hanzili",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hanzili"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "5e6e03a54edc",
       "board": "programmer",
