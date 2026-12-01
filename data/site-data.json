@@ -1,7 +1,7 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-01T02:46:29.320Z",
-    "statsSyncedAt": "2026-12-01T02:46:29.320Z",
+    "contentSyncedAt": "2026-12-01T09:41:41.644Z",
+    "statsSyncedAt": "2026-12-01T09:41:41.644Z",
     "upstreamSha": "0996e9081ffc4fc0907aaa9a7cbe06a6f8fa5ca8",
     "counts": {
       "main": 1544,
@@ -1252,7 +1252,7 @@
         }
       ],
       "likes": 0,
-      "comments": 1
+      "comments": 2
     },
     {
       "slug": "09a4d312c9bd",
