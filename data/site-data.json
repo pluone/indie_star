@@ -1,16 +1,168 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-02T03:06:59.948Z",
-    "statsSyncedAt": "2026-12-02T03:06:59.948Z",
-    "upstreamSha": "1e8eafa9022949eda033eb931492da69911004fb",
+    "contentSyncedAt": "2026-12-02T03:12:00.212Z",
+    "statsSyncedAt": "2026-12-02T03:12:00.212Z",
+    "upstreamSha": "559ded8e3b0b6b4c554f17b05876aedb5cf43ca6",
     "counts": {
-      "main": 1547,
+      "main": 1546,
       "game": 198,
-      "programmer": 490,
+      "programmer": 491,
       "total": 2235
     }
   },
   "main": [
+    {
+      "slug": "f16d6d868947",
+      "board": "main",
+      "name": "气泡AI音乐工作台",
+      "intro": "在线 AI 写歌与音频后期工作台，输入一句话或贴入歌词生成完整双版本歌曲，内置中文多音字发音检查、去高频铁皮音母带精修和两轨/四轨人声伴奏分离",
+      "introMarkdown": "在线 AI 写歌与音频后期工作台，输入一句话或贴入歌词生成完整双版本歌曲，内置中文多音字发音检查、去高频铁皮音母带精修和两轨/四轨人声伴奏分离 - [场景指南](https://music.qipaoai.com/guides)",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://music.qipaoai.com",
+      "author": "气泡AI",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/heyu17625-glitch"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c507ff702f5b",
+      "board": "main",
+      "name": "气泡排版",
+      "intro": "GB/T 9704 国标公文自动排版工具，拖入 10MB 内 TXT 或 Word 初稿自动识别四级标题，按 37/35/28/28mm 边距与标准字号实时分页预览并导出 DOCX/PDF",
+      "introMarkdown": "GB/T 9704 国标公文自动排版工具，拖入 10MB 内 TXT 或 Word 初稿自动识别四级标题，按 37/35/28/28mm 边距与标准字号实时分页预览并导出 DOCX/PDF",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://paiban.qipaoai.com",
+      "author": "气泡AI",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/heyu17625-glitch"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "fa49623c7788",
+      "board": "main",
+      "name": "Settlement Split",
+      "intro": "给两位合伙人用的离线分账工具，导入已核实的结算流水，将退款和费用计入净额，再按约定比例分账并导出明细。网页可用虚构数据试算，离线完整版一次性 12 美元",
+      "introMarkdown": "给两位合伙人用的离线分账工具，导入已核实的结算流水，将退款和费用计入净额，再按约定比例分账并导出明细。网页可用虚构数据试算，离线完整版一次性 12 美元",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://settlement-split.netlify.app/",
+      "author": "deanjo",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/deanjo"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "221f65616afb",
+      "board": "main",
+      "name": "My Photo Slide Puzzle",
+      "intro": "上传一张照片就生成保证有解的 3x3/4x4/5x5 滑块拼图，在浏览器里直接玩或下载 PNG 打印，无需注册、免费",
+      "introMarkdown": "上传一张照片就生成保证有解的 3x3/4x4/5x5 滑块拼图，在浏览器里直接玩或下载 PNG 打印，无需注册、免费",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://myphotoslidepuzzle.com",
+      "author": "Wujie Li",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/wujieli0207"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d2b7fb008b04",
+      "board": "main",
+      "name": "Taskstick",
+      "intro": "Mac 原生待办清单应用，直接读你自己 Markdown 笔记里的 `",
+      "introMarkdown": "Mac 原生待办清单应用，直接读你自己 Markdown 笔记里的 `- [ ]` 勾选行变成可勾选任务清单，在 App 里打勾会把 `- [ ]` 写回原文件；不需要另开一个待办应用，也不用迁移数据；macOS 13 及以上，Apple 芯片与 Intel 通用；本地功能永久免费，无需注册账号（界面为英文） - [下载与说明](https://taskstick.com/download)",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://taskstick.com",
+      "author": "saralaaga",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/saralaaga"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c9d7560b7f96",
+      "board": "main",
+      "name": "Uyo",
+      "intro": "浏览器里的 AI 图像与视频创作工作室，支持文生图、图片编辑、高清放大、去背景，以及文生视频和图生视频；生成前显示预估积分消耗，按一次性积分包付费（$9 起）",
+      "introMarkdown": "浏览器里的 AI 图像与视频创作工作室，支持文生图、图片编辑、高清放大、去背景，以及文生视频和图生视频；生成前显示预估积分消耗，按一次性积分包付费（$9 起）",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://uyo.io/",
+      "author": "周伟源",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ayithub"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "81e7c3224d46",
+      "board": "main",
+      "name": "arc-next",
+      "intro": "Arc 要停运了，装上这个 Chrome 扩展，就能在 Chrome 原生垂直标签页上继续用 Favorites、Spaces 和 ⌘T 命令栏，还能导入 Arc 侧边栏，免费无需注册",
+      "introMarkdown": "Arc 要停运了，装上这个 Chrome 扩展，就能在 Chrome 原生垂直标签页上继续用 Favorites、Spaces 和 ⌘T 命令栏，还能导入 Arc 侧边栏，免费无需注册 - [源码（MIT）](https://github.com/TalkWIthKeyboard/arc-next)",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://talkwithkeyboard.github.io/arc-next/",
+      "author": "TalkWIthKeyboard",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/TalkWIthKeyboard"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "91d78b925139",
+      "board": "main",
+      "name": "Ego Space Switcher",
+      "intro": "免费开源的 macOS 菜单栏工具，在 Ego Lite 浏览器左侧按 Profile 分组展示 Space，支持一键切换、新建和批量关闭；需安装 Ego Lite 浏览器，支持 macOS 14 及以上版本",
+      "introMarkdown": "免费开源的 macOS 菜单栏工具，在 Ego Lite 浏览器左侧按 Profile 分组展示 Space，支持一键切换、新建和批量关闭；需安装 Ego Lite 浏览器，支持 macOS 14 及以上版本 - [GitHub 仓库](https://github.com/xiaomingio/ego-space-switcher)",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://github.com/xiaomingio/ego-space-switcher/releases/latest",
+      "author": "小明",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/xiaomingio"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "ab9da9840bbb",
       "board": "main",
@@ -182,25 +334,6 @@
       "url": "https://insfonts.com/",
       "author": "InsFonts 开发团队",
       "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "91d78b925139",
-      "board": "main",
-      "name": "Ego Space Switcher",
-      "intro": "免费开源的 macOS 菜单栏工具，在 Ego Lite 浏览器左侧按 Profile 分组展示 Space，支持一键切换、新建和批量关闭；需安装 Ego Lite 浏览器，支持 macOS 14 及以上版本",
-      "introMarkdown": "免费开源的 macOS 菜单栏工具，在 Ego Lite 浏览器左侧按 Profile 分组展示 Space，支持一键切换、新建和批量关闭；需安装 Ego Lite 浏览器，支持 macOS 14 及以上版本 - [GitHub 仓库](https://github.com/xiaomingio/ego-space-switcher)",
-      "status": "live",
-      "date": "2026-12-01",
-      "url": "https://github.com/xiaomingio/ego-space-switcher/releases/latest",
-      "author": "小明",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xiaomingio"
-        }
-      ],
       "likes": 0,
       "comments": 0
     },
@@ -28991,143 +29124,6 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "25a0fe74624a",
-      "board": "main",
-      "name": "CookLLM",
-      "intro": "中文大模型训练课程，带你从零训练一个 3.07 亿参数的中英双语小模型（会员付费）；另有免费的 AI 岗位看板，收录 1,400 多家 AI 公司官网上的岗位",
-      "introMarkdown": "中文大模型训练课程，带你从零训练一个 3.07 亿参数的中英双语小模型（会员付费）；另有免费的 AI 岗位看板，收录 1,400 多家 AI 公司官网上的岗位",
-      "status": "live",
-      "date": "2026-02-13",
-      "url": "https://cookllm.com/",
-      "author": "Yuzu-Peel",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Yuzu-Peel"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b8209e8bc3c3",
-      "board": "main",
-      "name": "Seedance 2.0 Video",
-      "intro": "基于 Seedance 2.0 的 AI 视频生成和编辑平台",
-      "introMarkdown": "基于 Seedance 2.0 的 AI 视频生成和编辑平台",
-      "status": "live",
-      "date": "2026-02-12",
-      "url": "https://seedance2.video",
-      "author": "托马",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4f88fa9d03d6",
-      "board": "main",
-      "name": "ImageDescriber",
-      "intro": "使用 AI 图像描述工具在几秒钟内描述图像内容。生成描述、提示词和 Alt 文本。免费试用——无需登录。",
-      "introMarkdown": "使用 AI 图像描述工具在几秒钟内描述图像内容。生成描述、提示词和 Alt 文本。免费试用——无需登录。",
-      "status": "live",
-      "date": "2026-02-10",
-      "url": "https://imagedescriber.dev/?utm_source=github",
-      "author": "Toolina",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e82abc6aacaa",
-      "board": "main",
-      "name": "Seedance 2.0",
-      "intro": "创作电影级 AI 视频，Seedance 2.0 是字节跳动推出的革命性 AI 视频生成器（常见拼写 seeddance 2.0），支持多镜头叙事、1080p 电影级画质与音画同步",
-      "introMarkdown": "创作电影级 AI 视频，Seedance 2.0 是字节跳动推出的革命性 AI 视频生成器（常见拼写 seeddance 2.0），支持多镜头叙事、1080p 电影级画质与音画同步",
-      "status": "live",
-      "date": "2026-02-09",
-      "url": "https://www.seedance2-video.com",
-      "author": "yoga666996",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yoga666996"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "380d63703ad8",
-      "board": "main",
-      "name": "visionchat.app",
-      "intro": "聊天辅助器，聊天时将对话文本转换成动态的表情和气泡，让聊天更精彩！",
-      "introMarkdown": "聊天辅助器，聊天时将对话文本转换成动态的表情和气泡，让聊天更精彩！",
-      "status": "live",
-      "date": "2026-02-09",
-      "url": "https://visionchat.app/",
-      "author": "waiwaixzz",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/waiwaixzz"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d1843229e0dd",
-      "board": "main",
-      "name": "Storyship",
-      "intro": "将屏幕录像转为专业演示视频",
-      "introMarkdown": "将屏幕录像转为专业演示视频",
-      "status": "live",
-      "date": "2026-02-08",
-      "url": "https://storyship.app/",
-      "author": "JohnsonZou",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "750dbc80e2a5",
-      "board": "main",
-      "name": "Create a Caricature of Me",
-      "intro": "上传图片，生成GPT风格动漫头像",
-      "introMarkdown": "上传图片，生成GPT风格动漫头像",
-      "status": "live",
-      "date": "2026-02-08",
-      "url": "http://create-a-caricature-of-me.com/",
-      "author": "hwlvipone",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hwlvipone"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "33eab370bfb7",
-      "board": "main",
-      "name": "seedance2.0",
-      "intro": "seedance 2.0 AI 视频生成工具",
-      "introMarkdown": "seedance 2.0 AI 视频生成工具",
-      "status": "live",
-      "date": "2026-02-08",
-      "url": "https://seedance2.so",
-      "author": "xbaicai0",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xbaicai0"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -32802,6 +32798,44 @@
   ],
   "programmer": [
     {
+      "slug": "912153e3fe45",
+      "board": "programmer",
+      "name": "How to Train Your GPT 中文版",
+      "intro": "大模型入门教程，用 PyTorch 从零手写并训练一个 GPT，每行代码都有中文注释，含 LoRA/QLoRA/DPO 微调",
+      "introMarkdown": "大模型入门教程，用 PyTorch 从零手写并训练一个 GPT，每行代码都有中文注释，含 LoRA/QLoRA/DPO 微调",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+      "author": "l0K1ngg",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/l0K1ngg"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6c21ec3a70e4",
+      "board": "programmer",
+      "name": "XTikAPI",
+      "intro": "面向开发者与 AI Agent 的只读社媒公开数据 API 与托管 MCP 服务，一个 API Key 统一接入抖音、小红书、TikTok、B 站、微博、快手、微信公众号/视频号、YouTube、X、Instagram、Reddit 等 19 个平台共 229 个标准化接口，免 Cookie、免自建风控，按次计费无月费、失败不扣费；配套开源 CLI、TypeScript/Python SDK、MCP Server、n8n 节点、Dify 插件与 Agent Skill（MIT）",
+      "introMarkdown": "面向开发者与 AI Agent 的只读社媒公开数据 API 与托管 MCP 服务，一个 API Key 统一接入抖音、小红书、TikTok、B 站、微博、快手、微信公众号/视频号、YouTube、X、Instagram、Reddit 等 19 个平台共 229 个标准化接口，免 Cookie、免自建风控，按次计费无月费、失败不扣费；配套开源 CLI、TypeScript/Python SDK、MCP Server、n8n 节点、Dify 插件与 Agent Skill（MIT） - [开源生态](https://github.com/xtikapi/xtikapi)",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://xtikapi.com",
+      "author": "XTikAPI 团队",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xtikapi"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "ae1303d93c8f",
       "board": "programmer",
       "name": "WAMO 万模汇",
@@ -32829,25 +32863,6 @@
         {
           "label": "Github",
           "url": "https://github.com/yv1ing"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6c21ec3a70e4",
-      "board": "programmer",
-      "name": "XTikAPI",
-      "intro": "面向开发者与 AI Agent 的只读社媒公开数据 API 与托管 MCP 服务，一个 API Key 统一接入抖音、小红书、TikTok、B 站、微博、快手、微信公众号/视频号、YouTube、X、Instagram、Reddit 等 19 个平台共 229 个标准化接口，免 Cookie、免自建风控，按次计费无月费、失败不扣费；配套开源 CLI、TypeScript/Python SDK、MCP Server、n8n 节点、Dify 插件与 Agent Skill（MIT）",
-      "introMarkdown": "面向开发者与 AI Agent 的只读社媒公开数据 API 与托管 MCP 服务，一个 API Key 统一接入抖音、小红书、TikTok、B 站、微博、快手、微信公众号/视频号、YouTube、X、Instagram、Reddit 等 19 个平台共 229 个标准化接口，免 Cookie、免自建风控，按次计费无月费、失败不扣费；配套开源 CLI、TypeScript/Python SDK、MCP Server、n8n 节点、Dify 插件与 Agent Skill（MIT） - [开源生态](https://github.com/xtikapi/xtikapi)",
-      "status": "live",
-      "date": "2026-12-01",
-      "url": "https://xtikapi.com",
-      "author": "XTikAPI 团队",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/xtikapi"
         }
       ],
       "likes": 0,
