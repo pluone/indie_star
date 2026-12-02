@@ -1,16 +1,171 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-01T09:41:41.644Z",
-    "statsSyncedAt": "2026-12-01T09:41:41.644Z",
-    "upstreamSha": "0996e9081ffc4fc0907aaa9a7cbe06a6f8fa5ca8",
+    "contentSyncedAt": "2026-12-02T03:01:53.400Z",
+    "statsSyncedAt": "2026-12-02T03:01:53.400Z",
+    "upstreamSha": "e3ce017110526d1b43e0cd4c956143cce080ad1b",
     "counts": {
-      "main": 1544,
-      "game": 193,
-      "programmer": 487,
-      "total": 2224
+      "main": 1545,
+      "game": 197,
+      "programmer": 489,
+      "total": 2231
     }
   },
   "main": [
+    {
+      "slug": "1d4ff5e6e334",
+      "board": "main",
+      "name": "AmzDL",
+      "intro": "浏览器扩展，一键下载亚马逊商品视频、高清图片和评论，视频为原始画质MP4，图片最高3000px，评论可导出Excel",
+      "introMarkdown": "浏览器扩展，一键下载亚马逊商品视频、高清图片和评论，视频为原始画质MP4，图片最高3000px，评论可导出Excel",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://amzdl.com/",
+      "author": "Daniel Gross",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2f62b9714bb2",
+      "board": "main",
+      "name": "Save Gmail Emails as PDF in Bulk",
+      "intro": "Chrome和Edge浏览器扩展，在Gmail工具栏添加PDF和打印按钮，可批量将邮件保存为独立PDF并保留附件，或将最多50封邮件合并为一个PDF，全程在浏览器本地生成，不上传任何邮件",
+      "introMarkdown": "Chrome和Edge浏览器扩展，在Gmail工具栏添加PDF和打印按钮，可批量将邮件保存为独立PDF并保留附件，或将最多50封邮件合并为一个PDF，全程在浏览器本地生成，不上传任何邮件",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://save-email-as-pdf.com/",
+      "author": "Daniel Gross",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e5dd7d9dac98",
+      "board": "main",
+      "name": "ShopEDown",
+      "intro": "Chrome扩展，一键保存Shopee商品视频、全部图片和评论到按商品分好的文件夹，视频无水印、图片原尺寸、评论可导出Excel并带AI情感标签",
+      "introMarkdown": "Chrome扩展，一键保存Shopee商品视频、全部图片和评论到按商品分好的文件夹，视频无水印、图片原尺寸、评论可导出Excel并带AI情感标签",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://shopedown.com/",
+      "author": "Daniel Gross",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "05043cc775b9",
+      "board": "main",
+      "name": "Traductor Total",
+      "intro": "免费在线AI翻译工具，无需注册即可把图片、PDF、音频和视频翻译成西班牙语，图片翻译保留原设计，PDF保留排版，音视频可转文字并生成字幕",
+      "introMarkdown": "免费在线AI翻译工具，无需注册即可把图片、PDF、音频和视频翻译成西班牙语，图片翻译保留原设计，PDF保留排版，音视频可转文字并生成字幕",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://traductortotal.com/",
+      "author": "Daniel Gross",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5cb9b33dcf3d",
+      "board": "main",
+      "name": "年迹 YearBento",
+      "intro": "无需注册与上传云端，10 秒把零散工作日志生成 Apple Bento 风 16:9 三页述职幻灯片与 3:4 年度战报长图，支持高清 PNG 与离线 HTML5 演示包导出",
+      "introMarkdown": "无需注册与上传云端，10 秒把零散工作日志生成 Apple Bento 风 16:9 三页述职幻灯片与 3:4 年度战报长图，支持高清 PNG 与离线 HTML5 演示包导出 - [源码（MIT）](https://github.com/hzy2009999/yearbento)",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://yearbento.pages.dev/",
+      "author": "hzy2009999",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hzy2009999"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b8a60edaf5c0",
+      "board": "main",
+      "name": "批量 Word 通知单",
+      "intro": "给需要反复发通知或确认单的行政和运营用。把名单导成 UTF-8 CSV，选一份 DOCX 模板，每行生成一份可编辑 Word，并用生成清单把文件名对应回原始记录",
+      "introMarkdown": "给需要反复发通知或确认单的行政和运营用。把名单导成 UTF-8 CSV，选一份 DOCX 模板，每行生成一份可编辑 Word，并用生成清单把文件名对应回原始记录",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://xmbu.net/shop/resource/2127521255148544001",
+      "author": "小码",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "573ea0d65d3c",
+      "board": "main",
+      "name": "造物 ZaoWu",
+      "intro": "开源本地桌面端 AI 视频与内容工作台（Windows x64 · Apache-2.0 · BYOK/Ollama），默认极简对话开工并可展开为明文 .sop.json 节点画布（支持人工审校驳回）、3D 机位预演与本机 FFmpeg 直出 1080P；当前 v0.0.04 早期公测捉虫中，诚邀体验与提 Issue 挑刺",
+      "introMarkdown": "开源本地桌面端 AI 视频与内容工作台（Windows x64 · Apache-2.0 · BYOK/Ollama），默认极简对话开工并可展开为明文 .sop.json 节点画布（支持人工审校驳回）、3D 机位预演与本机 FFmpeg 直出 1080P；当前 v0.0.04 早期公测捉虫中，诚邀体验与提 Issue 挑刺 - [早鸟测试与问题反馈区](https://github.com/wqe1212/zaowu/discussions/1)",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://github.com/wqe1212/zaowu",
+      "author": "wqe1212",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/wqe1212"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a17059b6e690",
+      "board": "main",
+      "name": "Santa Drawer",
+      "intro": "Secret Santa 礼物交换抽签工具，支持 2–100 人、单向或双向排除规则，并为每位参与者生成单独的分配链接；组织者可跟踪邀请发送状态、保存抽签备份。免费，无需账号或收集参与者邮箱",
+      "introMarkdown": "Secret Santa 礼物交换抽签工具，支持 2–100 人、单向或双向排除规则，并为每位参与者生成单独的分配链接；组织者可跟踪邀请发送状态、保存抽签备份。免费，无需账号或收集参与者邮箱",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://santadrawer.com/",
+      "author": "MakermingOne",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/MakermingOne"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "cc682dc9713e",
+      "board": "main",
+      "name": "Minimax H3 Image",
+      "intro": "主打 MiniMax H3 Image 模型生成的 AI 图片站",
+      "introMarkdown": "主打 MiniMax H3 Image 模型生成的 AI 图片站",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://minimaxh3image.dev/",
+      "author": "Ryan",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e0f707081577",
+      "board": "main",
+      "name": "InsFonts",
+      "intro": "面向普通用户的免费网页工具，可为 Instagram 简介、显示名称和文案预览并复制 Unicode 文字样式，也可自行替换字符并分享配置，无需注册",
+      "introMarkdown": "面向普通用户的免费网页工具，可为 Instagram 简介、显示名称和文案预览并复制 Unicode 文字样式，也可自行替换字符并分享配置，无需注册",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://insfonts.com/",
+      "author": "InsFonts 开发团队",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "c38768ce4996",
       "board": "main",
@@ -28935,175 +29090,75 @@
       ],
       "likes": 0,
       "comments": 0
-    },
+    }
+  ],
+  "game": [
     {
-      "slug": "9e698a3e6cef",
-      "board": "main",
-      "name": "OpenClaw Skills",
-      "intro": "OpenClaw 官方注册表目前托管了 3000+ 个社区构建的智能体技能（Skills），但内容较为杂乱。OpenClaw Skills 是一个经过精选和分类的第三方目录，旨在为开发者提供更干净、高效的检索体验。基于数据清洗从原始注册表中保留了 1705+ 个技能，主要特点包括：精选收录：剔除了加密货币/Web3/DeFi 内容、批量生成的垃圾条目以及重复项。安全筛选：尽可能过滤了涉及滥用、欺诈等潜在有害的技能（我们仍建议安装前审查代码）。专注质量：移除了非英语描述的条目，确保信息的可用性。对于正在寻找 OpenClaw 技能的开发者来说，这里是一个更易于发现和比较工具的入口。",
-      "introMarkdown": "OpenClaw 官方注册表目前托管了 3000+ 个社区构建的智能体技能（Skills），但内容较为杂乱。OpenClaw Skills 是一个经过精选和分类的第三方目录，旨在为开发者提供更干净、高效的检索体验。基于数据清洗从原始注册表中保留了 1705+ 个技能，主要特点包括：精选收录：剔除了加密货币/Web3/DeFi 内容、批量生成的垃圾条目以及重复项。安全筛选：尽可能过滤了涉及滥用、欺诈等潜在有害的技能（我们仍建议安装前审查代码）。专注质量：移除了非英语描述的条目，确保信息的可用性。对于正在寻找 OpenClaw 技能的开发者来说，这里是一个更易于发现和比较工具的入口。",
+      "slug": "56961eb1564d",
+      "board": "game",
+      "name": "遗迹深处",
+      "intro": "像素地牢肉鸽游戏，手机和电脑双端互通，支持双人联机",
+      "introMarkdown": "像素地牢肉鸽游戏，手机和电脑双端互通，支持双人联机",
       "status": "live",
-      "date": "2026-02-07",
-      "url": "https://openclawskills.co/",
-      "author": "我是欧阳",
+      "date": "2026-12-02",
+      "url": "https://craft.qq.com/game?id=zxwm579xzg",
+      "author": "泡泡茶壶",
       "authorLinks": [
         {
-          "label": "Github",
-          "url": "https://github.com/iamouyang21"
+          "label": "GitHub",
+          "url": "https://github.com/proproteapot"
         }
       ],
       "likes": 0,
       "comments": 0
     },
     {
-      "slug": "7a4fbe94e293",
-      "board": "main",
-      "name": "Hide Reader (微软商店链接)",
-      "intro": "可以隐藏和仿真翻页的小说阅读器，支持txt, pdf, epub, mobi, azw, azw3, cbz等格式。也上架了 苹果商店",
-      "introMarkdown": "可以隐藏和仿真翻页的小说阅读器，支持txt, pdf, epub, mobi, azw, azw3, cbz等格式。也上架了 [苹果商店](https://apps.apple.com/cn/app/hide-reader/id6757635630?mt=12)",
+      "slug": "b6a2aa0224ed",
+      "board": "game",
+      "name": "纸上谈兵 Paper Generals",
+      "intro": "在笔记本纸上下中国象棋和国际象棋，免注册：和电脑（四档难度）或用链接约朋友对弈，跟着配音课程从零学，每天一道题，能打印纸棋盘，还能自己画棋子；中英双语",
+      "introMarkdown": "在笔记本纸上下中国象棋和国际象棋，免注册：和电脑（四档难度）或用链接约朋友对弈，跟着配音课程从零学，每天一道题，能打印纸棋盘，还能自己画棋子；中英双语 - [源码（Apache-2.0）](https://github.com/hehehai/papergenerals)",
       "status": "live",
-      "date": "2026-02-05",
-      "url": "https://apps.microsoft.com/detail/9NWGDGRFKGG1?hl=zh-cn&gl=CN&ocid=pdpshare",
-      "author": "gellmoonly",
+      "date": "2026-12-02",
+      "url": "https://papergenerals.com/zh",
+      "author": "hehehai",
       "authorLinks": [
         {
-          "label": "Twitter",
-          "url": "https://x.com/gell_moon"
+          "label": "GitHub",
+          "url": "https://github.com/hehehai"
         }
       ],
       "likes": 0,
       "comments": 0
     },
     {
-      "slug": "d8dca1c33307",
-      "board": "main",
-      "name": "YT2Sub - YouTube 字幕提取下载工具",
-      "intro": "下载 YouTube 视频字幕（支持 TXT/SRT/VTT）",
-      "introMarkdown": "下载 YouTube 视频字幕（支持 TXT/SRT/VTT）",
+      "slug": "8f89bafbf951",
+      "board": "game",
+      "name": "DragonTraveler.gg",
+      "intro": "龙旅者粉丝维基与攻略站，把全部85位Luminaries按T0到T4排名，并提供阵容搭配、兑换码和约90篇新手攻略",
+      "introMarkdown": "龙旅者粉丝维基与攻略站，把全部85位Luminaries按T0到T4排名，并提供阵容搭配、兑换码和约90篇新手攻略",
       "status": "live",
-      "date": "2026-02-05",
-      "url": "https://chromewebstore.google.com/detail/yt2sub-youtube-%E5%AD%97%E5%B9%95%E6%8F%90%E5%8F%96%E4%B8%8B%E8%BD%BD%E5%B7%A5%E5%85%B7/ekhefpommdifipkhbnjjegpimckjbami?hl=zh-CN&utm_source=ext_sidebar",
-      "author": "xphoenix",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hell0w0rld-litx"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ef11de6c691e",
-      "board": "main",
-      "name": "Owl 猫头鹰",
-      "intro": "小红书公众号在线敏感词检测工具。我做了半年自媒体之后才发现需要规避平台敏感词，但是之前用的工具停服了，市面上其他的需要登录或者关注他们的公众号才可以使用，于是我 vibe coding 了一个敏感词检测工具，词库是根据网上找的，精简下来有 6 万多个。用了 cloudflare 的开发者穷鬼套餐，所以每人每天限制 10 次，主要是防止第三方调接口把额度耗完大家都没得用，应该对于大多数创作者都是足够使用的了",
-      "introMarkdown": "小红书公众号在线敏感词检测工具。我做了半年自媒体之后才发现需要规避平台敏感词，但是之前用的工具停服了，市面上其他的需要登录或者关注他们的公众号才可以使用，于是我 vibe coding 了一个敏感词检测工具，词库是根据网上找的，精简下来有 6 万多个。用了 cloudflare 的开发者穷鬼套餐，所以每人每天限制 10 次，主要是防止第三方调接口把额度耗完大家都没得用，应该对于大多数创作者都是足够使用的了",
-      "status": "live",
-      "date": "2026-02-05",
-      "url": "https://owl.hanshutx.com/",
-      "author": "韩数",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hanshuaikang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6feeedc3bfd3",
-      "board": "main",
-      "name": "fluxchat",
-      "intro": "AI 功能聚合网站，包含 AI Image、AI Music、AI Video、AI chatbot 等功能",
-      "introMarkdown": "AI 功能聚合网站，包含 AI Image、AI Music、AI Video、AI chatbot 等功能",
-      "status": "live",
-      "date": "2026-02-05",
-      "url": "https://fluxchat.org/",
-      "author": "wang1309",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/wang1309"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "cab3d47078a8",
-      "board": "main",
-      "name": "AI人生系统",
-      "intro": "受网文\"系统流\"启发的 AI 游戏化个人成长平台，AI 自动派任务、经验值等级体系、六维属性雷达图",
-      "introMarkdown": "受网文\"系统流\"启发的 AI 游戏化个人成长平台，AI 自动派任务、经验值等级体系、六维属性雷达图 - [更多介绍](https://github.com/FrankLiBao/life-system)",
-      "status": "live",
-      "date": "2026-02-05",
-      "url": "https://life-system-lyart.vercel.app",
-      "author": "FrankLiBao",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/FrankLiBao"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e154ec954c4d",
-      "board": "main",
-      "name": "NNG",
-      "intro": "输入想法，AI 生成各种类型昵称",
-      "introMarkdown": "输入想法，AI 生成各种类型昵称",
-      "status": "live",
-      "date": "2026-02-03",
-      "url": "https://nicknamegeneratorforgames.top/",
-      "author": "WRCoding",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/WRCoding"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e5eff6048ad1",
-      "board": "main",
-      "name": "AppIconKitchen",
-      "intro": "最好用的免费 AI 应用图标生成器，专为开发者设计。一键导出 iOS、Android（支持自适应图标）和 Web/PWA 全平台资源，完美符合 App Store 和 Google Play 规范。",
-      "introMarkdown": "最好用的免费 AI 应用图标生成器，专为开发者设计。一键导出 iOS、Android（支持自适应图标）和 Web/PWA 全平台资源，完美符合 App Store 和 Google Play 规范。",
-      "status": "live",
-      "date": "2026-02-02",
-      "url": "https://www.appiconkitchen.com/?utm_source=github",
-      "author": "Ricky Lee",
+      "date": "2026-12-02",
+      "url": "https://dragontraveler.gg/",
+      "author": "Daniel Gross",
       "authorLinks": [],
       "likes": 0,
       "comments": 0
     },
     {
-      "slug": "5c0cdee3c0fd",
-      "board": "main",
-      "name": "家电耗电量计算器",
-      "intro": "帮助用户分析家庭电器耗电情况，并使用 AI 给出省电建议",
-      "introMarkdown": "帮助用户分析家庭电器耗电情况，并使用 AI 给出省电建议",
+      "slug": "48053e676f2f",
+      "board": "game",
+      "name": "Queens Answer Today",
+      "intro": "每日解谜答案网站，提供LinkedIn Queens每日答案的分步图解、每步推理说明和历史谜题存档",
+      "introMarkdown": "每日解谜答案网站，提供LinkedIn Queens每日答案的分步图解、每步推理说明和历史谜题存档",
       "status": "live",
-      "date": "2026-02-02",
-      "url": "https://www.energycalculator.online/",
-      "author": "wangerblog",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/wangerblog"
-        }
-      ],
+      "date": "2026-12-02",
+      "url": "https://queensanswertoday.org/",
+      "author": "Daniel Gross",
+      "authorLinks": [],
       "likes": 0,
       "comments": 0
-    }
-  ],
-  "game": [
+    },
     {
       "slug": "92fd351d9476",
       "board": "game",
@@ -32689,6 +32744,39 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "ae1303d93c8f",
+      "board": "programmer",
+      "name": "WAMO 万模汇",
+      "intro": "面向开发者的 AI API 中转站。已有 OpenAI 兼容 SDK 的项目，可把 Base URL 设为 https://aiwmh.com/v1，并用自己的 WAMO API Key 通过 GET /v1/models 查看账号可用模型",
+      "introMarkdown": "面向开发者的 AI API 中转站。已有 OpenAI 兼容 SDK 的项目，可把 Base URL 设为 https://aiwmh.com/v1，并用自己的 WAMO API Key 通过 GET /v1/models 查看账号可用模型 - [接入文档](https://aiwmh.com/docs) · [模型价格](https://aiwmh.com/pricing)",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://aiwmh.com/",
+      "author": "WAMO 万模汇团队",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c6089badd708",
+      "board": "programmer",
+      "name": "SafeAgent",
+      "intro": "面向 Agent 行为管控、可自主托管的安全网关",
+      "introMarkdown": "面向 Agent 行为管控、可自主托管的安全网关 - [更多介绍](https://github.com/yv1ing/SafeAgent/blob/main/README_zh.md)",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://github.com/yv1ing/SafeAgent",
+      "author": "yv1ing",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/yv1ing"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "272da09b7b7f",
       "board": "programmer",
