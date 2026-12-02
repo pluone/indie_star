@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-02T03:01:53.400Z",
-    "statsSyncedAt": "2026-12-02T03:01:53.400Z",
-    "upstreamSha": "e3ce017110526d1b43e0cd4c956143cce080ad1b",
+    "contentSyncedAt": "2026-12-02T03:06:59.948Z",
+    "statsSyncedAt": "2026-12-02T03:06:59.948Z",
+    "upstreamSha": "1e8eafa9022949eda033eb931492da69911004fb",
     "counts": {
-      "main": 1545,
-      "game": 197,
-      "programmer": 489,
-      "total": 2231
+      "main": 1547,
+      "game": 198,
+      "programmer": 490,
+      "total": 2235
     }
   },
   "main": [
+    {
+      "slug": "ab9da9840bbb",
+      "board": "main",
+      "name": "铁板神数公开研究知识库",
+      "intro": "传统术数考证型知识库，四语（简/港/台/英）各 13 页，每个说法都标注证据层级——哪些是古籍原文、哪些只是师传、哪些至今无解。另附 7 个浏览器内小工具（干支换算、六十甲子、术语查询、条文编号格式校验、文献引用生成、繁简对照、干支关系），打开即用，不注册、不上传数据",
+      "introMarkdown": "传统术数考证型知识库，四语（简/港/台/英）各 13 页，每个说法都标注证据层级——哪些是古籍原文、哪些只是师传、哪些至今无解。另附 7 个浏览器内小工具（干支换算、六十甲子、术语查询、条文编号格式校验、文献引用生成、繁简对照、干支关系），打开即用，不注册、不上传数据",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://tiebanshenshuapp-bot.github.io/tiebanshenshu/",
+      "author": "铁板神数研究社区",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tiebanshenshuapp-bot/tiebanshenshu"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "1d4ff5e6e334",
       "board": "main",
@@ -163,6 +182,25 @@
       "url": "https://insfonts.com/",
       "author": "InsFonts 开发团队",
       "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "91d78b925139",
+      "board": "main",
+      "name": "Ego Space Switcher",
+      "intro": "免费开源的 macOS 菜单栏工具，在 Ego Lite 浏览器左侧按 Profile 分组展示 Space，支持一键切换、新建和批量关闭；需安装 Ego Lite 浏览器，支持 macOS 14 及以上版本",
+      "introMarkdown": "免费开源的 macOS 菜单栏工具，在 Ego Lite 浏览器左侧按 Profile 分组展示 Space，支持一键切换、新建和批量关闭；需安装 Ego Lite 浏览器，支持 macOS 14 及以上版本 - [GitHub 仓库](https://github.com/xiaomingio/ego-space-switcher)",
+      "status": "live",
+      "date": "2026-12-01",
+      "url": "https://github.com/xiaomingio/ego-space-switcher/releases/latest",
+      "author": "小明",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/xiaomingio"
+        }
+      ],
       "likes": 0,
       "comments": 0
     },
@@ -900,8 +938,8 @@
       "slug": "b5eebcb2f6d3",
       "board": "main",
       "name": "CSV 两表对账样例",
-      "intro": "给需要核对订单与支付结算的门店使用。网页免登录，可用虚构数据筛出金额差、重复编号和只在一侧的记录，点开即可查看原表行号。处理自己的表格可选 ¥39 的 Windows 离线工具（Python 3.10+ 图形界面版，人工交付），文件在本机处理",
-      "introMarkdown": "给需要核对订单与支付结算的门店使用。网页免登录，可用虚构数据筛出金额差、重复编号和只在一侧的记录，点开即可查看原表行号。处理自己的表格可选 ¥39 的 Windows 离线工具（Python 3.10+ 图形界面版，人工交付），文件在本机处理",
+      "intro": "给需要核对订单与支付结算的门店使用。网页免登录，可用虚构数据筛出金额差、重复编号和只在一侧的记录，点开即可查看原表行号。处理自己的表格可选 Windows 便携版（解压即可使用）或 Python 3.10+ 版，两版均为 ¥39 一次性授权，购买入口见演示页，文件在本机处理",
+      "introMarkdown": "给需要核对订单与支付结算的门店使用。网页免登录，可用虚构数据筛出金额差、重复编号和只在一侧的记录，点开即可查看原表行号。处理自己的表格可选 Windows 便携版（解压即可使用）或 Python 3.10+ 版，两版均为 ¥39 一次性授权，购买入口见演示页，文件在本机处理",
       "status": "live",
       "date": "2026-11-29",
       "url": "https://csv-reconcile-preview.pages.dev/",
@@ -29094,6 +29132,25 @@
   ],
   "game": [
     {
+      "slug": "94b2f66bd2f3",
+      "board": "game",
+      "name": "Sky Stack Climb",
+      "intro": "浏览器堆方块游戏，方块左右滑动时点一下（手机点屏幕、电脑点鼠标）就放下，对齐得越准塔身越不会变窄，看能堆多高；打开网页就能玩，免费、无需注册，一局不到一分钟，可以随时重开",
+      "introMarkdown": "浏览器堆方块游戏，方块左右滑动时点一下（手机点屏幕、电脑点鼠标）就放下，对齐得越准塔身越不会变窄，看能堆多高；打开网页就能玩，免费、无需注册，一局不到一分钟，可以随时重开",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://skystackclimb.com",
+      "author": "Jacky",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wujieli0207"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "56961eb1564d",
       "board": "game",
       "name": "遗迹深处",
@@ -32772,6 +32829,25 @@
         {
           "label": "Github",
           "url": "https://github.com/yv1ing"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6c21ec3a70e4",
+      "board": "programmer",
+      "name": "XTikAPI",
+      "intro": "面向开发者与 AI Agent 的只读社媒公开数据 API 与托管 MCP 服务，一个 API Key 统一接入抖音、小红书、TikTok、B 站、微博、快手、微信公众号/视频号、YouTube、X、Instagram、Reddit 等 19 个平台共 229 个标准化接口，免 Cookie、免自建风控，按次计费无月费、失败不扣费；配套开源 CLI、TypeScript/Python SDK、MCP Server、n8n 节点、Dify 插件与 Agent Skill（MIT）",
+      "introMarkdown": "面向开发者与 AI Agent 的只读社媒公开数据 API 与托管 MCP 服务，一个 API Key 统一接入抖音、小红书、TikTok、B 站、微博、快手、微信公众号/视频号、YouTube、X、Instagram、Reddit 等 19 个平台共 229 个标准化接口，免 Cookie、免自建风控，按次计费无月费、失败不扣费；配套开源 CLI、TypeScript/Python SDK、MCP Server、n8n 节点、Dify 插件与 Agent Skill（MIT） - [开源生态](https://github.com/xtikapi/xtikapi)",
+      "status": "live",
+      "date": "2026-12-01",
+      "url": "https://xtikapi.com",
+      "author": "XTikAPI 团队",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xtikapi"
         }
       ],
       "likes": 0,
