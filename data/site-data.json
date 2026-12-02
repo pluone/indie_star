@@ -1,16 +1,87 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-02T04:06:33.961Z",
-    "statsSyncedAt": "2026-12-02T04:06:33.961Z",
-    "upstreamSha": "8c10a4a01c8b356340f0442cc076cee9ac2816af",
+    "contentSyncedAt": "2026-12-02T09:26:56.838Z",
+    "statsSyncedAt": "2026-12-02T09:26:56.838Z",
+    "upstreamSha": "00b37bc4c2172b3d17711c878a03be15f10a2da5",
     "counts": {
-      "main": 1547,
+      "main": 1546,
       "game": 197,
-      "programmer": 491,
-      "total": 2235
+      "programmer": 493,
+      "total": 2236
     }
   },
   "main": [
+    {
+      "slug": "fd0098d77001",
+      "board": "main",
+      "name": "magi-2",
+      "intro": "主打 Magi-2 模型的 AI 视频生成网站",
+      "introMarkdown": "主打 Magi-2 模型的 AI 视频生成网站",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://magi-2.to/",
+      "author": "Ryan",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "28f578cb4eac",
+      "board": "main",
+      "name": "意扣 Equalang",
+      "intro": "多模态双语对照翻译工具，保留原版表格、公式与多栏排版翻译 PDF/Word/PPT/Excel/EPUB 文档，支持网页与 YouTube/B站等 36 个视频平台双语字幕、Zotero 7/8 文献翻译插件及会议通话实时同传；注册赠 200 积分免费体验，按一次性积分包付费永不过期",
+      "introMarkdown": "多模态双语对照翻译工具，保留原版表格、公式与多栏排版翻译 PDF/Word/PPT/Excel/EPUB 文档，支持网页与 YouTube/B站等 36 个视频平台双语字幕、Zotero 7/8 文献翻译插件及会议通话实时同传；注册赠 200 积分免费体验，按一次性积分包付费永不过期 - [Zotero 插件（开源）](https://github.com/equalang/equalang-zotero-plugin)",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://equalang.com/zh-CN",
+      "author": "Equalang 团队",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/equalang-ai"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "530f9313328f",
+      "board": "main",
+      "name": "youres.im",
+      "intro": "中文 eSIM 选购导航，按用途、网络出口和号码归属筛选流量卡和号码卡，收录一百多张，价格和接码情况注明出处，免费无需注册",
+      "introMarkdown": "中文 eSIM 选购导航，按用途、网络出口和号码归属筛选流量卡和号码卡，收录一百多张，价格和接码情况注明出处，免费无需注册",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://youres.im/",
+      "author": "guyun",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/guyunsay"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "025722a4214b",
+      "board": "main",
+      "name": "BotsTest",
+      "intro": "机器人与具身智能资源网站，浏览人形、四足和机械臂的机型及带来源链接的规格，也可按任务查找模型、数据集和评测基准。浏览目录无需注册",
+      "introMarkdown": "机器人与具身智能资源网站，浏览人形、四足和机械臂的机型及带来源链接的规格，也可按任务查找模型、数据集和评测基准。浏览目录无需注册",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://botstest.com/",
+      "author": "fendouai",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fendouai"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "42a5c26fdbfe",
       "board": "main",
@@ -181,11 +252,11 @@
       "slug": "ab9da9840bbb",
       "board": "main",
       "name": "铁板神数公开研究知识库",
-      "intro": "传统术数考证型知识库，四语（简/港/台/英）各 13 页，每个说法都标注证据层级——哪些是古籍原文、哪些只是师传、哪些至今无解。另附 7 个浏览器内小工具（干支换算、六十甲子、术语查询、条文编号格式校验、文献引用生成、繁简对照、干支关系），打开即用，不注册、不上传数据",
-      "introMarkdown": "传统术数考证型知识库，四语（简/港/台/英）各 13 页，每个说法都标注证据层级——哪些是古籍原文、哪些只是师传、哪些至今无解。另附 7 个浏览器内小工具（干支换算、六十甲子、术语查询、条文编号格式校验、文献引用生成、繁简对照、干支关系），打开即用，不注册、不上传数据",
+      "intro": "传统术数考证型知识库，四语（简/港/台/英）共 61 篇页面，每个说法都标注证据层级——哪些是古籍原文、哪些只是师传、哪些至今无解。另附 7 个浏览器内小工具（干支换算、六十甲子、术语查询、条文编号格式校验、文献引用生成、繁简对照、干支关系），打开即用，不注册、不上传数据",
+      "introMarkdown": "传统术数考证型知识库，四语（简/港/台/英）共 61 篇页面，每个说法都标注证据层级——哪些是古籍原文、哪些只是师传、哪些至今无解。另附 7 个浏览器内小工具（干支换算、六十甲子、术语查询、条文编号格式校验、文献引用生成、繁简对照、干支关系），打开即用，不注册、不上传数据",
       "status": "live",
       "date": "2026-12-02",
-      "url": "https://tiebanshenshuapp-bot.github.io/tiebanshenshu/",
+      "url": "https://docs.tiebanshenshuapp.com/",
       "author": "铁板神数研究社区",
       "authorLinks": [
         {
@@ -313,6 +384,25 @@
       "status": "live",
       "date": "2026-12-02",
       "url": "https://santadrawer.com/",
+      "author": "MakermingOne",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/MakermingOne"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "39c473d2f91b",
+      "board": "main",
+      "name": "Advent Calendar for Friends",
+      "intro": "免费的朋友圣诞倒数日历，创建 24 格线上日历并分享链接，让朋友留下节日短笺，12 月 1 日至 24 日按日期打开；无需注册或安装",
+      "introMarkdown": "免费的朋友圣诞倒数日历，创建 24 格线上日历并分享链接，让朋友留下节日短笺，12 月 1 日至 24 日按日期打开；无需注册或安装",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://adventcalendarforfriends.app/",
       "author": "MakermingOne",
       "authorLinks": [
         {
@@ -29024,120 +29114,6 @@
       "authorLinks": [],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "b86aa8fdd580",
-      "board": "main",
-      "name": "FloatMemo 状态栏小本本",
-      "intro": "沉浸式速记与剪贴板管理工具（面向 Mac 平台），通过“不切屏”交互解决多任务场景下的注意力切换成本。支持全局悬浮速记、图文混排、快捷键调出剪贴板历史并一键粘贴或保存至笔记。",
-      "introMarkdown": "沉浸式速记与剪贴板管理工具（面向 Mac 平台），通过“不切屏”交互解决多任务场景下的注意力切换成本。支持全局悬浮速记、图文混排、快捷键调出剪贴板历史并一键粘贴或保存至笔记。",
-      "status": "live",
-      "date": "2026-02-17",
-      "url": "https://apps.apple.com/cn/app/FloatMemo/id6749236800",
-      "author": "Leochens",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Leochens"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2e0bca119490",
-      "board": "main",
-      "name": "NovaImage",
-      "intro": "AI 图像与视频生成平台（以 Nano Banana Pro 为核心创意引擎），整合视觉设计与影视级视频制作 AI 模型于统一工作空间",
-      "introMarkdown": "AI 图像与视频生成平台（以 Nano Banana Pro 为核心创意引擎），整合视觉设计与影视级视频制作 AI 模型于统一工作空间",
-      "status": "live",
-      "date": "2026-02-17",
-      "url": "https://novaimage.ai",
-      "author": "nanobanana-co",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/nanobanana-co"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f19bc718a370",
-      "board": "main",
-      "name": "Seedance 2.0",
-      "intro": "创作电影级 AI 视频，支持多个模型的图片视频生成网站",
-      "introMarkdown": "创作电影级 AI 视频，支持多个模型的图片视频生成网站",
-      "status": "live",
-      "date": "2026-02-16",
-      "url": "https://www.seedance2.today",
-      "author": "hanshs474",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hanshs474"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "641ba6312b26",
-      "board": "main",
-      "name": "steamvai",
-      "intro": "文案转视频，根据文案内容生产处优质的视频资源，叙事镜头、1080P 视频音频视频效果都不错",
-      "introMarkdown": "文案转视频，根据文案内容生产处优质的视频资源，叙事镜头、1080P 视频音频视频效果都不错",
-      "status": "live",
-      "date": "2026-02-15",
-      "url": "https://steamvai.com/",
-      "author": "Lucian",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/lucianLY"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9d63b50b9170",
-      "board": "main",
-      "name": "OmniConvert",
-      "intro": "文件格式和单位转换工具，浏览器本地处理，支持94种文件格式互转与345种单位换算，8种语言",
-      "introMarkdown": "文件格式和单位转换工具，浏览器本地处理，支持94种文件格式互转与345种单位换算，8种语言",
-      "status": "live",
-      "date": "2026-02-15",
-      "url": "https://tools.sagasu.art/?utm_source=github&utm_medium=awesome-list&utm_campaign=chinese-independent-developer",
-      "author": "sagasu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/s87343472"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5868e757aa83",
-      "board": "main",
-      "name": "GroAsk",
-      "intro": "macOS 菜单栏 AI 启动器，⌥Space 直达多个 AI（快捷键可自定义）",
-      "introMarkdown": "macOS 菜单栏 AI 启动器，⌥Space 直达多个 AI（快捷键可自定义）",
-      "status": "live",
-      "date": "2026-02-14",
-      "url": "https://groask.com/",
-      "author": "Jack",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ThinkerJack"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -32792,6 +32768,39 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "ad42e20ded5e",
+      "board": "programmer",
+      "name": "Wiretap",
+      "intro": "开源跨平台防火墙与实时网络监控工具，独特之处是将出站流量与你是否在电脑前关联：你在打字时上传 5MB 是 IDE 行为，你离开 6 小时后同样的 5MB 就是别的东西在以你的名义行动。含进程流量 DNA 漂移检测、GeoIP 全离线、零遥测，界面支持简体中文",
+      "introMarkdown": "开源跨平台防火墙与实时网络监控工具，独特之处是将出站流量与你是否在电脑前关联：你在打字时上传 5MB 是 IDE 行为，你离开 6 小时后同样的 5MB 就是别的东西在以你的名义行动。含进程流量 DNA 漂移检测、GeoIP 全离线、零遥测，界面支持简体中文",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://github.com/aixisstudio/Wiretap",
+      "author": "aiXis",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aixisstudio"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "734633b942a9",
+      "board": "programmer",
+      "name": "WorldRouter",
+      "intro": "多模型 AI API 网关，一个 Key 调用 GPT、Claude、Gemini、DeepSeek、GLM 等文本模型以及图片和视频模型；兼容 OpenAI 和 Anthropic 两种接口格式，Claude Code 等工具改 base_url 和 key 即可使用，按量计费，支持微信支付和支付宝充值",
+      "introMarkdown": "多模型 AI API 网关，一个 Key 调用 GPT、Claude、Gemini、DeepSeek、GLM 等文本模型以及图片和视频模型；兼容 OpenAI 和 Anthropic 两种接口格式，Claude Code 等工具改 base_url 和 key 即可使用，按量计费，支持微信支付和支付宝充值 - [接入文档](https://www.worldrouter.ai/docs)",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://www.worldrouter.ai",
+      "author": "WorldRouter 团队",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "912153e3fe45",
       "board": "programmer",
