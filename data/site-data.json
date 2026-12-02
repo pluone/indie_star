@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-02T03:26:58.253Z",
-    "statsSyncedAt": "2026-12-02T03:26:58.253Z",
-    "upstreamSha": "74978d60b838fa2491f972556c22f393be0b4663",
+    "contentSyncedAt": "2026-12-02T04:06:33.961Z",
+    "statsSyncedAt": "2026-12-02T04:06:33.961Z",
+    "upstreamSha": "8c10a4a01c8b356340f0442cc076cee9ac2816af",
     "counts": {
       "main": 1547,
-      "game": 198,
+      "game": 197,
       "programmer": 491,
-      "total": 2236
+      "total": 2235
     }
   },
   "main": [
@@ -4034,8 +4034,8 @@
       "slug": "ef330b8942b7",
       "board": "main",
       "name": "资料星球",
-      "intro": "中文学习与创作资料导航，按语言学习、AI、内容创作等主题查找资料，先看目录预览，再跳转夸克网盘免费领取，浏览无需注册",
-      "introMarkdown": "中文学习与创作资料导航，按语言学习、AI、内容创作等主题查找资料，先看目录预览，再跳转夸克网盘免费领取，浏览无需注册",
+      "intro": "中文学习与创作资料导航，按语言学习、AI、内容创作等主题查找资料，先看目录预览，再跳转对应网盘免费领取，浏览无需注册",
+      "introMarkdown": "中文学习与创作资料导航，按语言学习、AI、内容创作等主题查找资料，先看目录预览，再跳转对应网盘免费领取，浏览无需注册",
       "status": "live",
       "date": "2026-11-17",
       "url": "https://resources.packscena.com/",
@@ -4450,7 +4450,7 @@
       "introMarkdown": "国学版 MBTI，输入生日，测出你在《周易》64 卦里的本命卦、身份名和本命神，还能拉朋友合一卦，看你们是什么组合；不算命、不断吉凶，每一句都有古籍出处，支持中英文，网页直接用",
       "status": "live",
       "date": "2026-11-14",
-      "url": "https://lyncis.app",
+      "url": "https://lyncis.app/?g=ming&s=gh",
       "author": "Lorraine",
       "authorLinks": [
         {
@@ -29155,25 +29155,6 @@
         {
           "label": "GitHub",
           "url": "https://github.com/wujieli0207"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "56961eb1564d",
-      "board": "game",
-      "name": "遗迹深处",
-      "intro": "像素地牢肉鸽游戏，手机和电脑双端互通，支持双人联机",
-      "introMarkdown": "像素地牢肉鸽游戏，手机和电脑双端互通，支持双人联机",
-      "status": "live",
-      "date": "2026-12-02",
-      "url": "https://craft.qq.com/game?id=zxwm579xzg",
-      "author": "泡泡茶壶",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/proproteapot"
         }
       ],
       "likes": 0,
