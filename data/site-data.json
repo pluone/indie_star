@@ -1,16 +1,30 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-02T03:12:00.212Z",
-    "statsSyncedAt": "2026-12-02T03:12:00.212Z",
-    "upstreamSha": "559ded8e3b0b6b4c554f17b05876aedb5cf43ca6",
+    "contentSyncedAt": "2026-12-02T03:26:58.253Z",
+    "statsSyncedAt": "2026-12-02T03:26:58.253Z",
+    "upstreamSha": "74978d60b838fa2491f972556c22f393be0b4663",
     "counts": {
-      "main": 1546,
+      "main": 1547,
       "game": 198,
       "programmer": 491,
-      "total": 2235
+      "total": 2236
     }
   },
   "main": [
+    {
+      "slug": "42a5c26fdbfe",
+      "board": "main",
+      "name": "小豆实战蓝皮书",
+      "intro": "豆包小豆的非官方图解教程，照着手机截图发出第一条消息，再练习设提醒、盯商品价格或整理周报。在线免费阅读，无需注册",
+      "introMarkdown": "豆包小豆的非官方图解教程，照着手机截图发出第一条消息，再练习设提醒、盯商品价格或整理周报。在线免费阅读，无需注册",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://xiaodouji.com/",
+      "author": "AI有两下子",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "f16d6d868947",
       "board": "main",
