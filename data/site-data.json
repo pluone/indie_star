@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-02T09:26:56.838Z",
-    "statsSyncedAt": "2026-12-02T09:26:56.838Z",
-    "upstreamSha": "00b37bc4c2172b3d17711c878a03be15f10a2da5",
+    "contentSyncedAt": "2026-12-02T12:51:58.806Z",
+    "statsSyncedAt": "2026-12-02T12:51:58.806Z",
+    "upstreamSha": "15ed67eab5b101300da722250fadaf19c0ea4270",
     "counts": {
       "main": 1546,
       "game": 197,
-      "programmer": 493,
-      "total": 2236
+      "programmer": 494,
+      "total": 2237
     }
   },
   "main": [
@@ -32810,6 +32810,25 @@
       "status": "live",
       "date": "2026-12-02",
       "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+      "author": "l0K1ngg",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/l0K1ngg"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c41733555036",
+      "board": "programmer",
+      "name": "no-more-ai",
+      "intro": "给 Claude Code 和 Codex 用的中文界面去 AI 味技能，先修中文排版（字重、字距、中英混排、全角标点），再改「赋能」「开启新时代」这类文案、紫色渐变和 emoji 图标，附一个不靠 AI 的检测脚本给页面打分",
+      "introMarkdown": "给 Claude Code 和 Codex 用的中文界面去 AI 味技能，先修中文排版（字重、字距、中英混排、全角标点），再改「赋能」「开启新时代」这类文案、紫色渐变和 emoji 图标，附一个不靠 AI 的检测脚本给页面打分 - [在线演示](https://l0k1ngg.github.io/no-more-ai/)",
+      "status": "live",
+      "date": "2026-12-02",
+      "url": "https://github.com/l0K1ngg/no-more-ai",
       "author": "l0K1ngg",
       "authorLinks": [
         {
