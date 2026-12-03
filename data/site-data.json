@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-03T13:26:47.602Z",
-    "statsSyncedAt": "2026-12-03T13:26:47.602Z",
-    "upstreamSha": "f159192b0f93d104806e2bf40fa9a3efc7198374",
+    "contentSyncedAt": "2026-12-03T13:31:46.436Z",
+    "statsSyncedAt": "2026-12-03T13:31:46.436Z",
+    "upstreamSha": "a4c7db321023447b657a977f4432f2e2d372fa9d",
     "counts": {
       "main": 1545,
-      "game": 208,
+      "game": 209,
       "programmer": 498,
-      "total": 2251
+      "total": 2252
     }
   },
   "main": [
@@ -29117,6 +29117,25 @@
     }
   ],
   "game": [
+    {
+      "slug": "6204451c0379",
+      "board": "game",
+      "name": "Krillion Rares",
+      "intro": "Krillion 稀有答案问答的免费练习版，七道题各 25 秒、可无限重玩，用自建的 18 题题库和五档稀有度即时评分，无需注册",
+      "introMarkdown": "Krillion 稀有答案问答的免费练习版，七道题各 25 秒、可无限重玩，用自建的 18 题题库和五档稀有度即时评分，无需注册",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://krillionrares.com/",
+      "author": "Jiguang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/indielucas"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "c57600feae51",
       "board": "game",
