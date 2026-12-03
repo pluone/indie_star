@@ -7,6 +7,7 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { applyCuration } from "./lib/apply-curation.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -36,6 +37,15 @@ async function readLocalFallback() {
   }
 }
 
+function countBoards(boards) {
+  const counts = {
+    main: boards.main.length,
+    game: boards.game.length,
+    programmer: boards.programmer.length,
+  };
+  return { ...counts, total: counts.main + counts.game + counts.programmer };
+}
+
 async function main() {
   let raw = await fetchRemote();
   let source = REMOTE_URL;
@@ -57,10 +67,26 @@ async function main() {
   }
 
   // Fail fast on malformed JSON rather than shipping a broken build.
-  JSON.parse(raw);
+  const data = JSON.parse(raw);
+
+  // Re-apply the same hand-curated corrections as sync-content.mjs, so merging a correction to
+  // `main` fixes the live site on the next Pages build without waiting for the `data` branch to be
+  // refreshed. Idempotent: the `data` branch normally already carries the corrected values, in
+  // which case nothing below changes and the bytes are written through untouched.
+  //
+  // `warnStale: false` on purpose — an entry that `hidden[]` removed is *supposed* to be absent
+  // here once the sync has applied it, so a miss says nothing. sync-content.mjs, which applies
+  // curation to a fresh upstream parse, is where genuinely stale entries get reported.
+  const { boards, changed } = applyCuration(data, { warnStale: false });
+  const output = changed
+    ? JSON.stringify({ ...data, ...boards, meta: { ...data.meta, counts: countBoards(boards) } }, null, 2)
+    : raw;
+  if (changed) {
+    console.log("[fetch-data] Applied hand-curated corrections from scripts/curation/overrides.json.");
+  }
 
   await mkdir(path.dirname(OUTPUT_PATH), { recursive: true });
-  await writeFile(OUTPUT_PATH, raw, "utf-8");
+  await writeFile(OUTPUT_PATH, output, "utf-8");
   console.log(`[fetch-data] Wrote ${OUTPUT_PATH} (source: ${source}).`);
 }
 

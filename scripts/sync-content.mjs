@@ -9,6 +9,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { fetchGiscusCounts } from "./lib/fetch-giscus-counts.mjs";
+import { applyCuration } from "./lib/apply-curation.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, "..");
@@ -297,7 +298,7 @@ async function main() {
   const counts = await fetchGiscusCounts();
   console.log(`[sync-content] Got counts for ${counts.size} discussions.`);
 
-  const result = { main: [], game: [], programmer: [] };
+  const parsedBoards = { main: [], game: [], programmer: [] };
 
   for (const { file, board } of FILES) {
     console.log(`[sync-content] Fetching ${file}...`);
@@ -345,7 +346,7 @@ async function main() {
     for (const [slug, { entry }] of ordered) {
       const live = counts.get(slug);
 
-      result[board].push({
+      parsedBoards[board].push({
         slug,
         board: entry.board,
         name: entry.name,
@@ -362,9 +363,15 @@ async function main() {
     }
 
     console.log(
-      `[sync-content] ${file} -> ${result[board].length} projects (after filtering closed and merging repeats).`,
+      `[sync-content] ${file} -> ${parsedBoards[board].length} projects (after filtering closed and merging repeats).`,
     );
   }
+
+  // Hand-curated corrections (scripts/curation/overrides.json, see README「人工更正(curation)」).
+  // Applied to the freshly parsed upstream data, before the meta counts and before contentHash, so
+  // the published `data` branch, the built site and the deploy decision all see the same values.
+  // A curation-only change therefore flips contentHash and does get deployed.
+  const { boards: result } = applyCuration(parsedBoards);
 
   const now = new Date().toISOString();
   const output = {

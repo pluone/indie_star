@@ -43,6 +43,7 @@ GitHub Discussions ──────┘     (sync-content.mjs)                 
 |---|---|---|
 | `scripts/fetch-data.mjs` | 自动在 `build` 前跑(`prebuild`) | 从 `data` 分支拉 `site-data.json` 到 `public/data/`;`data` 分支不存在时回退本地 `data/site-data.json` |
 | `scripts/sync-content.mjs` | `npm run sync:content` | 解析上游 3 个 README + 实时抓 giscus 计数,**全量重建** `data/site-data.json`,并写出 `data/upstream.json` |
+| `scripts/lib/apply-curation.mjs` | 同步 / 构建时自动跑 | 把 `scripts/curation/overrides.json` 里的人工更正套用到解析结果上,详见「人工更正(curation)」 |
 | `scripts/prune-segment-cache.mjs` | 自动在 `next build` 后跑 | 删掉每个路由的 `__next*.txt` 分段预取文件,把部署产物压到约 4,500 个文件,详见「单次部署的文件数上限」 |
 | `worker/src/index.js` | `cd worker && npm run deploy` | 上游监听 Worker,详见「近实时内容同步」 |
 
@@ -62,6 +63,31 @@ GitHub Discussions ──────┘     (sync-content.mjs)                 
 - **同 slug 但归一化 key 不同 → 直接中止同步**。这个规模下 12 位十六进制的真实碰撞概率约 7×10⁻⁹,真触发基本说明身份逻辑写错了。宁可站点少更新一次,也不能让两个项目静默共用同一个页面和讨论区。
 
 > 改动 slug 规则会让**全部** slug 变化:旧的 `/project/{slug}` 静态页消失,giscus 上已有的讨论串(标题为 `project/{旧 slug}`)全部失联。要保住已有点赞和评论,得把对应 discussion 的标题手工或用 GraphQL `updateDiscussion` 改成新的 slug。
+
+### 人工更正(curation)
+
+本站整体是上游的镜像,需要手动修改时就调整这个文件，格式如下：
+`scripts/curation/overrides.json`:
+
+```json
+{
+  "overrides": [
+    {
+      "slug": "0123456789ab",
+      "url": "https://official.example.com",
+      "reason": "原域名已过期,官方地址换成了新域名",
+      "reportedAt": "2026-12-03"
+    }
+  ],
+  "hidden": [
+    {
+      "slug": "04f805612039",
+      "reason": "用户来信:AI Raphael 原地址为仿冒站,整条下线",
+      "reportedAt": "2026-12-03"
+    }
+  ]
+}
+```
 
 ## 本地开发
 
