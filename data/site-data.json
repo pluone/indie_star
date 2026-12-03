@@ -1,16 +1,281 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-02T16:32:35.337Z",
-    "statsSyncedAt": "2026-12-02T16:32:35.337Z",
-    "upstreamSha": "15ed67eab5b101300da722250fadaf19c0ea4270",
+    "contentSyncedAt": "2026-12-03T13:26:47.602Z",
+    "statsSyncedAt": "2026-12-03T13:26:47.602Z",
+    "upstreamSha": "f159192b0f93d104806e2bf40fa9a3efc7198374",
     "counts": {
-      "main": 1546,
-      "game": 197,
-      "programmer": 494,
-      "total": 2237
+      "main": 1545,
+      "game": 208,
+      "programmer": 498,
+      "total": 2251
     }
   },
   "main": [
+    {
+      "slug": "dfe4c37780d5",
+      "board": "main",
+      "name": "青龙知序",
+      "intro": "中文访谈观点库，从长访谈里提炼有出处的观点、原因与未来判断，可按人物、专题和访谈检索，嘉宾观点与 AI 分析分开标注",
+      "introMarkdown": "中文访谈观点库，从长访谈里提炼有出处的观点、原因与未来判断，可按人物、专题和访谈检索，嘉宾观点与 AI 分析分开标注",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://guanjiradar.cn/",
+      "author": "yasuperstar8",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yasuperstar8"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5fabc07ffe10",
+      "board": "main",
+      "name": "阿姨字典（Ayizidian）",
+      "intro": "面向普通家庭的家政信息与免费工具站，非中介、不抽佣、不卖排名：可查脱敏在岗阿姨简历与服务历史、重点城市报价、家政工资计算器（含 2026 年法定 13 天三薪与请假扣薪）、四工种面试题库和合同自查清单",
+      "introMarkdown": "面向普通家庭的家政信息与免费工具站，非中介、不抽佣、不卖排名：可查脱敏在岗阿姨简历与服务历史、重点城市报价、家政工资计算器（含 2026 年法定 13 天三薪与请假扣薪）、四工种面试题库和合同自查清单",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://ayizidian.com",
+      "author": "阿姨字典",
+      "authorLinks": [
+        {
+          "label": "官网",
+          "url": "https://ayizidian.com"
+        },
+        {
+          "label": "GitHub 开源数据",
+          "url": "https://github.com/malaodeng/china-homecare-open-index"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9358ca027c57",
+      "board": "main",
+      "name": "Violin Fingering: Sheet Music",
+      "intro": "在 iPhone 或 iPad 上读小提琴谱，音符旁会显示建议用哪根弦、第几指，能放慢速度练同一句；仅美国、日本 App Store 上架，美区 US$4.99、日区免费下载，导入自己的乐谱和使用完整曲库需另购",
+      "introMarkdown": "在 iPhone 或 iPad 上读小提琴谱，音符旁会显示建议用哪根弦、第几指，能放慢速度练同一句；仅美国、日本 App Store 上架，美区 US$4.99、日区免费下载，导入自己的乐谱和使用完整曲库需另购 - [两小节原创教师练习](https://a442.org/teachers)",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://a442.org/",
+      "author": "Hongpeng Chen",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yuukiLike"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9063ed66c934",
+      "board": "main",
+      "name": "Map Animation Studio",
+      "intro": "浏览器里的地图动画编辑器，在地图上画出旅行路线，在时间轴上调整线路和镜头，导出视频，可用中文操作",
+      "introMarkdown": "浏览器里的地图动画编辑器，在地图上画出旅行路线，在时间轴上调整线路和镜头，导出视频，可用中文操作 - [伦敦到巴黎的图文教程](https://map-animation.com/zh/guides/animate-a-route)",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://map-animation.com/",
+      "author": "Jonathon Lee",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/YaokunLee"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f5825ac9e291",
+      "board": "main",
+      "name": "MiniMax H3 Image",
+      "intro": "在线 MiniMax H3 Image 图像生成站，可用文字提示词或最多 16 张参考图在浏览器里出图和改图，新账号赠送 10 积分",
+      "introMarkdown": "在线 MiniMax H3 Image 图像生成站，可用文字提示词或最多 16 张参考图在浏览器里出图和改图，新账号赠送 10 积分",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://minimaxh3img.com/",
+      "author": "Simon Zhao",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zty5678"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "93aaeaf12731",
+      "board": "main",
+      "name": "Imgstyler",
+      "intro": "AI 图像生成和编辑工作室，用提示词、参考图和可复用风格出图，支持 GPT Image 2.6 和 Nano Banana",
+      "introMarkdown": "AI 图像生成和编辑工作室，用提示词、参考图和可复用风格出图，支持 GPT Image 2.6 和 Nano Banana",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://imgstyler.com/",
+      "author": "Simon Zhao",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zty5678"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "59ff24538386",
+      "board": "main",
+      "name": "December Postroom",
+      "intro": "和朋友一起填的在线圣诞日历，分享一条链接后朋友在 24 扇门后留言，到对应日期才能打开读那封密信；免费无需注册",
+      "introMarkdown": "和朋友一起填的在线圣诞日历，分享一条链接后朋友在 24 扇门后留言，到对应日期才能打开读那封密信；免费无需注册",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://decomyadvent.me/",
+      "author": "Jiguang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/indielucas"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9af45afc9e5c",
+      "board": "main",
+      "name": "NYC Parade Guide",
+      "intro": "梅西感恩节游行路线的可打印地图，按九段标注开放的街边人行道与每段的地铁走法；2027 年路线未公布，页面按 2026 年路线整理",
+      "introMarkdown": "梅西感恩节游行路线的可打印地图，按九段标注开放的街边人行道与每段的地铁走法；2027 年路线未公布，页面按 2026 年路线整理",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://nycparadeguide.com/",
+      "author": "Jiguang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/indielucas"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "00f615e1d0e3",
+      "board": "main",
+      "name": "SlideFromPDF",
+      "intro": "在线把 PDF 转成 PPTX，适合只有 PDF 时修改演示文稿；可预览和下载转换结果，无需注册，公测期间免费下载，公开了源文件和复测步骤，能检查标题、表格和图表数字能否编辑，也展示了纯图片页的转换限制",
+      "introMarkdown": "在线把 PDF 转成 PPTX，适合只有 PDF 时修改演示文稿；可预览和下载转换结果，无需注册，公测期间免费下载，公开了源文件和复测步骤，能检查标题、表格和图表数字能否编辑，也展示了纯图片页的转换限制 - [中文实测](https://slidefrompdf.top/guides/pdf-to-powerpoint-converter-test/zh-cn)",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://slidefrompdf.top/",
+      "author": "ikunjun",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ikunjun"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f8731e3cf165",
+      "board": "main",
+      "name": "pdf极速转换工具",
+      "intro": "在自己电脑上处理 PDF 的 Windows 工具，转换、合并、压缩全部本地完成，文件不上传；试用版处理每文件前 3 页，永久版 68 元一次买断，24 小时版 10 元",
+      "introMarkdown": "在自己电脑上处理 PDF 的 Windows 工具，转换、合并、压缩全部本地完成，文件不上传；试用版处理每文件前 3 页，永久版 68 元一次买断，24 小时版 10 元",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://github.com/xiaogongju68/pdf-speed-converter",
+      "author": "xiaogongju68",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/xiaogongju68"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "530c9f414b44",
+      "board": "main",
+      "name": "音频转文字",
+      "intro": "在自己电脑上把录音、会议和课程音频转成文字的 Windows 工具，音频不上传，歌曲可生成带时间的 SRT 歌词；试用版转写每文件前 2 分钟，永久版 68 元一次买断，24 小时版 10 元",
+      "introMarkdown": "在自己电脑上把录音、会议和课程音频转成文字的 Windows 工具，音频不上传，歌曲可生成带时间的 SRT 歌词；试用版转写每文件前 2 分钟，永久版 68 元一次买断，24 小时版 10 元",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://github.com/xiaogongju68/audio-to-text",
+      "author": "xiaogongju68",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/xiaogongju68"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d420f186a2fc",
+      "board": "main",
+      "name": "销售日报月报｜Power Query 一键刷新",
+      "intro": "桌面 Excel 销售报表模板，把七列订单明细贴入后一次刷新更新日报、月报、客单价和每月热销商品前十；9.90 元买断，商品页可免费下载两条虚构订单的刷新自检样张，已在 Windows 桌面 Excel 验证",
+      "introMarkdown": "桌面 Excel 销售报表模板，把七列订单明细贴入后一次刷新更新日报、月报、客单价和每月热销商品前十；9.90 元买断，商品页可免费下载两条虚构订单的刷新自检样张，已在 Windows 桌面 Excel 验证",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://xmbu.net/shop/resource/2128327306244579330",
+      "author": "小码",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "40fb90ad0b90",
+      "board": "main",
+      "name": "ziwei.pub",
+      "intro": "基于 iztro 引擎的紫微斗数在线排盘与分析应用，提供星盘交互、飞星连线与运限推演",
+      "introMarkdown": "基于 iztro 引擎的紫微斗数在线排盘与分析应用，提供星盘交互、飞星连线与运限推演",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://ziwei.pub",
+      "author": "SylarLong",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/SylarLong"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "dd278f9be0c6",
+      "board": "main",
+      "name": "翻盘吧",
+      "intro": "多网盘公开学习资料检索站，按考研、公考、考证、编程、AI、电子书和办公模板 8 个专题聚合夸克、UC、百度、迅雷分享，支持单盘筛选与链接巡检验活，搜索浏览免注册，获取链接需经配套纯本地离线微信小程序「轻效文本工具箱」核验（验一次管 7 天）",
+      "introMarkdown": "多网盘公开学习资料检索站，按考研、公考、考证、编程、AI、电子书和办公模板 8 个专题聚合夸克、UC、百度、迅雷分享，支持单盘筛选与链接巡检验活，搜索浏览免注册，获取链接需经配套纯本地离线微信小程序「轻效文本工具箱」核验（验一次管 7 天） - [专题目录](https://fanpanba.com/topics)",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://fanpanba.com",
+      "author": "momu",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/momu-2016"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "fd0098d77001",
       "board": "main",
@@ -252,11 +517,11 @@
       "slug": "ab9da9840bbb",
       "board": "main",
       "name": "铁板神数公开研究知识库",
-      "intro": "传统术数考证型知识库，四语（简/港/台/英）共 61 篇页面，每个说法都标注证据层级——哪些是古籍原文、哪些只是师传、哪些至今无解。另附 7 个浏览器内小工具（干支换算、六十甲子、术语查询、条文编号格式校验、文献引用生成、繁简对照、干支关系），打开即用，不注册、不上传数据",
-      "introMarkdown": "传统术数考证型知识库，四语（简/港/台/英）共 61 篇页面，每个说法都标注证据层级——哪些是古籍原文、哪些只是师传、哪些至今无解。另附 7 个浏览器内小工具（干支换算、六十甲子、术语查询、条文编号格式校验、文献引用生成、繁简对照、干支关系），打开即用，不注册、不上传数据",
+      "intro": "铁板神数考据与教学站，四语（简/港/台/英）共 65 页，逐条标注证据来源——哪句出自古籍原文、哪句属师传、各本何处互异。另附四柱排盘（含真太阳时校正）与 7 个浏览器内小工具（干支换算、六十甲子、术语查询、条文编号格式校验、文献引用生成、繁简对照、干支关系），打开即用，不注册、不上传数据",
+      "introMarkdown": "铁板神数考据与教学站，四语（简/港/台/英）共 65 页，逐条标注证据来源——哪句出自古籍原文、哪句属师传、各本何处互异。另附四柱排盘（含真太阳时校正）与 7 个浏览器内小工具（干支换算、六十甲子、术语查询、条文编号格式校验、文献引用生成、繁简对照、干支关系），打开即用，不注册、不上传数据",
       "status": "live",
       "date": "2026-12-02",
-      "url": "https://docs.tiebanshenshuapp.com/",
+      "url": "https://docs.tiebanshenshuapp.com/?utm_source=chinese-independent-developer&utm_medium=list&utm_campaign=tieban_research",
       "author": "铁板神数研究社区",
       "authorLinks": [
         {
@@ -691,11 +956,11 @@
       "slug": "9d0066163392",
       "board": "main",
       "name": "轻录 QingLu",
-      "intro": "约 271 KiB 的离线安卓录屏工具，用硬件编码录制手机或平板画面，悬浮胶囊可查看时长和两步确认停录，录像保存在本机",
-      "introMarkdown": "约 271 KiB 的离线安卓录屏工具，用硬件编码录制手机或平板画面，悬浮胶囊可查看时长和两步确认停录，录像保存在本机 - [源码（MIT）](https://github.com/jiusi1-cpu/QingLu)",
+      "intro": "约 276 KiB 的离线安卓录屏工具，用硬件编码录制手机或平板画面，悬浮胶囊可查看时长和两步确认停录，录像保存在本机",
+      "introMarkdown": "约 276 KiB 的离线安卓录屏工具，用硬件编码录制手机或平板画面，悬浮胶囊可查看时长和两步确认停录，录像保存在本机 - [源码（MIT）](https://github.com/jiusi1-cpu/QingLu)",
       "status": "live",
       "date": "2026-11-30",
-      "url": "https://github.com/jiusi1-cpu/QingLu/releases/tag/v1.1.0",
+      "url": "https://github.com/jiusi1-cpu/QingLu/releases/latest",
       "author": "jiusi1-cpu",
       "authorLinks": [
         {
@@ -3787,8 +4052,8 @@
       "slug": "7d800f3b6f97",
       "board": "main",
       "name": "红鸦 AI",
-      "intro": "给小红书运营和电商商家使用的网页版图文工具，输入主题或上传商品实拍图，先核对标题、正文与每页配图大纲，再批量生成图片；生成按账号积分计费",
-      "introMarkdown": "给小红书运营和电商商家使用的网页版图文工具，输入主题或上传商品实拍图，先核对标题、正文与每页配图大纲，再批量生成图片；生成按账号积分计费",
+      "intro": "给小红书运营和电商商家使用的网页版图文工具，支持用主题或商品实拍图批量生成标题、正文和配图，按积分计费。静态图文做好后可生成手机发布码，扫码将图文带入小红书 App 编辑页，由用户确认发布，发布码 7 天有效。手机码教程",
+      "introMarkdown": "给小红书运营和电商商家使用的网页版图文工具，支持用主题或商品实拍图批量生成标题、正文和配图，按积分计费。静态图文做好后可生成手机发布码，扫码将图文带入小红书 App 编辑页，由用户确认发布，发布码 7 天有效。[手机码教程](https://hy.ithinkai.cn/guides/mobile-publish)",
       "status": "live",
       "date": "2026-11-18",
       "url": "https://hy.ithinkai.cn/",
@@ -6500,7 +6765,7 @@
       "comments": 0
     },
     {
-      "slug": "3d45d8e9645f",
+      "slug": "7908601c1f3b",
       "board": "main",
       "name": "Linger",
       "intro": "macOS 本地优先私人灵感库，保存图片、网页出处与自己的笔记，用关键词和筛选找回参考；支持搭载 Apple Silicon 的 macOS 14+，提供 7 天完整试用，之后可一次性买断",
@@ -6508,7 +6773,7 @@
       "status": "live",
       "date": "2026-11-03",
       "url": "https://withlinger.com/zh/",
-      "author": "Lucius Miao",
+      "author": "luciusmiao",
       "authorLinks": [
         {
           "label": "Github",
@@ -23736,25 +24001,6 @@
       "comments": 0
     },
     {
-      "slug": "04f805612039",
-      "board": "main",
-      "name": "AI Raphael",
-      "intro": "支持 Nano Banana Pro 和 GPT Image 2 图像模型的 AI 图像生成与编辑工作台",
-      "introMarkdown": "支持 Nano Banana Pro 和 GPT Image 2 图像模型的 AI 图像生成与编辑工作台",
-      "status": "live",
-      "date": "2026-06-04",
-      "url": "https://airaphael.org",
-      "author": "imsg",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/imsg"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "slug": "b2b5eecd789a",
       "board": "main",
       "name": "ScrollShot",
@@ -28868,255 +29114,218 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "ec63cbfcb74b",
-      "board": "main",
-      "name": "UN招聘网",
-      "intro": "🇺🇳 联合国招聘信息聚合网站，给大家出海多提供一条路径。我改进了官方的 UI 、做了岗位职称等翻译、嵌入了 AI 驱动的 JD 详情页、支持中英双语，方便中文母语者申请联合国相关的工作",
-      "introMarkdown": "🇺🇳 联合国招聘信息聚合网站，给大家**出海**多提供一条路径。我改进了官方的 UI 、做了岗位职称等翻译、嵌入了 AI 驱动的 JD 详情页、支持中英双语，方便中文母语者申请联合国相关的工作",
-      "status": "live",
-      "date": "2026-02-26",
-      "url": "https://unzhaopin.com/",
-      "author": "Cyan",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ShaodongDev"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1d847a6cdacd",
-      "board": "main",
-      "name": "Seadance 2.0 AI",
-      "intro": "由 Seedance 2.0 驱动的创作平台，整合全球顶尖模型，通过统一积分系统为创作者、营销人员和机构提供影院级 1080p 视频制作（含同步音频）、导演级逐帧剪辑和高保真图像生成服务。",
-      "introMarkdown": "由 Seedance 2.0 驱动的创作平台，整合全球顶尖模型，通过统一积分系统为创作者、营销人员和机构提供影院级 1080p 视频制作（含同步音频）、导演级逐帧剪辑和高保真图像生成服务。",
-      "status": "live",
-      "date": "2026-02-26",
-      "url": "https://seedance2.so",
-      "author": "lkunxyz",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/lkunxyz"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f94f68d5b518",
-      "board": "main",
-      "name": "LeafResume",
-      "intro": "LeafResume 极简·高效·性价比之王，专注于简历编写导出，考研复试、校招、社招跳槽找工作必备！Leaf-Resume 专注极简高效，内置 AI 深度润色与分享、评论Review 功能，助你精准击中 HR 痛点。免费版支持无水印导出，随时随地开启专业排版。🔥 宠粉福利：仅需 9.9 元即可上手 Pro 全功能，解锁 AI 深度优化，这一波性价比真绝了！",
-      "introMarkdown": "LeafResume 极简·高效·性价比之王，专注于简历编写导出，考研复试、校招、社招跳槽找工作必备！Leaf-Resume 专注极简高效，内置 AI 深度润色与分享、评论Review 功能，助你精准击中 HR 痛点。免费版支持无水印导出，随时随地开启专业排版。🔥 宠粉福利：仅需 9.9 元即可上手 Pro 全功能，解锁 AI 深度优化，这一波性价比真绝了！",
-      "status": "live",
-      "date": "2026-02-26",
-      "url": "https://leaf-resume.com/",
-      "author": "sherlockouo",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3e1f47d1ce00",
-      "board": "main",
-      "name": "Pinpoint Answer Today",
-      "intro": "Pinpoint Answer Today 是你每日快速了解 LinkedIn Pinpoint 的指南。我们会发布经过核实的今日 Pinpoint 答案，并提供简短清晰的解析，让你几秒钟就能拿到答案、保持连胜——就算今天的 Pinpoint 有点难也不怕",
-      "introMarkdown": "Pinpoint Answer Today 是你每日快速了解 LinkedIn Pinpoint 的指南。我们会发布经过核实的今日 Pinpoint 答案，并提供简短清晰的解析，让你几秒钟就能拿到答案、保持连胜——就算今天的 Pinpoint 有点难也不怕",
-      "status": "live",
-      "date": "2026-02-25",
-      "url": "https://pinpointanswertoday.app/",
-      "author": "elng12",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2f643f55c89f",
-      "board": "main",
-      "name": "SVGView",
-      "intro": "SVG 查看、压缩、格式转换工具，全程浏览器本地处理，不上传文件",
-      "introMarkdown": "SVG 查看、压缩、格式转换工具，全程浏览器本地处理，不上传文件",
-      "status": "live",
-      "date": "2026-02-25",
-      "url": "https://svgview.com/?utm_source=github",
-      "author": "Reake",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1bab92737d13",
-      "board": "main",
-      "name": "NewTool.site",
-      "intro": "AI 驱动的工具导航站和收录平台，帮助初创工具增加 DR、被看到",
-      "introMarkdown": "AI 驱动的工具导航站和收录平台，帮助初创工具增加 DR、被看到 - [更多介绍](https://newtool.site/about)",
-      "status": "live",
-      "date": "2026-02-25",
-      "url": "https://newtool.site/",
-      "author": "Cyan",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ShaodongDev"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8e9d24ed2db1",
-      "board": "main",
-      "name": "KidBlocker",
-      "intro": "我家孩子看 YouTube 的时间太长了，所以我想找个浏览器扩展（browser extension）来屏蔽它。在 Chrome 网上应用店没找到满意的，我就自己做了一个——在这里分享出来，看看能不能帮到其他人。",
-      "introMarkdown": "我家孩子看 YouTube 的时间太长了，所以我想找个浏览器扩展（browser extension）来屏蔽它。在 Chrome 网上应用店没找到满意的，我就自己做了一个——在这里分享出来，看看能不能帮到其他人。",
-      "status": "live",
-      "date": "2026-02-24",
-      "url": "https://kidblocker.com",
-      "author": "mickey",
-      "authorLinks": [
-        {
-          "label": "github",
-          "url": "https://github.com/mymickey/kidblocker"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0d32efea94e3",
-      "board": "main",
-      "name": "Gliss",
-      "intro": "AI Music Agent，用于歌曲生成、翻唱、MIDI 编辑、母带处理与封面艺术；可生成免版税人声与伴奏，并支持精确分轨/元素提取。",
-      "introMarkdown": "AI Music Agent，用于歌曲生成、翻唱、MIDI 编辑、母带处理与封面艺术；可生成免版税人声与伴奏，并支持精确分轨/元素提取。",
-      "status": "live",
-      "date": "2026-02-23",
-      "url": "https://gliss.pro",
-      "author": "jjleng",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jjleng"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d7ce9807e2b7",
-      "board": "main",
-      "name": "Download Pilot - 自动整理下载 + 智能命名插件",
-      "intro": "Chrome 扩展：按文件类型自动把下载整理进文件夹，并支持按照网页上下文 乱码/哈希文件名变成可读名称，让下载夹整洁、好找、可搜索",
-      "introMarkdown": "Chrome 扩展：按文件类型自动把下载整理进文件夹，并支持按照网页上下文 乱码/哈希文件名变成可读名称，让下载夹整洁、好找、可搜索",
-      "status": "live",
-      "date": "2026-02-23",
-      "url": "https://www.downloadpilot.top/zh",
-      "author": "my19940202",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/my19940202"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "aa9180a2fa8c",
-      "board": "main",
-      "name": "Reloop - AI 转录英语，日语，韩语，法语，德语等(iOS)",
-      "intro": "多语言听力 App，支持导入 Podcast，YouTube 的链接，提供双语字幕，跟读练习，深入解析句子结构等功能。支持把文本材料合成音频听力材料，同时用户可以用自然语言描述的方式快速导入相关的 YouTube 视频",
-      "introMarkdown": "多语言听力 App，支持导入 Podcast，YouTube 的链接，提供双语字幕，跟读练习，深入解析句子结构等功能。支持把文本材料合成音频听力材料，同时用户可以用自然语言描述的方式快速导入相关的 YouTube 视频",
-      "status": "live",
-      "date": "2026-02-21",
-      "url": "https://apps.apple.com/cn/app/reloop-ai%E8%BD%AC%E5%BD%95%E4%B8%8E%E9%87%8D%E5%A4%8D/id6752853818",
-      "author": "Remember",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/wuqinqiang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c003a6d75e3d",
-      "board": "main",
-      "name": "Seadance AI",
-      "intro": "视频与图像生成平台（由 Seedance 2.0 驱动），整合全球领先 AI 模型到统一工作流程，通过专为创作者、营销人员和机构设计的单一积分系统，可生成影院级 1080p 视频（自带同步音频），用导演级剪辑逐帧优化画面，并创作高保真图像。",
-      "introMarkdown": "视频与图像生成平台（由 Seedance 2.0 驱动），整合全球领先 AI 模型到统一工作流程，通过专为创作者、营销人员和机构设计的单一积分系统，可生成影院级 1080p 视频（自带同步音频），用导演级剪辑逐帧优化画面，并创作高保真图像。",
-      "status": "live",
-      "date": "2026-02-20",
-      "url": "https://seadanceai.net",
-      "author": "nanobanana-co",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/nanobanana-co"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0f46f1ef04b6",
-      "board": "main",
-      "name": "粵語拼音網",
-      "intro": "專業粵語拼音轉換工具，即時將中文轉換為標準粵拼",
-      "introMarkdown": "專業粵語拼音轉換工具，即時將中文轉換為標準粵拼",
-      "status": "live",
-      "date": "2026-02-19",
-      "url": "https://cantonesepinyin.com/",
-      "author": "BC",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/cwingho"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7237d9e565da",
-      "board": "main",
-      "name": "MotionSeed",
-      "intro": "AI 视频生成平台，聚合 Sora 2、Veo 3.1、Seedance 2.0 等多个主流 AI 视频模型，支持文字生成视频、图片生成视频，无需分别注册各平台账号，注册即送免费额度。",
-      "introMarkdown": "AI 视频生成平台，聚合 Sora 2、Veo 3.1、Seedance 2.0 等多个主流 AI 视频模型，支持文字生成视频、图片生成视频，无需分别注册各平台账号，注册即送免费额度。",
-      "status": "live",
-      "date": "2026-02-19",
-      "url": "https://seedance-2.video",
-      "author": "yaowei",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/lumian2015"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "960df923daac",
-      "board": "main",
-      "name": "Graffiti Generator",
-      "intro": "生成涂鸦艺术，旨在降低涂鸦创作的门槛。它结合了 AI 绘画生成与传统的字体设计功能，让用户无需任何绘画基础，也能在几秒钟内创造出专业级的涂鸦作品。",
-      "introMarkdown": "生成涂鸦艺术，旨在降低涂鸦创作的门槛。它结合了 AI 绘画生成与传统的字体设计功能，让用户无需任何绘画基础，也能在几秒钟内创造出专业级的涂鸦作品。",
-      "status": "live",
-      "date": "2026-02-19",
-      "url": "https://graffitigenerator.io",
-      "author": "iamouyang21",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "c57600feae51",
+      "board": "game",
+      "name": "Spike Evolved Codes",
+      "intro": "Volleyball Spike Evolved 的 Roblox 兑换码整理页，对照创作者页面核对代码拼写，按日期对比奖励记录与代码变更并标注来源",
+      "introMarkdown": "Volleyball Spike Evolved 的 Roblox 兑换码整理页，对照创作者页面核对代码拼写，按日期对比奖励记录与代码变更并标注来源",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://spikeevolvedcodes.com/",
+      "author": "Jiguang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/indielucas"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "df58050890b8",
+      "board": "game",
+      "name": "Play Loop Fence",
+      "intro": "浏览器里的闭环连线谜题，在 5×5、7×7、10×10 棋盘上把深色线索连成一个闭环，可发链接让朋友挑战同一道题，免费",
+      "introMarkdown": "浏览器里的闭环连线谜题，在 5×5、7×7、10×10 棋盘上把深色线索连成一个闭环，可发链接让朋友挑战同一道题，免费",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://playloopfence.com/",
+      "author": "Jiguang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/indielucas"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ccbae968f768",
+      "board": "game",
+      "name": "Heavenly Virtues Test",
+      "intro": "英文七美德测验，七个日常情境各选一个回答，约两分钟测出你偏向哪种美德；免费无需注册",
+      "introMarkdown": "英文七美德测验，七个日常情境各选一个回答，约两分钟测出你偏向哪种美德；免费无需注册",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://heavenlyvirtuesquiz.com/",
+      "author": "Jiguang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/indielucas"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4146809b7829",
+      "board": "game",
+      "name": "Minecraft Unblocked",
+      "intro": "免下载的 Minecraft 网页版入口，汇总可在线游玩的浏览器版本与网页多人服务器",
+      "introMarkdown": "免下载的 Minecraft 网页版入口，汇总可在线游玩的浏览器版本与网页多人服务器",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://minecraft-unblocked.com/",
+      "author": "Jiguang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/indielucas"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b65617442bb7",
+      "board": "game",
+      "name": "Slotbound Guide",
+      "intro": "Slotbound 攻略站，对比五个初始单位、印记与进阶路线，整理 Hard 模式构筑和版本改动，可按手头单位查询",
+      "introMarkdown": "Slotbound 攻略站，对比五个初始单位、印记与进阶路线，整理 Hard 模式构筑和版本改动，可按手头单位查询",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://slotbound.online/",
+      "author": "Jiguang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/indielucas"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "74bfc49282e0",
+      "board": "game",
+      "name": "One More Lawn Guide",
+      "intro": "One More Lawn 攻略站，讲怎么开局修剪草坪、六人联机和地图编辑器用法，整理 Steam 创意工坊上的自定义地图",
+      "introMarkdown": "One More Lawn 攻略站，讲怎么开局修剪草坪、六人联机和地图编辑器用法，整理 Steam 创意工坊上的自定义地图",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://onemorelawn.online/",
+      "author": "Jiguang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/indielucas"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5e39bb756b22",
+      "board": "game",
+      "name": "DPS: Desktop Pension Squad Wiki",
+      "intro": "DPS: Desktop Pension Squad 非官方 wiki，整理优先培养的英雄、Engraving 节点里程碑、卡关点、Steam 市场规则与成就条件",
+      "introMarkdown": "DPS: Desktop Pension Squad 非官方 wiki，整理优先培养的英雄、Engraving 节点里程碑、卡关点、Steam 市场规则与成就条件",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://dpswiki.com/",
+      "author": "Jiguang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/indielucas"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5c96bbeb560b",
+      "board": "game",
+      "name": "Cork7",
+      "intro": "浏览器里的滑雪与单板游戏，可免费免登录玩单人模式，在 The Yard 选线路或在 Big Air 练大跳，结束后回放最佳一局",
+      "introMarkdown": "浏览器里的滑雪与单板游戏，可免费免登录玩单人模式，在 The Yard 选线路或在 Big Air 练大跳，结束后回放最佳一局",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://cork7.lol/",
+      "author": "Jiguang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/indielucas"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3cc1dadf136b",
+      "board": "game",
+      "name": "PicklePine",
+      "intro": "3D 圣诞树上的寻物游戏，转动圣诞树找出藏起来的挂饰，再把新的藏点或祝福发给朋友接力；免费免注册",
+      "introMarkdown": "3D 圣诞树上的寻物游戏，转动圣诞树找出藏起来的挂饰，再把新的藏点或祝福发给朋友接力；免费免注册",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://picklepine.com/",
+      "author": "Jiguang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/indielucas"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f112e8b6dd21",
+      "board": "game",
+      "name": "Folk Valley Wiki",
+      "intro": "Folk Valley / Huss Valley 梗与 Roblox 游戏的资料站，梗背景、游玩攻略和兑换码分页整理，每页标注最后核对日期",
+      "introMarkdown": "Folk Valley / Huss Valley 梗与 Roblox 游戏的资料站，梗背景、游玩攻略和兑换码分页整理，每页标注最后核对日期",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://folkvalley.wiki/",
+      "author": "Jiguang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/indielucas"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2bff66b2885e",
+      "board": "game",
+      "name": "Bible Buzzer",
+      "intro": "圣经问答游戏，打开就玩、每题附经文出处与经文原文，收录 560+ 道题，支持按难度/主题筛选、每日挑战和题单打印；支持英文与简繁中文，免费无需注册",
+      "introMarkdown": "圣经问答游戏，打开就玩、每题附经文出处与经文原文，收录 560+ 道题，支持按难度/主题筛选、每日挑战和题单打印；支持英文与简繁中文，免费无需注册",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://biblebuzzer.com/zh?utm_source=github&utm_medium=referral&utm_campaign=backlink",
+      "author": "xiaohou31549",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xiaohou31549"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "94b2f66bd2f3",
       "board": "game",
@@ -32768,6 +32977,81 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "bf02c7334d98",
+      "board": "programmer",
+      "name": "API.CC 短信超时记录工具",
+      "intro": "在浏览器里记录短信到达延迟，输入等待上限和首次观察到短信的时间，区分按时到达、等待超时和迟到秒数，不上传号码或短信",
+      "introMarkdown": "在浏览器里记录短信到达延迟，输入等待上限和首次观察到短信的时间，区分按时到达、等待超时和迟到秒数，不上传号码或短信 - [源码](https://github.com/lixiaoyao8088/api-cc-sms-examples/blob/main/docs/index.html)",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://lixiaoyao8088.github.io/api-cc-sms-examples/",
+      "author": "lixiaoyao8088",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lixiaoyao8088"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9441e9e35072",
+      "board": "programmer",
+      "name": "iztro",
+      "intro": "强类型 TypeScript 紫微斗数排盘与算法库，内置简繁中文、英文、日文、韩文、越南文的星耀与宫位映射，可在 Node.js 与浏览器直接运行，另有 React 组件和 Python 移植版",
+      "introMarkdown": "强类型 TypeScript 紫微斗数排盘与算法库，内置简繁中文、英文、日文、韩文、越南文的星耀与宫位映射，可在 Node.js 与浏览器直接运行，另有 React 组件和 Python 移植版 - [GitHub](https://github.com/SylarLong/iztro)",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://iztro.com",
+      "author": "SylarLong",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/SylarLong"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "45374c3026f6",
+      "board": "programmer",
+      "name": "NiceAI",
+      "intro": "AI 大模型 API 中转站，基于 sub2api，一个 Key 调 Claude、GPT、Gemini 等模型；OpenAI 兼容工具填 https://api.niceai.dev/v1 ，Claude Code 填 https://api.niceai.dev ，Gemini 走 /v1beta，人民币按量计费",
+      "introMarkdown": "AI 大模型 API 中转站，基于 sub2api，一个 Key 调 Claude、GPT、Gemini 等模型；OpenAI 兼容工具填 https://api.niceai.dev/v1 ，Claude Code 填 https://api.niceai.dev ，Gemini 走 /v1beta，人民币按量计费 - [接入文档](https://wiki.niceai.dev/)",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://niceai.dev/",
+      "author": "piano505",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3f76c61e6418",
+      "board": "programmer",
+      "name": "OneBrain Rooms",
+      "intro": "Mac 原生多编程 Agent 协作工作台（Rust + Tauri），把本机已登录的 Claude Code、Codex、Gemini CLI 拉进同一个群聊跨厂商互相审查代码，共享一份本地 Git 追踪的 Markdown 记忆（兼容 AGENTS.md）并为每个 Agent 单独记录已读游标，100 轮实测减少 80.9% 输入 Token；沿用现有会员订阅无需购买 API Key，零遥测纯本地运行，Apache-2.0 开源",
+      "introMarkdown": "Mac 原生多编程 Agent 协作工作台（Rust + Tauri），把本机已登录的 Claude Code、Codex、Gemini CLI 拉进同一个群聊跨厂商互相审查代码，共享一份本地 Git 追踪的 Markdown 记忆（兼容 `AGENTS.md`）并为每个 Agent 单独记录已读游标，100 轮实测减少 80.9% 输入 Token；沿用现有会员订阅无需购买 API Key，零遥测纯本地运行，Apache-2.0 开源 - [项目介绍](https://tzheng.dev/projects/onebrain/)",
+      "status": "live",
+      "date": "2026-12-03",
+      "url": "https://github.com/0xTaoZ/onebrain-rooms",
+      "author": "0xTaoZ",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/0xTaoZ"
+        },
+        {
+          "label": "博客",
+          "url": "https://tzheng.dev"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "ad42e20ded5e",
       "board": "programmer",
