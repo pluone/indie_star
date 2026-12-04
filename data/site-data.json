@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-04T02:56:44.040Z",
-    "statsSyncedAt": "2026-12-04T02:56:44.040Z",
-    "upstreamSha": "4fc1a1e4bf92811d36fa33b168b797f7c93c67e5",
+    "contentSyncedAt": "2026-12-04T03:01:30.387Z",
+    "statsSyncedAt": "2026-12-04T03:01:30.387Z",
+    "upstreamSha": "798d7df98f250c8ab7299cda51eaa8a33f0f0c31",
     "counts": {
-      "main": 1551,
-      "game": 210,
+      "main": 1546,
+      "game": 212,
       "programmer": 503,
-      "total": 2264
+      "total": 2261
     }
   },
   "main": [
@@ -37,7 +37,7 @@
       "intro": "以本地数据为核心的 AI 知识工作空间桌面 App，把笔记、网页、文档、视频和录音收进一个视觉空间，AI 回答注明来自第几页、哪一段或哪个时间点，资料改动后引用会标为失效，免费开源无需注册，支持 macOS 和 Windows，暂不支持 Linux",
       "introMarkdown": "以本地数据为核心的 AI 知识工作空间桌面 App，把笔记、网页、文档、视频和录音收进一个视觉空间，AI 回答注明来自第几页、哪一段或哪个时间点，资料改动后引用会标为失效，免费开源无需注册，支持 macOS 和 Windows，暂不支持 Linux",
       "status": "live",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "url": "https://github.com/madebyzan/knovum",
       "author": "Zane",
       "authorLinks": [
@@ -56,7 +56,7 @@
       "intro": "写下对方名字和你们的故事，生成一首原创定制歌曲当礼物；歌词免费可改、不填邮箱，90 秒试听通常免费，满意再一次性 $5.99 下载两版完整歌曲",
       "introMarkdown": "写下对方名字和你们的故事，生成一首原创定制歌曲当礼物；歌词免费可改、不填邮箱，90 秒试听通常免费，满意再一次性 $5.99 下载两版完整歌曲",
       "status": "live",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "url": "https://personalizedsongs.app/",
       "author": "Aster110",
       "authorLinks": [
@@ -75,7 +75,7 @@
       "intro": "给孩子做一段会叫出名字的圣诞老人语音祝福，免注册约 20 秒出免费试听，满意再一次性 $5.99 起下载 WAV；不打电话、不装 App，支持英语和西班牙语",
       "introMarkdown": "给孩子做一段会叫出名字的圣诞老人语音祝福，免注册约 20 秒出免费试听，满意再一次性 $5.99 起下载 WAV；不打电话、不装 App，支持英语和西班牙语",
       "status": "live",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "url": "https://santacall.app/",
       "author": "Aster110",
       "authorLinks": [
@@ -94,7 +94,7 @@
       "intro": "把 WhatsApp、iMessage、Telegram、Instagram、Messenger 导出的聊天记录转成带编号的 PDF，语音消息原位转写，附附件索引和原文件 SHA-256，方便交给律师、房东或 HR；预览和前 3 条语音免费，完整导出每个聊天 $4.99",
       "introMarkdown": "把 WhatsApp、iMessage、Telegram、Instagram、Messenger 导出的聊天记录转成带编号的 PDF，语音消息原位转写，附附件索引和原文件 SHA-256，方便交给律师、房东或 HR；预览和前 3 条语音免费，完整导出每个聊天 $4.99",
       "status": "live",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "url": "https://chatexhibit.app/",
       "author": "Aster110",
       "authorLinks": [
@@ -113,7 +113,7 @@
       "intro": "在浏览器里找出并删除 AI 文本里的隐形 Unicode 字符（零宽空格、窄不换行空格等），逐个列出删了什么、标出原位置，不改写正文；单次 3,000 字符内免费",
       "introMarkdown": "在浏览器里找出并删除 AI 文本里的隐形 Unicode 字符（零宽空格、窄不换行空格等），逐个列出删了什么、标出原位置，不改写正文；单次 3,000 字符内免费",
       "status": "live",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "url": "https://gptwatermarkremover.app/",
       "author": "Aster110",
       "authorLinks": [
@@ -29133,104 +29133,66 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "b7b715489260",
-      "board": "main",
-      "name": "Seedance 2 Pro",
-      "intro": "多模态 AI 视频生成平台。支持文本+多张图片+视频+音频参考同时输入，实现角色一致性、多镜头叙事、音频同步动作、精准镜头控制。几分钟生成商业级短视频，适合营销、电商、社交媒体、品牌故事、预可视化等高频内容创作需求。比传统文生视频更可控、更接近导演级表达",
-      "introMarkdown": "多模态 AI 视频生成平台。支持文本+多张图片+视频+音频参考同时输入，实现角色一致性、多镜头叙事、音频同步动作、精准镜头控制。几分钟生成商业级短视频，适合营销、电商、社交媒体、品牌故事、预可视化等高频内容创作需求。比传统文生视频更可控、更接近导演级表达",
-      "status": "live",
-      "date": "2026-02-28",
-      "url": "https://seedance2pro.pro/",
-      "author": "azt1112",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/azt1112"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "91c36d4bca46",
-      "board": "main",
-      "name": "Speakoala",
-      "intro": "集“全格式兼容、超自然人声、沉浸式听感”于一体的智能语音助手，能将网页、邮件及 PDF/Word 等本地文档一键转化为媲美真人的多国语言朗读，配合词级高亮同步、背景白噪音及最高 4 倍速调节，解放用户双眼，让深度阅读在通勤、家务或健身的碎片化场景中焕发新生",
-      "introMarkdown": "集“全格式兼容、超自然人声、沉浸式听感”于一体的智能语音助手，能将网页、邮件及 PDF/Word 等本地文档一键转化为媲美真人的多国语言朗读，配合词级高亮同步、背景白噪音及最高 4 倍速调节，解放用户双眼，让深度阅读在通勤、家务或健身的碎片化场景中焕发新生",
-      "status": "live",
-      "date": "2026-02-28",
-      "url": "https://speakoala.com/zh",
-      "author": "yuhoayu-arch",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yuhoayu-arch"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d55a15f92dd0",
-      "board": "main",
-      "name": "DingTou APP",
-      "intro": "美股/ A 股基金定投计算器，个人投资理财工具，给大家资金出海提供一条路径。主要功能是回测美股和 A 股基金的投资，以及可视化收益，用于对比和复盘决策",
-      "introMarkdown": "美股/ A 股基金定投计算器，个人投资理财工具，给大家资金出海提供一条路径。主要功能是回测美股和 A 股基金的投资，以及可视化收益，用于对比和复盘决策 - [更多介绍](https://dingtouapp.org/about)",
-      "status": "live",
-      "date": "2026-02-28",
-      "url": "https://dingtouapp.org/",
-      "author": "Cyan",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ShaodongDev"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "277914f91007",
-      "board": "main",
-      "name": "打字鸭",
-      "intro": "免费中文打字练习在线平台，提供3000+的盲打课程，科学的打字课程设计，拼音输入法、汉语拼音、诗词歌赋、经典名著、背英文单词、知识百科，练习打字同时收获更多，结合趣味化教学体验。",
-      "introMarkdown": "免费中文打字练习在线平台，提供3000+的盲打课程，科学的打字课程设计，拼音输入法、汉语拼音、诗词歌赋、经典名著、背英文单词、知识百科，练习打字同时收获更多，结合趣味化教学体验。",
-      "status": "live",
-      "date": "2026-02-27",
-      "url": "https://www.daziya.com",
-      "author": "emptykid",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/emptykid"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1582f42a2270",
-      "board": "main",
-      "name": "MemoTune",
-      "intro": "AI 音乐生成工具，支持文字转歌曲、歌词转歌曲，并提供 AI 人声生成、声音模型训练、AI Cover 等功能。 用 AI 把你的文字或歌词变成完整的歌曲，免费开始，无需信用卡。支持 10+ 音乐风格（流行、说唱、R&B、民谣、摇滚、电子等）。支持中文、英文、日语、韩语等 10+ 语言。可训练专属 AI 声音模型。",
-      "introMarkdown": "AI 音乐生成工具，支持文字转歌曲、歌词转歌曲，并提供 AI 人声生成、声音模型训练、AI Cover 等功能。 用 AI 把你的文字或歌词变成完整的歌曲，免费开始，无需信用卡。支持 10+ 音乐风格（流行、说唱、R&B、民谣、摇滚、电子等）。支持中文、英文、日语、韩语等 10+ 语言。可训练专属 AI 声音模型。",
-      "status": "live",
-      "date": "2026-02-27",
-      "url": "https://memotune.com",
-      "author": "AlvyVV",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/AlvyVV"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "6a26cd425f93",
+      "board": "game",
+      "name": "Minellion",
+      "intro": "每日七道 Minecraft 知识问答题，每题 30 秒，答出越冷门的答案挖得越深，浏览器打开就玩，无需下载和注册",
+      "introMarkdown": "每日七道 Minecraft 知识问答题，每题 30 秒，答出越冷门的答案挖得越深，浏览器打开就玩，无需下载和注册",
+      "status": "live",
+      "date": "2026-12-04",
+      "url": "https://minellion.co/",
+      "author": "Jiguang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/indielucas"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "dca323891eda",
+      "board": "game",
+      "name": "Unkrillion",
+      "intro": "答案已写在盘面上，你要为每个答案反写一条只贴合它的提示词，60 秒内作答、按贴合度与稀有度评分，每日一组免费玩，无需注册",
+      "introMarkdown": "答案已写在盘面上，你要为每个答案反写一条只贴合它的提示词，60 秒内作答、按贴合度与稀有度评分，每日一组免费玩，无需注册",
+      "status": "live",
+      "date": "2026-12-04",
+      "url": "https://unkrillion.online/",
+      "author": "Jiguang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/indielucas"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e22ff8701fb0",
+      "board": "game",
+      "name": "楚河漢界 · 3D 中国象棋",
+      "intro": "Three.js 做的 3D 中国象棋，拟人化棋子各有专属攻击演出，完整实现蹩马腿、塞象眼、飞将等规则，浏览器打开就能对弈，免费无需注册",
+      "introMarkdown": "Three.js 做的 3D 中国象棋，拟人化棋子各有专属攻击演出，完整实现蹩马腿、塞象眼、飞将等规则，浏览器打开就能对弈，免费无需注册 - [源码](https://github.com/tsonglew/chess-cn)",
+      "status": "live",
+      "date": "2026-12-04",
+      "url": "https://tsonglew.github.io/chess-cn/",
+      "author": "Tsonglew",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tsonglew"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "6204451c0379",
       "board": "game",
@@ -29454,25 +29416,6 @@
         {
           "label": "GitHub",
           "url": "https://github.com/xiaohou31549"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e22ff8701fb0",
-      "board": "game",
-      "name": "楚河漢界 · 3D 中国象棋",
-      "intro": "Three.js 做的 3D 中国象棋，拟人化棋子各有专属攻击演出，完整实现蹩马腿、塞象眼、飞将等规则，浏览器打开就能对弈，免费无需注册",
-      "introMarkdown": "Three.js 做的 3D 中国象棋，拟人化棋子各有专属攻击演出，完整实现蹩马腿、塞象眼、飞将等规则，浏览器打开就能对弈，免费无需注册 - [源码](https://github.com/tsonglew/chess-cn)",
-      "status": "live",
-      "date": "2026-12-03",
-      "url": "https://tsonglew.github.io/chess-cn/",
-      "author": "Tsonglew",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/tsonglew"
         }
       ],
       "likes": 0,
@@ -33155,13 +33098,70 @@
       "intro": "自托管的每日新闻简报 Agent，每晚读约 400 个信息来源，由大模型筛选并写成一份短简报，发送前用 Python 代码逐条核对数字和引语、删掉没有依据的内容；可推送到飞书、企业微信、钉钉、Telegram、Discord，也能用 GitHub Actions 免服务器每天运行，Apache-2.0 开源",
       "introMarkdown": "自托管的每日新闻简报 Agent，每晚读约 400 个信息来源，由大模型筛选并写成一份短简报，发送前用 Python 代码逐条核对数字和引语、删掉没有依据的内容；可推送到飞书、企业微信、钉钉、Telegram、Discord，也能用 GitHub Actions 免服务器每天运行，Apache-2.0 开源 - [在线演示](https://horace-maxwell.github.io/factpack/)",
       "status": "live",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "url": "https://github.com/Horace-Maxwell/factpack",
       "author": "Horace Maxwell",
       "authorLinks": [
         {
           "label": "GitHub",
           "url": "https://github.com/Horace-Maxwell"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a32314ce70df",
+      "board": "programmer",
+      "name": "dutis",
+      "intro": "macOS 默认打开方式管理器，在终端里扫描已装应用，按扩展名 / UTI / URL Scheme 批量修改默认应用，支持计划-应用-校验、快照回滚和只读 MCP 服务",
+      "introMarkdown": "macOS 默认打开方式管理器，在终端里扫描已装应用，按扩展名 / UTI / URL Scheme 批量修改默认应用，支持计划-应用-校验、快照回滚和只读 MCP 服务 - [官网](https://tsonglew.github.io/dutis/zh-cn/)",
+      "status": "live",
+      "date": "2026-12-04",
+      "url": "https://github.com/tsonglew/dutis",
+      "author": "Tsonglew",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tsonglew"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6a684291c479",
+      "board": "programmer",
+      "name": "adhd-md",
+      "intro": "Markdown 可读性改造工具，把长文档重排成结论前置、段落切碎的 ADHD 友好版式，只重排信息不删内容，自带审计打分与原文校验，Claude Code / Codex / Cursor 等 agent 通用",
+      "introMarkdown": "Markdown 可读性改造工具，把长文档重排成结论前置、段落切碎的 ADHD 友好版式，只重排信息不删内容，自带审计打分与原文校验，Claude Code / Codex / Cursor 等 agent 通用 - [官网](https://tsonglew.github.io/adhd-md/)",
+      "status": "live",
+      "date": "2026-12-04",
+      "url": "https://github.com/tsonglew/adhd-md",
+      "author": "Tsonglew",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tsonglew"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b4cff9635594",
+      "board": "programmer",
+      "name": "git-repo-chronicle",
+      "intro": "把 Git 提交历史写成《项目开发编年史》的 Agent 技能，结合 release、issue、论坛讨论和时代背景按年成书，每条提交可溯源，可导出 EPUB 或网页版书",
+      "introMarkdown": "把 Git 提交历史写成《项目开发编年史》的 Agent 技能，结合 release、issue、论坛讨论和时代背景按年成书，每条提交可溯源，可导出 EPUB 或网页版书",
+      "status": "live",
+      "date": "2026-12-04",
+      "url": "https://github.com/tsonglew/git-repo-chronicle",
+      "author": "Tsonglew",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tsonglew"
         }
       ],
       "likes": 0,
@@ -33237,63 +33237,6 @@
         {
           "label": "博客",
           "url": "https://tzheng.dev"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a32314ce70df",
-      "board": "programmer",
-      "name": "dutis",
-      "intro": "macOS 默认打开方式管理器，在终端里扫描已装应用，按扩展名 / UTI / URL Scheme 批量修改默认应用，支持计划-应用-校验、快照回滚和只读 MCP 服务",
-      "introMarkdown": "macOS 默认打开方式管理器，在终端里扫描已装应用，按扩展名 / UTI / URL Scheme 批量修改默认应用，支持计划-应用-校验、快照回滚和只读 MCP 服务 - [官网](https://tsonglew.github.io/dutis/zh-cn/)",
-      "status": "live",
-      "date": "2026-12-03",
-      "url": "https://github.com/tsonglew/dutis",
-      "author": "Tsonglew",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/tsonglew"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6a684291c479",
-      "board": "programmer",
-      "name": "adhd-md",
-      "intro": "Markdown 可读性改造工具，把长文档重排成结论前置、段落切碎的 ADHD 友好版式，只重排信息不删内容，自带审计打分与原文校验，Claude Code / Codex / Cursor 等 agent 通用",
-      "introMarkdown": "Markdown 可读性改造工具，把长文档重排成结论前置、段落切碎的 ADHD 友好版式，只重排信息不删内容，自带审计打分与原文校验，Claude Code / Codex / Cursor 等 agent 通用 - [官网](https://tsonglew.github.io/adhd-md/)",
-      "status": "live",
-      "date": "2026-12-03",
-      "url": "https://github.com/tsonglew/adhd-md",
-      "author": "Tsonglew",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/tsonglew"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b4cff9635594",
-      "board": "programmer",
-      "name": "git-repo-chronicle",
-      "intro": "把 Git 提交历史写成《项目开发编年史》的 Agent 技能，结合 release、issue、论坛讨论和时代背景按年成书，每条提交可溯源，可导出 EPUB 或网页版书",
-      "introMarkdown": "把 Git 提交历史写成《项目开发编年史》的 Agent 技能，结合 release、issue、论坛讨论和时代背景按年成书，每条提交可溯源，可导出 EPUB 或网页版书",
-      "status": "live",
-      "date": "2026-12-03",
-      "url": "https://github.com/tsonglew/git-repo-chronicle",
-      "author": "Tsonglew",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/tsonglew"
         }
       ],
       "likes": 0,
