@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-04T10:30:25.948Z",
-    "statsSyncedAt": "2026-12-04T10:30:25.948Z",
-    "upstreamSha": "798d7df98f250c8ab7299cda51eaa8a33f0f0c31",
+    "contentSyncedAt": "2026-12-04T10:56:48.609Z",
+    "statsSyncedAt": "2026-12-04T10:56:48.609Z",
+    "upstreamSha": "8f1986728139f9ec6617dd9b375379b99f3d4e68",
     "counts": {
-      "main": 1546,
+      "main": 1547,
       "game": 212,
       "programmer": 503,
-      "total": 2261
+      "total": 2262
     }
   },
   "main": [
@@ -2848,6 +2848,25 @@
       ],
       "likes": 0,
       "comments": 1
+    },
+    {
+      "slug": "9f39490a9eaf",
+      "board": "main",
+      "name": "JLPT Read",
+      "intro": "日语 JLPT N5–N1 分级阅读网站与移动 App，每篇故事提供两个难度级别、可选振假名、朗读音频、多语译文与点词查义，附免费假名/汉字笔顺动画、振假名转换器和 PDF 练习纸生成器；每日免费读 5 篇，Pro 可选订阅",
+      "introMarkdown": "日语 JLPT N5–N1 分级阅读网站与移动 App，每篇故事提供两个难度级别、可选振假名、朗读音频、多语译文与点词查义，附免费假名/汉字笔顺动画、振假名转换器和 PDF 练习纸生成器；每日免费读 5 篇，Pro 可选订阅",
+      "status": "live",
+      "date": "2026-11-25",
+      "url": "https://jlptread.com/zh",
+      "author": "hehehai",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/hehehai"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
     },
     {
       "slug": "8db2b296e2f2",
