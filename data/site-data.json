@@ -1,16 +1,111 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-04T10:56:48.609Z",
-    "statsSyncedAt": "2026-12-04T10:56:48.609Z",
-    "upstreamSha": "8f1986728139f9ec6617dd9b375379b99f3d4e68",
+    "contentSyncedAt": "2026-12-04T11:46:41.858Z",
+    "statsSyncedAt": "2026-12-04T11:46:41.858Z",
+    "upstreamSha": "56ac1046abf341277320fcef6c8fe72e47917a32",
     "counts": {
-      "main": 1547,
+      "main": 1545,
       "game": 212,
       "programmer": 503,
-      "total": 2262
+      "total": 2260
     }
   },
   "main": [
+    {
+      "slug": "15dbf1eda7d4",
+      "board": "main",
+      "name": "袋码刷题",
+      "intro": "程序员面试刷题工具，覆盖前端、后端，leetcode等面试知识点，支持顺序/随机/专项练习、个人题库收录真题、AI 解析讲解与码豆打卡激励，网页打开即用，免费无需注册",
+      "introMarkdown": "程序员面试刷题工具，覆盖前端、后端，leetcode等面试知识点，支持顺序/随机/专项练习、个人题库收录真题、AI 解析讲解与码豆打卡激励，网页打开即用，免费无需注册",
+      "status": "live",
+      "date": "2026-12-04",
+      "url": "https://v5pc.com",
+      "author": "frank",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fxxqq"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d3b9f3cbecb7",
+      "board": "main",
+      "name": "帧灵 FrameSprite",
+      "intro": "面向 2D 独立游戏开发者与美术的 AI 序列帧动画与透明精灵图生成器，上传单张角色图即可生成走/跑/攻击等 14 种动作序列并自动色键抠图，导出 Unity/Godot/Cocos 可用的透明 PNG 序列、GIF 与 Sprite Sheet（注册送 30 免费积分，内置免费切图与 2D Tilemap 工具）",
+      "introMarkdown": "面向 2D 独立游戏开发者与美术的 AI 序列帧动画与透明精灵图生成器，上传单张角色图即可生成走/跑/攻击等 14 种动作序列并自动色键抠图，导出 Unity/Godot/Cocos 可用的透明 PNG 序列、GIF 与 Sprite Sheet（注册送 30 免费积分，内置免费切图与 2D Tilemap 工具） - [国际站](https://www.framesprite.com/)",
+      "status": "live",
+      "date": "2026-12-04",
+      "url": "https://cn.framesprite.com/",
+      "author": "willump-",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/2017303100"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9f39490a9eaf",
+      "board": "main",
+      "name": "JLPT Read",
+      "intro": "日语 JLPT N5–N1 分级阅读网站与移动 App，每篇故事提供两个难度级别、可选振假名、朗读音频、多语译文与点词查义，附免费假名/汉字笔顺动画、振假名转换器和 PDF 练习纸生成器；每日免费读 5 篇，Pro 可选订阅",
+      "introMarkdown": "日语 JLPT N5–N1 分级阅读网站与移动 App，每篇故事提供两个难度级别、可选振假名、朗读音频、多语译文与点词查义，附免费假名/汉字笔顺动画、振假名转换器和 PDF 练习纸生成器；每日免费读 5 篇，Pro 可选订阅",
+      "status": "live",
+      "date": "2026-12-04",
+      "url": "https://jlptread.com/zh",
+      "author": "hehehai",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/hehehai"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "63d0e9234113",
+      "board": "main",
+      "name": "MarkTruth",
+      "intro": "在浏览器里清除自己图片的 SynthID 隐形水印，七阶段 GPU 重绘，约一分钟一张，保留九成以上画质，可用 Google 官方工具自行验证",
+      "introMarkdown": "在浏览器里清除自己图片的 SynthID 隐形水印，七阶段 GPU 重绘，约一分钟一张，保留九成以上画质，可用 Google 官方工具自行验证",
+      "status": "live",
+      "date": "2026-12-04",
+      "url": "https://marktruth.com/",
+      "author": "ryan",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/Nanshanelectrician"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2ba9c852e747",
+      "board": "main",
+      "name": "EarDub",
+      "intro": "YouTube 配音插件，把外语视频实时配成中文等 75+ 种语言，300+ 种自然 AI 声音跟着原说话人同步；也支持 Udemy、Coursera、B 站等大多数视频网站，Chrome / Edge / Firefox 可用，安卓可通过 Firefox 或 Edge 使用，有免费版",
+      "introMarkdown": "YouTube 配音插件，把外语视频实时配成中文等 75+ 种语言，300+ 种自然 AI 声音跟着原说话人同步；也支持 Udemy、Coursera、B 站等大多数视频网站，Chrome / Edge / Firefox 可用，安卓可通过 Firefox 或 Edge 使用，有免费版",
+      "status": "live",
+      "date": "2026-12-04",
+      "url": "https://www.eardub.com/zh",
+      "author": "Chris",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/zqfgyshj1992-web"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "1f635e772e89",
       "board": "main",
@@ -2848,25 +2943,6 @@
       ],
       "likes": 0,
       "comments": 1
-    },
-    {
-      "slug": "9f39490a9eaf",
-      "board": "main",
-      "name": "JLPT Read",
-      "intro": "日语 JLPT N5–N1 分级阅读网站与移动 App，每篇故事提供两个难度级别、可选振假名、朗读音频、多语译文与点词查义，附免费假名/汉字笔顺动画、振假名转换器和 PDF 练习纸生成器；每日免费读 5 篇，Pro 可选订阅",
-      "introMarkdown": "日语 JLPT N5–N1 分级阅读网站与移动 App，每篇故事提供两个难度级别、可选振假名、朗读音频、多语译文与点词查义，附免费假名/汉字笔顺动画、振假名转换器和 PDF 练习纸生成器；每日免费读 5 篇，Pro 可选订阅",
-      "status": "live",
-      "date": "2026-11-25",
-      "url": "https://jlptread.com/zh",
-      "author": "hehehai",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hehehai"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     },
     {
       "slug": "8db2b296e2f2",
@@ -29039,115 +29115,6 @@
         {
           "label": "Github",
           "url": "https://github.com/alengYuan"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "73cd14e0453a",
-      "board": "main",
-      "name": "Nano Banana 2",
-      "intro": "AI 生图工具，Nano Banana 2 是面向设计师、运营和内容创作者的在线 AI 生图工具，支持「预设工坊 + 自由创作」双模式，内置多种风格模板与 50+ 涂鸦字体，输入文字即可快速生成高质量图片；同时支持多语言文字渲染、参数可调、浏览器即开即用。最新上线的批量生图功能可一次生成多张或多版本图片，适合海报、电商素材和社媒内容的规模化生产，显著提升出图效率",
-      "introMarkdown": "AI 生图工具，Nano Banana 2 是面向设计师、运营和内容创作者的在线 AI 生图工具，支持「预设工坊 + 自由创作」双模式，内置多种风格模板与 50+ 涂鸦字体，输入文字即可快速生成高质量图片；同时支持多语言文字渲染、参数可调、浏览器即开即用。最新上线的批量生图功能可一次生成多张或多版本图片，适合海报、电商素材和社媒内容的规模化生产，显著提升出图效率",
-      "status": "live",
-      "date": "2026-03-02",
-      "url": "https://nanobanana-2.xyz",
-      "author": "我是欧阳",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/iamouyang21"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "481eafa47cce",
-      "board": "main",
-      "name": "nano banana2",
-      "intro": "AI 图片生成工具，支持 Nano Banana 系列模型",
-      "introMarkdown": "AI 图片生成工具，支持 Nano Banana 系列模型",
-      "status": "live",
-      "date": "2026-03-01",
-      "url": "https://www.ainanobanana2.pro",
-      "author": "hanshs474",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hanshs474"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "64a4656eeb53",
-      "board": "main",
-      "name": "aihugvideo.app",
-      "intro": "AI Hug 是最好的 AI 拥抱视频生成网站🤗，可以在几分钟内轻松构建您的 AI 拥抱视频",
-      "introMarkdown": "AI Hug 是最好的 AI 拥抱视频生成网站🤗，可以在几分钟内轻松构建您的 AI 拥抱视频",
-      "status": "live",
-      "date": "2026-03-01",
-      "url": "https://aihugvideo.app",
-      "author": "mundane",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mundane799699"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1a5ec654d141",
-      "board": "main",
-      "name": "Sonicker",
-      "intro": "AI 语音克隆平台，3 秒克隆任何声音，保留情感和口音。支持中英日韩等 10 种语言的语音合成，提供 50+ 预设声音库和 AI 声音设计功能",
-      "introMarkdown": "AI 语音克隆平台，3 秒克隆任何声音，保留情感和口音。支持中英日韩等 10 种语言的语音合成，提供 50+ 预设声音库和 AI 声音设计功能",
-      "status": "live",
-      "date": "2026-03-01",
-      "url": "https://www.sonicker.com",
-      "author": "sonicker",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/cursorzephyr002-lgtm"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "29d45d88bd05",
-      "board": "main",
-      "name": "Nano Banana AI",
-      "intro": "AI 生图工具",
-      "introMarkdown": "AI 生图工具",
-      "status": "live",
-      "date": "2026-03-01",
-      "url": "https://nano-banana.love/",
-      "author": "kristoff",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2f10aae2ed52",
-      "board": "main",
-      "name": "ShopAI",
-      "intro": "生成电商详情图，简化商家操作复杂度",
-      "introMarkdown": "生成电商详情图，简化商家操作复杂度",
-      "status": "live",
-      "date": "2026-03-01",
-      "url": "https://vipvan.cc/shop-ai",
-      "author": "ZhuccIvan",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ZhuccIvan"
         }
       ],
       "likes": 0,
