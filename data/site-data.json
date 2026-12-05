@@ -1,16 +1,157 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-05T11:16:40.168Z",
-    "statsSyncedAt": "2026-12-05T11:16:40.168Z",
-    "upstreamSha": "e7d96900b5cf35cba52c797436bbb23da8977931",
+    "contentSyncedAt": "2026-12-05T11:21:51.565Z",
+    "statsSyncedAt": "2026-12-05T11:21:51.565Z",
+    "upstreamSha": "cfa182bcc4973147f5b7786f74e3c7321ebee0fc",
     "counts": {
-      "main": 1550,
+      "main": 1540,
       "game": 215,
-      "programmer": 506,
-      "total": 2271
+      "programmer": 508,
+      "total": 2263
     }
   },
   "main": [
+    {
+      "slug": "42abab2c6dc2",
+      "board": "main",
+      "name": "FloatLens 浮镜",
+      "intro": "macOS 窗口置顶与画中画工具，把窗口或框选区域变成持续更新的实时浮窗，而非静态截图。切换应用后，仍能看到视频播放、任务进度和图表变化；支持跨桌面查看与内容缩放，适用于 macOS 15.2+",
+      "introMarkdown": "macOS 窗口置顶与画中画工具，把窗口或框选区域变成持续更新的实时浮窗，而非静态截图。切换应用后，仍能看到视频播放、任务进度和图表变化；支持跨桌面查看与内容缩放，适用于 macOS 15.2+ - [更多介绍](https://github.com/fcwenmingxing/floatlens)",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://fcwenmingxing.github.io/floatlens/info.html",
+      "author": "fcwenmingxing",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/fcwenmingxing"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5a170cbcda94",
+      "board": "main",
+      "name": "POSEGUIDE",
+      "intro": "给朋友拍照用的 iPhone 构图引导 App，取景器支持「记住画面」在递给朋友后透过参照对回构图，也可套用姿势模板摆好动作，拍完可单独保留原片或动态装饰，免费版含 20 个基础构图（中文/英文）",
+      "introMarkdown": "给朋友拍照用的 iPhone 构图引导 App，取景器支持「记住画面」在递给朋友后透过参照对回构图，也可套用姿势模板摆好动作，拍完可单独保留原片或动态装饰，免费版含 20 个基础构图（中文/英文）",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://poseguide-support.singledisco16.chatgpt.site/",
+      "author": "fuzk105-web",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fuzk105-web"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f71d3ea93264",
+      "board": "main",
+      "name": "ClaraDraft",
+      "intro": "英文学术润色工具，上传 .docx 稿件，把生硬的机器味句子改顺，引用、数字、格式和原意一个不动，改完还是 .docx 下来；免费试测 300 词不用注册，文件 7 天自动删，一次性按词付费 $12 起，无订阅",
+      "introMarkdown": "英文学术润色工具，上传 .docx 稿件，把生硬的机器味句子改顺，引用、数字、格式和原意一个不动，改完还是 .docx 下来；免费试测 300 词不用注册，文件 7 天自动删，一次性按词付费 $12 起，无订阅",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://claradraft.com",
+      "author": "singkitlee",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/singkitlee"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d42f9cf0db35",
+      "board": "main",
+      "name": "票汇 Pro",
+      "intro": "纯本地电子发票批量汇总 Excel 与 A4 双拼打印工作台，浏览器本地解析数电票 PDF / OFD / XML、自动查重标红，导出财务三表 Excel 与带裁剪虚线的 A4 双拼/四拼打印 PDF，自带 8 张样例免登录试用，免费",
+      "introMarkdown": "纯本地电子发票批量汇总 Excel 与 A4 双拼打印工作台，浏览器本地解析数电票 PDF / OFD / XML、自动查重标红，导出财务三表 Excel 与带裁剪虚线的 A4 双拼/四拼打印 PDF，自带 8 张样例免登录试用，免费 - [源码](https://github.com/zidliu11-ops/piaohui)",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://zidliu11-ops.github.io/piaohui/",
+      "author": "林深",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zidliu11-ops"
+        },
+        {
+          "label": "主页",
+          "url": "https://zidliu11-ops.github.io/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c5e03cd4069c",
+      "board": "main",
+      "name": "红薯卡 CardCraft",
+      "intro": "纯本地 Markdown 转 3:4 高清小红书与知识卡片 PNG 生成器，41KB 零外部依赖，HTML5 2D Canvas 渲染 1080×1440 卡片，支持 6 套杂志风主题、中英混排智能分页，免费无水印免登录",
+      "introMarkdown": "纯本地 Markdown 转 3:4 高清小红书与知识卡片 PNG 生成器，41KB 零外部依赖，HTML5 2D Canvas 渲染 1080×1440 卡片，支持 6 套杂志风主题、中英混排智能分页，免费无水印免登录 - [源码](https://github.com/zidliu11-ops/cardcraft)",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://zidliu11-ops.github.io/cardcraft/",
+      "author": "林深",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zidliu11-ops"
+        },
+        {
+          "label": "主页",
+          "url": "https://zidliu11-ops.github.io/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "20a158ec909c",
+      "board": "main",
+      "name": "常新",
+      "intro": "开源的 Mac App 更新工具，App 自己的更新地址、Homebrew、GitHub、App Store 一起查，点一下装好；安装前核对校验值和开发者签名，旧版本留 3 天可还原；附 95 个核对过签名的常用 App 目录，免费（macOS 14 或更新）",
+      "introMarkdown": "开源的 Mac App 更新工具，App 自己的更新地址、Homebrew、GitHub、App Store 一起查，点一下装好；安装前核对校验值和开发者签名，旧版本留 3 天可还原；附 95 个核对过签名的常用 App 目录，免费（macOS 14 或更新）",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://freshen.gatheon.com",
+      "author": "Gatheon",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/depthsky2016/freshen"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9576ecb6a875",
+      "board": "main",
+      "name": "Days Until Valentine's Day",
+      "intro": "按本地时区实时显示离情人节还有多少天，带实时倒计时、剩余周末数、每年 .ics 日历提醒和 4 周准备清单，打开网页免注册",
+      "introMarkdown": "按本地时区实时显示离情人节还有多少天，带实时倒计时、剩余周末数、每年 .ics 日历提醒和 4 周准备清单，打开网页免注册",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://daysuntilvalentinesday.com",
+      "author": "Wujie Li",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/wujieli0207"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "0067e92e050e",
       "board": "main",
@@ -31,11 +172,168 @@
       "comments": 0
     },
     {
+      "slug": "2c67220fd073",
+      "board": "main",
+      "name": "BeardStyles",
+      "intro": "在修剪或留胡须前比较不同胡型。提供胡型指南、无需上传照片的筛选工具，以及登录后使用照片的 AI 试戴预览",
+      "introMarkdown": "在修剪或留胡须前比较不同胡型。提供胡型指南、无需上传照片的筛选工具，以及登录后使用照片的 AI 试戴预览",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://beardstyles.org/",
+      "author": "zhangxingmao",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zhangxingmao"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6ab0a97dbb5b",
+      "board": "main",
+      "name": "鸡蛋科学",
+      "intro": "iPhone 煮蛋计时与鸡蛋菜谱 App，7 档水煮蛋口感跟着提示计时、锁屏能看剩余时间，41 道食谱可离线看，免费、无需登录（需 iOS 26+）",
+      "introMarkdown": "iPhone 煮蛋计时与鸡蛋菜谱 App，7 档水煮蛋口感跟着提示计时、锁屏能看剩余时间，41 道食谱可离线看，免费、无需登录（需 iOS 26+） - [更多介绍](https://lowpower.me/egg-science/)",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://apps.apple.com/cn/app/id6824356900",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "1d45605e96ec",
+      "board": "main",
+      "name": "松鼠截图 F6",
+      "intro": "Mac 截图工具，按 F6 截图后可标注、用六款花纹遮挡隐私，截图历史横向排开、多选一起复制，免费、不用登录（Apple 芯片、macOS 26+）",
+      "introMarkdown": "Mac 截图工具，按 F6 截图后可标注、用六款花纹遮挡隐私，截图历史横向排开、多选一起复制，免费、不用登录（Apple 芯片、macOS 26+）",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://f6.lowpower.me/",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a9822561318c",
+      "board": "main",
+      "name": "鼠标在哪里",
+      "intro": "Mac 菜单栏鼠标定位工具，多屏找不到指针时快速一甩出现卡通拖尾、用力摇晃会放大，15 种效果可选，免费、无需注册",
+      "introMarkdown": "Mac 菜单栏鼠标定位工具，多屏找不到指针时快速一甩出现卡通拖尾、用力摇晃会放大，15 种效果可选，免费、无需注册",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://mouse.lowpower.me/",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "47d39436488a",
+      "board": "main",
+      "name": "气球待办",
+      "intro": "Mac 桌面待办，每件事是一只飘在桌面上的热气球，越接近截止时间飞得越近越大，长期任务交给飞艇，离线保存在本机、无需账号",
+      "introMarkdown": "Mac 桌面待办，每件事是一只飘在桌面上的热气球，越接近截止时间飞得越近越大，长期任务交给飞艇，离线保存在本机、无需账号",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://balloon.lowpower.me/",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "39366702d944",
+      "board": "main",
+      "name": "小米许愿棒",
+      "intro": "让小米蓝牙遥控器 2 Pro 控制 Mac，按住语音键说话、配合输入法打字，音量键滚动长页面，按键可自定义切换应用（Apple 芯片、macOS 14+，非小米官方）",
+      "introMarkdown": "让小米蓝牙遥控器 2 Pro 控制 Mac，按住语音键说话、配合输入法打字，音量键滚动长页面，按键可自定义切换应用（Apple 芯片、macOS 14+，非小米官方）",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://wand.lowpower.me/",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "039ee114e663",
+      "board": "main",
+      "name": "会客",
+      "intro": "家庭聚会电视氛围背景网页，约 20 个爵士壁炉、雨夜咖啡馆、水族馆、Lofi 场景，全屏播放或投屏到电视",
+      "introMarkdown": "家庭聚会电视氛围背景网页，约 20 个爵士壁炉、雨夜咖啡馆、水族馆、Lofi 场景，全屏播放或投屏到电视",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://huike.lowpower.me/",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "2104bbade6b1",
       "board": "main",
       "name": "Wizmade",
-      "intro": "一站式多模态 AI 创作工作台，整合 GPT Image、Nano Banana、Seedream、FLUX 生图与 Seedance、Kling、Veo、Suno 音视频模型；支持免登录免费图片反推提示词，生成前透明报价、失败自动退点，导出无水印，支持免订阅买断永久点数包与可选月度订阅",
-      "introMarkdown": "一站式多模态 AI 创作工作台，整合 GPT Image、Nano Banana、Seedream、FLUX 生图与 Seedance、Kling、Veo、Suno 音视频模型；支持免登录免费图片反推提示词，生成前透明报价、失败自动退点，导出无水印，支持免订阅买断永久点数包与可选月度订阅",
+      "intro": "多模态 AI 创作工作台，整合 GPT Image、Nano Banana、Seedream、FLUX 生图与 Seedance、Kling、Veo、Suno 音视频模型；支持免登录免费图片反推提示词，生成前透明报价、失败自动退点，导出无水印，支持免订阅买断永久点数包与可选月度订阅",
+      "introMarkdown": "多模态 AI 创作工作台，整合 GPT Image、Nano Banana、Seedream、FLUX 生图与 Seedance、Kling、Veo、Suno 音视频模型；支持免登录免费图片反推提示词，生成前透明报价、失败自动退点，导出无水印，支持免订阅买断永久点数包与可选月度订阅",
       "status": "live",
       "date": "2026-12-05",
       "url": "https://wizmade.si/?ref=chinese-independent-developer",
@@ -215,163 +513,6 @@
         {
           "label": "Github",
           "url": "https://github.com/KJAI123"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6ab0a97dbb5b",
-      "board": "main",
-      "name": "鸡蛋科学",
-      "intro": "iPhone 煮蛋计时与鸡蛋菜谱 App，7 档水煮蛋口感跟着提示计时、锁屏能看剩余时间，41 道食谱可离线看，免费、无需登录（需 iOS 26+）",
-      "introMarkdown": "iPhone 煮蛋计时与鸡蛋菜谱 App，7 档水煮蛋口感跟着提示计时、锁屏能看剩余时间，41 道食谱可离线看，免费、无需登录（需 iOS 26+） - [更多介绍](https://lowpower.me/egg-science/)",
-      "status": "live",
-      "date": "2026-12-05",
-      "url": "https://apps.apple.com/cn/app/id6824356900",
-      "author": "蓝天 BlueSky",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/359392475-blue-sky"
-        },
-        {
-          "label": "作品集",
-          "url": "https://lowpower.me/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1d45605e96ec",
-      "board": "main",
-      "name": "松鼠截图 F6",
-      "intro": "Mac 截图工具，按 F6 截图后可标注、用六款花纹遮挡隐私，截图历史横向排开、多选一起复制，免费、不用登录（Apple 芯片、macOS 26+）",
-      "introMarkdown": "Mac 截图工具，按 F6 截图后可标注、用六款花纹遮挡隐私，截图历史横向排开、多选一起复制，免费、不用登录（Apple 芯片、macOS 26+）",
-      "status": "live",
-      "date": "2026-12-05",
-      "url": "https://f6.lowpower.me/",
-      "author": "蓝天 BlueSky",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/359392475-blue-sky"
-        },
-        {
-          "label": "作品集",
-          "url": "https://lowpower.me/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a9822561318c",
-      "board": "main",
-      "name": "鼠标在哪里",
-      "intro": "Mac 菜单栏鼠标定位工具，多屏找不到指针时快速一甩出现卡通拖尾、用力摇晃会放大，15 种效果可选，免费、无需注册",
-      "introMarkdown": "Mac 菜单栏鼠标定位工具，多屏找不到指针时快速一甩出现卡通拖尾、用力摇晃会放大，15 种效果可选，免费、无需注册",
-      "status": "live",
-      "date": "2026-12-05",
-      "url": "https://mouse.lowpower.me/",
-      "author": "蓝天 BlueSky",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/359392475-blue-sky"
-        },
-        {
-          "label": "作品集",
-          "url": "https://lowpower.me/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "47d39436488a",
-      "board": "main",
-      "name": "气球待办",
-      "intro": "Mac 桌面待办，每件事是一只飘在桌面上的热气球，越接近截止时间飞得越近越大，长期任务交给飞艇，离线保存在本机、无需账号",
-      "introMarkdown": "Mac 桌面待办，每件事是一只飘在桌面上的热气球，越接近截止时间飞得越近越大，长期任务交给飞艇，离线保存在本机、无需账号",
-      "status": "live",
-      "date": "2026-12-05",
-      "url": "https://balloon.lowpower.me/",
-      "author": "蓝天 BlueSky",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/359392475-blue-sky"
-        },
-        {
-          "label": "作品集",
-          "url": "https://lowpower.me/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "39366702d944",
-      "board": "main",
-      "name": "小米许愿棒",
-      "intro": "让小米蓝牙遥控器 2 Pro 控制 Mac，按住语音键说话、配合输入法打字，音量键滚动长页面，按键可自定义切换应用（Apple 芯片、macOS 14+，非小米官方）",
-      "introMarkdown": "让小米蓝牙遥控器 2 Pro 控制 Mac，按住语音键说话、配合输入法打字，音量键滚动长页面，按键可自定义切换应用（Apple 芯片、macOS 14+，非小米官方）",
-      "status": "live",
-      "date": "2026-12-05",
-      "url": "https://wand.lowpower.me/",
-      "author": "蓝天 BlueSky",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/359392475-blue-sky"
-        },
-        {
-          "label": "作品集",
-          "url": "https://lowpower.me/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "039ee114e663",
-      "board": "main",
-      "name": "会客",
-      "intro": "家庭聚会电视氛围背景网页，约 20 个爵士壁炉、雨夜咖啡馆、水族馆、Lofi 场景，全屏播放或投屏到电视",
-      "introMarkdown": "家庭聚会电视氛围背景网页，约 20 个爵士壁炉、雨夜咖啡馆、水族馆、Lofi 场景，全屏播放或投屏到电视",
-      "status": "live",
-      "date": "2026-12-05",
-      "url": "https://huike.lowpower.me/",
-      "author": "蓝天 BlueSky",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/359392475-blue-sky"
-        },
-        {
-          "label": "作品集",
-          "url": "https://lowpower.me/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9576ecb6a875",
-      "board": "main",
-      "name": "Days Until Valentine's Day",
-      "intro": "按本地时区实时显示离情人节还有多少天，带实时倒计时、剩余周末数、每年 .ics 日历提醒和 4 周准备清单，打开网页免注册",
-      "introMarkdown": "按本地时区实时显示离情人节还有多少天，带实时倒计时、剩余周末数、每年 .ics 日历提醒和 4 周准备清单，打开网页免注册",
-      "status": "live",
-      "date": "2026-12-05",
-      "url": "https://daysuntilvalentinesday.com",
-      "author": "Wujie Li",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/wujieli0207"
         }
       ],
       "likes": 0,
@@ -28916,326 +29057,6 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "2009b8939758",
-      "board": "main",
-      "name": "mpeg to mp3",
-      "intro": "免费将.mpeg/.mpg格式的视频文件转换为.mp3格式的文件，无需注册，无需登录，本地执行，注重隐私保护。",
-      "introMarkdown": "免费将.mpeg/.mpg格式的视频文件转换为.mp3格式的文件，无需注册，无需登录，本地执行，注重隐私保护。",
-      "status": "live",
-      "date": "2026-03-16",
-      "url": "https://mpegtomp3.online/",
-      "author": "qqhaosao",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6e0dab4bbd54",
-      "board": "main",
-      "name": "WMHub",
-      "intro": "AI 创作工作空间，支持视频、图像与 3D 生成，帮助团队更快产出高质量媒体资产",
-      "introMarkdown": "AI 创作工作空间，支持视频、图像与 3D 生成，帮助团队更快产出高质量媒体资产",
-      "status": "live",
-      "date": "2026-03-15",
-      "url": "https://wmhub.io/",
-      "author": "Eric",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/erickkkyt"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7b6eff374a76",
-      "board": "main",
-      "name": "Parseword",
-      "intro": "聚合多种经典每日单词谜题",
-      "introMarkdown": "聚合多种经典每日单词谜题",
-      "status": "live",
-      "date": "2026-03-15",
-      "url": "https://parseword.net",
-      "author": "阿健",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hugh2nd"
-        },
-        {
-          "label": "博客",
-          "url": "https://parseword.net/blog"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d160d1e1412f",
-      "board": "main",
-      "name": "Deep Nostalgia AI",
-      "intro": "借助人工智能照片动画，将家庭照片转变为引人入胜的动画视频，为珍贵的回忆注入活力的网站",
-      "introMarkdown": "借助人工智能照片动画，将家庭照片转变为引人入胜的动画视频，为珍贵的回忆注入活力的网站",
-      "status": "live",
-      "date": "2026-03-15",
-      "url": "https://deep-nostalgia-ai.com/",
-      "author": "damotiansheng",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/damotiansheng"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "44dcad604ecc",
-      "board": "main",
-      "name": "Hagicode",
-      "intro": "用 OpenSpec 工作流、多 Agent 多实例并行、Hero Dungeon 游戏化重新定义 AI 编码体验",
-      "introMarkdown": "用 OpenSpec 工作流、多 Agent 多实例并行、Hero Dungeon 游戏化重新定义 AI 编码体验",
-      "status": "live",
-      "date": "2026-03-15",
-      "url": "https://hagicode.com/",
-      "author": "newbe36524",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/newbe36524"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "209505005808",
-      "board": "main",
-      "name": "地理占星工具",
-      "intro": "用户输入出生日期、出生时间和出生地点后，可以直接生成一张全球地理占星图，把不同行星的 AS / DS / MC / IC 线投射到世界地图上，用来比较哪些城市更适合居住、工作、旅行、短住或做人生阶段选择。我做这个项目，主要是因为现有同类工具对普通用户不太友好：要么界面比较老，要么只给一张图、不解释结果，第一次接触的人很难真正用起来。所以这个版本更强调“可直接使用”和“降低理解门槛”",
-      "introMarkdown": "用户输入出生日期、出生时间和出生地点后，可以直接生成一张全球地理占星图，把不同行星的 AS / DS / MC / IC 线投射到世界地图上，用来比较哪些城市更适合居住、工作、旅行、短住或做人生阶段选择。我做这个项目，主要是因为现有同类工具对普通用户不太友好：要么界面比较老，要么只给一张图、不解释结果，第一次接触的人很难真正用起来。所以这个版本更强调“可直接使用”和“降低理解门槛”",
-      "status": "live",
-      "date": "2026-03-15",
-      "url": "https://astrocarto.net",
-      "author": "我是欧阳",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c0f613c83f6c",
-      "board": "main",
-      "name": "BookletAI",
-      "intro": "面向普通用户的小册子 AI 工具，可自动调研、写作并生成排版好的 booklet 页面。",
-      "introMarkdown": "面向普通用户的小册子 AI 工具，可自动调研、写作并生成排版好的 booklet 页面。",
-      "status": "live",
-      "date": "2026-03-14",
-      "url": "https://bookletai.org/",
-      "author": "maowei8888",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/maowei8888"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "29487cfe85b2",
-      "board": "main",
-      "name": "Image to Video AI",
-      "intro": "将静态图片生成视频的 AI 工具",
-      "introMarkdown": "将静态图片生成视频的 AI 工具",
-      "status": "live",
-      "date": "2026-03-13",
-      "url": "https://imagetovideoai.pro/",
-      "author": "Picaro",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c431a4ed538c",
-      "board": "main",
-      "name": "Markdown to PDF Bot",
-      "intro": "可以把含表格/公式的 Markdown 消息渲染成 PDF 的 Telegram 电报机器人，对于在 Telegram 里玩OpenClaw的朋友会非常有用。",
-      "introMarkdown": "可以把含表格/公式的 Markdown 消息渲染成 PDF 的 Telegram 电报机器人，对于在 Telegram 里玩OpenClaw的朋友会非常有用。",
-      "status": "live",
-      "date": "2026-03-13",
-      "url": "https://mdpdf.xyz",
-      "author": "yvonuk",
-      "authorLinks": [
-        {
-          "label": "推特",
-          "url": "https://x.com/mcwangcn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f4072c0ceb33",
-      "board": "main",
-      "name": "Kling Motion Control",
-      "intro": "AI Motion Transfer with Kling 3.0",
-      "introMarkdown": "AI Motion Transfer with Kling 3.0",
-      "status": "live",
-      "date": "2026-03-13",
-      "url": "https://kling-motion-control.com/",
-      "author": "hwlvipone",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hwlvipone"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "de51da89729a",
-      "board": "main",
-      "name": "macLaunchpads macOS 26 的最佳启动台替代品",
-      "intro": "macOS 26启动台改版不习惯？那就直接访问 maclaunchpad.aizeten.me 回到最初的感觉",
-      "introMarkdown": "macOS 26启动台改版不习惯？那就直接访问 maclaunchpad.aizeten.me 回到最初的感觉",
-      "status": "live",
-      "date": "2026-03-13",
-      "url": "https://maclaunchpad.aizeten.me/",
-      "author": "my19940202",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/my19940202"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7af1a3fead79",
-      "board": "main",
-      "name": "OutfitSwap Studio",
-      "intro": "AI 换装 / 虚拟试衣工具，支持 AI Clothes Changer、Virtual Try-On 和 Outfit Swap，上传照片即可生成换装效果",
-      "introMarkdown": "AI 换装 / 虚拟试衣工具，支持 AI Clothes Changer、Virtual Try-On 和 Outfit Swap，上传照片即可生成换装效果",
-      "status": "live",
-      "date": "2026-03-12",
-      "url": "https://outfitswapstudio.com/",
-      "author": "zhangxiaoyuan2025",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zhangxiaoyuan2025"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "07016371bbea",
-      "board": "main",
-      "name": "Vibe Video",
-      "intro": "面向普通用户的 AI 视频生成网站，支持文生视频、图生视频、参考图生视频和电影化镜头控制，适合创作者和营销团队快速产出视频",
-      "introMarkdown": "面向普通用户的 AI 视频生成网站，支持文生视频、图生视频、参考图生视频和电影化镜头控制，适合创作者和营销团队快速产出视频",
-      "status": "live",
-      "date": "2026-03-12",
-      "url": "https://vibevideo.app",
-      "author": "bytevirts",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/bytevirts"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c6abad0217a4",
-      "board": "main",
-      "name": "红糖云服",
-      "intro": "自由开放的小程序容器 App，可动态加载小程序和小游戏，实现一套代码发布即生效",
-      "introMarkdown": "自由开放的小程序容器 App，可动态加载小程序和小游戏，实现一套代码发布即生效",
-      "status": "live",
-      "date": "2026-03-11",
-      "url": "https://apps.apple.com/us/app/%E7%BA%A2%E7%B3%96%E4%BA%91%E6%9C%8D/id1544048353",
-      "author": "dagouzhi",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/htyf-mp-community"
-        },
-        {
-          "label": "官网",
-          "url": "https://mp.dagouzhi.com/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "749286e71b1c",
-      "board": "main",
-      "name": "AI LipSync",
-      "intro": "对口型视频生成工具，支持长视频翻译",
-      "introMarkdown": "对口型视频生成工具，支持长视频翻译",
-      "status": "live",
-      "date": "2026-03-11",
-      "url": "https://lipsyncx.com",
-      "author": "金川",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mrchen1225"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "846cf308430c",
-      "board": "main",
-      "name": "表极客手表应用商店",
-      "intro": "汇聚智能手表应用资源，打造一站式智能手表应用资源平台，提供应用下载、教程分享和技术支持",
-      "introMarkdown": "汇聚智能手表应用资源，打造一站式智能手表应用资源平台，提供应用下载、教程分享和技术支持",
-      "status": "live",
-      "date": "2026-03-09",
-      "url": "https://watchgeek.cn",
-      "author": "LeiDell",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/leidelltech"
-        },
-        {
-          "label": "博客",
-          "url": "https://blog.leidell.cn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0dbbbb60eda2",
-      "board": "main",
-      "name": "FillPDFfromExcel",
-      "intro": "将 Excel 数据填入 PDF 的工具",
-      "introMarkdown": "将 Excel 数据填入 PDF 的工具",
-      "status": "live",
-      "date": "2026-03-09",
-      "url": "https://fillpdffromexcel.com/",
-      "author": "jankarong",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jankarong"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -33232,6 +33053,44 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "3109845c23d6",
+      "board": "programmer",
+      "name": "Ulanzi-YuiWeather",
+      "intro": "Ulanzi Deck 键面天气插件 —— 键面两行显示「天气 · 城市」和温度，设置页给完整预报；用 Open-Meteo，不需要 API key，内置 352 城市离线表（支持中文/拼音/首字母搜索），断网也能定位",
+      "introMarkdown": "Ulanzi Deck 键面天气插件 —— 键面两行显示「天气 · 城市」和温度，设置页给完整预报；用 Open-Meteo，不需要 API key，内置 352 城市离线表（支持中文/拼音/首字母搜索），断网也能定位",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://github.com/CyberYui/Ulanzi-YuiWeather",
+      "author": "Hirasawa_Yui",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/CyberYui"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2d8f7abcf348",
+      "board": "programmer",
+      "name": "dsh-workspace-isolate",
+      "intro": "给 DeepSeek Harness 的插件开关加上「工作区」这一级 —— 侧边栏面板列出每个工作区实际在用的插件与技能，勾掉就只在这个工作区关掉，实时生效、不写配置、不用重启",
+      "introMarkdown": "给 DeepSeek Harness 的插件开关加上「工作区」这一级 —— 侧边栏面板列出每个工作区实际在用的插件与技能，勾掉就只在这个工作区关掉，实时生效、不写配置、不用重启",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://github.com/CyberYui/dsh-workspace-isolate",
+      "author": "Hirasawa_Yui",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/CyberYui"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "a17d51f1d173",
       "board": "programmer",
