@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-05T02:44:59.214Z",
-    "statsSyncedAt": "2026-12-05T02:44:59.214Z",
-    "upstreamSha": "7c2229e5da5ba347c7b0ffd5722eedfd463c5d84",
+    "contentSyncedAt": "2026-12-05T11:16:40.168Z",
+    "statsSyncedAt": "2026-12-05T11:16:40.168Z",
+    "upstreamSha": "e7d96900b5cf35cba52c797436bbb23da8977931",
     "counts": {
-      "main": 1541,
+      "main": 1550,
       "game": 215,
       "programmer": 506,
-      "total": 2262
+      "total": 2271
     }
   },
   "main": [
+    {
+      "slug": "0067e92e050e",
+      "board": "main",
+      "name": "PatentGrow",
+      "intro": "研发专利挖掘与七章技术交底书桌面工作台，本地只读解析代码、PDF 与设计文档，自动提取候选发明点、执行免 Key 公开专利查新与特征对比矩阵，导出代理师交接级 Word 交底书及可编辑 Draw.io / SVG 黑白专利附图；支持 macOS 与 Windows，兼容本机离线 Ollama 与自选大模型，基础版免费免注册，Pro 版 $19/月或 $149/年",
+      "introMarkdown": "研发专利挖掘与七章技术交底书桌面工作台，本地只读解析代码、PDF 与设计文档，自动提取候选发明点、执行免 Key 公开专利查新与特征对比矩阵，导出代理师交接级 Word 交底书及可编辑 Draw.io / SVG 黑白专利附图；支持 macOS 与 Windows，兼容本机离线 Ollama 与自选大模型，基础版免费免注册，Pro 版 $19/月或 $149/年 - [下载与在线体验](https://github.com/zhanghucheng/patentgrow)",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://patentgrow.meloza.app",
+      "author": "zhanghucheng",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zhanghucheng"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2104bbade6b1",
+      "board": "main",
+      "name": "Wizmade",
+      "intro": "一站式多模态 AI 创作工作台，整合 GPT Image、Nano Banana、Seedream、FLUX 生图与 Seedance、Kling、Veo、Suno 音视频模型；支持免登录免费图片反推提示词，生成前透明报价、失败自动退点，导出无水印，支持免订阅买断永久点数包与可选月度订阅",
+      "introMarkdown": "一站式多模态 AI 创作工作台，整合 GPT Image、Nano Banana、Seedream、FLUX 生图与 Seedance、Kling、Veo、Suno 音视频模型；支持免登录免费图片反推提示词，生成前透明报价、失败自动退点，导出无水印，支持免订阅买断永久点数包与可选月度订阅",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://wizmade.si/?ref=chinese-independent-developer",
+      "author": "Monica Hall",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/monica-1988"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "91dca5baf952",
       "board": "main",
@@ -177,6 +215,163 @@
         {
           "label": "Github",
           "url": "https://github.com/KJAI123"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6ab0a97dbb5b",
+      "board": "main",
+      "name": "鸡蛋科学",
+      "intro": "iPhone 煮蛋计时与鸡蛋菜谱 App，7 档水煮蛋口感跟着提示计时、锁屏能看剩余时间，41 道食谱可离线看，免费、无需登录（需 iOS 26+）",
+      "introMarkdown": "iPhone 煮蛋计时与鸡蛋菜谱 App，7 档水煮蛋口感跟着提示计时、锁屏能看剩余时间，41 道食谱可离线看，免费、无需登录（需 iOS 26+） - [更多介绍](https://lowpower.me/egg-science/)",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://apps.apple.com/cn/app/id6824356900",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "1d45605e96ec",
+      "board": "main",
+      "name": "松鼠截图 F6",
+      "intro": "Mac 截图工具，按 F6 截图后可标注、用六款花纹遮挡隐私，截图历史横向排开、多选一起复制，免费、不用登录（Apple 芯片、macOS 26+）",
+      "introMarkdown": "Mac 截图工具，按 F6 截图后可标注、用六款花纹遮挡隐私，截图历史横向排开、多选一起复制，免费、不用登录（Apple 芯片、macOS 26+）",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://f6.lowpower.me/",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a9822561318c",
+      "board": "main",
+      "name": "鼠标在哪里",
+      "intro": "Mac 菜单栏鼠标定位工具，多屏找不到指针时快速一甩出现卡通拖尾、用力摇晃会放大，15 种效果可选，免费、无需注册",
+      "introMarkdown": "Mac 菜单栏鼠标定位工具，多屏找不到指针时快速一甩出现卡通拖尾、用力摇晃会放大，15 种效果可选，免费、无需注册",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://mouse.lowpower.me/",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "47d39436488a",
+      "board": "main",
+      "name": "气球待办",
+      "intro": "Mac 桌面待办，每件事是一只飘在桌面上的热气球，越接近截止时间飞得越近越大，长期任务交给飞艇，离线保存在本机、无需账号",
+      "introMarkdown": "Mac 桌面待办，每件事是一只飘在桌面上的热气球，越接近截止时间飞得越近越大，长期任务交给飞艇，离线保存在本机、无需账号",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://balloon.lowpower.me/",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "39366702d944",
+      "board": "main",
+      "name": "小米许愿棒",
+      "intro": "让小米蓝牙遥控器 2 Pro 控制 Mac，按住语音键说话、配合输入法打字，音量键滚动长页面，按键可自定义切换应用（Apple 芯片、macOS 14+，非小米官方）",
+      "introMarkdown": "让小米蓝牙遥控器 2 Pro 控制 Mac，按住语音键说话、配合输入法打字，音量键滚动长页面，按键可自定义切换应用（Apple 芯片、macOS 14+，非小米官方）",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://wand.lowpower.me/",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "039ee114e663",
+      "board": "main",
+      "name": "会客",
+      "intro": "家庭聚会电视氛围背景网页，约 20 个爵士壁炉、雨夜咖啡馆、水族馆、Lofi 场景，全屏播放或投屏到电视",
+      "introMarkdown": "家庭聚会电视氛围背景网页，约 20 个爵士壁炉、雨夜咖啡馆、水族馆、Lofi 场景，全屏播放或投屏到电视",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://huike.lowpower.me/",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9576ecb6a875",
+      "board": "main",
+      "name": "Days Until Valentine's Day",
+      "intro": "按本地时区实时显示离情人节还有多少天，带实时倒计时、剩余周末数、每年 .ics 日历提醒和 4 周准备清单，打开网页免注册",
+      "introMarkdown": "按本地时区实时显示离情人节还有多少天，带实时倒计时、剩余周末数、每年 .ics 日历提醒和 4 周准备清单，打开网页免注册",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://daysuntilvalentinesday.com",
+      "author": "Wujie Li",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/wujieli0207"
         }
       ],
       "likes": 0,
@@ -4811,7 +5006,7 @@
       "introMarkdown": "iPhone 和 Apple Watch 上的 AI 健康助手，把 Apple 健康里的睡眠、运动与心率变异性放在一起，方便查看每日状态，也能用语音、照片或文字记录健康事件 - [中国区 App Store](https://apps.apple.com/cn/app/id6761092493)",
       "status": "live",
       "date": "2026-11-17",
-      "url": "https://telo.ferryman.app/",
+      "url": "https://telo.blynkai.app/",
       "author": "BlynkAI",
       "authorLinks": [],
       "likes": 0,
