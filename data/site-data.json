@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-05T11:21:51.565Z",
-    "statsSyncedAt": "2026-12-05T11:21:51.565Z",
-    "upstreamSha": "cfa182bcc4973147f5b7786f74e3c7321ebee0fc",
+    "contentSyncedAt": "2026-12-05T15:31:29.488Z",
+    "statsSyncedAt": "2026-12-05T15:31:29.488Z",
+    "upstreamSha": "61e3d898cfcdcea98388e832a304e6d4a3beec10",
     "counts": {
-      "main": 1540,
+      "main": 1542,
       "game": 215,
       "programmer": 508,
-      "total": 2263
+      "total": 2265
     }
   },
   "main": [
+    {
+      "slug": "bded1818107e",
+      "board": "main",
+      "name": "EmoteMaker",
+      "intro": "面向 Twitch 与 Discord 主播的表情裁切、动图压缩与 AI 生成工具。拖入一张 PNG/GIF 即可在浏览器本地一键导出 Twitch 112/56/28 px、订阅徽章 72/36/18 px、Discord 128 px 与 320 px 贴纸全套规格并逐项校验体积上限（动图逐帧重编码、不上传图片、免注册免费使用）；内置 AI Emote Maker 支持文字生成直接下载整包 ZIP（注册送 10 积分，后续按次积分包无订阅）",
+      "introMarkdown": "面向 Twitch 与 Discord 主播的表情裁切、动图压缩与 AI 生成工具。拖入一张 PNG/GIF 即可在浏览器本地一键导出 Twitch 112/56/28 px、订阅徽章 72/36/18 px、Discord 128 px 与 320 px 贴纸全套规格并逐项校验体积上限（动图逐帧重编码、不上传图片、免注册免费使用）；内置 AI Emote Maker 支持文字生成直接下载整包 ZIP（注册送 10 积分，后续按次积分包无订阅）",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://emotemaker.app/",
+      "author": "Titanicccc",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Titanicccc"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "42abab2c6dc2",
       "board": "main",
@@ -513,6 +532,25 @@
         {
           "label": "Github",
           "url": "https://github.com/KJAI123"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8eea59c41a58",
+      "board": "main",
+      "name": "LiorUI",
+      "intro": "本地优先的 AI 界面生成桌面工具，一句话或一张截图生成可运行的 React / Next.js / Expo 项目；改样式时点预览里的元素直接定位到源码行号，每次迭代自动打本地 Git 快照可回滚，模型用自己的 Key（OpenAI / DeepSeek / Ollama），项目文件全在本机，免费",
+      "introMarkdown": "本地优先的 AI 界面生成桌面工具，一句话或一张截图生成可运行的 React / Next.js / Expo 项目；改样式时点预览里的元素直接定位到源码行号，每次迭代自动打本地 Git 快照可回滚，模型用自己的 Key（OpenAI / DeepSeek / Ollama），项目文件全在本机，免费 - [更多介绍](https://github.com/blue-idea/liorui)",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://github.com/blue-idea/liorui/releases",
+      "author": "蓝色",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/blue-idea"
         }
       ],
       "likes": 0,
