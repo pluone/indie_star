@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-04T11:46:41.858Z",
-    "statsSyncedAt": "2026-12-04T11:46:41.858Z",
-    "upstreamSha": "56ac1046abf341277320fcef6c8fe72e47917a32",
+    "contentSyncedAt": "2026-12-05T01:21:44.047Z",
+    "statsSyncedAt": "2026-12-05T01:21:44.047Z",
+    "upstreamSha": "c89294c9744c7b0af2553389465490d5b52f142c",
     "counts": {
-      "main": 1545,
-      "game": 212,
+      "main": 1547,
+      "game": 215,
       "programmer": 503,
-      "total": 2260
+      "total": 2265
     }
   },
   "main": [
+    {
+      "slug": "91dca5baf952",
+      "board": "main",
+      "name": "PausePace",
+      "intro": "Mac 菜单栏休息提醒 App，会等你打完电话、讲完幻灯片或打字停顿时再提醒休息；判断是否在通话只读系统「麦克风/摄像头是否在使用」的是否信号，从不请求麦克风、摄像头、屏幕录制权限，同时支持 iPhone 和 Apple Watch；免费下载，可选 Pro（App Store 仅海外区）",
+      "introMarkdown": "Mac 菜单栏休息提醒 App，会等你打完电话、讲完幻灯片或打字停顿时再提醒休息；判断是否在通话只读系统「麦克风/摄像头是否在使用」的是否信号，从不请求麦克风、摄像头、屏幕录制权限，同时支持 iPhone 和 Apple Watch；免费下载，可选 Pro（App Store 仅海外区）",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://pausepace.com/zh-hans/",
+      "author": "blowxian",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/blowxian"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "853dc2391ce1",
+      "board": "main",
+      "name": "Improve My Serve",
+      "intro": "网球发球动作分析工具，上传一段发球视频，在骨架叠加图上看奖杯姿势、落拍、击球点高度和节奏，列出最该先改的 1～3 处和对应练习；网页版免费免注册，另有 iOS App（App Store 仅海外区）",
+      "introMarkdown": "网球发球动作分析工具，上传一段发球视频，在骨架叠加图上看奖杯姿势、落拍、击球点高度和节奏，列出最该先改的 1～3 处和对应练习；网页版免费免注册，另有 iOS App（App Store 仅海外区）",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://improvemyserve.com/zh",
+      "author": "blowxian",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/blowxian"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "15dbf1eda7d4",
       "board": "main",
@@ -29123,6 +29161,63 @@
   ],
   "game": [
     {
+      "slug": "b3a8963d9f40",
+      "board": "game",
+      "name": "灯火之路 Lantern Road",
+      "intro": "浏览器里的像素放置 RPG，切到后台标签页也会继续挂机，可转生重来；免费、无广告、无内购、无需下载，支持中文等 8 种语言",
+      "introMarkdown": "浏览器里的像素放置 RPG，切到后台标签页也会继续挂机，可转生重来；免费、无广告、无内购、无需下载，支持中文等 8 种语言",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://idlegameonline.com/zh/",
+      "author": "blowxian",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/blowxian"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d50d3494fcc4",
+      "board": "game",
+      "name": "霓虹销赃铺 Neon Fence",
+      "intro": "赛博朋克当铺模拟经营游戏，鉴别假货、核查赃物、和顾客讨价还价，电脑和手机浏览器都能玩；免费无需注册，支持中文等 8 种语言",
+      "introMarkdown": "赛博朋克当铺模拟经营游戏，鉴别假货、核查赃物、和顾客讨价还价，电脑和手机浏览器都能玩；免费无需注册，支持中文等 8 种语言",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://pawnshopgame.com/zh/",
+      "author": "blowxian",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/blowxian"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "0810aa301c05",
+      "board": "game",
+      "name": "Word Ladder",
+      "intro": "英文单词阶梯谜题，每次只改一个字母、每一步都要是真单词，把起始词变成目标词；每天 3、4、5 字母三道新题，另有无限模式、自定义挑战、求解器和可打印练习纸，免费、无广告、无需注册（英文、俄文界面）",
+      "introMarkdown": "英文单词阶梯谜题，每次只改一个字母、每一步都要是真单词，把起始词变成目标词；每天 3、4、5 字母三道新题，另有无限模式、自定义挑战、求解器和可打印练习纸，免费、无广告、无需注册（英文、俄文界面）",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://wordladder.games/",
+      "author": "blowxian",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/blowxian"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "6a26cd425f93",
       "board": "game",
       "name": "Minellion",
@@ -34531,8 +34626,8 @@
       "slug": "a83f755c3660",
       "board": "programmer",
       "name": "halfsize",
-      "intro": "开源的视频压缩命令行工具（自带本地网页界面），把视频精确压到指定大小（微信 / Discord 20 MB、邮件 20 MB 等），并用 VMAF/SSIM 报告画质损失；一条命令、文件不上传、无需账号，Windows / macOS / Linux 都能用",
-      "introMarkdown": "开源的视频压缩命令行工具（自带本地网页界面），把视频精确压到指定大小（微信 / Discord 20 MB、邮件 20 MB 等），并用 VMAF/SSIM 报告画质损失；一条命令、文件不上传、无需账号，Windows / macOS / Linux 都能用 - [更多介绍](https://github.com/YKLovePython/halfsize#readme)",
+      "intro": "开源的视频压缩命令行工具（自带本地网页界面），把视频精确压到指定大小（微信 / Discord 20 MB、邮件 18 MB 等），并用 VMAF/SSIM 报告画质损失；一条命令、文件不上传、无需账号，Windows / macOS / Linux 都能用",
+      "introMarkdown": "开源的视频压缩命令行工具（自带本地网页界面），把视频精确压到指定大小（微信 / Discord 20 MB、邮件 18 MB 等），并用 VMAF/SSIM 报告画质损失；一条命令、文件不上传、无需账号，Windows / macOS / Linux 都能用 - [更多介绍](https://github.com/YKLovePython/halfsize#readme)",
       "status": "live",
       "date": "2026-11-05",
       "url": "https://github.com/YKLovePython/halfsize",
