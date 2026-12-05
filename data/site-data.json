@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-05T15:31:29.488Z",
-    "statsSyncedAt": "2026-12-05T15:31:29.488Z",
-    "upstreamSha": "61e3d898cfcdcea98388e832a304e6d4a3beec10",
+    "contentSyncedAt": "2026-12-05T15:36:51.175Z",
+    "statsSyncedAt": "2026-12-05T15:36:51.175Z",
+    "upstreamSha": "45aeb149791ccb50f8e7318ea83cd1152260880b",
     "counts": {
-      "main": 1542,
+      "main": 1531,
       "game": 215,
-      "programmer": 508,
-      "total": 2265
+      "programmer": 510,
+      "total": 2256
     }
   },
   "main": [
@@ -25,6 +25,44 @@
         {
           "label": "GitHub",
           "url": "https://github.com/Titanicccc"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e203252a448e",
+      "board": "main",
+      "name": "Klakk",
+      "intro": "在 Windows 打字时播放机械键盘风格的音效，可通过耳机听；支持 Windows 10/11 x64、ARM64，首启试用三天，之后 US$6.99 买断（另加适用税）",
+      "introMarkdown": "在 Windows 打字时播放机械键盘风格的音效，可通过耳机听；支持 Windows 10/11 x64、ARM64，首启试用三天，之后 US$6.99 买断（另加适用税）",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://tryklakk.com/zh/windows/",
+      "author": "Levin",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/levindong2026"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "11b24b3850f8",
+      "board": "main",
+      "name": "番薯翻译",
+      "intro": "在 iPhone 上看没有中文字幕的日语视频，切回 B 站后仍能听原声、看逐句更新的中文浮窗字幕，语音识别和翻译都在本机完成",
+      "introMarkdown": "在 iPhone 上看没有中文字幕的日语视频，切回 B 站后仍能听原声、看逐句更新的中文浮窗字幕，语音识别和翻译都在本机完成 - [实机录屏](https://weibo.com/3740429455/RtIG0A6Ei)",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://apps.apple.com/cn/app/id6775927019",
+      "author": "许新里",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xxlbigbrother"
         }
       ],
       "likes": 0,
@@ -532,25 +570,6 @@
         {
           "label": "Github",
           "url": "https://github.com/KJAI123"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8eea59c41a58",
-      "board": "main",
-      "name": "LiorUI",
-      "intro": "本地优先的 AI 界面生成桌面工具，一句话或一张截图生成可运行的 React / Next.js / Expo 项目；改样式时点预览里的元素直接定位到源码行号，每次迭代自动打本地 Git 快照可回滚，模型用自己的 Key（OpenAI / DeepSeek / Ollama），项目文件全在本机，免费",
-      "introMarkdown": "本地优先的 AI 界面生成桌面工具，一句话或一张截图生成可运行的 React / Next.js / Expo 项目；改样式时点预览里的元素直接定位到源码行号，每次迭代自动打本地 Git 快照可回滚，模型用自己的 Key（OpenAI / DeepSeek / Ollama），项目文件全在本机，免费 - [更多介绍](https://github.com/blue-idea/liorui)",
-      "status": "live",
-      "date": "2026-12-05",
-      "url": "https://github.com/blue-idea/liorui/releases",
-      "author": "蓝色",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/blue-idea"
         }
       ],
       "likes": 0,
@@ -28863,238 +28882,6 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "8ffdd7702c4e",
-      "board": "main",
-      "name": "ScriptMind",
-      "intro": "提取 YouTube、TikTok、Instagram 视频文案，HD视频无水印下载",
-      "introMarkdown": "提取 YouTube、TikTok、Instagram 视频文案，HD视频无水印下载",
-      "status": "live",
-      "date": "2026-03-23",
-      "url": "https://scriptmind.co/",
-      "author": "Miracle",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zhoulianbo"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "38be980fbdcb",
-      "board": "main",
-      "name": "漫游中国指南",
-      "intro": "中国旅游指南，探索地道的中国文化，轻松规划中国游旅程，发现一个美丽而真实的中国。",
-      "introMarkdown": "中国旅游指南，探索地道的中国文化，轻松规划中国游旅程，发现一个美丽而真实的中国。",
-      "status": "live",
-      "date": "2026-03-23",
-      "url": "https://wanderchina.guide/",
-      "author": "Miracle",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zhoulianbo"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "24ae6f44bd5d",
-      "board": "main",
-      "name": "ReadMenuAi",
-      "intro": "中文菜单翻译器，AI生成对应菜品的图片，不懂中文也可以自信点餐！",
-      "introMarkdown": "中文菜单翻译器，AI生成对应菜品的图片，不懂中文也可以自信点餐！",
-      "status": "live",
-      "date": "2026-03-23",
-      "url": "https://readmenuai.com/",
-      "author": "Miracle",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zhoulianbo"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ccbdcbfe7950",
-      "board": "main",
-      "name": "SnapImg",
-      "intro": "图片压缩工具，支持 PNG、JPEG、WebP、AVIF 格式，70%+ 压缩率同时保持画质。支持批量压缩、前后效果滑动对比，图片全程纯内存处理，不保存到磁盘，支持 Docker 自部署。",
-      "introMarkdown": "图片压缩工具，支持 PNG、JPEG、WebP、AVIF 格式，70%+ 压缩率同时保持画质。支持批量压缩、前后效果滑动对比，图片全程纯内存处理，不保存到磁盘，支持 Docker 自部署。",
-      "status": "live",
-      "date": "2026-03-23",
-      "url": "https://github.com/Moresl/snapimg",
-      "author": "Moresl",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Moresl"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "52c21a4a56d8",
-      "board": "main",
-      "name": "WhiteScreen.Space",
-      "intro": "全屏白屏工具，用于检测坏点、节省 OLED 屏幕电量、测试显示器以及清洁屏幕",
-      "introMarkdown": "全屏白屏工具，用于检测坏点、节省 OLED 屏幕电量、测试显示器以及清洁屏幕",
-      "status": "live",
-      "date": "2026-03-23",
-      "url": "https://whitescreen.space/",
-      "author": "aprilcc666",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/aprilcc666"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b4b7e6e422c7",
-      "board": "main",
-      "name": "Voice to Instrument",
-      "intro": "AI 工具，将人声录音转换为器乐曲目。上传歌声或录音，AI 自动生成钢琴、吉他、鼓等器乐伴奏。",
-      "introMarkdown": "AI 工具，将人声录音转换为器乐曲目。上传歌声或录音，AI 自动生成钢琴、吉他、鼓等器乐伴奏。",
-      "status": "live",
-      "date": "2026-03-23",
-      "url": "https://voicetoinstrument.com?utm_source=github&utm_medium=directory&utm_campaign=backlink",
-      "author": "stark-ydq",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/stark-ydq"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d9dd8c8080a5",
-      "board": "main",
-      "name": "Mydirs",
-      "intro": "导航站收录产品和工具，吸引流量并建立高质量外部链接",
-      "introMarkdown": "导航站收录产品和工具，吸引流量并建立高质量外部链接",
-      "status": "live",
-      "date": "2026-03-23",
-      "url": "https://mydirs.com",
-      "author": "zx88cvb",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zx88cvb"
-        },
-        {
-          "label": "博客",
-          "url": "https://haydenbi.com/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1eec4fdec2c0",
-      "board": "main",
-      "name": "cat names",
-      "intro": "猫咪起名/猫咪画廊展示",
-      "introMarkdown": "猫咪起名/猫咪画廊展示",
-      "status": "live",
-      "date": "2026-03-19",
-      "url": "catnames.best",
-      "author": "小鹿",
-      "authorLinks": [
-        {
-          "label": "小红书",
-          "url": "https://xhslink.com/m/9njPzLyGqiB"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e8c51da2f6ff",
-      "board": "main",
-      "name": "socialplugarchive.com",
-      "intro": "全球首个针对 SocialPlug 的欺诈证据存档库。通过 SEO 和结构化数据，公开披露其虚假交付、退款拖延及欺诈模式，致力于保护开发者与营销人员免受数字资产诈骗。",
-      "introMarkdown": "全球首个针对 SocialPlug 的欺诈证据存档库。通过 SEO 和结构化数据，公开披露其虚假交付、退款拖延及欺诈模式，致力于保护开发者与营销人员免受数字资产诈骗。",
-      "status": "live",
-      "date": "2026-03-18",
-      "url": "https://www.socialplugarchive.com",
-      "author": "Albert-Weasker",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Albert-Weasker"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f69492023194",
-      "board": "main",
-      "name": "Extension聚合平台",
-      "intro": "AI相关的extension聚合平台，免费无限提交",
-      "introMarkdown": "AI相关的extension聚合平台，免费无限提交",
-      "status": "live",
-      "date": "2026-03-17",
-      "url": "https://aiextension.ai",
-      "author": "lkunxyz",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/lkunxyz"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a0b902164fc2",
-      "board": "main",
-      "name": "Photo Animate AI",
-      "intro": "利用人工智能动画技术，将静态照片转化为动态、逼真的视频",
-      "introMarkdown": "利用人工智能动画技术，将静态照片转化为动态、逼真的视频",
-      "status": "live",
-      "date": "2026-03-17",
-      "url": "https://photoanimate.org/",
-      "author": "damotiansheng",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/damotiansheng"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ef0ba61078be",
-      "board": "main",
-      "name": "ImageMinify",
-      "intro": "轻量级图片批量压缩工具，支持 JPEG/PNG/WebP，基于 C# WPF 开发，免费开源",
-      "introMarkdown": "轻量级图片批量压缩工具，支持 JPEG/PNG/WebP，基于 C# WPF 开发，免费开源",
-      "status": "live",
-      "date": "2026-03-17",
-      "url": "https://github.com/Moresl/ImageMinify",
-      "author": "Moresl",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Moresl"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -33091,6 +32878,44 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "c5cd67df3138",
+      "board": "programmer",
+      "name": "Sharkode 沙扣",
+      "intro": "在 Mac 或 Windows 安装桌面端，用 iPhone 扫码绑定；离开书桌后仍能看终端输出、按住说话给电脑上的 AI 发指令，也能用触摸板和键盘改字",
+      "introMarkdown": "在 Mac 或 Windows 安装桌面端，用 iPhone 扫码绑定；离开书桌后仍能看终端输出、按住说话给电脑上的 AI 发指令，也能用触摸板和键盘改字 - [美区 App Store](https://apps.apple.com/us/app/id6842548275)",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://shark.imutoj.cn",
+      "author": "challmy",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/challmy"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ff0db4ca6031",
+      "board": "programmer",
+      "name": "LiorUI",
+      "intro": "本地优先的 AI 界面生成桌面工具，一句话或一张截图生成可运行的 React / Next.js / Expo 项目；改样式时点预览里的元素直接定位到源码行号，每次迭代自动打本地 Git 快照可回滚，模型用自己的 Key（OpenAI / DeepSeek / Ollama），项目文件全在本机，免费",
+      "introMarkdown": "本地优先的 AI 界面生成桌面工具，一句话或一张截图生成可运行的 React / Next.js / Expo 项目；改样式时点预览里的元素直接定位到源码行号，每次迭代自动打本地 Git 快照可回滚，模型用自己的 Key（OpenAI / DeepSeek / Ollama），项目文件全在本机，免费 - [更多介绍](https://github.com/blue-idea/liorui)",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://github.com/blue-idea/liorui/releases",
+      "author": "蓝色",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/blue-idea"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "3109845c23d6",
       "board": "programmer",
