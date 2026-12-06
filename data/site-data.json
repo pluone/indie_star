@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-06T04:56:39.299Z",
-    "statsSyncedAt": "2026-12-06T04:56:39.299Z",
-    "upstreamSha": "886df4e720c1a63ad18620f7ebda7fbbdc0446e5",
+    "contentSyncedAt": "2026-12-06T11:06:27.888Z",
+    "statsSyncedAt": "2026-12-06T11:06:27.888Z",
+    "upstreamSha": "9d5119d03a0a86d167cddc80c68f4f277b455af8",
     "counts": {
-      "main": 1521,
+      "main": 1523,
       "game": 215,
       "programmer": 512,
-      "total": 2248
+      "total": 2250
     }
   },
   "main": [
+    {
+      "slug": "9ddf661811c0",
+      "board": "main",
+      "name": "XYUtil 在线工具箱",
+      "intro": "550+ 纯浏览器本地运行的免费实用工具网站，涵盖图片裁剪压缩与格式转换、大屏倒计时、个税与金融计算、人民币大写、二维码识别、文本排版与 AI Prompt 辅助等 14 大分类，免注册、零数据上传、打开即用",
+      "introMarkdown": "550+ 纯浏览器本地运行的免费实用工具网站，涵盖图片裁剪压缩与格式转换、大屏倒计时、个税与金融计算、人民币大写、二维码识别、文本排版与 AI Prompt 辅助等 14 大分类，免注册、零数据上传、打开即用 - [English](https://www.xyutil.com/en/)",
+      "status": "live",
+      "date": "2026-12-06",
+      "url": "https://www.xyutil.com/zh/",
+      "author": "TangGee",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/TangGee"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7fd26f5cee54",
+      "board": "main",
+      "name": "AI Agent 图解指南",
+      "intro": "免费免登录的交互式 AI Agent 入门可视化教程，10 个图解章节 + 2 个扩展专题，内置可动手点击的上下文窗口压缩与 Agent 执行循环演示，通俗拆解提示缓存、Tool Calling、MCP、Skills 与多 Agent 协作机制",
+      "introMarkdown": "免费免登录的交互式 AI Agent 入门可视化教程，10 个图解章节 + 2 个扩展专题，内置可动手点击的上下文窗口压缩与 Agent 执行循环演示，通俗拆解提示缓存、Tool Calling、MCP、Skills 与多 Agent 协作机制 - [English](https://www.xyutil.com/ai-agent-guide/en/)",
+      "status": "live",
+      "date": "2026-12-06",
+      "url": "https://www.xyutil.com/ai-agent-guide/zh/",
+      "author": "TangGee",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/TangGee"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "5d55fa4e5f32",
       "board": "main",
