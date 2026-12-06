@@ -1,16 +1,87 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-06T02:31:53.489Z",
-    "statsSyncedAt": "2026-12-06T02:31:53.489Z",
-    "upstreamSha": "231d02707b288c02ba83ce8d8d5ffc9bce33b479",
+    "contentSyncedAt": "2026-12-06T04:56:39.299Z",
+    "statsSyncedAt": "2026-12-06T04:56:39.299Z",
+    "upstreamSha": "886df4e720c1a63ad18620f7ebda7fbbdc0446e5",
     "counts": {
-      "main": 1531,
+      "main": 1521,
       "game": 215,
       "programmer": 512,
-      "total": 2258
+      "total": 2248
     }
   },
   "main": [
+    {
+      "slug": "5d55fa4e5f32",
+      "board": "main",
+      "name": "指尖剧场 Obsidian Theater",
+      "intro": "纯原生 Android 暗黑液态玻璃 AI 互动小说与角色卡阅读器，免折腾 Termux 或网页套壳，支持导入 SillyTavern V2/V3 角色卡与原生本地世界书，内置 OpenAI/Anthropic/Gemini 三协议 BYOK 预设，全本地离线 Room 存储 + Keystore 加密金库，无账号零追踪、GPL-3.0 开源免费（Android 10+，约 10.7 MB）",
+      "introMarkdown": "纯原生 Android 暗黑液态玻璃 AI 互动小说与角色卡阅读器，免折腾 Termux 或网页套壳，支持导入 SillyTavern V2/V3 角色卡与原生本地世界书，内置 OpenAI/Anthropic/Gemini 三协议 BYOK 预设，全本地离线 Room 存储 + Keystore 加密金库，无账号零追踪、GPL-3.0 开源免费（Android 10+，约 10.7 MB） - [源码与介绍](https://github.com/yet1111/obsidian-theater)",
+      "status": "live",
+      "date": "2026-12-06",
+      "url": "https://github.com/yet1111/obsidian-theater/releases/latest",
+      "author": "yet1111",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/yet1111"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c0677a5ac1a3",
+      "board": "main",
+      "name": "zyyao 人体经络穴位数字化图谱",
+      "intro": "人体经络穴位在线学习工具，支持按穴位名、拼音、国际编码或经络名称搜索，可在正面、背面、侧面和局部视图间切换并进入穴位详情页",
+      "introMarkdown": "人体经络穴位在线学习工具，支持按穴位名、拼音、国际编码或经络名称搜索，可在正面、背面、侧面和局部视图间切换并进入穴位详情页",
+      "status": "live",
+      "date": "2026-12-06",
+      "url": "https://www.zyyao.cn/acupoint-map/",
+      "author": "zyyao｜中医药知识库",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "912c5e766174",
+      "board": "main",
+      "name": "千灯专注",
+      "intro": "不开摄像头、不能聊天的 3D 线上阅览室（微信小程序，微信里搜「千灯专注」）。坐下选 25/50/100 分钟就亮一盏灯，每盏灯都是一个此刻真实在学习的人；手机立在桌上 20 秒不碰变成时钟，可设考研/四六级/期末倒计时；免费、无广告、不用登录",
+      "introMarkdown": "不开摄像头、不能聊天的 3D 线上阅览室（微信小程序，微信里搜「千灯专注」）。坐下选 25/50/100 分钟就亮一盏灯，每盏灯都是一个此刻真实在学习的人；手机立在桌上 20 秒不碰变成时钟，可设考研/四六级/期末倒计时；免费、无广告、不用登录",
+      "status": "live",
+      "date": "2026-12-06",
+      "url": "https://zhuanlan.zhihu.com/p/2111909510910682318",
+      "author": "Tyler",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xtylerai2026-oss"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9a5c5e4a4495",
+      "board": "main",
+      "name": "命格宇宙",
+      "intro": "命理排盘网站，八字、紫微斗数、七政四余排盘免费免注册，看大运流年与两人合盘，可起六爻、梅花、奇门、大六壬等课，命理百科逐条引用古籍原文，中英日韩四语；会员与命书付费，另有给 AI 助手用的 MCP 服务器",
+      "introMarkdown": "命理排盘网站，八字、紫微斗数、七政四余排盘免费免注册，看大运流年与两人合盘，可起六爻、梅花、奇门、大六壬等课，命理百科逐条引用古籍原文，中英日韩四语；会员与命书付费，另有给 AI 助手用的 MCP 服务器 - [English](https://mingge.org/en)",
+      "status": "live",
+      "date": "2026-12-06",
+      "url": "https://mingge.org",
+      "author": "命格宇宙团队",
+      "authorLinks": [
+        {
+          "label": "主页",
+          "url": "https://mingge.org"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "c745c360f1bd",
       "board": "main",
@@ -4295,11 +4366,11 @@
       "slug": "bea6e1fb0c61",
       "board": "main",
       "name": "Refto",
-      "intro": "Mac 上的素材库，图片、视频、PDF、网页收进一个库，按画面里的文字、录音里的话和相似图片找回来；AI 在本机运行，不上传",
-      "introMarkdown": "Mac 上的素材库，图片、视频、PDF、网页收进一个库，按画面里的文字、录音里的话和相似图片找回来；AI 在本机运行，不上传",
+      "intro": "面向设计师的原生 macOS 视觉灵感与参考图本地管理工具，支持离线按颜色/画面内容检索素材，并配套免费开放的网页设计灵感库 Refto Explore（一次买断，无订阅）",
+      "introMarkdown": "面向设计师的原生 macOS 视觉灵感与参考图本地管理工具，支持离线按颜色/画面内容检索素材，并配套免费开放的网页设计灵感库 [Refto Explore](https://refto.one/explore)（一次买断，无订阅）",
       "status": "live",
       "date": "2026-11-21",
-      "url": "https://refto.one",
+      "url": "https://refto.one/",
       "author": "hehehai",
       "authorLinks": [
         {
@@ -28651,262 +28722,6 @@
         {
           "label": "Github",
           "url": "https://github.com/daipeng"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4f9e10537e1b",
-      "board": "main",
-      "name": "Dory",
-      "intro": "现代化、AI 原生的数据工作台，支持 MySQL、Postgres、SQLite、Clickhouse 等，Dbeaver / Navicat 替换",
-      "introMarkdown": "现代化、AI 原生的数据工作台，支持 MySQL、Postgres、SQLite、Clickhouse 等，Dbeaver / Navicat 替换",
-      "status": "live",
-      "date": "2026-03-30",
-      "url": "https://github.com/dorylab/dory",
-      "author": "jeffreys-cat",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jeffreys-cat"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b3ed95d3b428",
-      "board": "main",
-      "name": "TesLyr",
-      "intro": "基于网页的实时同步歌词显示，适用于特斯拉触摸屏，可在驾驶时使用，支持几乎所有音乐源，包括原生 Spotify、Apple Music、Tidal、USB 驱动器和蓝牙音频。",
-      "introMarkdown": "基于网页的实时同步歌词显示，适用于特斯拉触摸屏，可在驾驶时使用，支持几乎所有音乐源，包括原生 Spotify、Apple Music、Tidal、USB 驱动器和蓝牙音频。",
-      "status": "live",
-      "date": "2026-03-30",
-      "url": "https://teslyr.com",
-      "author": "Locke",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1898590062a3",
-      "board": "main",
-      "name": "UNI-1",
-      "intro": "Luma AI 的统一推理与视觉想象模型，从一个逻辑大脑中生长出“心灵之眼”",
-      "introMarkdown": "Luma AI 的统一推理与视觉想象模型，从一个逻辑大脑中生长出“心灵之眼”",
-      "status": "live",
-      "date": "2026-03-30",
-      "url": "https://uni-1.org/",
-      "author": "businesszh",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/businesszh"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "cf5521a76159",
-      "board": "main",
-      "name": "ThumbnailMaker",
-      "intro": "帮助视频创作者生成高点击率的封面图",
-      "introMarkdown": "帮助视频创作者生成高点击率的封面图",
-      "status": "live",
-      "date": "2026-03-30",
-      "url": "https://thumbnail-maker.com",
-      "author": "Windyan",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/windyan233"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b9edd6e48fb3",
-      "board": "main",
-      "name": "IdeaFit",
-      "intro": "帮你找到真正符合你的预算、时间和技能的小企业创业点子",
-      "introMarkdown": "帮你找到真正符合你的预算、时间和技能的小企业创业点子",
-      "status": "live",
-      "date": "2026-03-30",
-      "url": "https://smallbusinessideas.co",
-      "author": "小鹿",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "98d9aa6c3774",
-      "board": "main",
-      "name": "Gingiris Growth Tools",
-      "intro": "出海增长工具集合，涵盖KOL管理、SEO工具、Reddit增长、UGC管理、社媒触达等",
-      "introMarkdown": "出海增长工具集合，涵盖KOL管理、SEO工具、Reddit增长、UGC管理、社媒触达等",
-      "status": "live",
-      "date": "2026-03-30",
-      "url": "https://github.com/Gingiris/growth-tools",
-      "author": "Gingiris",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Gingiris"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "eff35e32d448",
-      "board": "main",
-      "name": "Tooluck.org",
-      "intro": "AI 工具导航站，AI自动填写功能，免费收录，帮助新AI网站提升SEO权重",
-      "introMarkdown": "AI 工具导航站，AI自动填写功能，免费收录，帮助新AI网站提升SEO权重",
-      "status": "live",
-      "date": "2026-03-30",
-      "url": "https://www.tooluck.org",
-      "author": "imsg",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/imsg"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "16aeae52258d",
-      "board": "main",
-      "name": "OpeniLink Hub",
-      "intro": "基于微信 iLink 协议的开源消息管理平台，支持接入大模型实现自动回复、应用市场安装功能、消息桥接多平台、远程操控及多语言 SDK。",
-      "introMarkdown": "基于微信 iLink 协议的开源消息管理平台，支持接入大模型实现自动回复、应用市场安装功能、消息桥接多平台、远程操控及多语言 SDK。",
-      "status": "live",
-      "date": "2026-03-30",
-      "url": "https://github.com/openilink/openilink-hub",
-      "author": "xixihhhh",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xixihhhh"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8c78f1b2c443",
-      "board": "main",
-      "name": "LTools",
-      "intro": "基于 Wails v3 的插件化跨平台桌面工具箱，集成计算器、剪贴板管理、截图、JSON 编辑、音乐播放器、图片处理等实用工具",
-      "introMarkdown": "基于 Wails v3 的插件化跨平台桌面工具箱，集成计算器、剪贴板管理、截图、JSON 编辑、音乐播放器、图片处理等实用工具",
-      "status": "live",
-      "date": "2026-03-30",
-      "url": "https://github.com/lian-yang/ltools",
-      "author": "yanglian",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/lian-yang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "fb2e25eb6049",
-      "board": "main",
-      "name": "工具导航站",
-      "intro": "展示各种各样的工具",
-      "introMarkdown": "展示各种各样的工具",
-      "status": "live",
-      "date": "2026-03-27",
-      "url": "https://tooldisk.com/",
-      "author": "Yaou",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/nogeek-net"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "cab53c65a5de",
-      "board": "main",
-      "name": "Qwen Image Edit",
-      "intro": "AI 图像编辑工具，支持文本指令编辑、照片修复、去水印、专业头像生成和多图像处理",
-      "introMarkdown": "AI 图像编辑工具，支持文本指令编辑、照片修复、去水印、专业头像生成和多图像处理",
-      "status": "live",
-      "date": "2026-03-27",
-      "url": "https://qwen-image-edit.com",
-      "author": "bytevirts",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/bytevirts"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b20c00b3e831",
-      "board": "main",
-      "name": "iSnapture",
-      "intro": "macOS 截图与标注工具，支持长截图、录屏、马赛克等标注（仅美区/台区上架）",
-      "introMarkdown": "macOS 截图与标注工具，支持长截图、录屏、马赛克等标注（仅美区/台区上架）",
-      "status": "live",
-      "date": "2026-03-27",
-      "url": "https://apps.apple.com/app/isnapture/id6760424418",
-      "author": "刀刀",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/sfss5362"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c17f32c51dfe",
-      "board": "main",
-      "name": "VideoFlux",
-      "intro": "AI 视频生成平台，支持文本生成视频、图片生成视频及多种创作模式，适用于营销视频、社媒内容、产品演示和创意短片制作，帮助用户快速产出高质量视频内容",
-      "introMarkdown": "AI 视频生成平台，支持文本生成视频、图片生成视频及多种创作模式，适用于营销视频、社媒内容、产品演示和创意短片制作，帮助用户快速产出高质量视频内容",
-      "status": "live",
-      "date": "2026-03-27",
-      "url": "https://videoflux.video",
-      "author": "jsxyzb",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jsxyzb"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2acf8983c88a",
-      "board": "main",
-      "name": "PicSpeak",
-      "intro": "基于 AI 的摄影点评 Web 应用，上传一张照片，几秒钟内即可获得对构图、光线与色彩的专业分析，同时可以向社区展示你的优秀作品。",
-      "introMarkdown": "基于 AI 的摄影点评 Web 应用，上传一张照片，几秒钟内即可获得对构图、光线与色彩的专业分析，同时可以向社区展示你的优秀作品。",
-      "status": "live",
-      "date": "2026-03-27",
-      "url": "https://www.picspeak.art",
-      "author": "Xavier Zhou",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/AsaZhou923"
         }
       ],
       "likes": 0,
