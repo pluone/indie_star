@@ -1,16 +1,123 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-06T02:00:39.215Z",
-    "statsSyncedAt": "2026-12-06T02:00:39.215Z",
-    "upstreamSha": "13869826faafb761471145b0a347cc00c36b1688",
+    "contentSyncedAt": "2026-12-06T02:31:53.489Z",
+    "statsSyncedAt": "2026-12-06T02:31:53.489Z",
+    "upstreamSha": "231d02707b288c02ba83ce8d8d5ffc9bce33b479",
     "counts": {
       "main": 1531,
       "game": 215,
-      "programmer": 510,
-      "total": 2256
+      "programmer": 512,
+      "total": 2258
     }
   },
   "main": [
+    {
+      "slug": "c745c360f1bd",
+      "board": "main",
+      "name": "脱敏盾 PII Shield",
+      "intro": "AI 对话与文档纯本地脱敏还原工具，纯单文件零联网运行（Network = 0），发给 DeepSeek/ChatGPT/Claude 前一键替换身份证（ISO 7064 校验）、银行卡（Luhn 校验）、手机号、企业税号与 API 密钥，AI 回复后一键还原真实信息，支持自定义词库与 .txt/.md/.csv/.json/.log 拖拽处理，MIT 开源免费免登录",
+      "introMarkdown": "AI 对话与文档纯本地脱敏还原工具，纯单文件零联网运行（Network = 0），发给 DeepSeek/ChatGPT/Claude 前一键替换身份证（ISO 7064 校验）、银行卡（Luhn 校验）、手机号、企业税号与 API 密钥，AI 回复后一键还原真实信息，支持自定义词库与 `.txt/.md/.csv/.json/.log` 拖拽处理，MIT 开源免费免登录 - [源码](https://github.com/zidliu11-ops/zidliu11-ops.github.io/tree/main/pii-shield)",
+      "status": "live",
+      "date": "2026-12-06",
+      "url": "https://zidliu11-ops.github.io/pii-shield/",
+      "author": "林深",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zidliu11-ops"
+        },
+        {
+          "label": "主页",
+          "url": "https://zidliu11-ops.github.io/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e3ae8c0e1225",
+      "board": "main",
+      "name": "2026 年终奖避坑 & 裁员 N+1 精算台",
+      "intro": "财税与劳动法纯本地精算工具，对比 2026 年终奖单独计税与合并计税、预警 6 大跳档盲区并给出数学最优拆分，同时支持裁员 N+1/2N 赔偿、社平三倍免税额与未休年假折算，可导出 1080×1440 脱敏对比长图 PNG，纯单文件零上传、MIT 开源免费",
+      "introMarkdown": "财税与劳动法纯本地精算工具，对比 2026 年终奖单独计税与合并计税、预警 6 大跳档盲区并给出数学最优拆分，同时支持裁员 N+1/2N 赔偿、社平三倍免税额与未休年假折算，可导出 1080×1440 脱敏对比长图 PNG，纯单文件零上传、MIT 开源免费 - [源码](https://github.com/zidliu11-ops/zidliu11-ops.github.io/tree/main/bonus2026)",
+      "status": "live",
+      "date": "2026-12-06",
+      "url": "https://zidliu11-ops.github.io/bonus2026/",
+      "author": "林深",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zidliu11-ops"
+        },
+        {
+          "label": "主页",
+          "url": "https://zidliu11-ops.github.io/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c24aaf85a49e",
+      "board": "main",
+      "name": "纯离线企业报表自动填充器 ReportAutoFill",
+      "intro": "面向企业内网的多部门报告自动填充工具，纯单文件零外部依赖可下载 file:// 离线运行，支持 {{field}} 与 [字段] 双语法占位符及 Excel TSV/CSV/JSON 批量导入，内置周报/月报/财务/复盘 4 套模板，一键导出批量 Markdown 或打印 PDF，MIT 开源免费",
+      "introMarkdown": "面向企业内网的多部门报告自动填充工具，纯单文件零外部依赖可下载 `file://` 离线运行，支持 `{{field}}` 与 `[字段]` 双语法占位符及 Excel TSV/CSV/JSON 批量导入，内置周报/月报/财务/复盘 4 套模板，一键导出批量 Markdown 或打印 PDF，MIT 开源免费 - [源码](https://github.com/zidliu11-ops/zidliu11-ops.github.io/tree/main/report-autofill)",
+      "status": "live",
+      "date": "2026-12-06",
+      "url": "https://zidliu11-ops.github.io/report-autofill/",
+      "author": "林深",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zidliu11-ops"
+        },
+        {
+          "label": "主页",
+          "url": "https://zidliu11-ops.github.io/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "351b53881a04",
+      "board": "main",
+      "name": "Digiflowery",
+      "intro": "数字鲜花赠送平台（免费），自定义花束、附祝福卡片并生成分享链接，收件人打开后看鲜花逐朵绽放的动画、读完卡片可回赠一朵，链接一直有效",
+      "introMarkdown": "数字鲜花赠送平台（免费），自定义花束、附祝福卡片并生成分享链接，收件人打开后看鲜花逐朵绽放的动画、读完卡片可回赠一朵，链接一直有效",
+      "status": "live",
+      "date": "2026-12-06",
+      "url": "https://digiflowery.com/",
+      "author": "Linky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/Linky-AIinlink"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e7bf0f98c0d5",
+      "board": "main",
+      "name": "table-cleaner 表格清洗小工具",
+      "intro": "给小商家和办公人员洗表格的在线工具——上传 CSV / XLSX，自动检查空值、重复行和可疑格式，勾选即可删行、改列、算新列，支持多文件批量处理和规则模板；导出带公式注入防护，长编号不会被转数字改值；纯内存处理不落盘、免注册，手机浏览器也能用",
+      "introMarkdown": "给小商家和办公人员洗表格的在线工具——上传 CSV / XLSX，自动检查空值、重复行和可疑格式，勾选即可删行、改列、算新列，支持多文件批量处理和规则模板；导出带公式注入防护，长编号不会被转数字改值；纯内存处理不落盘、免注册，手机浏览器也能用 - [源码](https://github.com/ka-ggg/table-cleaner)",
+      "status": "live",
+      "date": "2026-12-06",
+      "url": "https://table-cleaner.streamlit.app/",
+      "author": "happy",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ka-ggg"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "bded1818107e",
       "board": "main",
@@ -371,6 +478,75 @@
       "status": "live",
       "date": "2026-12-05",
       "url": "https://huike.lowpower.me/",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6e68f67e1c3d",
+      "board": "main",
+      "name": "蓝鲸录音",
+      "intro": "Mac 应用，只录电脑正在播放的系统声音，不录麦克风、不录屏幕，停止后导出 ALAC 无损 MP4，音频留在本机（macOS 14.2+，Apple 芯片与 Intel，当前 v3.0.1）；不是江苏广电「大蓝鲸」，也不是小蓝鲸录音机",
+      "introMarkdown": "Mac 应用，只录电脑正在播放的系统声音，不录麦克风、不录屏幕，停止后导出 ALAC 无损 MP4，音频留在本机（macOS 14.2+，Apple 芯片与 Intel，当前 v3.0.1）；不是江苏广电「大蓝鲸」，也不是小蓝鲸录音机 - [源码](https://github.com/359392475-blue-sky/lossless-system-audio-recorder)",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://lowpower.me/projects/lossless-recorder/",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f2086a003e96",
+      "board": "main",
+      "name": "浩宇",
+      "intro": "Mac 应用，把屏幕操作、口述和重点整理成工作包再交给 AI 接着做（macOS 15+，推荐 Apple 芯片；与静态网站生成器 Hugo 无关）",
+      "introMarkdown": "Mac 应用，把屏幕操作、口述和重点整理成工作包再交给 AI 接着做（macOS 15+，推荐 Apple 芯片；与静态网站生成器 Hugo 无关）",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://haoyu.lowpower.me/",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5032415b33d5",
+      "board": "main",
+      "name": "会议价值计算器",
+      "intro": "在线工具，按人数、月薪和时长估算会议人力成本，并可生成一张会议账单图片",
+      "introMarkdown": "在线工具，按人数、月薪和时长估算会议人力成本，并可生成一张会议账单图片",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://kaihui.lowpower.me/",
       "author": "蓝天 BlueSky",
       "authorLinks": [
         {
@@ -28735,158 +28911,6 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "931a2992d7f5",
-      "board": "main",
-      "name": "Movart.ai",
-      "intro": "AI 驱动的视频生成与动态艺术创作平台。支持将静态图片、文本提示转化为高质量动态视频。内置多种艺术风格模板，提供运动控制和帧级调整功能。在浏览器内完成视觉叙事，适用于社交媒体营销、动画制作及个人艺术创作",
-      "introMarkdown": "AI 驱动的视频生成与动态艺术创作平台。支持将静态图片、文本提示转化为高质量动态视频。内置多种艺术风格模板，提供运动控制和帧级调整功能。在浏览器内完成视觉叙事，适用于社交媒体营销、动画制作及个人艺术创作",
-      "status": "live",
-      "date": "2026-03-25",
-      "url": "https://movart.ai/",
-      "author": "DieselNiu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/DieselNiu"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c50006865b6f",
-      "board": "main",
-      "name": "LiveTalk Translate",
-      "intro": "针对面对面交流场景的语音翻译工具，提供比 Google Translate 更准确、交互更方便的语音翻译体验，支持深度交流",
-      "introMarkdown": "针对面对面交流场景的语音翻译工具，提供比 Google Translate 更准确、交互更方便的语音翻译体验，支持深度交流",
-      "status": "live",
-      "date": "2026-03-25",
-      "url": "https://livetalktranslate.com/",
-      "author": "iaminyu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/iaminyu"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "70a6eacb4594",
-      "board": "main",
-      "name": "MatchMyType",
-      "intro": "基于 MBTI 理论，提供不同人格类型的人在恋爱、职场、交友中相处的分析和建议，并提供免费的MBTI分析报表",
-      "introMarkdown": "基于 MBTI 理论，提供不同人格类型的人在恋爱、职场、交友中相处的分析和建议，并提供免费的MBTI分析报表",
-      "status": "live",
-      "date": "2026-03-25",
-      "url": "https://matchmytype.org/",
-      "author": "iaminyu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/iaminyu"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "11c1613037dc",
-      "board": "main",
-      "name": "ChatBYOK.com",
-      "intro": "提供原生 ChatGPT 体验的 Telegram 机器人，支持多模态输入（文字/图片/文件）、实时搜索、生图/修图、PDF 输出",
-      "introMarkdown": "提供原生 ChatGPT 体验的 Telegram 机器人，支持多模态输入（文字/图片/文件）、实时搜索、生图/修图、PDF 输出",
-      "status": "live",
-      "date": "2026-03-25",
-      "url": "https://chatbyok.com",
-      "author": "yvonuk",
-      "authorLinks": [
-        {
-          "label": "推特",
-          "url": "https://x.com/mcwangcn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d617076f55c2",
-      "board": "main",
-      "name": "CCHub",
-      "intro": "Claude Code 生态管理平台，支持 MCP 服务器管理、Skill 技能管理、多配置切换、自定义 Slash Command 等功能，基于 Tauri v2 构建的桌面应用",
-      "introMarkdown": "Claude Code 生态管理平台，支持 MCP 服务器管理、Skill 技能管理、多配置切换、自定义 Slash Command 等功能，基于 Tauri v2 构建的桌面应用",
-      "status": "live",
-      "date": "2026-03-25",
-      "url": "https://github.com/Moresl/cchub",
-      "author": "Moresl",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Moresl"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "de85dfe56025",
-      "board": "main",
-      "name": "订阅宝",
-      "intro": "iOS纯原生风格且功能完备的一站式订阅服务管理应用，提供数据分析、到期/续期提醒、桌面小组件等实用功能。",
-      "introMarkdown": "iOS纯原生风格且功能完备的一站式订阅服务管理应用，提供数据分析、到期/续期提醒、桌面小组件等实用功能。",
-      "status": "live",
-      "date": "2026-03-25",
-      "url": "https://apps.apple.com/cn/app/id6759794831",
-      "author": "超能刚哥",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/margox"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "586ac102211b",
-      "board": "main",
-      "name": "重要日子",
-      "intro": "极简舒适风格的倒数日管理App，仅包含管理重要日期的核心功能，没有其他乱七八糟的功能。",
-      "introMarkdown": "极简舒适风格的倒数日管理App，仅包含管理重要日期的核心功能，没有其他乱七八糟的功能。",
-      "status": "live",
-      "date": "2026-03-25",
-      "url": "https://apps.apple.com/cn/app/id6759002825",
-      "author": "超能刚哥",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/margox"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7f6767118d9c",
-      "board": "main",
-      "name": "ReelsMakerAI",
-      "intro": "AI驱动的短视频自动生成工具，支持创建TikTok、Instagram Reels和YouTube Shorts的无人出镜视频，提供多语言AI语音、自动编辑和高清无水印导出",
-      "introMarkdown": "AI驱动的短视频自动生成工具，支持创建TikTok、Instagram Reels和YouTube Shorts的无人出镜视频，提供多语言AI语音、自动编辑和高清无水印导出",
-      "status": "live",
-      "date": "2026-03-25",
-      "url": "https://reelsmakerai.com/",
-      "author": "coderstartup",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/coderstartup"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -32883,6 +32907,44 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "88df5fe837c7",
+      "board": "programmer",
+      "name": "Kunavo",
+      "intro": "独立 AI API 网关，用同一账户调用文本、图片、视频和音乐接口；可按 API key 查询费用、导出 CSV，并为 key 分组设置月限额，所有分组共用账户预付余额，按使用量计费",
+      "introMarkdown": "独立 AI API 网关，用同一账户调用文本、图片、视频和音乐接口；可按 API key 查询费用、导出 CSV，并为 key 分组设置月限额，所有分组共用账户预付余额，按使用量计费 - [用量文档](https://kunavo.com/docs/usage)",
+      "status": "live",
+      "date": "2026-12-06",
+      "url": "https://kunavo.com",
+      "author": "cooldk",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/cooldk"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2bb3910d27e3",
+      "board": "programmer",
+      "name": "FeedMCP",
+      "intro": "面向 AI Agent 和开发者的社交与内容公开数据 MCP Server 与统一 REST API，一套 Key 覆盖小红书（含蒲公英）、抖音（含星图与巨量算数）、微信公众号/视频号/搜一搜、微博、B站、知乎、快手及 TikTok、YouTube、X、Instagram、Reddit 等 21 个平台 193 个接口，提供 Python / Node SDK、CLI 与开源文档镜像，按次付费（失败不扣费），注册即送 $0.10 试用额度",
+      "introMarkdown": "面向 AI Agent 和开发者的社交与内容公开数据 MCP Server 与统一 REST API，一套 Key 覆盖小红书（含蒲公英）、抖音（含星图与巨量算数）、微信公众号/视频号/搜一搜、微博、B站、知乎、快手及 TikTok、YouTube、X、Instagram、Reddit 等 21 个平台 193 个接口，提供 Python / Node SDK、CLI 与开源文档镜像，按次付费（失败不扣费），注册即送 $0.10 试用额度",
+      "status": "live",
+      "date": "2026-12-06",
+      "url": "https://feedmcp.com/zh/?utm_source=chinese-indie",
+      "author": "FeedMCP 团队",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/FeedMCP"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "c5cd67df3138",
       "board": "programmer",
