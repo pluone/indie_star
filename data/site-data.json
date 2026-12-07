@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-07T02:12:51.430Z",
-    "statsSyncedAt": "2026-12-07T02:12:51.430Z",
-    "upstreamSha": "99f6a838af92fc812f8706637900aaa533f0c431",
+    "contentSyncedAt": "2026-12-07T06:26:36.842Z",
+    "statsSyncedAt": "2026-12-07T06:26:36.842Z",
+    "upstreamSha": "2aa25c73918657b452cb8339d2f502818754a6d7",
     "counts": {
-      "main": 1527,
+      "main": 1516,
       "game": 217,
-      "programmer": 513,
-      "total": 2257
+      "programmer": 514,
+      "total": 2247
     }
   },
   "main": [
+    {
+      "slug": "fe1598b112eb",
+      "board": "main",
+      "name": "CitePeel",
+      "intro": "AI 搜索可见性体检与 50 站实测拆解库，粘贴网址 2 秒检测无 JS 价格盲区、10 类 AI 爬虫权限、/llms.txt 规范与 AI-404 死链，免登录开放 PostHog 与 Peec AI 完整 6 维图表拆解报告，另提供免配第三方 API Key 的远程 MCP",
+      "introMarkdown": "AI 搜索可见性体检与 50 站实测拆解库，粘贴网址 2 秒检测无 JS 价格盲区、10 类 AI 爬虫权限、`/llms.txt` 规范与 AI-404 死链，免登录开放 PostHog 与 Peec AI 完整 6 维图表拆解报告，另提供免配第三方 API Key 的远程 MCP - [2026 实测基准报告](https://citepeel.com/research/ai-citation-benchmark-2026/?utm_source=github&utm_medium=1c7_indie&utm_campaign=citepeel_v3)",
+      "status": "live",
+      "date": "2026-12-07",
+      "url": "https://citepeel.com/?utm_source=github&utm_medium=1c7_indie&utm_campaign=citepeel_v3",
+      "author": "Yuchuan",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/15564412316-blip"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "60d2de6c9edd",
+      "board": "main",
+      "name": "根策 CenseRoot 出海算账工具箱",
+      "intro": "为一人公司与独立开发者打造的 6 个免登录纯前端跨境算账工具，可测算美国 Wyoming/Delaware LLC 三年成本、Stripe/Paddle/Wise 实收净利（含 Lemon Squeezy 2027 停服提示）、Steam/App Store 抽成与 W-8BEN 预扣税、美元回流汇损及海外 AI 付款排查，支持 URL 参数回填与一键导出 1200×675 PNG 算账卡片，核心零依赖 ESM 计算引擎 MIT 开源免费",
+      "introMarkdown": "为一人公司与独立开发者打造的 6 个免登录纯前端跨境算账工具，可测算美国 Wyoming/Delaware LLC 三年成本、Stripe/Paddle/Wise 实收净利（含 Lemon Squeezy 2027 停服提示）、Steam/App Store 抽成与 W-8BEN 预扣税、美元回流汇损及海外 AI 付款排查，支持 URL 参数回填与一键导出 1200×675 PNG 算账卡片，核心零依赖 ESM 计算引擎 MIT 开源免费 - [English](https://censeroot.com/tools/) - [源码](https://github.com/easoninb402/cross-border-fee-math)",
+      "status": "live",
+      "date": "2026-12-07",
+      "url": "https://censeroot.com/zh/tools/",
+      "author": "easoninb402",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/easoninb402"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "3f82230ad611",
       "board": "main",
@@ -82,6 +120,25 @@
         {
           "label": "GitHub",
           "url": "https://github.com/alexreed6868"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c089d4e0517f",
+      "board": "main",
+      "name": "EditImageText",
+      "intro": "在线改掉截图、海报、菜单、商品图里的文字，保留原字体、光影与宽高比；Google 登录送 2 个免费积分，之后按需购买一次性积分包，无订阅",
+      "introMarkdown": "在线改掉截图、海报、菜单、商品图里的文字，保留原字体、光影与宽高比；Google 登录送 2 个免费积分，之后按需购买一次性积分包，无订阅",
+      "status": "live",
+      "date": "2026-12-07",
+      "url": "https://editimagetext.org",
+      "author": "Wujie Li",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/wujieli0207"
         }
       ],
       "likes": 0,
@@ -3569,11 +3626,11 @@
       "slug": "c9ff19a2631f",
       "board": "main",
       "name": "锦囊匣（Jnbox）",
-      "intro": "给运营、销售和客服用的网页自动化工作台。收到表单后可按条件分派，交负责人确认，再写入台账并查看运行结果",
-      "introMarkdown": "给运营、销售和客服用的网页自动化工作台。收到表单后可按条件分派，交负责人确认，再写入台账并查看运行结果",
+      "intro": "让 AI Agent 通过 jnbox 写入钉钉、CRM 等企业系统，团队在工作台确认关键变更并回查结果。",
+      "introMarkdown": "让 AI Agent 通过 jnbox 写入钉钉、CRM 等企业系统，团队在工作台确认关键变更并回查结果。",
       "status": "live",
       "date": "2026-11-26",
-      "url": "https://liangyouyiji.com/product/workbench?utm_source=github_indiecn",
+      "url": "https://liangyouyiji.com/help/workflow-formal-run?utm_source=github_indiecn#order-review-run",
       "author": "锦囊匣团队",
       "authorLinks": [
         {
@@ -28584,262 +28641,6 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "7ff908dd4a82",
-      "board": "main",
-      "name": "Gemini Watermark remover",
-      "intro": "去除 Gemini App 生成的 AI 图片水印",
-      "introMarkdown": "去除 Gemini App 生成的 AI 图片水印",
-      "status": "live",
-      "date": "2026-04-03",
-      "url": "https://gemini-watermark-remover.net/",
-      "author": "syakadou",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/syakadou"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "acbdf679a295",
-      "board": "main",
-      "name": "x downloader",
-      "intro": "解析推特（X）上的 AI 视频及各种视频链接，支持一键下载多种清晰度视频。",
-      "introMarkdown": "解析推特（X）上的 AI 视频及各种视频链接，支持一键下载多种清晰度视频。",
-      "status": "live",
-      "date": "2026-04-03",
-      "url": "https://x-video-download.net",
-      "author": "xiehuateng",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xiehuateng"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "53c3c00d6e5f",
-      "board": "main",
-      "name": "Clarioxis",
-      "intro": "AI 教育智能体工具，打造“资料分析+AI视频讲解+随堂练习+智能复盘”的一站式学习闭环",
-      "introMarkdown": "AI 教育智能体工具，打造“资料分析+AI视频讲解+随堂练习+智能复盘”的一站式学习闭环",
-      "status": "live",
-      "date": "2026-04-03",
-      "url": "https://clarioxis.com",
-      "author": "jjk340",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jjk340"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e7edf34ddd86",
-      "board": "main",
-      "name": "页面直达",
-      "intro": "浏览器插件，可以自动跳过微信安全确认、CSDN/掘金外链页及 X、Facebook、Threads 等中间跳转页，直达对应链接，提升网站访问速度",
-      "introMarkdown": "浏览器插件，可以自动跳过微信安全确认、CSDN/掘金外链页及 X、Facebook、Threads 等中间跳转页，直达对应链接，提升网站访问速度",
-      "status": "live",
-      "date": "2026-04-03",
-      "url": "https://chromewebstore.google.com/detail/%E5%85%8D%E8%B7%B3%E7%9B%B4%E8%BE%BE/fpljgabmnoghfieaoehmcjgfelboedda",
-      "author": "my19940202",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/my19940202"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "18ec3bf7c2c4",
-      "board": "main",
-      "name": "Lyria 3 Pro",
-      "intro": "基于Google DeepMind Lyria 3 Pro 模型的 AI 音乐生成器，包含人声、歌词和伴奏",
-      "introMarkdown": "基于Google DeepMind Lyria 3 Pro 模型的 AI 音乐生成器，包含人声、歌词和伴奏",
-      "status": "live",
-      "date": "2026-04-02",
-      "url": "https://lyria3pro.pro",
-      "author": "IanChen",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3008ad84eea4",
-      "board": "main",
-      "name": "IndieAI Directory",
-      "intro": "收录独立开发者的AI Saas",
-      "introMarkdown": "收录独立开发者的AI Saas",
-      "status": "live",
-      "date": "2026-04-01",
-      "url": "https://indieai.directory/",
-      "author": "kristoff",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "66158b3d438a",
-      "board": "main",
-      "name": "Image To 3D",
-      "intro": "将图像转换为 3D 模型",
-      "introMarkdown": "将图像转换为 3D 模型",
-      "status": "live",
-      "date": "2026-04-01",
-      "url": "https://imageto3d.cc/?source=github",
-      "author": "qqxufo",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/qqxufo"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "dfbd8f4e4855",
-      "board": "main",
-      "name": "AI Family Photo Generator",
-      "intro": "工具，可从单独的照片创建逼真的家庭照片和全家福。上传家庭成员的个人照片或描述您想要的肖像，该工具将生成可下载、分享、打印或保存的自然家庭图像。",
-      "introMarkdown": "工具，可从单独的照片创建逼真的家庭照片和全家福。上传家庭成员的个人照片或描述您想要的肖像，该工具将生成可下载、分享、打印或保存的自然家庭图像。",
-      "status": "live",
-      "date": "2026-03-31",
-      "url": "https://aifamilyphotogenerator.org",
-      "author": "vampirewy",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/vampirewy"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "10dcfb026349",
-      "board": "main",
-      "name": "Anycoding",
-      "intro": "CLI-First AI 编程工作台，把 Claude Code、Codex、Cursor、Gemini 和 OpenCode等 CLI统一到桌面/Web 界面中，用更少切换完成多会话开发。",
-      "introMarkdown": "CLI-First AI 编程工作台，把 Claude Code、Codex、Cursor、Gemini 和 OpenCode等 CLI统一到桌面/Web 界面中，用更少切换完成多会话开发。",
-      "status": "live",
-      "date": "2026-03-31",
-      "url": "https://github.com/luzedong/anycoding",
-      "author": "luzedong",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/luzedong"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e7c49f109244",
-      "board": "main",
-      "name": "Mee Manga Translator",
-      "intro": "基于 AI 的漫画翻译工具，支持将日漫、韩漫等图片一键翻译成目标语言，并自动保留原有排版与气泡位置，实现自然、可读性高的漫画翻译体验",
-      "introMarkdown": "基于 AI 的漫画翻译工具，支持将日漫、韩漫等图片一键翻译成目标语言，并自动保留原有排版与气泡位置，实现自然、可读性高的漫画翻译体验",
-      "status": "live",
-      "date": "2026-03-31",
-      "url": "https://mangatranslator.me/",
-      "author": "jacobmillerv",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jacobmillerv"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9bf7a1dfc632",
-      "board": "main",
-      "name": "DevIntro 2.0",
-      "intro": "在 72 小时内找到前 1,000 个高意向用户，用真实信号完成冷启动",
-      "introMarkdown": "在 72 小时内找到前 1,000 个高意向用户，用真实信号完成冷启动",
-      "status": "live",
-      "date": "2026-03-31",
-      "url": "https://www.intent-leads.com",
-      "author": "士季",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Albert-Weasker"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "499bc0738f03",
-      "board": "main",
-      "name": "Nano Banana 2 Pro",
-      "intro": "专业 AI 图像编辑器，拥有无瑕的文字渲染能力，使用完美的排版、原生4K分辨率和100多种语言支持来编辑和增强图像",
-      "introMarkdown": "专业 AI 图像编辑器，拥有无瑕的文字渲染能力，使用完美的排版、原生4K分辨率和100多种语言支持来编辑和增强图像",
-      "status": "live",
-      "date": "2026-03-31",
-      "url": "https://nanobananapro2.pro/",
-      "author": "azt1112",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/azt1112"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c3961f87483f",
-      "board": "main",
-      "name": "MarkdownToWord.pro",
-      "intro": "Markdown 转 Word/PDF/HTML 工具，支持 LaTeX 公式、Mermaid 图表、GFM 语法，浏览器本地处理，无需注册",
-      "introMarkdown": "Markdown 转 Word/PDF/HTML 工具，支持 LaTeX 公式、Mermaid 图表、GFM 语法，浏览器本地处理，无需注册",
-      "status": "live",
-      "date": "2026-03-31",
-      "url": "https://markdowntoword.pro",
-      "author": "daipeng",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/daipeng"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3ff87297f8ce",
-      "board": "main",
-      "name": "MarkdownConverter.pro",
-      "intro": "双向 Markdown 文档格式转换工具，支持 Markdown 与 PDF/Word/HTML 互转，内置 LaTeX 渲染和代码高亮，支持批量处理和 API 调用",
-      "introMarkdown": "双向 Markdown 文档格式转换工具，支持 Markdown 与 PDF/Word/HTML 互转，内置 LaTeX 渲染和代码高亮，支持批量处理和 API 调用",
-      "status": "live",
-      "date": "2026-03-31",
-      "url": "https://markdownconverter.pro",
-      "author": "daipeng",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/daipeng"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -32874,6 +32675,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "83a8862ceea2",
+      "board": "programmer",
+      "name": "CN-Notice-Radar",
+      "intro": "中文生态双轨公告穿透雷达引擎，自动穿透官网列表/RSS → GBK/UTF-8 详情页 → 公开微信公众号推文 → 3× 放大纯图榜单 OCR，内置首跑基线静默防轰炸、飞书/钉钉/企微/SMTP 推送与零外网离线行为质检门禁，MIT 开源",
+      "introMarkdown": "中文生态双轨公告穿透雷达引擎，自动穿透官网列表/RSS → GBK/UTF-8 详情页 → 公开微信公众号推文 → 3× 放大纯图榜单 OCR，内置首跑基线静默防轰炸、飞书/钉钉/企微/SMTP 推送与零外网离线行为质检门禁，MIT 开源",
+      "status": "live",
+      "date": "2026-12-07",
+      "url": "https://github.com/lyrics0097/cn-notice-radar",
+      "author": "lyrics0097",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lyrics0097"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "50fb88734834",
       "board": "programmer",
