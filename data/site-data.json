@@ -1,16 +1,87 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-07T06:26:36.842Z",
-    "statsSyncedAt": "2026-12-07T06:26:36.842Z",
-    "upstreamSha": "2aa25c73918657b452cb8339d2f502818754a6d7",
+    "contentSyncedAt": "2026-12-07T06:31:26.026Z",
+    "statsSyncedAt": "2026-12-07T06:31:26.026Z",
+    "upstreamSha": "3bef5d3c843fdff28004dcd1e12b7c02d586f174",
     "counts": {
-      "main": 1516,
+      "main": 1520,
       "game": 217,
       "programmer": 514,
-      "total": 2247
+      "total": 2251
     }
   },
   "main": [
+    {
+      "slug": "a8dee144e98c",
+      "board": "main",
+      "name": "SnowAir",
+      "intro": "仅 5M 级轻量化 Windows 效率工具，涵盖截图、录屏、演示、贴图、识别、翻译、剪贴板、图片编辑、晾衣架等功能，纯 C++ 打造，UI 设计简洁现代，可自定义工具栏，支持离线 OCR 和离线翻译，常驻内存 5M 以内（含晾衣架 10M 左右），单文件无需安装",
+      "introMarkdown": "仅 5M 级轻量化 Windows 效率工具，涵盖截图、录屏、演示、贴图、识别、翻译、剪贴板、图片编辑、晾衣架等功能，纯 C++ 打造，UI 设计简洁现代，可自定义工具栏，支持离线 OCR 和离线翻译，常驻内存 5M 以内（含晾衣架 10M 左右），单文件无需安装",
+      "status": "live",
+      "date": "2026-12-07",
+      "url": "https://github.com/CM-idea/SnowAir",
+      "author": "CM-idea",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/CM-idea/SnowAir"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3f5d8cd9630a",
+      "board": "main",
+      "name": "Andee",
+      "intro": "住进手机的 AI——自己看屏幕、自己点 App，不装插件、不 Root，能替你把手机上的活干完；记忆和密码存在本机不上传",
+      "introMarkdown": "住进手机的 AI——自己看屏幕、自己点 App，不装插件、不 Root，能替你把手机上的活干完；记忆和密码存在本机不上传 - [更多介绍](https://github.com/kuafuai/andee)",
+      "status": "live",
+      "date": "2026-12-07",
+      "url": "https://heyandee.com",
+      "author": "booboosui",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/booboosui"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "67473f1de091",
+      "board": "main",
+      "name": "RemoveText.video",
+      "intro": "网页视频剪辑工具，框选成片里的硬字幕或标签，预览修复结果后下载，适合需要复用旧素材但已经没有原始工程的编辑者",
+      "introMarkdown": "网页视频剪辑工具，框选成片里的硬字幕或标签，预览修复结果后下载，适合需要复用旧素材但已经没有原始工程的编辑者",
+      "status": "live",
+      "date": "2026-12-07",
+      "url": "https://removetext.video/",
+      "author": "RemoveText.video 团队",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a0dff5b5f431",
+      "board": "main",
+      "name": "VPS 站",
+      "intro": "买 VPS 前先查官网价——搬瓦工、CloudCone、Hostinger 等热门套餐价格逐条核对并标注核对日期与出处，不跑分不吹捧，每款写明不适合谁",
+      "introMarkdown": "买 VPS 前先查官网价——搬瓦工、CloudCone、Hostinger 等热门套餐价格逐条核对并标注核对日期与出处，不跑分不吹捧，每款写明不适合谁",
+      "status": "live",
+      "date": "2026-12-07",
+      "url": "https://vpszhan.com/",
+      "author": "Foreveryoung1010",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Foreveryoung1010"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "fe1598b112eb",
       "board": "main",
@@ -44,6 +115,25 @@
         {
           "label": "GitHub",
           "url": "https://github.com/easoninb402"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c089d4e0517f",
+      "board": "main",
+      "name": "EditImageText",
+      "intro": "在线改掉截图、海报、菜单、商品图里的文字，保留原字体、光影与宽高比；Google 登录送 2 个免费积分，之后按需购买一次性积分包，无订阅",
+      "introMarkdown": "在线改掉截图、海报、菜单、商品图里的文字，保留原字体、光影与宽高比；Google 登录送 2 个免费积分，之后按需购买一次性积分包，无订阅",
+      "status": "live",
+      "date": "2026-12-07",
+      "url": "https://editimagetext.org",
+      "author": "Wujie Li",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/wujieli0207"
         }
       ],
       "likes": 0,
@@ -120,25 +210,6 @@
         {
           "label": "GitHub",
           "url": "https://github.com/alexreed6868"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c089d4e0517f",
-      "board": "main",
-      "name": "EditImageText",
-      "intro": "在线改掉截图、海报、菜单、商品图里的文字，保留原字体、光影与宽高比；Google 登录送 2 个免费积分，之后按需购买一次性积分包，无订阅",
-      "introMarkdown": "在线改掉截图、海报、菜单、商品图里的文字，保留原字体、光影与宽高比；Google 登录送 2 个免费积分，之后按需购买一次性积分包，无订阅",
-      "status": "live",
-      "date": "2026-12-07",
-      "url": "https://editimagetext.org",
-      "author": "Wujie Li",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/wujieli0207"
         }
       ],
       "likes": 0,
@@ -3626,8 +3697,8 @@
       "slug": "c9ff19a2631f",
       "board": "main",
       "name": "锦囊匣（Jnbox）",
-      "intro": "让 AI Agent 通过 jnbox 写入钉钉、CRM 等企业系统，团队在工作台确认关键变更并回查结果。",
-      "introMarkdown": "让 AI Agent 通过 jnbox 写入钉钉、CRM 等企业系统，团队在工作台确认关键变更并回查结果。",
+      "intro": "让 AI Agent 通过 jnbox 写入钉钉、CRM 等企业系统，团队在工作台确认关键变更并回查结果",
+      "introMarkdown": "让 AI Agent 通过 jnbox 写入钉钉、CRM 等企业系统，团队在工作台确认关键变更并回查结果",
       "status": "live",
       "date": "2026-11-26",
       "url": "https://liangyouyiji.com/help/workflow-formal-run?utm_source=github_indiecn#order-review-run",
