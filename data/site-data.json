@@ -1,16 +1,105 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-07T06:31:26.026Z",
-    "statsSyncedAt": "2026-12-07T06:31:26.026Z",
-    "upstreamSha": "3bef5d3c843fdff28004dcd1e12b7c02d586f174",
+    "contentSyncedAt": "2026-12-07T12:06:35.943Z",
+    "statsSyncedAt": "2026-12-07T12:06:35.943Z",
+    "upstreamSha": "d9e1efa5e403a3bd98e6d0d29acbbb09b98f8e95",
     "counts": {
-      "main": 1520,
+      "main": 1512,
       "game": 217,
-      "programmer": 514,
-      "total": 2251
+      "programmer": 515,
+      "total": 2244
     }
   },
   "main": [
+    {
+      "slug": "5034f08f7b80",
+      "board": "main",
+      "name": "My Advent With Friend",
+      "intro": "给朋友一起填的线上圣诞倒数日历，手机浏览器可用；创建者分享邀请链接，朋友从 24 扇门里选一天留一条回忆或一个见面计划，可署名也可匿名让收件人猜，经典版免费、免注册",
+      "introMarkdown": "给朋友一起填的线上圣诞倒数日历，手机浏览器可用；创建者分享邀请链接，朋友从 24 扇门里选一天留一条回忆或一个见面计划，可署名也可匿名让收件人猜，经典版免费、免注册",
+      "status": "live",
+      "date": "2026-12-07",
+      "url": "https://myadventwithfriend.com/",
+      "author": "git-benson",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/git-benson"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c16c56883657",
+      "board": "main",
+      "name": "Blinna",
+      "intro": "Windows 眨眼提醒工具，读长文时用屏幕四角的柔光提示眨眼；相机可用时在本机检测闭眼并淡出，相机不可用时继续定时提醒，网页可直接比较两种提示效果",
+      "introMarkdown": "Windows 眨眼提醒工具，读长文时用屏幕四角的柔光提示眨眼；相机可用时在本机检测闭眼并淡出，相机不可用时继续定时提醒，网页可直接比较两种提示效果 - [Microsoft Store](https://apps.microsoft.com/detail/9pbq57xr6m73)",
+      "status": "live",
+      "date": "2026-12-07",
+      "url": "https://blinna-windows-demo.deed.page/zh-hant.html",
+      "author": "EyeBlink",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3e9c5fc6040b",
+      "board": "main",
+      "name": "眠迹 NightLedger",
+      "intro": "早上打开 MacBook，就能看到昨晚合盖期间掉了多少电、后台唤醒了几次；能给每晚标记蓝牙开关状态，还能对比几晚的平均每小时掉电量，报告保存在本机，MIT 开源，适用于 Apple 芯片的 MacBook、需 macOS 14 或更高版本",
+      "introMarkdown": "早上打开 MacBook，就能看到昨晚合盖期间掉了多少电、后台唤醒了几次；能给每晚标记蓝牙开关状态，还能对比几晚的平均每小时掉电量，报告保存在本机，MIT 开源，适用于 Apple 芯片的 MacBook、需 macOS 14 或更高版本 - [下载 macOS 测试版](https://github.com/lxshwyan/NightLedger/releases/tag/v1.6.0)",
+      "status": "live",
+      "date": "2026-12-07",
+      "url": "https://github.com/lxshwyan/NightLedger",
+      "author": "lxshwyan",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lxshwyan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4b5ee3137843",
+      "board": "main",
+      "name": "Nabfox",
+      "intro": "网页工具，从公开的 TikTok、X（Twitter）、Pinterest、Instagram 和 Facebook 链接保存视频、音频、图片和 GIF；免注册、免安装、免费",
+      "introMarkdown": "网页工具，从公开的 TikTok、X（Twitter）、Pinterest、Instagram 和 Facebook 链接保存视频、音频、图片和 GIF；免注册、免安装、免费 - [更多介绍](https://nabfox.com/zh-cn/)",
+      "status": "live",
+      "date": "2026-12-07",
+      "url": "https://nabfox.com/",
+      "author": "Fugang Cui",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fugangcui"
+        },
+        {
+          "label": "banktorows",
+          "url": "https://github.com/banktorows"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d5865984322c",
+      "board": "main",
+      "name": "ABC创业公司",
+      "intro": "美国 AI 创业公司双语档案，可搜索 504 家已完成 A 轮或后续融资、独立未上市的公司，按技术方向和轮次筛查，先看产品解决的问题、购买方和融资出处，免费档案摘要可直接浏览",
+      "introMarkdown": "美国 AI 创业公司双语档案，可搜索 504 家已完成 A 轮或后续融资、独立未上市的公司，按技术方向和轮次筛查，先看产品解决的问题、购买方和融资出处，免费档案摘要可直接浏览",
+      "status": "live",
+      "date": "2026-12-07",
+      "url": "https://abcaiatlasglobal.com/",
+      "author": "ABC 科创咨询团队",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "a8dee144e98c",
       "board": "main",
@@ -28475,243 +28564,6 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "48c02a67120b",
-      "board": "main",
-      "name": "seedance2",
-      "intro": "AI 视频生成平台，体验视频生成模型 Seedance",
-      "introMarkdown": "AI 视频生成平台，体验视频生成模型 Seedance",
-      "status": "live",
-      "date": "2026-04-06",
-      "url": "https://seedances2.org/",
-      "author": "rain",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/wang1309"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "80d1c42e6c54",
-      "board": "main",
-      "name": "sipsip.ai",
-      "intro": "支持30+平台视频AI转录并提取摘要，订阅RSS可以每天发送早报",
-      "introMarkdown": "支持30+平台视频AI转录并提取摘要，订阅RSS可以每天发送早报",
-      "status": "live",
-      "date": "2026-04-06",
-      "url": "https://www.sipsip.ai/",
-      "author": "wendy7756",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/wendy7756"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a1526ea0f91b",
-      "board": "main",
-      "name": "banana-PPT",
-      "intro": "Banana PPT 是一款基于 AI 的原生 PPT 生成工具。从想法到演示文稿，只需一句话。 告别繁琐的手动排版，让 AI 帮你完成设计、配图、配色的全部工作。（基于开源项目banana-slides）",
-      "introMarkdown": "Banana PPT 是一款基于 AI 的原生 PPT 生成工具。从想法到演示文稿，只需一句话。 告别繁琐的手动排版，让 AI 帮你完成设计、配图、配色的全部工作。（基于开源项目banana-slides）",
-      "status": "live",
-      "date": "2026-04-06",
-      "url": "http://ppt.hoduan.com/",
-      "author": "my19940202",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/my19940202"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b31ad76efd6a",
-      "board": "main",
-      "name": "yizhan.club",
-      "intro": "发现、比较和推荐最新 AI 工具的平台",
-      "introMarkdown": "发现、比较和推荐最新 AI 工具的平台",
-      "status": "live",
-      "date": "2026-04-06",
-      "url": "https://www.yizhan.club/",
-      "author": "Harries",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Harries"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "feb9d1ed6c72",
-      "board": "main",
-      "name": "StreamWindow",
-      "intro": "MacOS平台一款全新的3D窗口管理工具，支持漂亮、炫酷的CoverFlow封面流转特效，摩天轮效果和扑克牌洗牌特效等，满足高效办公的同时，也增添更多好玩的操作乐趣。",
-      "introMarkdown": "MacOS平台一款全新的3D窗口管理工具，支持漂亮、炫酷的CoverFlow封面流转特效，摩天轮效果和扑克牌洗牌特效等，满足高效办公的同时，也增添更多好玩的操作乐趣。",
-      "status": "live",
-      "date": "2026-04-06",
-      "url": "https://macdev.cn/",
-      "author": "WildMildNull",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6cb9386eccdb",
-      "board": "main",
-      "name": "TickTot",
-      "intro": "专为老师、家长和儿童设计的钟表时间辅助学习工具，指针支持配置不同颜色，指针以动画形式，动态直观地呈现时针走一小格，分针走几格，秒针转几圈的规律。",
-      "introMarkdown": "专为老师、家长和儿童设计的钟表时间辅助学习工具，指针支持配置不同颜色，指针以动画形式，动态直观地呈现时针走一小格，分针走几格，秒针转几圈的规律。",
-      "status": "live",
-      "date": "2026-04-06",
-      "url": "https://macdev.cn/ticktot",
-      "author": "WildMildNull",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f04c127e0680",
-      "board": "main",
-      "name": "MeetSpot 聚点",
-      "intro": "多人聚会地点智能推荐工具，输入 2-10 人地址，用球面几何算法计算公平中点，AI 评分推荐附近高评分场所，覆盖 350+ 城市，免费使用无需注册。",
-      "introMarkdown": "多人聚会地点智能推荐工具，输入 2-10 人地址，用球面几何算法计算公平中点，AI 评分推荐附近高评分场所，覆盖 350+ 城市，免费使用无需注册。",
-      "status": "live",
-      "date": "2026-04-06",
-      "url": "https://meetspot-irq2.onrender.com/",
-      "author": "calderbuild",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/calderbuild"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "05ffe57ba331",
-      "board": "main",
-      "name": "AI Amazing",
-      "intro": "AI 图像/视频生产平台，面向创作者与团队",
-      "introMarkdown": "AI 图像/视频生产平台，面向创作者与团队",
-      "status": "live",
-      "date": "2026-04-06",
-      "url": "https://aiamazing.art",
-      "author": "MattCraftsCode",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/MattCraftsCode"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5140bbcae25a",
-      "board": "main",
-      "name": "bili-music",
-      "intro": "音乐App，基于 bilibili 音源",
-      "introMarkdown": "音乐App，基于 bilibili 音源",
-      "status": "live",
-      "date": "2026-04-05",
-      "url": "https://github.com/AprDeci/bili-music",
-      "author": "AprDeci",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/AprDeci"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0ee4a4c68b13",
-      "board": "main",
-      "name": "Agents Sandbox",
-      "intro": "AI Agent 安全沙箱，一条命令让 Claude Code、Codex、OpenClaw 等 AI Agent 在完全隔离的容器中以无限制权限运行，宿主机零风险。支持 CLI 和 Python SDK",
-      "introMarkdown": "AI Agent 安全沙箱，一条命令让 Claude Code、Codex、OpenClaw 等 AI Agent 在完全隔离的容器中以无限制权限运行，宿主机零风险。支持 CLI 和 Python SDK",
-      "status": "live",
-      "date": "2026-04-05",
-      "url": "https://agents-sandbox.com",
-      "author": "1996fanrui",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/1996fanrui"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e0e1d4c943ed",
-      "board": "main",
-      "name": "Word Counter - 字数统计工具",
-      "intro": "字数统计工具，可实时统计文本的字数、字符数、句子数等信息",
-      "introMarkdown": "字数统计工具，可实时统计文本的字数、字符数、句子数等信息",
-      "status": "live",
-      "date": "2026-04-05",
-      "url": "https://www.primenotepad.com/tools/word-counter",
-      "author": "1996fanrui",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/1996fanrui"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4078113fe4a8",
-      "board": "main",
-      "name": "Beautyface AI",
-      "intro": "AI 图片生成工具，主要定位人像生成，包括职业照、艺术照、风格化、逆向提示词等",
-      "introMarkdown": "AI 图片生成工具，主要定位人像生成，包括职业照、艺术照、风格化、逆向提示词等 - [更多介绍](https://beautyface.app/)",
-      "status": "live",
-      "date": "2026-04-05",
-      "url": "https://beautyface.app",
-      "author": "Shawn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ShawnHacks"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9bde62103b21",
-      "board": "main",
-      "name": "AI Onekit",
-      "intro": "AI 聚合模型创作平台",
-      "introMarkdown": "AI 聚合模型创作平台 - [更多介绍](https://aionekit.com/models)",
-      "status": "live",
-      "date": "2026-04-05",
-      "url": "https://aionekit.com",
-      "author": "Shawn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ShawnHacks"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -32746,6 +32598,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "01df6fb678a6",
+      "board": "programmer",
+      "name": "TopxAI",
+      "intro": "用一个 API Key 调用 TopxAI 的文本、图片、视频和决策模型（文本有 topx-pip、topx-arc、topx-orb）；文本模型兼容 OpenAI Chat Completions 和 Anthropic Messages 两种格式，Claude Code、Codex CLI、Cursor 等工具改 base URL 和 key 即可使用；每个模型一个固定美元价格，从预付余额或月度套餐扣费，不保存请求和回复内容",
+      "introMarkdown": "用一个 API Key 调用 TopxAI 的文本、图片、视频和决策模型（文本有 topx-pip、topx-arc、topx-orb）；文本模型兼容 OpenAI Chat Completions 和 Anthropic Messages 两种格式，Claude Code、Codex CLI、Cursor 等工具改 base URL 和 key 即可使用；每个模型一个固定美元价格，从预付余额或月度套餐扣费，不保存请求和回复内容 - [价格与模型](https://api.topxai.xyz/pricing)",
+      "status": "live",
+      "date": "2026-12-07",
+      "url": "https://api.topxai.xyz",
+      "author": "TopxAI 团队",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/UnbelievableT"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "83a8862ceea2",
       "board": "programmer",
