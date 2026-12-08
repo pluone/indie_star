@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-07T13:06:17.005Z",
-    "statsSyncedAt": "2026-12-07T13:06:17.005Z",
-    "upstreamSha": "09f4557551eee064c2bf2ee2fe761a4fe20e0282",
+    "contentSyncedAt": "2026-12-08T02:06:22.598Z",
+    "statsSyncedAt": "2026-12-08T02:06:22.598Z",
+    "upstreamSha": "690f9cad6c14be2cb53d51ce3332218f7091eda7",
     "counts": {
-      "main": 1513,
+      "main": 1515,
       "game": 217,
-      "programmer": 515,
-      "total": 2245
+      "programmer": 516,
+      "total": 2248
     }
   },
   "main": [
@@ -320,6 +320,39 @@
           "url": "https://github.com/alexreed6868"
         }
       ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "39ec60d1e209",
+      "board": "main",
+      "name": "TraceBloom · 最美轨迹",
+      "intro": "轨迹海报制作网站，导入 GPX、TCX、KML 或 KMZ，把徒步或骑行路线配上地图和照片，导出可打印的 PNG 海报，也能预览 3D 地形相框，免注册，内置示例轨迹",
+      "introMarkdown": "轨迹海报制作网站，导入 GPX、TCX、KML 或 KMZ，把徒步或骑行路线配上地图和照片，导出可打印的 PNG 海报，也能预览 3D 地形相框，免注册，内置示例轨迹 - [项目介绍与导出案例](https://github.com/g-dxw/TraceBloom/blob/main/README_CN.md)",
+      "status": "live",
+      "date": "2026-12-07",
+      "url": "https://trace-bloom.cqaiclub.online/",
+      "author": "g-dxw",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/g-dxw"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2ba48c6ac91b",
+      "board": "main",
+      "name": "LinkSet – 链接管理器",
+      "intro": "iPhone、iPad 和 Mac 通用的链接管理器，用分享扩展一键存链接，AI 自动按类型和主题分类归档，重复与失效链接可一键清理，iCloud 免费同步、链接数量不限，基础功能免费",
+      "introMarkdown": "iPhone、iPad 和 Mac 通用的链接管理器，用分享扩展一键存链接，AI 自动按类型和主题分类归档，重复与失效链接可一键清理，iCloud 免费同步、链接数量不限，基础功能免费",
+      "status": "live",
+      "date": "2026-12-07",
+      "url": "https://apps.apple.com/cn/app/id6757075244",
+      "author": "Jason Liu",
+      "authorLinks": [],
       "likes": 0,
       "comments": 0
     },
@@ -32617,6 +32650,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "047d2dff8011",
+      "board": "programmer",
+      "name": "OneSelf",
+      "intro": "开源、自托管的个人上下文与认知系统，把经历、笔记和原件留在你自己的服务器上，让不同 AI 读同一份属于你的上下文，而不必每次重新认识你；Agent 从这些证据里逐渐整理长期画像 Soul 和近期状态 Recent，所属人批准后用同一套 HTTP / MCP 读取，公开站点单独上传且经人确认后才上线，MIT，Docker 部署",
+      "introMarkdown": "开源、自托管的个人上下文与认知系统，把经历、笔记和原件留在你自己的服务器上，让不同 AI 读同一份属于你的上下文，而不必每次重新认识你；Agent 从这些证据里逐渐整理长期画像 Soul 和近期状态 Recent，所属人批准后用同一套 HTTP / MCP 读取，公开站点单独上传且经人确认后才上线，MIT，Docker 部署 - [镜像](https://hub.docker.com/r/ptonlix/oneself)",
+      "status": "live",
+      "date": "2026-12-07",
+      "url": "https://github.com/ptonlix/OneSelf",
+      "author": "CyberFD",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ptonlix"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "01df6fb678a6",
       "board": "programmer",
