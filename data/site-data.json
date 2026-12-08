@@ -1,16 +1,139 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-08T02:06:22.598Z",
-    "statsSyncedAt": "2026-12-08T02:06:22.598Z",
-    "upstreamSha": "690f9cad6c14be2cb53d51ce3332218f7091eda7",
+    "contentSyncedAt": "2026-12-08T02:11:33.294Z",
+    "statsSyncedAt": "2026-12-08T02:11:33.294Z",
+    "upstreamSha": "5e638aa25fa7ee3428a45e4ca7d35bb9671bcd3a",
     "counts": {
-      "main": 1515,
-      "game": 217,
-      "programmer": 516,
-      "total": 2248
+      "main": 1506,
+      "game": 219,
+      "programmer": 519,
+      "total": 2244
     }
   },
   "main": [
+    {
+      "slug": "5b38c420e9f0",
+      "board": "main",
+      "name": "AI Fruit",
+      "intro": "专做「水果吃水果」ASMR 短视频的 AI 生成器（aifruit.app），50+ 水果模板一键出片，聚合 Wan 2.5、Seedance、Hailuo、Kling 等模型，直接导出 9:16 竖屏无水印可商用成片；注册送 20 积分，也可一次性购买积分包",
+      "introMarkdown": "专做「水果吃水果」ASMR 短视频的 AI 生成器（aifruit.app），50+ 水果模板一键出片，聚合 Wan 2.5、Seedance、Hailuo、Kling 等模型，直接导出 9:16 竖屏无水印可商用成片；注册送 20 积分，也可一次性购买积分包",
+      "status": "live",
+      "date": "2026-12-08",
+      "url": "https://aifruit.app",
+      "author": "Wujie Li",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/wujieli0207"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "1fa58c0f453d",
+      "board": "main",
+      "name": "GIFClear",
+      "intro": "把带白底或绿底的 GIF 做成透明动图，保留原有帧间隔和循环方式。纯色去背景在浏览器内免费完成，无需注册；复杂背景可另选需登录的云端 AI",
+      "introMarkdown": "把带白底或绿底的 GIF 做成透明动图，保留原有帧间隔和循环方式。纯色去背景在浏览器内免费完成，无需注册；复杂背景可另选需登录的云端 AI",
+      "status": "live",
+      "date": "2026-12-08",
+      "url": "https://gifclear.com/",
+      "author": "GIFClear 项目组",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "bec031ccd34b",
+      "board": "main",
+      "name": "Devot",
+      "intro": "面向 Mac 和 iPhone 的本地优先 Markdown 笔记应用，笔记保存在本机 SQLite 无需账号、零远程遥测，支持实时双向 Markdown 镜像文件夹、个人 iCloud 或自建中继端到端加密同步，以及面向 Claude Code / Codex 的按笔记本授权本地 MCP 桥接",
+      "introMarkdown": "面向 Mac 和 iPhone 的本地优先 Markdown 笔记应用，笔记保存在本机 SQLite 无需账号、零远程遥测，支持实时双向 Markdown 镜像文件夹、个人 iCloud 或自建中继端到端加密同步，以及面向 Claude Code / Codex 的按笔记本授权本地 MCP 桥接 - [开源仓库](https://github.com/devot-notes/devot)",
+      "status": "live",
+      "date": "2026-12-08",
+      "url": "https://devot.online/zh",
+      "author": "Jincheng",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jma49"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c151964b3698",
+      "board": "main",
+      "name": "Yesaas",
+      "intro": "网站评价平台，输入域名即可免费建立公开评价页，读者可写下具体使用体验，站长可公开回复并把评分徽章放进网站或项目 README",
+      "introMarkdown": "网站评价平台，输入域名即可免费建立公开评价页，读者可写下具体使用体验，站长可公开回复并把评分徽章放进网站或项目 README - [评分徽章示例和用法](https://yesaas.com/help/sharing-a-rating)",
+      "status": "live",
+      "date": "2026-12-08",
+      "url": "https://yesaas.com/?utm_source=chineseindie&utm_medium=referral&utm_campaign=founder_feedback_202612",
+      "author": "fengmao",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fengmao"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6e42f23bab0e",
+      "board": "main",
+      "name": "HappyWan",
+      "intro": "长镜头有声 AI 视频生成网站，输入一段文字、上传首帧/首尾帧图片，或只上传一张结尾定格商品图（自动反推前序运镜），就能单次直出 2–45 秒连续不切镜的有声 MP4 视频（对白、动作音效与环境音同步生成，也可一键切静音），支持 21:9 电影宽画幅、16:9、9:16 等 7 种比例及 480p / 720p / 1080p 三档清晰度；网页英文界面，Google 登录，新用户赠送 125 免费积分（可生成 1 条 5 秒 720p 或 9 秒 480p 视频），之后按秒计费，一次性积分包 $11.90 起不订阅永不过期，生成失败自动退还积分",
+      "introMarkdown": "长镜头有声 AI 视频生成网站，输入一段文字、上传首帧/首尾帧图片，或只上传一张结尾定格商品图（自动反推前序运镜），就能单次直出 2–45 秒连续不切镜的有声 MP4 视频（对白、动作音效与环境音同步生成，也可一键切静音），支持 21:9 电影宽画幅、16:9、9:16 等 7 种比例及 480p / 720p / 1080p 三档清晰度；网页英文界面，Google 登录，新用户赠送 125 免费积分（可生成 1 条 5 秒 720p 或 9 秒 480p 视频），之后按秒计费，一次性积分包 $11.90 起不订阅永不过期，生成失败自动退还积分 - [提示词示例](https://happywan4.video/happywan-prompts)",
+      "status": "live",
+      "date": "2026-12-08",
+      "url": "https://happywan4.video",
+      "author": "stimQQ",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/stimQQ"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2ba48c6ac91b",
+      "board": "main",
+      "name": "LinkSet – 链接管理器",
+      "intro": "iPhone、iPad 和 Mac 通用的链接管理器，用分享扩展一键存链接，AI 自动按类型和主题分类归档，重复与失效链接可一键清理，iCloud 免费同步、链接数量不限，基础功能免费",
+      "introMarkdown": "iPhone、iPad 和 Mac 通用的链接管理器，用分享扩展一键存链接，AI 自动按类型和主题分类归档，重复与失效链接可一键清理，iCloud 免费同步、链接数量不限，基础功能免费",
+      "status": "live",
+      "date": "2026-12-08",
+      "url": "https://apps.apple.com/cn/app/id6757075244",
+      "author": "Jason Liu",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "39ec60d1e209",
+      "board": "main",
+      "name": "TraceBloom · 最美轨迹",
+      "intro": "轨迹海报制作网站，导入 GPX、TCX、KML 或 KMZ，把徒步或骑行路线配上地图和照片，导出可打印的 PNG 海报，也能预览 3D 地形相框，免注册，内置示例轨迹",
+      "introMarkdown": "轨迹海报制作网站，导入 GPX、TCX、KML 或 KMZ，把徒步或骑行路线配上地图和照片，导出可打印的 PNG 海报，也能预览 3D 地形相框，免注册，内置示例轨迹 - [项目介绍与导出案例](https://github.com/g-dxw/TraceBloom/blob/main/README_CN.md)",
+      "status": "live",
+      "date": "2026-12-08",
+      "url": "https://trace-bloom.cqaiclub.online/",
+      "author": "g-dxw",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/g-dxw"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "bfbb1fe2d57c",
       "board": "main",
@@ -320,39 +443,6 @@
           "url": "https://github.com/alexreed6868"
         }
       ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "39ec60d1e209",
-      "board": "main",
-      "name": "TraceBloom · 最美轨迹",
-      "intro": "轨迹海报制作网站，导入 GPX、TCX、KML 或 KMZ，把徒步或骑行路线配上地图和照片，导出可打印的 PNG 海报，也能预览 3D 地形相框，免注册，内置示例轨迹",
-      "introMarkdown": "轨迹海报制作网站，导入 GPX、TCX、KML 或 KMZ，把徒步或骑行路线配上地图和照片，导出可打印的 PNG 海报，也能预览 3D 地形相框，免注册，内置示例轨迹 - [项目介绍与导出案例](https://github.com/g-dxw/TraceBloom/blob/main/README_CN.md)",
-      "status": "live",
-      "date": "2026-12-07",
-      "url": "https://trace-bloom.cqaiclub.online/",
-      "author": "g-dxw",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/g-dxw"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2ba48c6ac91b",
-      "board": "main",
-      "name": "LinkSet – 链接管理器",
-      "intro": "iPhone、iPad 和 Mac 通用的链接管理器，用分享扩展一键存链接，AI 自动按类型和主题分类归档，重复与失效链接可一键清理，iCloud 免费同步、链接数量不限，基础功能免费",
-      "introMarkdown": "iPhone、iPad 和 Mac 通用的链接管理器，用分享扩展一键存链接，AI 自动按类型和主题分类归档，重复与失效链接可一键清理，iCloud 免费同步、链接数量不限，基础功能免费",
-      "status": "live",
-      "date": "2026-12-07",
-      "url": "https://apps.apple.com/cn/app/id6757075244",
-      "author": "Jason Liu",
-      "authorLinks": [],
       "likes": 0,
       "comments": 0
     },
@@ -28351,274 +28441,47 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "a3a337c4ee1f",
-      "board": "main",
-      "name": "哪吒",
-      "intro": "专为多项目并行 VibeCoding 打造的轻量级 AI 编程工具，集成了 Claude Code 和 Codex，整合了多项目管理、待办系统、会话管理、虚拟终端、代码编辑器和 Git",
-      "introMarkdown": "专为多项目并行 VibeCoding 打造的轻量级 AI 编程工具，集成了 Claude Code 和 Codex，整合了多项目管理、待办系统、会话管理、虚拟终端、代码编辑器和 Git",
-      "status": "live",
-      "date": "2026-04-10",
-      "url": "https://github.com/hanshuaikang/nezha",
-      "author": "韩数",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hanshuaikang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b7b39ce82682",
-      "board": "main",
-      "name": "Tabs LOCALLY",
-      "intro": "替代 Chrome 新标签页的书签管理器，支持文件夹卡片视图、拖拽排序、多选批量操作和搜索高亮",
-      "introMarkdown": "替代 Chrome 新标签页的书签管理器，支持文件夹卡片视图、拖拽排序、多选批量操作和搜索高亮",
-      "status": "live",
-      "date": "2026-04-10",
-      "url": "https://chromewebstore.google.com/detail/tabs-locally/ioemhkdlhmppnbjclglpfhdblbbhikdd",
-      "author": "刀刀",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/sfss5362"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9a7ecba3bd61",
-      "board": "main",
-      "name": "SBTI Test",
-      "intro": "31 道题的纯前端性格测试，隐私无上传与当代“精神状态”诊断。",
-      "introMarkdown": "31 道题的纯前端性格测试，隐私无上传与当代“精神状态”诊断。",
-      "status": "live",
-      "date": "2026-04-10",
-      "url": "https://sbtitest.me/",
-      "author": "Hugh",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8200156a3ff3",
-      "board": "main",
-      "name": "QuickInfer",
-      "intro": "基于 ONNX Runtime Web 的 YOLOv8 推理，纯 Web 端运行，无需其他环境及后端服务器。",
-      "introMarkdown": "基于 ONNX Runtime Web 的 YOLOv8 推理，纯 Web 端运行，无需其他环境及后端服务器。",
-      "status": "live",
-      "date": "2026-04-10",
-      "url": "https://ckfanzhe.github.io/quickinfer/",
-      "author": "ckfanzhe",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ckfanzhe"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5a46d9a25d99",
-      "board": "main",
-      "name": "BeMusic AI",
-      "intro": "AI 音乐生成器",
-      "introMarkdown": "AI 音乐生成器",
-      "status": "live",
-      "date": "2026-04-10",
-      "url": "https://bemusic.ai",
-      "author": "evancole-ai",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/evancole-ai"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "764b97e3363f",
-      "board": "main",
-      "name": "AI Manga Translator",
-      "intro": "上传漫画，获取像素级精准翻译。智能 OCR、忠实翻译、无缝排版。全部由 AI 驱动",
-      "introMarkdown": "上传漫画，获取像素级精准翻译。智能 OCR、忠实翻译、无缝排版。全部由 AI 驱动",
-      "status": "live",
-      "date": "2026-04-10",
-      "url": "https://ai-manga-translator.com",
-      "author": "PetersLab",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/peters-lab"
-        },
-        {
-          "label": "Twitter",
-          "url": "https://x.com/peterandersone"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "08edc7731c8a",
-      "board": "main",
-      "name": "hermes agent helper",
-      "intro": "提供 Hermes Agent 的安装、OpenClaw 对比、Docker、部署等相关教程和服务",
-      "introMarkdown": "提供 Hermes Agent 的安装、OpenClaw 对比、Docker、部署等相关教程和服务",
-      "status": "live",
-      "date": "2026-04-09",
-      "url": "https://hermes-agent.us",
-      "author": "cabbagehao",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/cabbagehao"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e038562d9ebf",
-      "board": "main",
-      "name": "Pager.Quest",
-      "intro": "基于电报的消息推送，支持文字、图片、文档推送，无需另装APP",
-      "introMarkdown": "基于电报的消息推送，支持文字、图片、文档推送，无需另装APP",
-      "status": "live",
-      "date": "2026-04-09",
-      "url": "https://pager.quest",
-      "author": "yvonuk",
-      "authorLinks": [
-        {
-          "label": "推特",
-          "url": "https://x.com/mcwangcn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ab2358caa58a",
-      "board": "main",
-      "name": "happyhorseai.pro",
-      "intro": "AI Video Generator for Text to Video and Image to Video",
-      "introMarkdown": "AI Video Generator for Text to Video and Image to Video",
-      "status": "live",
-      "date": "2026-04-09",
-      "url": "https://happyhorseai.pro/",
-      "author": "businesszh",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/businesszh"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1f89a95cda81",
-      "board": "main",
-      "name": "StyleSwift(数字女娲)",
-      "intro": "给任何网站换皮肤",
-      "introMarkdown": "给任何网站换皮肤",
-      "status": "live",
-      "date": "2026-04-08",
-      "url": "https://chromewebstore.google.com/detail/styleswift/llchggmimjgnbjlcgpkjmplhfbkjjcli",
-      "author": "Zane造物",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zhushen12580"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e6f1dc9c5e33",
-      "board": "main",
-      "name": "paypalfeecalculator",
-      "intro": "计算 PayPal 处理费，查看扣除费用后实际收款金额。",
-      "introMarkdown": "计算 PayPal 处理费，查看扣除费用后实际收款金额。",
-      "status": "live",
-      "date": "2026-04-08",
-      "url": "https://paypalfeecalculator.org/",
-      "author": "syakadou",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/syakadou"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7051c817cdd7",
-      "board": "main",
-      "name": "回声笔AI",
-      "intro": "微调模型，提供降重降AI接口服务",
-      "introMarkdown": "微调模型，提供降重降AI接口服务",
-      "status": "live",
-      "date": "2026-04-08",
-      "url": "https://llmapi.fit",
-      "author": "mooremok",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mooremok"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "66d51096dcac",
-      "board": "main",
-      "name": "lovecalculator.vip",
-      "intro": "通过名字测试两人是否有缘",
-      "introMarkdown": "通过名字测试两人是否有缘",
-      "status": "live",
-      "date": "2026-04-07",
-      "url": "https://lovecalculator.vip/",
-      "author": "linhuaqian",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/linhuaqian"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "608e564396e4",
-      "board": "main",
-      "name": "Octopus",
-      "intro": "AI Agent 桌面框架 · 多触手高效协作",
-      "introMarkdown": "AI Agent 桌面框架 · 多触手高效协作",
-      "status": "live",
-      "date": "2026-04-07",
-      "url": "https://github.com/Rvelamen/Octopus",
-      "author": "Rvelamen",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Rvelamen"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "4aca22ada7df",
+      "board": "game",
+      "name": "Cat Sudoku 在线撸猫",
+      "intro": "浏览器里摸麻薯、听呼噜、梳毛和喂小鱼。免费免登录，解开彩色格子的猫咪数独还能领养另外 14 只猫",
+      "introMarkdown": "浏览器里摸麻薯、听呼噜、梳毛和喂小鱼。免费免登录，解开彩色格子的猫咪数独还能领养另外 14 只猫",
+      "status": "live",
+      "date": "2026-12-08",
+      "url": "https://catsudoku.org/",
+      "author": "Henry Zhang",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hongcsd"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "38374eb77066",
+      "board": "game",
+      "name": "网页版尤里的复仇",
+      "intro": "浏览器即时战略游戏项目，支持单机遭遇战、多人联机和导入已有游戏资源",
+      "introMarkdown": "浏览器即时战略游戏项目，支持单机遭遇战、多人联机和导入已有游戏资源 - [网页版玩法指南](https://youlidefuchou.com/web-play-guide)",
+      "status": "live",
+      "date": "2026-12-08",
+      "url": "https://youlidefuchou.com/",
+      "author": "王二火大",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/huangkaoya"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "931d0e90f6c2",
       "board": "game",
@@ -32651,19 +32514,76 @@
   ],
   "programmer": [
     {
+      "slug": "dcf4aef4e204",
+      "board": "programmer",
+      "name": "SkillHubs",
+      "intro": "精选 AI Skills 集合站，收录结构化 Markdown Skill，教 Claude Code、Cursor、ChatGPT 等 AI Agent 完成写 PRD、数据分析、周报等具体任务；可按 11 种角色、10 个场景浏览搜索，下载 .md 即用，任何人都能创建分享 Skill，支持中英文，浏览免费",
+      "introMarkdown": "精选 AI Skills 集合站，收录结构化 Markdown Skill，教 Claude Code、Cursor、ChatGPT 等 AI Agent 完成写 PRD、数据分析、周报等具体任务；可按 11 种角色、10 个场景浏览搜索，下载 .md 即用，任何人都能创建分享 Skill，支持中英文，浏览免费 - [开源代码](https://github.com/io-oi-ai/Skillhub)",
+      "status": "live",
+      "date": "2026-12-08",
+      "url": "https://skillhubs.cc",
+      "author": "Xichen Wu",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/io-oi-ai"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c7501ab0bd74",
+      "board": "programmer",
+      "name": "千里策 ApplyMentor",
+      "intro": "找岗位、改简历、跟踪投递、练面试，在自己的电脑上就能搞定。免费开源，简历无需上传，AI 可选",
+      "introMarkdown": "找岗位、改简历、跟踪投递、练面试，在自己的电脑上就能搞定。免费开源，简历无需上传，AI 可选 - [源码与安装说明](https://github.com/fangnster/applymentor/blob/main/README.zh-CN.md)",
+      "status": "live",
+      "date": "2026-12-08",
+      "url": "https://fangnster.github.io/applymentor/?lang=zh",
+      "author": "fangnster",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fangnster"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "047d2dff8011",
       "board": "programmer",
       "name": "OneSelf",
       "intro": "开源、自托管的个人上下文与认知系统，把经历、笔记和原件留在你自己的服务器上，让不同 AI 读同一份属于你的上下文，而不必每次重新认识你；Agent 从这些证据里逐渐整理长期画像 Soul 和近期状态 Recent，所属人批准后用同一套 HTTP / MCP 读取，公开站点单独上传且经人确认后才上线，MIT，Docker 部署",
       "introMarkdown": "开源、自托管的个人上下文与认知系统，把经历、笔记和原件留在你自己的服务器上，让不同 AI 读同一份属于你的上下文，而不必每次重新认识你；Agent 从这些证据里逐渐整理长期画像 Soul 和近期状态 Recent，所属人批准后用同一套 HTTP / MCP 读取，公开站点单独上传且经人确认后才上线，MIT，Docker 部署 - [镜像](https://hub.docker.com/r/ptonlix/oneself)",
       "status": "live",
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "url": "https://github.com/ptonlix/OneSelf",
       "author": "CyberFD",
       "authorLinks": [
         {
           "label": "GitHub",
           "url": "https://github.com/ptonlix"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "284ee6d8ea5c",
+      "board": "programmer",
+      "name": "AlwaysAgent 配置生成器",
+      "intro": "Claude Code 和 Codex 配置生成器，选好 DeepSeek、Kimi、智谱 GLM、MiniMax、OpenRouter 或中转站，直接复制 settings.json 或 config.toml；免费免注册，浏览器本地生成，API Key 不上传",
+      "introMarkdown": "Claude Code 和 Codex 配置生成器，选好 DeepSeek、Kimi、智谱 GLM、MiniMax、OpenRouter 或中转站，直接复制 settings.json 或 config.toml；免费免注册，浏览器本地生成，API Key 不上传 - [离线版和源码](https://github.com/ken73666/claude-code-anywhere/tree/main/tools)",
+      "status": "live",
+      "date": "2026-12-08",
+      "url": "https://alwaysagent.app/zh/",
+      "author": "ken73666",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ken73666"
         }
       ],
       "likes": 0,
