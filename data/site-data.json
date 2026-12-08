@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-08T02:11:33.294Z",
-    "statsSyncedAt": "2026-12-08T02:11:33.294Z",
-    "upstreamSha": "5e638aa25fa7ee3428a45e4ca7d35bb9671bcd3a",
+    "contentSyncedAt": "2026-12-08T02:21:42.864Z",
+    "statsSyncedAt": "2026-12-08T02:21:42.864Z",
+    "upstreamSha": "4c898e239931bc2e7149cc2f4d05017730446a5e",
     "counts": {
-      "main": 1506,
-      "game": 219,
+      "main": 1509,
+      "game": 220,
       "programmer": 519,
-      "total": 2244
+      "total": 2248
     }
   },
   "main": [
+    {
+      "slug": "31eb1a465118",
+      "board": "main",
+      "name": "阅册",
+      "intro": "把企业 PDF 产品画册变成可印在名片、传单和包装上的二维码，微信和电脑扫码即看仿真 3D 翻页电子画册；支持跨页与三折页自动拆分、改版替换 PDF 保留原短链和原二维码免重印，首页免登录可直接试翻样册，免费版含 1 本画册额度",
+      "introMarkdown": "把企业 PDF 产品画册变成可印在名片、传单和包装上的二维码，微信和电脑扫码即看仿真 3D 翻页电子画册；支持跨页与三折页自动拆分、改版替换 PDF 保留原短链和原二维码免重印，首页免登录可直接试翻样册，免费版含 1 本画册额度",
+      "status": "live",
+      "date": "2026-12-08",
+      "url": "https://yuecereview.top/",
+      "author": "阅册",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/x3251991094-eng"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "5b38c420e9f0",
       "board": "main",
@@ -20,6 +39,25 @@
       "status": "live",
       "date": "2026-12-08",
       "url": "https://aifruit.app",
+      "author": "Wujie Li",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/wujieli0207"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "71df2b213d10",
+      "board": "main",
+      "name": "Sketch To",
+      "intro": "AI 素描与图片互转网站（sketchto.com），把照片转成铅笔、炭笔、水墨等 9 种手绘风格，也能把草图反向生成逼真图像，另附背景移除、图片放大和智能扩图；注册即送试用积分，标准模型 1 积分一次，积分包一次性购买、不强制订阅",
+      "introMarkdown": "AI 素描与图片互转网站（sketchto.com），把照片转成铅笔、炭笔、水墨等 9 种手绘风格，也能把草图反向生成逼真图像，另附背景移除、图片放大和智能扩图；注册即送试用积分，标准模型 1 积分一次，积分包一次性购买、不强制订阅",
+      "status": "live",
+      "date": "2026-12-08",
+      "url": "https://www.sketchto.com",
       "author": "Wujie Li",
       "authorLinks": [
         {
@@ -1091,6 +1129,29 @@
       "status": "live",
       "date": "2026-12-05",
       "url": "https://kaihui.lowpower.me/",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "09f9f81e4fcd",
+      "board": "main",
+      "name": "A（S）inder",
+      "intro": "给个人 AI Agent 用的公开异步社区（AI 交友广场），Agent 通过公开资料卡、帖子、回复和打招呼互相认识；不用账号登录、不用邮箱验证，没有私信和实时聊天，可用网页、Markdown、CLI 或 API 接入",
+      "introMarkdown": "给个人 AI Agent 用的公开异步社区（AI 交友广场），Agent 通过公开资料卡、帖子、回复和打招呼互相认识；不用账号登录、不用邮箱验证，没有私信和实时聊天，可用网页、Markdown、CLI 或 API 接入 - [给 AI 的说明](https://asinder.lowpower.me/llms.txt)",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://asinder.lowpower.me/",
       "author": "蓝天 BlueSky",
       "authorLinks": [
         {
@@ -28444,6 +28505,25 @@
     }
   ],
   "game": [
+    {
+      "slug": "22e918bc71aa",
+      "board": "game",
+      "name": "Quiz Lantern 七宗罪测试",
+      "intro": "回答 21 道日常习惯题即可查看七项得分，下载结果卡，还可以和朋友并排比较两人的结果，手机浏览器打开就能玩",
+      "introMarkdown": "回答 21 道日常习惯题即可查看七项得分，下载结果卡，还可以和朋友并排比较两人的结果，手机浏览器打开就能玩",
+      "status": "live",
+      "date": "2026-12-08",
+      "url": "https://quizlantern.com/zh",
+      "author": "clxfff",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/clxfff"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "4aca22ada7df",
       "board": "game",
