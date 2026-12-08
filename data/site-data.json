@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-08T09:36:21.804Z",
-    "statsSyncedAt": "2026-12-08T09:36:21.804Z",
-    "upstreamSha": "0fb47964cf56d711ebf806820c9565f3ca28a4d8",
+    "contentSyncedAt": "2026-12-08T09:41:24.947Z",
+    "statsSyncedAt": "2026-12-08T09:41:24.947Z",
+    "upstreamSha": "6b82854d845730e779b9985de1d58e657aee2737",
     "counts": {
-      "main": 1500,
-      "game": 220,
+      "main": 1501,
+      "game": 221,
       "programmer": 521,
-      "total": 2241
+      "total": 2243
     }
   },
   "main": [
+    {
+      "slug": "b1a2ead93c61",
+      "board": "main",
+      "name": "GGIP",
+      "intro": "全球地理情报地图，把航班、船舶、地震、气象、电网和新闻放到同一张二维地图和三维地球上，还能拉远看太阳系；网页演示免安装，Windows 版可在微软商店免费下载，GPLv3 开源",
+      "introMarkdown": "全球地理情报地图，把航班、船舶、地震、气象、电网和新闻放到同一张二维地图和三维地球上，还能拉远看太阳系；网页演示免安装，Windows 版可在[微软商店](https://apps.microsoft.com/detail/9N6HH77N1RQT)免费下载，GPLv3 开源 - [开源仓库](https://github.com/pwu2775-dev/Global-Geospatial-Intelligence-Platform)",
+      "status": "live",
+      "date": "2026-12-08",
+      "url": "https://ggip.dpdns.org/",
+      "author": "pwu2775-dev",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/pwu2775-dev"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "bb3e1652f0fb",
       "board": "main",
@@ -28321,6 +28340,25 @@
     }
   ],
   "game": [
+    {
+      "slug": "6249164c2c3c",
+      "board": "game",
+      "name": "世界之树 Eertree（the eertree）",
+      "intro": "无需登录的低多边形（Low-poly）几何油画风治愈系线上许愿与冥想网站，支持日夜切换、背景轻音乐与中英双语；许下的愿望“阅后即焚”，不会保存、不会上传、没人看得见，确认后化作微光滋养世界树成长",
+      "introMarkdown": "无需登录的低多边形（Low-poly）几何油画风治愈系线上许愿与冥想网站，支持日夜切换、背景轻音乐与中英双语；许下的愿望“阅后即焚”，不会保存、不会上传、没人看得见，确认后化作微光滋养世界树成长",
+      "status": "live",
+      "date": "2026-12-08",
+      "url": "https://eertree.com",
+      "author": "leonzheng88",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/leonzheng88"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "22e918bc71aa",
       "board": "game",
