@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-09T06:02:03.000Z",
-    "statsSyncedAt": "2026-12-09T06:02:03.000Z",
-    "upstreamSha": "e1b37680da5a7f66627a8f7b97a1a579985d1d90",
+    "contentSyncedAt": "2026-12-09T09:12:01.313Z",
+    "statsSyncedAt": "2026-12-09T09:12:01.313Z",
+    "upstreamSha": "af252cb0b506b8d6436d51e5fb2def251527f5e5",
     "counts": {
-      "main": 1491,
+      "main": 1493,
       "game": 222,
       "programmer": 523,
-      "total": 2236
+      "total": 2238
     }
   },
   "main": [
+    {
+      "slug": "c2042ec32ad5",
+      "board": "main",
+      "name": "Nano Banana 3",
+      "intro": "在线 AI 生图与图片编辑工具，输入文字生成图片，或上传照片用自然语言修改内容；支持多图参考、图片放大、物体提取、图层拆分、分层 SVG、深度与表面法线图，还能把短视频转成静图，并附可复制的提示词示例；新用户通过 Google 登录赠送 10 积分，可体验一次默认设置的标准 1K 生图或改图，后续按积分订阅",
+      "introMarkdown": "在线 AI 生图与图片编辑工具，输入文字生成图片，或上传照片用自然语言修改内容；支持多图参考、图片放大、物体提取、图层拆分、分层 SVG、深度与表面法线图，还能把短视频转成静图，并附可复制的提示词示例；新用户通过 Google 登录赠送 10 积分，可体验一次默认设置的标准 1K 生图或改图，后续按积分订阅",
+      "status": "live",
+      "date": "2026-12-09",
+      "url": "https://banananano3.com/",
+      "author": "Nano Banana 3 项目组",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ryantryor"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d791bd69e6db",
+      "board": "main",
+      "name": "跨境汇选 RealCNY",
+      "intro": "海外收款汇率与手续费计算器，输入收到的美元金额，按参考中间价自动扣掉汇率点差、非美卡附加费和提现保底费，算出进国内银行卡或支付宝的真实到手人民币，也能反算对外报价；支持手动改银行牌价，纯浏览器本地计算、免登录不上传账单，另附 14 家收款渠道的实测费率与开户条件对比（免费、无广告）",
+      "introMarkdown": "海外收款汇率与手续费计算器，输入收到的美元金额，按参考中间价自动扣掉汇率点差、非美卡附加费和提现保底费，算出进国内银行卡或支付宝的真实到手人民币，也能反算对外报价；支持手动改银行牌价，纯浏览器本地计算、免登录不上传账单，另附 14 家收款渠道的实测费率与开户条件对比（免费、无广告）",
+      "status": "live",
+      "date": "2026-12-09",
+      "url": "https://realcny.com",
+      "author": "mouheng2024",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mouheng2024"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "b349c17eb01a",
       "board": "main",
@@ -33714,8 +33752,8 @@
       "slug": "e0070184681d",
       "board": "programmer",
       "name": "okdata",
-      "intro": "给 AI 智能体和开发者用的社媒数据 API 和 MCP，覆盖抖音、小红书、公众号、视频号、B站、微博、快手、TikTok、X、YouTube 等 17 个平台约 200 个接口；按次付费，失败不扣费，新账号送 0.1 美元试用额度",
-      "introMarkdown": "给 AI 智能体和开发者用的社媒数据 API 和 MCP，覆盖抖音、小红书、公众号、视频号、B站、微博、快手、TikTok、X、YouTube 等 17 个平台约 200 个接口；按次付费，失败不扣费，新账号送 0.1 美元试用额度 - [源码与 SDK](https://github.com/okdataapi/okdata)",
+      "intro": "给 AI 智能体和开发者用的社媒数据 API 和 MCP，覆盖抖音、小红书、公众号、视频号、B站、微博、快手、TikTok、X、YouTube 等 69 个平台 510 个接口；一个 key 调用，按次付费，不用登录平台账号，新 key 自带 $0.20 试用额度",
+      "introMarkdown": "给 AI 智能体和开发者用的社媒数据 API 和 MCP，覆盖抖音、小红书、公众号、视频号、B站、微博、快手、TikTok、X、YouTube 等 69 个平台 510 个接口；一个 key 调用，按次付费，不用登录平台账号，新 key 自带 $0.20 试用额度 - [源码与 SDK](https://github.com/okdataapi/okdata)",
       "status": "live",
       "date": "2026-11-14",
       "url": "https://okdata.online/zh/",
