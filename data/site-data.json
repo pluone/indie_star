@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-09T16:06:45.982Z",
-    "statsSyncedAt": "2026-12-09T16:06:45.982Z",
-    "upstreamSha": "dc06156adcc9446ce3630c44afeb2b2a666baece",
+    "contentSyncedAt": "2026-12-09T22:06:59.542Z",
+    "statsSyncedAt": "2026-12-09T22:06:59.542Z",
+    "upstreamSha": "b05f36bcce5d970472c99764c435f3c37add5cf0",
     "counts": {
-      "main": 1481,
+      "main": 1482,
       "game": 223,
       "programmer": 523,
-      "total": 2227
+      "total": 2228
     }
   },
   "main": [
+    {
+      "slug": "58e5074dfaaf",
+      "board": "main",
+      "name": "LyricCut",
+      "intro": "记得副歌唱了哪几句时，可以直接选歌词行截取那段录音，微调开头和结尾后导出 MP3 或 WAV；剪辑在浏览器内完成，免注册",
+      "introMarkdown": "记得副歌唱了哪几句时，可以直接选歌词行截取那段录音，微调开头和结尾后导出 MP3 或 WAV；剪辑在浏览器内完成，免注册",
+      "status": "live",
+      "date": "2026-12-10",
+      "url": "https://lyriccut.app/",
+      "author": "mango111",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mango111"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "f445612535ae",
       "board": "main",
