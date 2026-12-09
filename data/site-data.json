@@ -1,16 +1,92 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-09T05:52:01.356Z",
-    "statsSyncedAt": "2026-12-09T05:52:01.356Z",
-    "upstreamSha": "95123f9fc853d2764d6e79b99eeb55b5c32c59c6",
+    "contentSyncedAt": "2026-12-09T05:57:00.632Z",
+    "statsSyncedAt": "2026-12-09T05:57:00.632Z",
+    "upstreamSha": "0e8f8846438ade84db48e5bb04f390569b772cb4",
     "counts": {
-      "main": 1502,
-      "game": 221,
+      "main": 1491,
+      "game": 222,
       "programmer": 523,
-      "total": 2246
+      "total": 2236
     }
   },
   "main": [
+    {
+      "slug": "b349c17eb01a",
+      "board": "main",
+      "name": "拾序待办",
+      "intro": "在微信里记下怕忘的小事，点「任务 → 新建」就能保存；还能开一轮 15 分钟专注，到点后由自己确认是否完成，记录只存在当前设备",
+      "introMarkdown": "在微信里记下怕忘的小事，点「任务 → 新建」就能保存；还能开一轮 15 分钟专注，到点后由自己确认是否完成，记录只存在当前设备 - [开发者自荐帖（含小程序码）](https://meta.appinn.net/t/topic/91567)",
+      "status": "live",
+      "date": "2026-12-09",
+      "url": "https://meta.appinn.net/t/topic/91567",
+      "author": "Joe",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/JoeWorkspace"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "47baa5b7893d",
+      "board": "main",
+      "name": "收藏搭子",
+      "intro": "Windows 和 macOS 收藏整理工具，把选中的小红书、B 站收藏导出为带原帖链接的 Markdown 笔记，配图保存在电脑里",
+      "introMarkdown": "Windows 和 macOS 收藏整理工具，把选中的小红书、B 站收藏导出为带原帖链接的 Markdown 笔记，配图保存在电脑里",
+      "status": "live",
+      "date": "2026-12-09",
+      "url": "https://product.aiprice.store/savault/",
+      "author": "lin113311221",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lin113311221"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b38f456d1255",
+      "board": "main",
+      "name": "表格拆分/合并小工具",
+      "intro": "把一张 CSV/XLSX 按行数或按班级、部门等列值拆成多份打包下载，或把多张表按表头对齐合并成一张；纯浏览器本地处理、文件不上传，免注册打开即用",
+      "introMarkdown": "把一张 CSV/XLSX 按行数或按班级、部门等列值拆成多份打包下载，或把多张表按表头对齐合并成一张；纯浏览器本地处理、文件不上传，免注册打开即用 - [源码](https://github.com/ka-ggg/table-split-merge)",
+      "status": "live",
+      "date": "2026-12-09",
+      "url": "https://ka-ggg.github.io/table-split-merge/",
+      "author": "happy",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ka-ggg"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "44ed939f35d9",
+      "board": "main",
+      "name": "Describe This Image",
+      "intro": "AI 图片描述工具，上传一张图或粘贴图片链接，得到详细描述、alt 文本或图注，支持 8 种语言，适合博客、电商配图和无障碍场景；免注册可试 1 张，Google 登录送 2 张",
+      "introMarkdown": "AI 图片描述工具，上传一张图或粘贴图片链接，得到详细描述、alt 文本或图注，支持 8 种语言，适合博客、电商配图和无障碍场景；免注册可试 1 张，Google 登录送 2 张",
+      "status": "live",
+      "date": "2026-12-09",
+      "url": "https://describethisimage.com/",
+      "author": "穆超",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/Markmu"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "ec3fdaa53cfe",
       "board": "main",
@@ -499,6 +575,25 @@
       "comments": 0
     },
     {
+      "slug": "1d7d6642d655",
+      "board": "main",
+      "name": "BrollBase",
+      "intro": "面向口播创作者与 AI 视频工作流的语义 4K/1080p 空镜库（346 条实拍剪辑素材 + 9:16 安全区预览 + 剧本自动配空镜）与 100 款纯浏览器可改字/改数据的透明底动效贴片（免登录导出 Alpha WebM / 4K MP4 / 透明 PNG 序列），支持 7 工具远程 MCP 直连 Claude Code / Cursor / Remotion",
+      "introMarkdown": "面向口播创作者与 AI 视频工作流的语义 4K/1080p 空镜库（346 条实拍剪辑素材 + 9:16 安全区预览 + 剧本自动配空镜）与 100 款纯浏览器可改字/改数据的透明底动效贴片（免登录导出 Alpha WebM / 4K MP4 / 透明 PNG 序列），支持 7 工具远程 MCP 直连 Claude Code / Cursor / Remotion - [100 款免费透明底动效库](https://brollbase.com/motion/?utm_source=github&utm_medium=1c7_indie&utm_campaign=brollbase_launch)",
+      "status": "live",
+      "date": "2026-12-07",
+      "url": "https://brollbase.com/?utm_source=github&utm_medium=1c7_indie&utm_campaign=brollbase_launch",
+      "author": "Yuchuan",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/15564412316-blip"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "60d2de6c9edd",
       "board": "main",
       "name": "根策 CenseRoot 出海算账工具箱",
@@ -851,8 +946,8 @@
       "slug": "e203252a448e",
       "board": "main",
       "name": "Klakk",
-      "intro": "在 Windows 打字时播放机械键盘风格的音效，可通过耳机听；支持 Windows 10/11 x64、ARM64，首启试用三天，之后 US$6.99 买断（另加适用税）",
-      "introMarkdown": "在 Windows 打字时播放机械键盘风格的音效，可通过耳机听；支持 Windows 10/11 x64、ARM64，首启试用三天，之后 US$6.99 买断（另加适用税）",
+      "intro": "在 Windows 打字时播放机械键盘风格的音效，可通过耳机听；支持 Windows 10/11 x64、ARM64，首启试用三天，之后 US$6.99 买断（另加适用税）；另有官网 Mac 版（DMG），支持 macOS 14 或更新版本（Apple 芯片和 Intel），与 Windows 版分别购买",
+      "introMarkdown": "在 Windows 打字时播放机械键盘风格的音效，可通过耳机听；支持 Windows 10/11 x64、ARM64，首启试用三天，之后 US$6.99 买断（另加适用税）；另有[官网 Mac 版（DMG）](https://tryklakk.com/zh/download/#website-mac)，支持 macOS 14 或更新版本（Apple 芯片和 Intel），与 Windows 版分别购买",
       "status": "live",
       "date": "2026-12-05",
       "url": "https://tryklakk.com/zh/windows/",
@@ -28063,302 +28158,28 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "b35165c94a1c",
-      "board": "main",
-      "name": "IndieCN",
-      "intro": "中文独立开发者简讯，每周精选 20~30 张核心资讯卡片",
-      "introMarkdown": "中文独立开发者简讯，每周精选 20~30 张核心资讯卡片",
-      "status": "live",
-      "date": "2026-04-16",
-      "url": "https://indiecn.app",
-      "author": "Sun(山东) -",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a70b84378ecc",
-      "board": "main",
-      "name": "Epochal",
-      "intro": "解决 AI 视频生成不一致和流程割裂问题的一站式创作工具。",
-      "introMarkdown": "解决 AI 视频生成不一致和流程割裂问题的一站式创作工具。",
-      "status": "live",
-      "date": "2026-04-16",
-      "url": "https://epochal.app",
-      "author": "Ivanvolt",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c6ad72efc9b0",
-      "board": "main",
-      "name": "imgpilot",
-      "intro": "对话生图，与以往的 prompt 生图不同，能够像聊天一样多轮迭代，逐步打磨出理想画面，支持上传参考图编辑或将 prompt 生成好的图片继续迭代，同时持续更新 prompts 库",
-      "introMarkdown": "对话生图，与以往的 prompt 生图不同，能够像聊天一样多轮迭代，逐步打磨出理想画面，支持上传参考图编辑或将 prompt 生成好的图片继续迭代，同时持续更新 prompts 库",
-      "status": "live",
-      "date": "2026-04-16",
-      "url": "https://imgpilot.app/",
-      "author": "WRCoding",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/WRCoding"
-        },
-        {
-          "label": "X",
-          "url": "https://x.com/seazon000"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "55a217dd44c6",
-      "board": "main",
-      "name": "SongFromShort",
-      "intro": "识别 YouTube Shorts 视频中播放的歌曲的网站",
-      "introMarkdown": "识别 YouTube Shorts 视频中播放的歌曲的网站",
-      "status": "live",
-      "date": "2026-04-16",
-      "url": "https://songfromshort.org",
-      "author": "labflying",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/labflying"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e4f827670e9f",
-      "board": "main",
-      "name": "gptimage2.art",
-      "intro": "基于浏览器的图像生成、编辑、放大与视觉转换一体化工作流，适用于快速创意生产、轻量实验和便捷访问常用工具。",
-      "introMarkdown": "基于浏览器的图像生成、编辑、放大与视觉转换一体化工作流，适用于快速创意生产、轻量实验和便捷访问常用工具。",
-      "status": "live",
-      "date": "2026-04-16",
-      "url": "https://gptimage2.art/",
-      "author": "businesszh",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/businesszh"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "fd53acdaaca0",
-      "board": "main",
-      "name": "Best HEIC to PNG Converter",
-      "intro": "将苹果 HEIC 格式图片转换为 PNG 格式，解决兼容性问题",
-      "introMarkdown": "将苹果 HEIC 格式图片转换为 PNG 格式，解决兼容性问题",
-      "status": "live",
-      "date": "2026-04-16",
-      "url": "https://heictopng.org/",
-      "author": "eileendai0505-boop",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/eileendai0505-boop"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "19d969cb78e8",
-      "board": "main",
-      "name": "audjust.ai",
-      "intro": "智能音频编辑与 AI 音乐生成工具，帮助处理音频文件（智能缩短歌曲、延长音频、寻找完美无缝循环）并从文字描述、歌词或图片生成完整音乐轨道。支持多种风格，内置 MIDI 编辑器、音轨分离、Lo-fi 转换等专业工具。",
-      "introMarkdown": "智能音频编辑与 AI 音乐生成工具，帮助处理音频文件（智能缩短歌曲、延长音频、寻找完美无缝循环）并从文字描述、歌词或图片生成完整音乐轨道。支持多种风格，内置 MIDI 编辑器、音轨分离、Lo-fi 转换等专业工具。",
-      "status": "live",
-      "date": "2026-04-16",
-      "url": "https://audjust.ai/",
-      "author": "xinhuokeji",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xinhuokeji"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "39209ab4078e",
-      "board": "main",
-      "name": "AI快讯助手",
-      "intro": "每日 AI 资讯，实时更新",
-      "introMarkdown": "每日 AI 资讯，实时更新",
-      "status": "live",
-      "date": "2026-04-16",
-      "url": "https://nav.chatgpt-plus.top/",
-      "author": "MaynorAI (深圳) AI快讯助手",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "564a75c8d331",
-      "board": "main",
-      "name": "Frame.Extractor",
-      "intro": "多样化隐私安全的 Web 提取视频帧工具",
-      "introMarkdown": "多样化隐私安全的 Web 提取视频帧工具",
-      "status": "live",
-      "date": "2026-04-16",
-      "url": "https://frame-extractor.app",
-      "author": "Chaoc2624",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Chaoc2624"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1d54ce412eb2",
-      "board": "main",
-      "name": "SpokenType",
-      "intro": "AI 智能语音协作工具，支持实时翻译、语音转文字、口语优化、上下文理解与智能回复、个性化词典及多语言切换",
-      "introMarkdown": "AI 智能语音协作工具，支持实时翻译、语音转文字、口语优化、上下文理解与智能回复、个性化词典及多语言切换",
-      "status": "live",
-      "date": "2026-04-16",
-      "url": "https://spokentype.com",
-      "author": "Gierry",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Gierry"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a5ccc15e3b65",
-      "board": "main",
-      "name": "imagepromptify.com",
-      "intro": "图片转描述提示工具",
-      "introMarkdown": "图片转描述提示工具",
-      "status": "live",
-      "date": "2026-04-16",
-      "url": "https://imagepromptify.com",
-      "author": "Frankenjoy123",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Frankenjoy123"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8a534c9060e4",
-      "board": "main",
-      "name": "LTX 2 AI Video Generator",
-      "intro": "AI 视频生成器，可将创意提示即时转换为高质量视频",
-      "introMarkdown": "AI 视频生成器，可将创意提示即时转换为高质量视频",
-      "status": "live",
-      "date": "2026-04-16",
-      "url": "https://ltxvideo.org/",
-      "author": "hebrewbear",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hebrewbear"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "db4089014a3b",
-      "board": "main",
-      "name": "Grok Video",
-      "intro": "将想象转化为视频的 AI 视频生成网站",
-      "introMarkdown": "将想象转化为视频的 AI 视频生成网站",
-      "status": "live",
-      "date": "2026-04-16",
-      "url": "https://grokvideo.pro/",
-      "author": "hebrewbear",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hebrewbear"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3edd9912f189",
-      "board": "main",
-      "name": "Listing诊断器",
-      "intro": "免费在线跨境电商 Listing 质量分析工具，支持亚马逊/速卖通/Shopify，检测标题长度、关键词密度、卖点结构，给出优化建议。纯浏览器端处理，无需注册，数据不上传。",
-      "introMarkdown": "免费在线跨境电商 Listing 质量分析工具，支持亚马逊/速卖通/Shopify，检测标题长度、关键词密度、卖点结构，给出优化建议。纯浏览器端处理，无需注册，数据不上传。",
-      "status": "live",
-      "date": "2026-04-16",
-      "url": "https://yifanyifan897645.github.io/listing-analyzer/",
-      "author": "Listing诊断器团队",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/yifanyifan897645"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "aa9cfa663036",
-      "board": "main",
-      "name": "ImagePromptify",
-      "intro": "最好用的图片转描述提示工具",
-      "introMarkdown": "最好用的图片转描述提示工具",
-      "status": "live",
-      "date": "2026-04-16",
-      "url": "https://imagepromptify.com/",
-      "author": "Joey",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Frankenjoy123"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2b7645e0b7b0",
-      "board": "main",
-      "name": "思畅 AI",
-      "intro": "私密、无审查、本地优先的中文AI对话",
-      "introMarkdown": "私密、无审查、本地优先的中文AI对话",
-      "status": "live",
-      "date": "2026-04-16",
-      "url": "https://sichang.xyz/",
-      "author": "largepuma",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/largepuma"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "1c068841bf1d",
+      "board": "game",
+      "name": "Bet On My Year",
+      "intro": "2027 跨年预言宾果（Prophecy Bingo）免登录互动游戏站，支持创建 5×5 年度预言卡、刮刮乐开奖、好友押注与 9:16 分享海报导出",
+      "introMarkdown": "2027 跨年预言宾果（Prophecy Bingo）免登录互动游戏站，支持创建 5×5 年度预言卡、刮刮乐开奖、好友押注与 9:16 分享海报导出",
+      "status": "live",
+      "date": "2026-12-09",
+      "url": "https://betonmyyear.com/",
+      "author": "Titanicccc",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Titanicccc"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "6249164c2c3c",
       "board": "game",
@@ -32473,7 +32294,7 @@
       "intro": "OpenAI 兼容的大模型接口，目前只提供 Qwen4（模型 id：qwen4-35b-a3b-ud-q4_k_xl），登录后创建令牌，把接口地址填成 https://newapi.slaman.cn/v1 即可调用；免费提供，自愿捐赠，服务资源有限，效果可能不稳定",
       "introMarkdown": "OpenAI 兼容的大模型接口，目前只提供 Qwen4（模型 id：qwen4-35b-a3b-ud-q4_k_xl），登录后创建令牌，把接口地址填成 https://newapi.slaman.cn/v1 即可调用；免费提供，自愿捐赠，服务资源有限，效果可能不稳定",
       "status": "live",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "url": "https://newapi.slaman.cn/",
       "author": "slamancn",
       "authorLinks": [
@@ -32492,7 +32313,7 @@
       "intro": "AI 编码终端桌面状态浮窗工具，在屏幕右上角 56 px 置顶展示 DeepSeek Harness、Claude Code、OpenCode 和 Antigravity 会话的运行、等待与异常状态，免登录、零遥测，Windows 便携包约 4.58 MiB（支持 Scoop 安装，另提供 Linux/macOS 构建与 MIT 源码）",
       "introMarkdown": "AI 编码终端桌面状态浮窗工具，在屏幕右上角 56 px 置顶展示 DeepSeek Harness、Claude Code、OpenCode 和 Antigravity 会话的运行、等待与异常状态，免登录、零遥测，Windows 便携包约 4.58 MiB（支持 Scoop 安装，另提供 Linux/macOS 构建与 MIT 源码） - [安装包与发布页](https://github.com/jjjjjjjjnnjnn/ai-terminal-pet/releases/tag/pet-v1.0.24)",
       "status": "live",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "url": "https://github.com/jjjjjjjjnnjnn/ai-terminal-pet",
       "author": "jjjjjjjjnnjnn",
       "authorLinks": [
