@@ -1,16 +1,111 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-09T09:12:01.313Z",
-    "statsSyncedAt": "2026-12-09T09:12:01.313Z",
-    "upstreamSha": "af252cb0b506b8d6436d51e5fb2def251527f5e5",
+    "contentSyncedAt": "2026-12-09T16:06:45.982Z",
+    "statsSyncedAt": "2026-12-09T16:06:45.982Z",
+    "upstreamSha": "dc06156adcc9446ce3630c44afeb2b2a666baece",
     "counts": {
-      "main": 1493,
-      "game": 222,
+      "main": 1481,
+      "game": 223,
       "programmer": 523,
-      "total": 2238
+      "total": 2227
     }
   },
   "main": [
+    {
+      "slug": "f445612535ae",
+      "board": "main",
+      "name": "AI Face Swap Live",
+      "intro": "浏览器内实时换脸工具，上传一张正面照并打开摄像头，就能把自己实时换成照片里的人，头部转动、表情和口型都保留；全程在云端跑，无需安装也无需显卡，Windows 与 Mac（含 Apple Silicon）用 Chrome 或 Edge 都能跑，可经 OBS 窗口采集推流到 Twitch、Kick、YouTube Live；注册送 60 秒免费额度、不绑卡",
+      "introMarkdown": "浏览器内实时换脸工具，上传一张正面照并打开摄像头，就能把自己实时换成照片里的人，头部转动、表情和口型都保留；全程在云端跑，无需安装也无需显卡，Windows 与 Mac（含 Apple Silicon）用 Chrome 或 Edge 都能跑，可经 OBS 窗口采集推流到 Twitch、Kick、YouTube Live；注册送 60 秒免费额度、不绑卡 - [更多介绍](https://aifaceswaplive.net/face-swap-for-streaming)",
+      "status": "live",
+      "date": "2026-12-10",
+      "url": "https://aifaceswaplive.net/",
+      "author": "Jordan",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Frio99"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e71ebf345628",
+      "board": "main",
+      "name": "ShotGuard Studio",
+      "intro": "AI 视频运镜提示词防废片体检与改写工具，粘贴即梦、可灵、Runway、Sora、Veo 或海螺的提示词，5 毫秒查出假变焦 2D 裁切、多轴运镜冲突和动作叠罗汉等 10 类废片隐患并一键改写；内置 30+ 中英双语电影运镜词库和角色三视图锁脸生成器，纯浏览器本地运行、免费无需注册，另附开源 Edge/Chrome/Firefox 浏览器插件",
+      "introMarkdown": "AI 视频运镜提示词防废片体检与改写工具，粘贴即梦、可灵、Runway、Sora、Veo 或海螺的提示词，5 毫秒查出假变焦 2D 裁切、多轴运镜冲突和动作叠罗汉等 10 类废片隐患并一键改写；内置 30+ 中英双语电影运镜词库和角色三视图锁脸生成器，纯浏览器本地运行、免费无需注册，另附开源 Edge/Chrome/Firefox 浏览器插件 - [更多介绍](https://github.com/287523023qq-hue/camera-prompt-quickcheck)",
+      "status": "live",
+      "date": "2026-12-10",
+      "url": "https://287523023qq-hue.github.io/ai-cinematic-skills/",
+      "author": "郭鹏",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/287523023qq-hue"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ad8b19bbc7b4",
+      "board": "main",
+      "name": "TwiClip 视频保存工具",
+      "intro": "免费保存 X / Twitter 的公开视频，粘贴帖子链接即可拿到下载链接；视频由原站提供，原帖被删除、转为私密或源链接过期后下载链接可能失效。同域的发现页与排行榜另有按日榜、周榜、近 30 天浏览的热门视频，含仅限成年人访问的内容",
+      "introMarkdown": "免费保存 X / Twitter 的公开视频，粘贴帖子链接即可拿到下载链接；视频由原站提供，原帖被删除、转为私密或源链接过期后下载链接可能失效。同域的发现页与排行榜另有按日榜、周榜、近 30 天浏览的热门视频，含仅限成年人访问的内容",
+      "status": "live",
+      "date": "2026-12-10",
+      "url": "https://twiclip.app/?lang=zh-CN#save",
+      "author": "TwiClip 团队",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/XHExcaliburMorgan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6c971e468137",
+      "board": "main",
+      "name": "CardPress",
+      "intro": "Markdown 转 2x 高清知识卡片与轮播图工具，内置 6 套出版级主题、9 种语义版式与 4 种画幅（小红书 3:4 / X 16:9 / 竖屏 9:16 / 公众号长图），中文、代码与指标零乱码；纯浏览器离线导出、免注册不上传，MIT 开源并附零 pip 命令行与 Agent Skill",
+      "introMarkdown": "Markdown 转 2x 高清知识卡片与轮播图工具，内置 6 套出版级主题、9 种语义版式与 4 种画幅（小红书 3:4 / X 16:9 / 竖屏 9:16 / 公众号长图），中文、代码与指标零乱码；纯浏览器离线导出、免注册不上传，MIT 开源并附零 pip 命令行与 Agent Skill - [源码](https://github.com/hanlin-luo/cardpress)",
+      "status": "live",
+      "date": "2026-12-10",
+      "url": "https://hanlin-luo.github.io/cardpress/",
+      "author": "hanlin-luo",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hanlin-luo"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e4b834101fa9",
+      "board": "main",
+      "name": "八字排盘计算器 BaZi Chart Calculator",
+      "intro": "免费八字排盘工具，只填出生日期就能排出年月日三柱、日主和五行分布，补上出生时间与城市即得完整四柱，可选按真太阳时校正；免注册，排盘在浏览器本地计算，有英文和繁体中文两版；完整六部分解读与无水印命盘视频为 $9.90 付费解锁",
+      "introMarkdown": "免费八字排盘工具，只填出生日期就能排出年月日三柱、日主和五行分布，补上出生时间与城市即得完整四柱，可选按真太阳时校正；免注册，排盘在浏览器本地计算，有英文和繁体中文两版；完整六部分解读与无水印命盘视频为 $9.90 付费解锁",
+      "status": "live",
+      "date": "2026-12-10",
+      "url": "https://bazichartcalculator.com/zh-hant",
+      "author": "BaZi Chart Calculator 项目组",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/stone16"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "c2042ec32ad5",
       "board": "main",
@@ -27883,322 +27978,28 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "072f62211cf5",
-      "board": "main",
-      "name": "ai-application-roadmap",
-      "intro": "追踪 AI 应用工程演进的双语路线图，记录 MCP、Function Calling、Multi-agent 等技术的落地时间线、是否被吸收/过时/换名词",
-      "introMarkdown": "追踪 AI 应用工程演进的双语路线图，记录 MCP、Function Calling、Multi-agent 等技术的落地时间线、是否被吸收/过时/换名词",
-      "status": "live",
-      "date": "2026-04-22",
-      "url": "https://qiuner.github.io/ai-application-roadmap/zh/",
-      "author": "Qiuner",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Qiuner"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e1074a10e2bd",
-      "board": "main",
-      "name": "claude-nexus",
-      "intro": "Claude.ai 增强插件，支持对话文件夹管理、时间线导航、Prompt 库和对话导出",
-      "introMarkdown": "Claude.ai 增强插件，支持对话文件夹管理、时间线导航、Prompt 库和对话导出",
-      "status": "live",
-      "date": "2026-04-22",
-      "url": "https://chromewebstore.google.com/detail/claude-nexus/mjlaeohblnaalakaflnchcmpoojjejka",
-      "author": "Qiuner",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Qiuner"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7bc058e9890c",
-      "board": "main",
-      "name": "AI Image Editor",
-      "intro": "AI 修图与图片生成工具，支持抠图、消除、放大、风格化和基于提示词的图片编辑，并提供 ChatGPT Image 2 免费体验",
-      "introMarkdown": "AI 修图与图片生成工具，支持抠图、消除、放大、风格化和基于提示词的图片编辑，并提供 [ChatGPT Image 2](https://ai-image-editor.io/chatgpt-image-2) 免费体验",
-      "status": "live",
-      "date": "2026-04-22",
-      "url": "https://ai-image-editor.io",
-      "author": "bytevirts",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/bytevirts"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9c8c6b085105",
-      "board": "main",
-      "name": "HTML 版 PPT",
-      "intro": "多 Agent 协作架构，大纲专家负责搭建逻辑骨架，主题专家负责打磨视觉风格，设计师负责把每一页渲染成精致的 HTML 代码。",
-      "introMarkdown": "多 Agent 协作架构，大纲专家负责搭建逻辑骨架，主题专家负责打磨视觉风格，设计师负责把每一页渲染成精致的 HTML 代码。",
-      "status": "live",
-      "date": "2026-04-22",
-      "url": "https://ppt.metatool.chat/",
-      "author": "weipengfei",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "637a9ab643ac",
-      "board": "main",
-      "name": "Square Face Generator",
-      "intro": "免费在线生成方形可爱头像，200+ 选项，实时预览，纯浏览器运行，无需注册，比 Flash 版快 10 倍。",
-      "introMarkdown": "免费在线生成方形可爱头像，200+ 选项，实时预览，纯浏览器运行，无需注册，比 Flash 版快 10 倍。",
-      "status": "live",
-      "date": "2026-04-22",
-      "url": "https://squareface.me/",
-      "author": "fishisnow",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/fishisnow"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f5c0c2a8e361",
-      "board": "main",
-      "name": "Pdf To MD Converter",
-      "intro": "PDF 转 Markdown 在线转换工具（免费）, 快速且精准地把 PDF 文件转换成简洁的 Markdown 格式。",
-      "introMarkdown": "PDF 转 Markdown 在线转换工具（免费）, 快速且精准地把 PDF 文件转换成简洁的 Markdown 格式。",
-      "status": "live",
-      "date": "2026-04-22",
-      "url": "http://mdpdf.net/",
-      "author": "fishisnow",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/fishisnow"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "74abfa32a5b3",
-      "board": "main",
-      "name": "Stock Scope",
-      "intro": "在一个平台中，快速看清投资机会、市场宽度、今日强势榜单。",
-      "introMarkdown": "在一个平台中，快速看清投资机会、市场宽度、今日强势榜单。",
-      "status": "live",
-      "date": "2026-04-22",
-      "url": "https://invest.fishisnow.xyz/",
-      "author": "fishisnow",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/fishisnow"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "dbdcee493e15",
-      "board": "main",
-      "name": "Basevolt",
-      "intro": "本地优先的 AI 数据库管理客户端。连接数据库，一键生成 Notion 风格的管理后台，承包你所有 Vibe Coding 项目的 CRUD。",
-      "introMarkdown": "本地优先的 AI 数据库管理客户端。连接数据库，一键生成 Notion 风格的管理后台，承包你所有 Vibe Coding 项目的 CRUD。",
-      "status": "live",
-      "date": "2026-04-22",
-      "url": "https://basevolt.app",
-      "author": "kiddyu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/kiddyuchina"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b6ef32a44d0d",
-      "board": "main",
-      "name": "PlayByFingering",
-      "intro": "面向初学者的指法歌曲练习站，支持 12 孔陶笛、竖笛和 Tin Whistle，提供按歌曲整理的字母谱、简谱和指法图页面。",
-      "introMarkdown": "面向初学者的指法歌曲练习站，支持 12 孔陶笛、竖笛和 Tin Whistle，提供按歌曲整理的字母谱、简谱和指法图页面。",
-      "status": "live",
-      "date": "2026-04-21",
-      "url": "https://www.playbyfingering.com",
-      "author": "Yuning",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b2bc0c519569",
-      "board": "main",
-      "name": "LoRA AI",
-      "intro": "在几秒内创建令人惊叹的 AI 图像",
-      "introMarkdown": "在几秒内创建令人惊叹的 AI 图像",
-      "status": "live",
-      "date": "2026-04-21",
-      "url": "https://loraai.me",
-      "author": "zhaomario1",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zhaomario1"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c4e6ed4cab0e",
-      "board": "main",
-      "name": "aighostface.org",
-      "intro": "Ghostface AI 生成器，将照片转换为 90 年代恐怖风格",
-      "introMarkdown": "Ghostface AI 生成器，将照片转换为 90 年代恐怖风格",
-      "status": "live",
-      "date": "2026-04-21",
-      "url": "https://aighostface.org/",
-      "author": "zhaomario1",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zhaomario1"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1ce0bae86370",
-      "board": "main",
-      "name": "Destiny Matrix",
-      "intro": "生成命运矩阵图表，并用 AI 解读结果",
-      "introMarkdown": "生成命运矩阵图表，并用 AI 解读结果",
-      "status": "live",
-      "date": "2026-04-21",
-      "url": "https://destinymatrix.ai",
-      "author": "ouy35521-beep",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ouy35521-beep"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1f3294fafffe",
-      "board": "main",
-      "name": "Nano Banana Free",
-      "intro": "图像编辑与视频生成工作台，支持产品图精修、人像润色、背景替换和视频生成，并在一个工作流里整合多个 AI 工具。",
-      "introMarkdown": "图像编辑与视频生成工作台，支持产品图精修、人像润色、背景替换和视频生成，并在一个工作流里整合多个 AI 工具。",
-      "status": "live",
-      "date": "2026-04-21",
-      "url": "https://nanobananafree.org",
-      "author": "bytevirts",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/bytevirts"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9209cd608f5d",
-      "board": "main",
-      "name": "Nano Banana Labs",
-      "intro": "AI 老照片修复与图像增强工具，上传旧照片或低分辨率图像，自动修复划痕、还原清晰度，支持人像增强与色彩优化，无需注册即可使用。",
-      "introMarkdown": "AI 老照片修复与图像增强工具，上传旧照片或低分辨率图像，自动修复划痕、还原清晰度，支持人像增强与色彩优化，无需注册即可使用。",
-      "status": "live",
-      "date": "2026-04-21",
-      "url": "https://nanobananalabs.io",
-      "author": "futurearrived",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/futurearrived"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7ac67d58c524",
-      "board": "main",
-      "name": "GPTIMG2 AI",
-      "intro": "面向真实创作流程的 AI 图像与视频生成平台，支持产品视觉、海报素材、图内文字生成、参考图修订，以及从静态图延展到视频工作流。",
-      "introMarkdown": "面向真实创作流程的 AI 图像与视频生成平台，支持产品视觉、海报素材、图内文字生成、参考图修订，以及从静态图延展到视频工作流。",
-      "status": "live",
-      "date": "2026-04-18",
-      "url": "https://gptimg2.ai",
-      "author": "erickkkyt",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/erickkkyt"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0a837b602317",
-      "board": "main",
-      "name": "AI 对撞机",
-      "intro": "大模型同屏比拼 Chrome 插件，内置裁判自动归纳终极答案",
-      "introMarkdown": "大模型同屏比拼 Chrome 插件，内置裁判自动归纳终极答案",
-      "status": "live",
-      "date": "2026-04-17",
-      "url": "https://null-object-0000.github.io/ai-clash/",
-      "author": "null-object-0000",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/null-object-0000/ai-clash"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "477e3f37cf1c",
-      "board": "main",
-      "name": "Wan AI",
-      "intro": "AI 视频生成器，可将文本或图像转换为视频",
-      "introMarkdown": "AI 视频生成器，可将文本或图像转换为视频",
-      "status": "live",
-      "date": "2026-04-17",
-      "url": "https://wanai.dev/",
-      "author": "zongguowu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zongguowu"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "223182061ef3",
+      "board": "game",
+      "name": "Batter Hurry!",
+      "intro": "英语每日网页问答小游戏，用键盘回答五道常识题，答得越快救下的煎饼越多，答错可以接着试、卡住能要提示或跳过；题目按纽约时间午夜换成新的一套，答完可复制成绩，也能不计分重玩同一套题（免费、免注册）",
+      "introMarkdown": "英语每日网页问答小游戏，用键盘回答五道常识题，答得越快救下的煎饼越多，答错可以接着试、卡住能要提示或跳过；题目按纽约时间午夜换成新的一套，答完可复制成绩，也能不计分重玩同一套题（免费、免注册）",
+      "status": "live",
+      "date": "2026-12-10",
+      "url": "https://webgamesdaily.com/batter-hurry",
+      "author": "Web Games Daily",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/cdg18703860154-lang"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "1c068841bf1d",
       "board": "game",
