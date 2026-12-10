@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-10T10:06:44.830Z",
-    "statsSyncedAt": "2026-12-10T10:06:44.830Z",
-    "upstreamSha": "63ca385fd6514a28d3832ff5e59676e7ecefc93b",
+    "contentSyncedAt": "2026-12-10T13:07:28.253Z",
+    "statsSyncedAt": "2026-12-10T13:07:28.253Z",
+    "upstreamSha": "23d1f8bdec28e6bbe6963ea631ace69d01eec2a7",
     "counts": {
-      "main": 1484,
+      "main": 1483,
       "game": 223,
       "programmer": 527,
-      "total": 2234
+      "total": 2233
     }
   },
   "main": [
@@ -63,25 +63,6 @@
         {
           "label": "GitHub",
           "url": "https://github.com/mango111"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f445612535ae",
-      "board": "main",
-      "name": "AI Face Swap Live",
-      "intro": "浏览器内实时换脸工具，上传一张正面照并打开摄像头，就能把自己实时换成照片里的人，头部转动、表情和口型都保留；全程在云端跑，无需安装也无需显卡，Windows 与 Mac（含 Apple Silicon）用 Chrome 或 Edge 都能跑，可经 OBS 窗口采集推流到 Twitch、Kick、YouTube Live；注册送 60 秒免费额度、不绑卡",
-      "introMarkdown": "浏览器内实时换脸工具，上传一张正面照并打开摄像头，就能把自己实时换成照片里的人，头部转动、表情和口型都保留；全程在云端跑，无需安装也无需显卡，Windows 与 Mac（含 Apple Silicon）用 Chrome 或 Edge 都能跑，可经 OBS 窗口采集推流到 Twitch、Kick、YouTube Live；注册送 60 秒免费额度、不绑卡 - [更多介绍](https://aifaceswaplive.net/face-swap-for-streaming)",
-      "status": "live",
-      "date": "2026-12-10",
-      "url": "https://aifaceswaplive.net/",
-      "author": "Jordan",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/Frio99"
         }
       ],
       "likes": 0,
