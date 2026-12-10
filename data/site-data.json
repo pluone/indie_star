@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-09T22:06:59.542Z",
-    "statsSyncedAt": "2026-12-09T22:06:59.542Z",
-    "upstreamSha": "b05f36bcce5d970472c99764c435f3c37add5cf0",
+    "contentSyncedAt": "2026-12-10T01:36:59.756Z",
+    "statsSyncedAt": "2026-12-10T01:36:59.756Z",
+    "upstreamSha": "75c8cd0d68cc0f4a292c96a3cbc39bbd5560104a",
     "counts": {
       "main": 1482,
       "game": 223,
-      "programmer": 523,
-      "total": 2228
+      "programmer": 524,
+      "total": 2229
     }
   },
   "main": [
@@ -4586,7 +4586,7 @@
         }
       ],
       "likes": 0,
-      "comments": 1
+      "comments": 0
     },
     {
       "slug": "f430e9aa8a5b",
@@ -32145,6 +32145,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "39963d3dd8e8",
+      "board": "programmer",
+      "name": "Verre",
+      "intro": "约 14 MB 的原生 Rust + 系统 WebView 桌面与网页客户端，将本机已安装登录的 Claude Code、Codex、Devin、Kiro、Antigravity 等 22 种 AI 编程命令行工具收进同一窗口，零系统提示词与 MCP 注入（提供原始 JSON 日志逐行核验），支持跨工具只读历史搜索、父子会话并排查看、局域网/Tailscale 手机远控批权限与离线语音输入，MIT 开源（Windows / macOS / Linux）",
+      "introMarkdown": "约 14 MB 的原生 Rust + 系统 WebView 桌面与网页客户端，将本机已安装登录的 Claude Code、Codex、Devin、Kiro、Antigravity 等 22 种 AI 编程命令行工具收进同一窗口，零系统提示词与 MCP 注入（提供原始 JSON 日志逐行核验），支持跨工具只读历史搜索、父子会话并排查看、局域网/Tailscale 手机远控批权限与离线语音输入，MIT 开源（Windows / macOS / Linux） - [下载](https://github.com/EveningStudy/verre/releases)",
+      "status": "live",
+      "date": "2026-12-10",
+      "url": "https://github.com/EveningStudy/verre",
+      "author": "EveningStudy",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/EveningStudy"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "400ca3526d62",
       "board": "programmer",
