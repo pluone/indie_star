@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-10T01:36:59.756Z",
-    "statsSyncedAt": "2026-12-10T01:36:59.756Z",
-    "upstreamSha": "75c8cd0d68cc0f4a292c96a3cbc39bbd5560104a",
+    "contentSyncedAt": "2026-12-10T04:16:56.489Z",
+    "statsSyncedAt": "2026-12-10T04:16:56.489Z",
+    "upstreamSha": "69c9fbde06893c45a0c863b4123714b7aff057ab",
     "counts": {
       "main": 1482,
       "game": 223,
-      "programmer": 524,
-      "total": 2229
+      "programmer": 525,
+      "total": 2230
     }
   },
   "main": [
@@ -32145,6 +32145,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "3063f9dc64e3",
+      "board": "programmer",
+      "name": "BosAPI 企业 AI 安全网关",
+      "intro": "开源、自托管的大模型与 AI 编程安全网关（Go + React，一行 Docker 命令私有化部署），将上游供应商 API Key 与官方订阅 OAuth 留在自有服务器，按团队签发受限网关 Key 并管控 Claude Code、Codex、Cursor 等客户端的可用模型、QPS 与周期额度，内置 50 ms 同步敏感凭证脱敏审计与 3 款浏览器本地免登录测试工具，0% Token 抽成（MIT 社区版免费）",
+      "introMarkdown": "开源、自托管的大模型与 AI 编程安全网关（Go + React，一行 Docker 命令私有化部署），将上游供应商 API Key 与官方订阅 OAuth 留在自有服务器，按团队签发受限网关 Key 并管控 Claude Code、Codex、Cursor 等客户端的可用模型、QPS 与周期额度，内置 50 ms 同步敏感凭证脱敏审计与 3 款浏览器本地免登录测试工具，0% Token 抽成（MIT 社区版免费） - [开源仓库](https://github.com/varium-ai/bosapi)",
+      "status": "live",
+      "date": "2026-12-10",
+      "url": "https://bosapi.net/",
+      "author": "BosAPI 团队",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/varium-ai"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "39963d3dd8e8",
       "board": "programmer",
