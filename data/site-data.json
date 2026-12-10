@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-10T09:09:47.026Z",
-    "statsSyncedAt": "2026-12-10T09:09:47.026Z",
-    "upstreamSha": "69c9fbde06893c45a0c863b4123714b7aff057ab",
+    "contentSyncedAt": "2026-12-10T10:06:44.830Z",
+    "statsSyncedAt": "2026-12-10T10:06:44.830Z",
+    "upstreamSha": "63ca385fd6514a28d3832ff5e59676e7ecefc93b",
     "counts": {
-      "main": 1482,
+      "main": 1484,
       "game": 223,
-      "programmer": 525,
-      "total": 2230
+      "programmer": 527,
+      "total": 2234
     }
   },
   "main": [
+    {
+      "slug": "17f251dfd9fc",
+      "board": "main",
+      "name": "初雪",
+      "intro": "让 Mac 桌面跟着季节和节日变的菜单栏应用。冬天雪积在 Dock 和窗口顶上，Dock 上住着会打雪仗的雪人；跨年零点，桌面上的光点从 10 倒数，变成 2027，烟花升起；后面还有新春醒狮、花吹雪、花火大会、七夕和中秋。下雪和节日当天免费，收藏版 ¥1.99，MIT 开源",
+      "introMarkdown": "让 Mac 桌面跟着季节和节日变的菜单栏应用。冬天雪积在 Dock 和窗口顶上，Dock 上住着会打雪仗的雪人；跨年零点，桌面上的光点从 10 倒数，变成 2027，烟花升起；后面还有新春醒狮、花吹雪、花火大会、七夕和中秋。下雪和节日当天免费，收藏版 ¥1.99，MIT 开源 - [更多介绍](https://github.com/billpwchan/chuxue)",
+      "status": "live",
+      "date": "2026-12-10",
+      "url": "https://chuxue.billpwchan.art/?ref=1c7",
+      "author": "Bill Chan",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/billpwchan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ffbe25cabdd5",
+      "board": "main",
+      "name": "拓元AI",
+      "intro": "一句话成片，全自动拆解剧本、场景、人物、道具、分镜图，专业的 AI 视频制作平台",
+      "introMarkdown": "一句话成片，全自动拆解剧本、场景、人物、道具、分镜图，专业的 AI 视频制作平台 - [打开团队短片《高燃打斗》的制作画布](https://tuoyuanai.com/inspiration/42?view=process)",
+      "status": "live",
+      "date": "2026-12-10",
+      "url": "https://tuoyuanai.com/",
+      "author": "拓元AI团队",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/arbitrarystone"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "58e5074dfaaf",
       "board": "main",
@@ -32145,6 +32183,39 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "4938a3ca20f4",
+      "board": "programmer",
+      "name": "Super Agent",
+      "intro": "常驻 AI 助手，把任务交给你自己电脑上已登录的 Claude Code 或 Codex 去完成，在浏览器（含手机）里聊天、审批改动和命令，文件留在本机；免费版可连接电脑使用，Pro 版 $14.90/月 增加 24 小时助手、微信和 Telegram 控制及定时任务",
+      "introMarkdown": "常驻 AI 助手，把任务交给你自己电脑上已登录的 Claude Code 或 Codex 去完成，在浏览器（含手机）里聊天、审批改动和命令，文件留在本机；免费版可连接电脑使用，Pro 版 $14.90/月 增加 24 小时助手、微信和 Telegram 控制及定时任务",
+      "status": "live",
+      "date": "2026-12-10",
+      "url": "https://super-agent.team/",
+      "author": "Super Agent 团队",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "01e7a1ddf94b",
+      "board": "programmer",
+      "name": "OneTag",
+      "intro": "把机器人拉进 Telegram 群、Discord 或 Slack 频道，在自己的 Claude Code 会话里跑一条命令，群里的人直接提问就由你电脑上正在干活的那个会话回答，不用 @，同事什么都不用装；中转服务可自部署，MIT 开源",
+      "introMarkdown": "把机器人拉进 Telegram 群、Discord 或 Slack 频道，在自己的 Claude Code 会话里跑一条命令，群里的人直接提问就由你电脑上正在干活的那个会话回答，不用 @，同事什么都不用装；中转服务可自部署，MIT 开源 - [开源仓库](https://github.com/fengyiqicoder/onetag)",
+      "status": "live",
+      "date": "2026-12-10",
+      "url": "https://onetagai.com/cn",
+      "author": "FengYQ",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fengyiqicoder"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "3063f9dc64e3",
       "board": "programmer",
