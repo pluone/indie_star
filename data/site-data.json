@@ -1,16 +1,111 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-10T13:07:28.253Z",
-    "statsSyncedAt": "2026-12-10T13:07:28.253Z",
-    "upstreamSha": "23d1f8bdec28e6bbe6963ea631ace69d01eec2a7",
+    "contentSyncedAt": "2026-12-10T21:41:52.034Z",
+    "statsSyncedAt": "2026-12-10T21:41:52.034Z",
+    "upstreamSha": "85d2649103f4ab18c90331062e49079cb81be402",
     "counts": {
-      "main": 1483,
+      "main": 1488,
       "game": 223,
-      "programmer": 527,
-      "total": 2233
+      "programmer": 528,
+      "total": 2239
     }
   },
   "main": [
+    {
+      "slug": "ea63ce027c89",
+      "board": "main",
+      "name": "FreeTCF",
+      "intro": "TCF Canada 法语考试备考网站，提供听力和阅读模考、AI 写作批改及口语反馈",
+      "introMarkdown": "TCF Canada 法语考试备考网站，提供听力和阅读模考、AI 写作批改及口语反馈",
+      "status": "live",
+      "date": "2026-12-11",
+      "url": "https://freetcf.com/",
+      "author": "Quincy",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Quincy515"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "04d9d30207b7",
+      "board": "main",
+      "name": "MakeGridfinity",
+      "intro": "给 3D 打印玩家用的 Gridfinity 收纳设计工具，可按抽屉尺寸生成底板和盒子，导出 STL 或 3MF",
+      "introMarkdown": "给 3D 打印玩家用的 Gridfinity 收纳设计工具，可按抽屉尺寸生成底板和盒子，导出 STL 或 3MF",
+      "status": "live",
+      "date": "2026-12-11",
+      "url": "https://makegridfinity.cc/",
+      "author": "JohnUncle",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/JohnUncle"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3b6aa4f414e3",
+      "board": "main",
+      "name": "STL to STEP Converter",
+      "intro": "在浏览器里把 STL 网格转换成 STEP，适合需要把 3D 打印模型导入 CAD 的用户",
+      "introMarkdown": "在浏览器里把 STL 网格转换成 STEP，适合需要把 3D 打印模型导入 CAD 的用户",
+      "status": "live",
+      "date": "2026-12-11",
+      "url": "https://stltostepconverter.org/",
+      "author": "JohnUncle",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/JohnUncle"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "099c16d01e12",
+      "board": "main",
+      "name": "The Colour Edit",
+      "intro": "可查看柔夏和柔秋色板、参考穿搭示例，也可在线比较这两种个人色彩季型",
+      "introMarkdown": "可查看柔夏和柔秋色板、参考穿搭示例，也可在线比较这两种个人色彩季型",
+      "status": "live",
+      "date": "2026-12-11",
+      "url": "https://wardrobehues.site/",
+      "author": "JohnUncle",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/JohnUncle"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ca567c47483b",
+      "board": "main",
+      "name": "YHZ.IO",
+      "intro": "输入提示词或歌词即可创作歌曲，还能编配翻唱、分离音轨并保存可复用声音，无需乐器或录音棚经验",
+      "introMarkdown": "输入提示词或歌词即可创作歌曲，还能编配翻唱、分离音轨并保存可复用声音，无需乐器或录音棚经验 - [更多介绍](https://yhz.io/blog/future-of-ai-in-music-creation)",
+      "status": "live",
+      "date": "2026-12-11",
+      "url": "https://yhz.io",
+      "author": "weiyuan zhou",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ayithub"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "17f251dfd9fc",
       "board": "main",
@@ -32164,6 +32259,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "0145bb4f42a7",
+      "board": "programmer",
+      "name": "Native AI Coordinator",
+      "intro": "Mac 多 AI 协作应用，选一个 AI 当 planner，把任务的各步整段交给 ChatGPT、Claude、Gemini、Kimi、DeepSeek 等网页会话（含 Deep Research、Claude Cowork）和 Claude Code、Codex，读回结果再定下一步，省去在各家 AI 之间来回复制粘贴；用已有订阅，无需 API key，开源免费",
+      "introMarkdown": "Mac 多 AI 协作应用，选一个 AI 当 planner，把任务的各步整段交给 ChatGPT、Claude、Gemini、Kimi、DeepSeek 等网页会话（含 Deep Research、Claude Cowork）和 Claude Code、Codex，读回结果再定下一步，省去在各家 AI 之间来回复制粘贴；用已有订阅，无需 API key，开源免费",
+      "status": "live",
+      "date": "2026-12-10",
+      "url": "https://github.com/hejiaz/native-ai-coordinator",
+      "author": "hejiaz",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hejiaz"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "4938a3ca20f4",
       "board": "programmer",
