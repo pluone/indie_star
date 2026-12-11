@@ -1,16 +1,92 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-10T21:41:52.034Z",
-    "statsSyncedAt": "2026-12-10T21:41:52.034Z",
-    "upstreamSha": "85d2649103f4ab18c90331062e49079cb81be402",
+    "contentSyncedAt": "2026-12-11T04:06:53.801Z",
+    "statsSyncedAt": "2026-12-11T04:06:53.801Z",
+    "upstreamSha": "af5196f0d025dc9ac62062e511a7813400fd8bf0",
     "counts": {
-      "main": 1488,
+      "main": 1477,
       "game": 223,
       "programmer": 528,
-      "total": 2239
+      "total": 2228
     }
   },
   "main": [
+    {
+      "slug": "c14386de6f18",
+      "board": "main",
+      "name": "DepthMapAI",
+      "intro": "AI 深度图生成器，把任意照片转成 16 位无损深度图或 3D 法线贴图，用白话描述就能压平背景，适合激光雕刻、CNC 浮雕和 3D 建模；一次性积分包，无订阅",
+      "introMarkdown": "AI 深度图生成器，把任意照片转成 16 位无损深度图或 3D 法线贴图，用白话描述就能压平背景，适合激光雕刻、CNC 浮雕和 3D 建模；一次性积分包，无订阅",
+      "status": "live",
+      "date": "2026-12-11",
+      "url": "https://depthmapai.com",
+      "author": "Wujie Li",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/wujieli0207"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "207a1728049c",
+      "board": "main",
+      "name": "CutPlan Studio",
+      "intro": "浏览器里用的胶合板 2D 与线性料 1D 开料优化器，按锯缝和封边算可下锯的开料顺序，免费可用到 2 张板 / 6 根料",
+      "introMarkdown": "浏览器里用的胶合板 2D 与线性料 1D 开料优化器，按锯缝和封边算可下锯的开料顺序，免费可用到 2 张板 / 6 根料",
+      "status": "live",
+      "date": "2026-12-11",
+      "url": "https://cuttinglistoptimizer.com",
+      "author": "梁晨",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/mrliang-github"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b6b727ea8bb6",
+      "board": "main",
+      "name": "SlideBeaver",
+      "intro": "把 Claude/ChatGPT 或手写的 HTML 幻灯片在浏览器里预览微调后导出静态 PPTX，免注册、文件不上传",
+      "introMarkdown": "把 Claude/ChatGPT 或手写的 HTML 幻灯片在浏览器里预览微调后导出静态 PPTX，免注册、文件不上传",
+      "status": "live",
+      "date": "2026-12-11",
+      "url": "https://html-to-pptx.com",
+      "author": "梁晨",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/mrliang-github"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "cf855d4e9eb9",
+      "board": "main",
+      "name": "PetMorph",
+      "intro": "用宠物清晰照片生成 AI 肖像、拟人角色演绎、证件风格照片和节日贺卡图，登录后免费 2 次，后续按次买积分无订阅",
+      "introMarkdown": "用宠物清晰照片生成 AI 肖像、拟人角色演绎、证件风格照片和节日贺卡图，登录后免费 2 次，后续按次买积分无订阅",
+      "status": "live",
+      "date": "2026-12-11",
+      "url": "https://www.petmorph.app/",
+      "author": "梁晨",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/mrliang-github"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "ea63ce027c89",
       "board": "main",
@@ -11549,8 +11625,8 @@
       "slug": "286186807248",
       "board": "main",
       "name": "巨浪 AI",
-      "intro": "AI 模型/API 报价查询网站（免费），无需登录，可按模型查服务商报价、计费单位和原始来源，区分账户余额与实际费用",
-      "introMarkdown": "AI 模型/API 报价查询网站（免费），无需登录，可按模型查服务商报价、计费单位和原始来源，区分账户余额与实际费用",
+      "intro": "AI 模型/API 报价查询网站，可按模型对比各家中转站的报价、计费单位和原始来源，区分账户余额与实际费用；每天自动探测这些站点的官网连通性与公开报价，列出连续正常天数与报价条数，并对连续多日失联的站点给出跑路预警，免费、无需登录",
+      "introMarkdown": "AI 模型/API 报价查询网站，可按模型对比各家中转站的报价、计费单位和原始来源，区分账户余额与实际费用；每天自动探测这些站点的官网连通性与公开报价，列出连续正常天数与报价条数，并对连续多日失联的站点给出跑路预警，免费、无需登录",
       "status": "live",
       "date": "2026-10-23",
       "url": "https://jvlangai.com/",
@@ -27818,295 +27894,6 @@
         {
           "label": "推特",
           "url": "https://x.com/mcwangcn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "073e12213e9d",
-      "board": "main",
-      "name": "Scanned.to",
-      "intro": "AI 驱动的 OCR 文档识别与翻译平台，将扫描 PDF/图片转为可编辑 Word/Text，保留原始排版，支持 50+ 语言翻译",
-      "introMarkdown": "AI 驱动的 OCR 文档识别与翻译平台，将扫描 PDF/图片转为可编辑 Word/Text，保留原始排版，支持 50+ 语言翻译",
-      "status": "live",
-      "date": "2026-04-28",
-      "url": "https://scanned.to",
-      "author": "michael0127",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/michael0127"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d7312742c91b",
-      "board": "main",
-      "name": "Chrome插件VidGet",
-      "intro": "一键嗅探下载网页视频 — YouTube / Bilibili / iyf.tv",
-      "introMarkdown": "一键嗅探下载网页视频 — YouTube / Bilibili / iyf.tv",
-      "status": "live",
-      "date": "2026-04-28",
-      "url": "https://100apps.dev/2026/04/26/5-%e5%88%86%e9%92%9f%e8%a3%85%e5%a5%bd%e5%97%85%e5%97%85-vidget-%e5%90%ab-youtube.html",
-      "author": "刀刀",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/sfss5362"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7ac831a92e17",
-      "board": "main",
-      "name": "Create Fillable PDFs",
-      "intro": "PDF 表单生成器，支持从零开始或上传现有PDF，添加交互式文本框、复选框和签名，通过拖放字段和自定义属性创建可填写的PDF文档。",
-      "introMarkdown": "PDF 表单生成器，支持从零开始或上传现有PDF，添加交互式文本框、复选框和签名，通过拖放字段和自定义属性创建可填写的PDF文档。",
-      "status": "live",
-      "date": "2026-04-28",
-      "url": "https://createfillablepdfs.com/",
-      "author": "jankarong",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jankarong"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f616915d3763",
-      "board": "main",
-      "name": "GPT Image 2",
-      "intro": "AI 图片生成网站，输入画面描述，选择结果，将日常想法转为真实图片、产品照片、海报、头像、广告图和社媒配图。",
-      "introMarkdown": "AI 图片生成网站，输入画面描述，选择结果，将日常想法转为真实图片、产品照片、海报、头像、广告图和社媒配图。",
-      "status": "live",
-      "date": "2026-04-28",
-      "url": "https://gptimg-2.org/",
-      "author": "tancky",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/tancky777"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "db244cfeb44c",
-      "board": "main",
-      "name": "WithoutAD",
-      "intro": "面向孩子的学习与益智游戏平台，通过游戏化方式帮助孩子掌握知识，涵盖背单词、成语接龙、口算练习、函数曲线、凑24等学习工具，以及数独、推箱子、俄罗斯方块等经典益智游戏，全站无广告、无付费门槛",
-      "introMarkdown": "面向孩子的学习与益智游戏平台，通过游戏化方式帮助孩子掌握知识，涵盖背单词、成语接龙、口算练习、函数曲线、凑24等学习工具，以及数独、推箱子、俄罗斯方块等经典益智游戏，全站无广告、无付费门槛",
-      "status": "live",
-      "date": "2026-04-28",
-      "url": "https://withoutad.com/?locale=zh-CN",
-      "author": "dexterdeng",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/dexterdeng"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5d497cdf844d",
-      "board": "main",
-      "name": "GPT Image 2",
-      "intro": "AI 图片生成器，支持文生图、图生图、4K 图片、图中文字生成与 Prompt 示例库，适合制作产品图、海报、广告图和社媒配图",
-      "introMarkdown": "AI 图片生成器，支持文生图、图生图、4K 图片、图中文字生成与 Prompt 示例库，适合制作产品图、海报、广告图和社媒配图",
-      "status": "live",
-      "date": "2026-04-28",
-      "url": "https://gptimage2.design",
-      "author": "lumian2015",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/lumian2015"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5bab3978ad8b",
-      "board": "main",
-      "name": "SENTHUB",
-      "intro": "Markdown 转 PDF 工具，纯前端、无需上传，支持实时编辑与预览、原生中文排版、一键导出 PDF、暗色模式，开源免费",
-      "introMarkdown": "Markdown 转 PDF 工具，纯前端、无需上传，支持实时编辑与预览、原生中文排版、一键导出 PDF、暗色模式，开源免费",
-      "status": "live",
-      "date": "2026-04-28",
-      "url": "https://senthub.vercel.app",
-      "author": "daxia-dong",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/daxia-dong"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0ea6d4bed211",
-      "board": "main",
-      "name": "FreeGPT2",
-      "intro": "GPT Image 2 生成器网站，即时创建 AI 图像，无需登录",
-      "introMarkdown": "GPT Image 2 生成器网站，即时创建 AI 图像，无需登录",
-      "status": "live",
-      "date": "2026-04-28",
-      "url": "https://freegpt2.com",
-      "author": "Epochal",
-      "authorLinks": [
-        {
-          "label": "主站点",
-          "url": "https://epochal.app/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b738a9a10fb2",
-      "board": "main",
-      "name": "GPU性能测试",
-      "intro": "通过实时毒蘑菇渲染测试持续压测 GPU，在浏览器中直接输出 FPS、帧时间等性能指标",
-      "introMarkdown": "通过实时毒蘑菇渲染测试持续压测 GPU，在浏览器中直接输出 FPS、帧时间等性能指标",
-      "status": "live",
-      "date": "2026-04-28",
-      "url": "https://volumeshaderpro.org",
-      "author": "pandaupup",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/pandaupup"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9576ede36afa",
-      "board": "main",
-      "name": "PhotoRestore.ai",
-      "intro": "AI 照片修复工具，支持老照片修复、划痕去除、黑白照片上色与图像增强，上传即可自动修复，无需注册",
-      "introMarkdown": "AI 照片修复工具，支持老照片修复、划痕去除、黑白照片上色与图像增强，上传即可自动修复，无需注册",
-      "status": "live",
-      "date": "2026-04-28",
-      "url": "https://photorestore.ai",
-      "author": "futurearrived",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/futurearrived"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e130a3192546",
-      "board": "main",
-      "name": "kite-desktop",
-      "intro": "基于 Wails v3 打造的桌面端 K8S 多集群管理工具，支持 Mac 与 Windows 平台",
-      "introMarkdown": "基于 Wails v3 打造的桌面端 K8S 多集群管理工具，支持 Mac 与 Windows 平台",
-      "status": "live",
-      "date": "2026-04-25",
-      "url": "https://github.com/eryajf/kite-desktop",
-      "author": "eryajf",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/eryajf"
-        },
-        {
-          "label": "博客",
-          "url": "https://wiki.eryajf.net"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e571b17de061",
-      "board": "main",
-      "name": "gptimager.com",
-      "intro": "输入一句提示词，10 秒生成可商用的营销海报、电商产品图和品牌视觉",
-      "introMarkdown": "输入一句提示词，10 秒生成可商用的营销海报、电商产品图和品牌视觉",
-      "status": "live",
-      "date": "2026-04-25",
-      "url": "https://gptimager.com",
-      "author": "yowang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yowang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "fe254ca97a13",
-      "board": "main",
-      "name": "ListPitch",
-      "intro": "导航站快速收录产品，帮助独立开发者推广业务",
-      "introMarkdown": "导航站快速收录产品，帮助独立开发者推广业务",
-      "status": "live",
-      "date": "2026-04-24",
-      "url": "https://listpitch.com",
-      "author": "BC",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/cwingho"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5b7d2f3599f2",
-      "board": "main",
-      "name": "Free Way",
-      "intro": "收纳全球 API Provider 免费额度，支持 Anthropic/OpenAI API格式的通用网关",
-      "introMarkdown": "收纳全球 API Provider 免费额度，支持 Anthropic/OpenAI API格式的通用网关",
-      "status": "live",
-      "date": "2026-04-24",
-      "url": "https://github.com/GoDiao/Free-Way",
-      "author": "GoDiao",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/GoDiao"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c5a276918802",
-      "board": "main",
-      "name": "xinsight智创汇",
-      "intro": "发现机会、跟踪变化，提供一站式情报决策支持",
-      "introMarkdown": "发现机会、跟踪变化，提供一站式情报决策支持",
-      "status": "live",
-      "date": "2026-04-23",
-      "url": "https://www.aiext.co/",
-      "author": "anyfly8",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/anyfly8"
         }
       ],
       "likes": 0,
