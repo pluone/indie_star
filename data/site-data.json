@@ -1,8 +1,8 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-11T10:06:42.914Z",
-    "statsSyncedAt": "2026-12-11T10:06:42.914Z",
-    "upstreamSha": "e1ca274bb176c695ff029ae28865c81e134f3309",
+    "contentSyncedAt": "2026-12-11T10:12:01.621Z",
+    "statsSyncedAt": "2026-12-11T10:12:01.621Z",
+    "upstreamSha": "ed49fcffb47889fc5a946973c6376eaad3a8486b",
     "counts": {
       "main": 1483,
       "game": 223,
@@ -11,6 +11,58 @@
     }
   },
   "main": [
+    {
+      "slug": "82caa73c026a",
+      "board": "main",
+      "name": "订单表合并器",
+      "intro": "Windows 11 x64 离线工具，批量合并 Excel 订单表，按订单号和 SKU 去重并单独列出金额冲突，保留原文件，一次性购买 ¥9.90",
+      "introMarkdown": "Windows 11 x64 离线工具，批量合并 Excel 订单表，按订单号和 SKU 去重并单独列出金额冲突，保留原文件，一次性购买 ¥9.90",
+      "status": "live",
+      "date": "2026-12-11",
+      "url": "https://mbd.pub/o/bread/YZaXk55vag==",
+      "author": "陈陈",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "db4024a9ea99",
+      "board": "main",
+      "name": "证件照换底色小工具",
+      "intro": "把纯色背景证件照换成白底/蓝底/红底（可自定义颜色），可裁一寸/二寸/小二寸下载；纯浏览器本地处理、照片不上传，免注册打开即用",
+      "introMarkdown": "把纯色背景证件照换成白底/蓝底/红底（可自定义颜色），可裁一寸/二寸/小二寸下载；纯浏览器本地处理、照片不上传，免注册打开即用 - [源码](https://github.com/ka-ggg/id-photo-bg)",
+      "status": "live",
+      "date": "2026-12-11",
+      "url": "https://ka-ggg.github.io/id-photo-bg/",
+      "author": "happy",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ka-ggg"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "78e414d2cafe",
+      "board": "main",
+      "name": "GPT Image 2",
+      "intro": "AI 图片生成与编辑网站，文字渲染准确率 95% 以上，适合海报、商品标签、信息图和界面草图；支持文生图和用一句话改图（换背景、去物体），最高 4K 输出，可导出透明背景 PNG",
+      "introMarkdown": "AI 图片生成与编辑网站，文字渲染准确率 95% 以上，适合海报、商品标签、信息图和界面草图；支持文生图和用一句话改图（换背景、去物体），最高 4K 输出，可导出透明背景 PNG",
+      "status": "live",
+      "date": "2026-12-11",
+      "url": "https://gpt-image2.net",
+      "author": "GPT Image 2 团队",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/andywang201212-design"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "b5167c7e900f",
       "board": "main",
@@ -63,39 +115,6 @@
         {
           "label": "Github",
           "url": "https://github.com/Yueve-Wu"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "82caa73c026a",
-      "board": "main",
-      "name": "订单表合并器",
-      "intro": "Windows 11 x64 离线工具，批量合并 Excel 订单表，按订单号和 SKU 去重并单独列出金额冲突，保留原文件，一次性购买 ¥9.90",
-      "introMarkdown": "Windows 11 x64 离线工具，批量合并 Excel 订单表，按订单号和 SKU 去重并单独列出金额冲突，保留原文件，一次性购买 ¥9.90",
-      "status": "live",
-      "date": "2026-12-11",
-      "url": "https://mbd.pub/o/bread/YZaXk55vag==",
-      "author": "陈陈",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "78e414d2cafe",
-      "board": "main",
-      "name": "GPT Image 2",
-      "intro": "AI 图片生成与编辑网站，文字渲染准确率 95% 以上，适合海报、商品标签、信息图和界面草图；支持文生图和用一句话改图（换背景、去物体），最高 4K 输出，可导出透明背景 PNG",
-      "introMarkdown": "AI 图片生成与编辑网站，文字渲染准确率 95% 以上，适合海报、商品标签、信息图和界面草图；支持文生图和用一句话改图（换背景、去物体），最高 4K 输出，可导出透明背景 PNG",
-      "status": "live",
-      "date": "2026-12-11",
-      "url": "https://gpt-image2.net",
-      "author": "GPT Image 2 团队",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/andywang201212-design"
         }
       ],
       "likes": 0,
@@ -267,25 +286,6 @@
         {
           "label": "GitHub",
           "url": "https://github.com/ayithub"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "db4024a9ea99",
-      "board": "main",
-      "name": "证件照换底色小工具",
-      "intro": "把纯色背景证件照换成白底/蓝底/红底（可自定义颜色），可裁一寸/二寸/小二寸下载；纯浏览器本地处理、照片不上传，免注册打开即用",
-      "introMarkdown": "把纯色背景证件照换成白底/蓝底/红底（可自定义颜色），可裁一寸/二寸/小二寸下载；纯浏览器本地处理、照片不上传，免注册打开即用 - [源码](https://github.com/ka-ggg/id-photo-bg)",
-      "status": "live",
-      "date": "2026-12-11",
-      "url": "https://ka-ggg.github.io/id-photo-bg/",
-      "author": "happy",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/ka-ggg"
         }
       ],
       "likes": 0,
