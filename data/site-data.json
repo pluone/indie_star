@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-12T03:01:26.703Z",
-    "statsSyncedAt": "2026-12-12T03:01:26.703Z",
-    "upstreamSha": "ec09718dd1edc2bed60a76c3df48292cfc3233e8",
+    "contentSyncedAt": "2026-12-12T03:21:52.633Z",
+    "statsSyncedAt": "2026-12-12T03:21:52.633Z",
+    "upstreamSha": "e01e23ba3309ee0465c32b8756f48a2ef1a8b25d",
     "counts": {
-      "main": 1481,
+      "main": 1483,
       "game": 225,
       "programmer": 530,
-      "total": 2236
+      "total": 2238
     }
   },
   "main": [
+    {
+      "slug": "d7f0f6ec60e0",
+      "board": "main",
+      "name": "Flux 3",
+      "intro": "在线 AI 图片与视频生成网站，图片模式支持文生图和参考图改图，可选 1K/2K/4K 画质、画幅比例、一次最多 4 张；视频模式支持文生视频、图生视频、视频续写和关键帧控制",
+      "introMarkdown": "在线 AI 图片与视频生成网站，图片模式支持文生图和参考图改图，可选 1K/2K/4K 画质、画幅比例、一次最多 4 张；视频模式支持文生视频、图生视频、视频续写和关键帧控制",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://flux3-ai.com/",
+      "author": "andywang201212-design",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/andywang201212-design"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "604b55bc6be0",
+      "board": "main",
+      "name": "AI Image Editor - Aggiii",
+      "intro": "浏览器里的 AI 修图网站，上传图片后用一句话描述修改即可，支持换背景、去物体和水印、换装、模糊照片变清晰、照片转卡通或油画、生成式填充和扩图",
+      "introMarkdown": "浏览器里的 AI 修图网站，上传图片后用一句话描述修改即可，支持换背景、去物体和水印、换装、模糊照片变清晰、照片转卡通或油画、生成式填充和扩图",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://aggiii.com/",
+      "author": "andywang201212-design",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/andywang201212-design"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "bb119d1bf9fa",
       "board": "main",
