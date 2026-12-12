@@ -1,16 +1,187 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-11T10:46:35.636Z",
-    "statsSyncedAt": "2026-12-11T10:46:35.636Z",
-    "upstreamSha": "ed49fcffb47889fc5a946973c6376eaad3a8486b",
+    "contentSyncedAt": "2026-12-12T03:01:26.703Z",
+    "statsSyncedAt": "2026-12-12T03:01:26.703Z",
+    "upstreamSha": "ec09718dd1edc2bed60a76c3df48292cfc3233e8",
     "counts": {
-      "main": 1483,
-      "game": 223,
-      "programmer": 529,
-      "total": 2235
+      "main": 1481,
+      "game": 225,
+      "programmer": 530,
+      "total": 2236
     }
   },
   "main": [
+    {
+      "slug": "bb119d1bf9fa",
+      "board": "main",
+      "name": "H3Img",
+      "intro": "基于浏览器的 MiniMax H3 图像生成与编辑工作区，用提示词出图、最多 16 张参考图改图，可选五种画幅比例与 2K/4K 输出",
+      "introMarkdown": "基于浏览器的 MiniMax H3 图像生成与编辑工作区，用提示词出图、最多 16 张参考图改图，可选五种画幅比例与 2K/4K 输出",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://h3img.com/",
+      "author": "gourdinthramer406-cyber",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gourdinthramer406-cyber"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "59734d34b669",
+      "board": "main",
+      "name": "Ghost Mannequin Tool",
+      "intro": "面向服装卖家的 AI 商品图工具，把衣架、平铺或人台穿着的服装照片转成隐形人台图或平铺商品图，支持服装换色与预设时尚模特；新账号首张免费，之后一次性图片包 10 张 $2.99 起",
+      "introMarkdown": "面向服装卖家的 AI 商品图工具，把衣架、平铺或人台穿着的服装照片转成隐形人台图或平铺商品图，支持服装换色与预设时尚模特；新账号首张免费，之后一次性图片包 10 张 $2.99 起",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://www.ghostmannequintool.com/",
+      "author": "gourdinthramer406-cyber",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gourdinthramer406-cyber"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9b9697f3df04",
+      "board": "main",
+      "name": "GifSlim",
+      "intro": "浏览器里的 GIF 压缩与视频转 GIF 工具，可设目标体积压缩并预览对比前后效果，媒体文件不会上传",
+      "introMarkdown": "浏览器里的 GIF 压缩与视频转 GIF 工具，可设目标体积压缩并预览对比前后效果，媒体文件不会上传",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://gifslim.com/",
+      "author": "gourdinthramer406-cyber",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gourdinthramer406-cyber"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ef97e83f68ee",
+      "board": "main",
+      "name": "GIFBloom",
+      "intro": "在线 GIF、APNG 与静态图片工具，可压缩、编辑帧、制作动画和转换格式，文件在浏览器本地处理、无需注册（免费）",
+      "introMarkdown": "在线 GIF、APNG 与静态图片工具，可压缩、编辑帧、制作动画和转换格式，文件在浏览器本地处理、无需注册（免费）",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://gifbloom.com/",
+      "author": "gourdinthramer406-cyber",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gourdinthramer406-cyber"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "125a3227b462",
+      "board": "main",
+      "name": "CheckPassportPhoto",
+      "intro": "美国护照与签证照片在线自查工具，按纸质护照、网上换发或签证抽签上传选对应规则，在本地量头围、眼睛位置、倾斜、背景和清晰度，拿不准的项标注待人工确认；免费预览与证件照裁剪，可选付费包拿无水印高清 JPEG 与打印排版",
+      "introMarkdown": "美国护照与签证照片在线自查工具，按纸质护照、网上换发或签证抽签上传选对应规则，在本地量头围、眼睛位置、倾斜、背景和清晰度，拿不准的项标注待人工确认；免费预览与证件照裁剪，可选付费包拿无水印高清 JPEG 与打印排版",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://checkpassportphoto.com/",
+      "author": "Jiguang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/indielucas"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3ace55e443bf",
+      "board": "main",
+      "name": "IndiePerks",
+      "intro": "独立开发者的创业额度清单，收录 AWS、Cloudflare、Vercel、Supabase 等云服务的免费额度与创业优惠，每条标注最后核验日期、超额后是停服还是扣费、能不能自己申请，每天自动比对官方定价页更新，中英双语、开源免费",
+      "introMarkdown": "独立开发者的创业额度清单，收录 AWS、Cloudflare、Vercel、Supabase 等云服务的免费额度与创业优惠，每条标注最后核验日期、超额后是停服还是扣费、能不能自己申请，每天自动比对官方定价页更新，中英双语、开源免费 - [源码](https://github.com/CatKingAC/indieperks)",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://indieperks.dev/zh/",
+      "author": "CatKing",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/CatKingAC"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "634ffa1c7a82",
+      "board": "main",
+      "name": "to3dmodel",
+      "intro": "AI 图片转 3D 模型网站，上传一张照片或手绘图生成带贴图的 3D 模型，也支持一句话文字生成 3D，可下载 STL、GLB、OBJ、USDZ；第一个模型免注册，注册再送 5 次免费草稿，允许商用",
+      "introMarkdown": "AI 图片转 3D 模型网站，上传一张照片或手绘图生成带贴图的 3D 模型，也支持一句话文字生成 3D，可下载 STL、GLB、OBJ、USDZ；第一个模型免注册，注册再送 5 次免费草稿，允许商用 - [中文版](https://to3dmodel.com/zh/)",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://to3dmodel.com/",
+      "author": "yanhua1010",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yanhua1010"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2455663b31e7",
+      "board": "main",
+      "name": "STL Splitter",
+      "intro": "3D 打印模型切块工具，把超出打印机尺寸的 STL、3MF、OBJ 按打印床大小切成小块并自动加定位销，内置拓竹、Prusa、创想三维、Elegoo 等机型预设；免注册，模型在浏览器本地处理不上传",
+      "introMarkdown": "3D 打印模型切块工具，把超出打印机尺寸的 STL、3MF、OBJ 按打印床大小切成小块并自动加定位销，内置拓竹、Prusa、创想三维、Elegoo 等机型预设；免注册，模型在浏览器本地处理不上传 - [中文版](https://stlsplitter.com/zh/)",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://stlsplitter.com/",
+      "author": "yanhua1010",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yanhua1010"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7ad3b0c81635",
+      "board": "main",
+      "name": "Voice for You",
+      "intro": "浏览器里的 AI 音乐与音频创作工作室，输入提示词或歌词生成歌曲，也支持翻唱、音乐视频、文字转语音、音频编辑、人声移除和分轨",
+      "introMarkdown": "浏览器里的 AI 音乐与音频创作工作室，输入提示词或歌词生成歌曲，也支持翻唱、音乐视频、文字转语音、音频编辑、人声移除和分轨 - [更多介绍](https://v4u.io/zh/about-us)",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://v4u.io/",
+      "author": "weiyuan zhou",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ayithub"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "82caa73c026a",
       "board": "main",
@@ -27803,213 +27974,47 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "d62a8b9370ab",
-      "board": "main",
-      "name": "RecentFollowed",
-      "intro": "匿名查看任何 Instagram 账号最近关注的人，按性别分类（Women / Men / Others），无需登录",
-      "introMarkdown": "匿名查看任何 Instagram 账号最近关注的人，按性别分类（Women / Men / Others），无需登录",
-      "status": "live",
-      "date": "2026-05-04",
-      "url": "https://recentfollowed.net",
-      "author": "retryu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/retryu"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a5784f01f46e",
-      "board": "main",
-      "name": "imagesv2.ai",
-      "intro": "AI 视觉工具箱，提供透明 PNG 生成、SVG 图标制作、海报转 PSD、文章配图、微信聊天截图、推文截图、抖音/TikTok 直播间模拟、LinkedIn 商务头像、个人风格卡、360° 全景图等任务型工具。",
-      "introMarkdown": "AI 视觉工具箱，提供透明 PNG 生成、SVG 图标制作、海报转 PSD、文章配图、微信聊天截图、推文截图、抖音/TikTok 直播间模拟、LinkedIn 商务头像、个人风格卡、360° 全景图等任务型工具。",
-      "status": "live",
-      "date": "2026-05-04",
-      "url": "https://imagesv2.ai/",
-      "author": "peacefullmind",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/peacefullmind"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3dd778f7c9a3",
-      "board": "main",
-      "name": "SiteCheck",
-      "intro": "SiteCheck 是一个灵感来源于 https://ipcheck.ing 的 MacOS 桌面端软件 官网是 sitecheck.top，我一直是 ipcheck.ing 的忠实用户，平时只要切换代理、排查线路或者看 DNS 出口，第一反应就是先打开它看一眼。也正因为用得足够久，我才慢慢有了自己做一个同类小工具的想法。SiteCheck 就是在这个基础上做出来的，一个更轻一点、专门常驻 macOS menubar 的本地 app，把我最常用的几件事单独拎出来：看连通性、看 DNS 测试、顺手看一下当前公网 IP。不是想替代 ipcheck.ing，而是想把我自己每天真会反复点开的那部分体验，做成一个更直接的小工具。另外需要致敬阿禅给我们带来这么好用的工具",
-      "introMarkdown": "SiteCheck 是一个灵感来源于 https://ipcheck.ing 的 MacOS 桌面端软件 官网是 sitecheck.top，我一直是 ipcheck.ing 的忠实用户，平时只要切换代理、排查线路或者看 DNS 出口，第一反应就是先打开它看一眼。也正因为用得足够久，我才慢慢有了自己做一个同类小工具的想法。SiteCheck 就是在这个基础上做出来的，一个更轻一点、专门常驻 macOS menubar 的本地 app，把我最常用的几件事单独拎出来：看连通性、看 DNS 测试、顺手看一下当前公网 IP。不是想替代 ipcheck.ing，而是想把我自己每天真会反复点开的那部分体验，做成一个更直接的小工具。另外需要致敬阿禅给我们带来这么好用的工具",
-      "status": "live",
-      "date": "2026-05-04",
-      "url": "https://sitecheck.top",
-      "author": "sitecheck",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mymickey/sitecheck"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "92a17cbd0560",
-      "board": "main",
-      "name": "GPT Image 2",
-      "intro": "由 OpenAI 最先进图像模型支持的一站式图像生成与编辑工具",
-      "introMarkdown": "由 OpenAI 最先进图像模型支持的一站式图像生成与编辑工具",
-      "status": "live",
-      "date": "2026-05-03",
-      "url": "https://gptimg2.io/zh",
-      "author": "nanobanana-co",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/nanobanana-co"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "54adfe224800",
-      "board": "main",
-      "name": "ScanRead.ai",
-      "intro": "OCR 文字提取工具，支持 100+ 语言，可从图片、PDF、截图和手写文档中提取文字",
-      "introMarkdown": "OCR 文字提取工具，支持 100+ 语言，可从图片、PDF、截图和手写文档中提取文字",
-      "status": "live",
-      "date": "2026-05-03",
-      "url": "https://scanread.ai",
-      "author": "ScanRead Team",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6c061f45d84f",
-      "board": "main",
-      "name": "aihaibao-AI海报",
-      "intro": "小店铺的海报也能高大上！店铺主图、详情长图不用再一张张抠：上传实拍 + 卖点，一键出多套上架图；还想对齐竞品？粘贴链接复刻风格，几分钟批量出同款调性素材",
-      "introMarkdown": "小店铺的海报也能高大上！店铺主图、详情长图不用再一张张抠：上传实拍 + 卖点，一键出多套上架图；还想对齐竞品？粘贴链接复刻风格，几分钟批量出同款调性素材",
-      "status": "live",
-      "date": "2026-05-03",
-      "url": "https://aihaibao.org/",
-      "author": "my19940202",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/my19940202"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "98c99a6a6e5e",
-      "board": "main",
-      "name": "Scrapilot",
-      "intro": "AI 爬虫插件，零代码采集任意网页数据，运行在真实浏览器中，天然抗反爬，支持定时自动化工作流",
-      "introMarkdown": "AI 爬虫插件，零代码采集任意网页数据，运行在真实浏览器中，天然抗反爬，支持定时自动化工作流",
-      "status": "live",
-      "date": "2026-04-30",
-      "url": "https://scrapilot.cc",
-      "author": "weird94",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weird94"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5baa1954ef0b",
-      "board": "main",
-      "name": "小红书图片、视频、Live图下载 - 去水印免费下载",
-      "intro": "小红书视频下载工具，支持下载视频和图片，保持原画质，无水印，无需安装",
-      "introMarkdown": "小红书视频下载工具，支持下载视频和图片，保持原画质，无水印，无需安装",
-      "status": "live",
-      "date": "2026-04-30",
-      "url": "https://rednote-downloader.online/zh",
-      "author": "zhugezifang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zhugezifang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2aadcf177a39",
-      "board": "main",
-      "name": "小红书去水印视频 下载器",
-      "intro": "小红书去水印视频下载器，可保存小红书视频，高质量无水印，无需注册，适用于所有设备",
-      "introMarkdown": "小红书去水印视频下载器，可保存小红书视频，高质量无水印，无需注册，适用于所有设备",
-      "status": "live",
-      "date": "2026-04-30",
-      "url": "https://www.xhs-download.org/zh",
-      "author": "zhugezifang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zhugezifang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "fa0e48264aaa",
-      "board": "main",
-      "name": "小红书去水印工具 - 免费下载无水印小红书视频和图片",
-      "intro": "小红书去水印下载器，一键去除水印下载视频和图片，保持高清画质，无需注册",
-      "introMarkdown": "小红书去水印下载器，一键去除水印下载视频和图片，保持高清画质，无需注册",
-      "status": "live",
-      "date": "2026-04-30",
-      "url": "https://rednotevideodownload.org/zh",
-      "author": "zhugezifang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zhugezifang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "65d88420cea8",
-      "board": "main",
-      "name": "Moono AI 帮你写歌",
-      "intro": "AI 音乐生成器",
-      "introMarkdown": "AI 音乐生成器",
-      "status": "live",
-      "date": "2026-04-30",
-      "url": "https://music.stockai.trade",
-      "author": "yvonuk",
-      "authorLinks": [
-        {
-          "label": "推特",
-          "url": "https://x.com/mcwangcn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "bae40578de33",
+      "board": "game",
+      "name": "Anime Pixel Legends Wiki",
+      "intro": "面向《Anime Pixel Legends》玩家的英文攻略站，整理角色强度榜、配队、装备、兑换码和按等级走的成长路线，站内宝石计算器可按预算估算抽取次数并比较结果",
+      "introMarkdown": "面向《Anime Pixel Legends》玩家的英文攻略站，整理角色强度榜、配队、装备、兑换码和按等级走的成长路线，站内宝石计算器可按预算估算抽取次数并比较结果 - [计算器](https://animepixellegends-game.wiki/gems)",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://animepixellegends-game.wiki/",
+      "author": "liuzhen264",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/liuzhen264"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f71c6c6d8932",
+      "board": "game",
+      "name": "星星点灯",
+      "intro": "中文推灯解谜小游戏，在花园里把金色星灯推到花形灯座点亮居民的心愿，十关单机益智、30 颗挑战星，支持撤回与提示，开发中免费试玩",
+      "introMarkdown": "中文推灯解谜小游戏，在花园里把金色星灯推到花形灯座点亮居民的心愿，十关单机益智、30 颗挑战星，支持撤回与提示，开发中免费试玩 - [更多介绍](https://gogashare.u-zu.co.jp/?game=g38552f97)",
+      "status": "developing",
+      "date": "2026-12-12",
+      "url": "https://lumen-keeper-demo-20261130.songelon.chatgpt.site/",
+      "author": "ELONSPARK",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/elonsparkaisolutions-wq"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "223182061ef3",
       "board": "game",
@@ -32155,6 +32160,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "4490a287541c",
+      "board": "programmer",
+      "name": "TokenAPIX",
+      "intro": "把 108 款大模型统一成一套接口，改一行 base_url 就能换模型，兼容 OpenAI、Claude、Gemini 协议；人民币计价、支付宝充值，余额不足时直接拒绝请求不会调着调着欠费，定价接口免登录可查",
+      "introMarkdown": "把 108 款大模型统一成一套接口，改一行 base_url 就能换模型，兼容 OpenAI、Claude、Gemini 协议；人民币计价、支付宝充值，余额不足时直接拒绝请求不会调着调着欠费，定价接口免登录可查 - [定价](https://tokenapix.com/api/pricing)",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://tokenapix.com",
+      "author": "TokenAPIX 团队",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tiebanshenshuapp-bot"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "ec1cd509c37f",
       "board": "programmer",
