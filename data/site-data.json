@@ -1,16 +1,258 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-12T16:06:58.009Z",
-    "statsSyncedAt": "2026-12-12T16:06:58.009Z",
-    "upstreamSha": "fbaed698dbc66b0d4a065db3bb20569ceff29de0",
+    "contentSyncedAt": "2026-12-12T16:11:54.343Z",
+    "statsSyncedAt": "2026-12-12T16:11:54.343Z",
+    "upstreamSha": "72df6861d28ae75115f55c239a5cf0e6ddc27ddc",
     "counts": {
-      "main": 1488,
-      "game": 226,
-      "programmer": 530,
-      "total": 2244
+      "main": 1480,
+      "game": 228,
+      "programmer": 532,
+      "total": 2240
     }
   },
   "main": [
+    {
+      "slug": "8b5911709409",
+      "board": "main",
+      "name": "Kismets AI · 紫微",
+      "intro": "紫微斗数排盘工具，选出生城市后可看真太阳时校准前后是否跨时辰；登录后可免费排盘和查看性格速览，深入解读需积分，仅供成年人娱乐参考",
+      "introMarkdown": "紫微斗数排盘工具，选出生城市后可看真太阳时校准前后是否跨时辰；登录后可免费排盘和查看性格速览，深入解读需积分，仅供成年人娱乐参考",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://ziwei.fatehash.com/zh?utm_source=github&utm_medium=referral&utm_campaign=ziwei_entry&utm_content=indiecn",
+      "author": "setro1403",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/setro1403"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "1351cf8a784c",
+      "board": "main",
+      "name": "坐一会儿",
+      "intro": "免注册的在线打坐房间，听雨坐三分钟，也可以建一间小院发给朋友，各自决定何时开始、坐多久，不用开摄像头或聊天",
+      "introMarkdown": "免注册的在线打坐房间，听雨坐三分钟，也可以建一间小院发给朋友，各自决定何时开始、坐多久，不用开摄像头或聊天",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://kismets.ai/zuo/?room=rain&from=indiecn",
+      "author": "setro1403",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/setro1403"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "666cbdf296da",
+      "board": "main",
+      "name": "QR Tool Lab",
+      "intro": "在线二维码工具，支持生成静态码和 GIF 动画二维码、从图片解码，也可创建能在印刷后更换目标网址的活码",
+      "introMarkdown": "在线二维码工具，支持生成静态码和 GIF 动画二维码、从图片解码，也可创建能在印刷后更换目标网址的活码",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://qrtoollab.pages.dev/",
+      "author": "jaygao0608",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jaygao0608"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d680049aa46a",
+      "board": "main",
+      "name": "外地车导航",
+      "intro": "面向自驾进京的外地车主，按起点和终点提供路线规划参考，并整理进京证办理入口、材料和办证流程",
+      "introMarkdown": "面向自驾进京的外地车主，按起点和终点提供路线规划参考，并整理进京证办理入口、材料和办证流程",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://waidiche.cn/",
+      "author": "jaygao0608",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jaygao0608"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "dc094b7a708c",
+      "board": "main",
+      "name": "好券",
+      "intro": "按外卖、打车、住宿等生活场景整理优惠入口，方便在下单前查找对应平台的优惠券",
+      "introMarkdown": "按外卖、打车、住宿等生活场景整理优惠入口，方便在下单前查找对应平台的优惠券",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://haoquan.xyz/",
+      "author": "jaygao0608",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jaygao0608"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "971fc07bfba1",
+      "board": "main",
+      "name": "造物主",
+      "intro": "互动星空创作工具，用鼠标或摄像头手势点亮星星，把一句话写进星空，再将这片星空保存为 PNG 星图",
+      "introMarkdown": "互动星空创作工具，用鼠标或摄像头手势点亮星星，把一句话写进星空，再将这片星空保存为 PNG 星图",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://wyanhub.com/godmode/",
+      "author": "微言",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lxshwyan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "1b5a06574e2b",
+      "board": "main",
+      "name": "万物像素化",
+      "intro": "像素画与拼豆图纸制作工具，把照片转成像素画，逐格修改颜色，再导出带色号和用量清单的拼豆图纸，照片全程在浏览器本地处理",
+      "introMarkdown": "像素画与拼豆图纸制作工具，把照片转成像素画，逐格修改颜色，再导出带色号和用量清单的拼豆图纸，照片全程在浏览器本地处理",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://wyanhub.com/pixel-studio/",
+      "author": "微言",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lxshwyan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "eb4d5713b629",
+      "board": "main",
+      "name": "Picmova",
+      "intro": "把宠物照片等图片转成想要的 AI 图片，可生成不同风格的 AI 宠物肖像与艺术照，适合个人、旅行、艺术和电商用途",
+      "introMarkdown": "把宠物照片等图片转成想要的 AI 图片，可生成不同风格的 AI 宠物肖像与艺术照，适合个人、旅行、艺术和电商用途",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://picmova.com",
+      "author": "Picmova",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9e9563e64148",
+      "board": "main",
+      "name": "TipKay 企业版",
+      "intro": "给一起管店铺、写公众号、拍短视频的同事配好 AI 员工，大家用同一套商品图和品牌资料起稿，换人也能接着用",
+      "introMarkdown": "给一起管店铺、写公众号、拍短视频的同事配好 AI 员工，大家用同一套商品图和品牌资料起稿，换人也能接着用",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://www.tipkay.com/enterprise",
+      "author": "beijuhehe",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/beijuhehe"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "deb82a598668",
+      "board": "main",
+      "name": "公司核名与商标风险自测工具",
+      "intro": "按拟用字号、注册城市与行业查看用字检查项、商标类别参考、组织形式提示和官方查询入口",
+      "introMarkdown": "按拟用字号、注册城市与行业查看用字检查项、商标类别参考、组织形式提示和官方查询入口",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://www.nanchaoyi.com/",
+      "author": "南朝译",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/DDG2023"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4a7548a1704e",
+      "board": "main",
+      "name": "Bank Statement Formatter",
+      "intro": "纯浏览器本地将银行对账单 PDF 转为双表 Excel（.xlsx）与 QuickBooks/Xero CSV；文本型 PDF 零上传且免注册免费转前 3 页，内置逐行余额平账校验条与加密 PDF 本地解密，支持扫描件按页一次性 AI OCR（无月费订阅）",
+      "introMarkdown": "纯浏览器本地将银行对账单 PDF 转为双表 Excel（.xlsx）与 QuickBooks/Xero CSV；文本型 PDF 零上传且免注册免费转前 3 页，内置逐行余额平账校验条与加密 PDF 本地解密，支持扫描件按页一次性 AI OCR（无月费订阅） - [更多格式](https://bankstatementformatter.com/bank-statement-to-excel)",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://bankstatementformatter.com/",
+      "author": "Titanicccc",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Titanicccc"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8ff357040d5a",
+      "board": "main",
+      "name": "AirScreen",
+      "intro": "macOS 窗口化投屏接收器，通过 AirPlay 或 DLNA 将手机屏幕和视频投到可缩放、可置顶的窗口，投屏时仍可继续操作 Mac；支持播放控制与 13 种语言，免费开源，适用于 macOS 13+",
+      "introMarkdown": "macOS 窗口化投屏接收器，通过 AirPlay 或 DLNA 将手机屏幕和视频投到可缩放、可置顶的窗口，投屏时仍可继续操作 Mac；支持播放控制与 13 种语言，免费开源，适用于 macOS 13+ - [下载](https://github.com/fcwenmingxing/AirScreen/releases/latest)",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://github.com/fcwenmingxing/AirScreen",
+      "author": "fcwenmingxing",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fcwenmingxing"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7e43d06aee35",
+      "board": "main",
+      "name": "MuseRay 沐光",
+      "intro": "一站式多模态 AI 创作平台，覆盖 AI 绘图（文生图/参考图编辑）、AI 视频生成（文生视频/图生视频）与 AI 音乐配音音效；集成 GPT Image 2.6、Nano Banana 3、FLUX 3、Midjourney、Kling 4.0、Seedance 2.5、Veo 3.1、Suno v6、ElevenLabs 等 50+ 模型，支持生成前实时积分报价、失败自动退还及开放 MCP 服务供 Claude/Cursor 直接调用；注册送 20 积分并支持每日签到，另有永不过期的按需积分包",
+      "introMarkdown": "一站式多模态 AI 创作平台，覆盖 AI 绘图（文生图/参考图编辑）、AI 视频生成（文生视频/图生视频）与 AI 音乐配音音效；集成 GPT Image 2.6、Nano Banana 3、FLUX 3、Midjourney、Kling 4.0、Seedance 2.5、Veo 3.1、Suno v6、ElevenLabs 等 50+ 模型，支持生成前实时积分报价、失败自动退还及开放 MCP 服务供 Claude/Cursor 直接调用；注册送 20 积分并支持每日签到，另有永不过期的按需积分包 - [中文版](https://museray.ai/zh/)",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://museray.ai/",
+      "author": "MuseRay 团队",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/muserayai"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "be04155fc496",
       "board": "main",
@@ -27709,407 +27951,42 @@
       "authorLinks": [],
       "likes": 0,
       "comments": 0
+    }
+  ],
+  "game": [
+    {
+      "slug": "668f31552190",
+      "board": "game",
+      "name": "Anime Pixel Legends guides",
+      "intro": "面向《Anime Pixel Legends》玩家的英文查询站，方便更快找到更多英雄和装备",
+      "introMarkdown": "面向《Anime Pixel Legends》玩家的英文查询站，方便更快找到更多英雄和装备",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://animepixelegends.wiki/",
+      "author": "sam ice",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sam-ice-star"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
     },
     {
-      "slug": "6272ac477f77",
-      "board": "main",
-      "name": "ChatCrystal",
-      "intro": "AI 对话知识提炼工具，导入 Claude Code/Cursor/Codex/Trae/Copilot 对话，自动生成结构化笔记，支持语义搜索和知识图谱",
-      "introMarkdown": "AI 对话知识提炼工具，导入 Claude Code/Cursor/Codex/Trae/Copilot 对话，自动生成结构化笔记，支持语义搜索和知识图谱",
+      "slug": "20e3a6d2bd6a",
+      "board": "game",
+      "name": "轮渡存根",
+      "intro": "两人各看半张船票，靠聊天拼出船名和座号，也能独自翻票解谜；网页免费玩，《末班声带》双人 PDF 正篇另售 ¥2.90",
+      "introMarkdown": "两人各看半张船票，靠聊天拼出船名和座号，也能独自翻票解谜；网页免费玩，《末班声带》双人 PDF 正篇另售 ¥2.90",
       "status": "live",
-      "date": "2026-05-12",
-      "url": "https://github.com/ZengLiangYi/ChatCrystal",
-      "author": "ZengLiangYi",
+      "date": "2026-12-13",
+      "url": "https://last-shift-ferry.cuddlydecor1025.chatgpt.site/",
+      "author": "陈陈",
       "authorLinks": [],
       "likes": 0,
       "comments": 0
     },
-    {
-      "slug": "fbebe3a0066f",
-      "board": "main",
-      "name": "AdMorph",
-      "intro": "Generate & Test Winning Ad Variations for Your Product",
-      "introMarkdown": "Generate & Test Winning Ad Variations for Your Product",
-      "status": "live",
-      "date": "2026-05-11",
-      "url": "https://ad-morph.com/",
-      "author": "hwlvipone",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hwlvipone"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0194e9ee6acb",
-      "board": "main",
-      "name": "ChatGPT Image2",
-      "intro": "AI 图片生成工具，集 AI 图片生成、图片编辑与视频创作于一体的一站式工作流平台，帮助用户从文字或图片快速生成高质量创意内容。",
-      "introMarkdown": "AI 图片生成工具，集 AI 图片生成、图片编辑与视频创作于一体的一站式工作流平台，帮助用户从文字或图片快速生成高质量创意内容。",
-      "status": "live",
-      "date": "2026-05-09",
-      "url": "https://www.gptimages2.net",
-      "author": "skyyy47",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/skyyy47"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "970a13e7c4ae",
-      "board": "main",
-      "name": "Zuss AI Video Generator",
-      "intro": "AI 图片与视频生成平台，整合多种先进模型，支持文字生成图片、图片生成视频、图片编辑和多模型创作工作流",
-      "introMarkdown": "AI 图片与视频生成平台，整合多种先进模型，支持文字生成图片、图片生成视频、图片编辑和多模型创作工作流",
-      "status": "live",
-      "date": "2026-05-09",
-      "url": "https://www.zuss.ai",
-      "author": "skyyy47",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/skyyy47"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5905d7e691cb",
-      "board": "main",
-      "name": "AI Dance Generator",
-      "intro": "AI 舞蹈视频生成工具，用户上传人物或角色图片并选择参考舞蹈视频，即可快速生成热门风格的跳舞视频。",
-      "introMarkdown": "AI 舞蹈视频生成工具，用户上传人物或角色图片并选择参考舞蹈视频，即可快速生成热门风格的跳舞视频。",
-      "status": "live",
-      "date": "2026-05-09",
-      "url": "https://aidancing.io/",
-      "author": "skyyy47",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/skyyy47"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "185a93bbd7c1",
-      "board": "main",
-      "name": "线索方舟ClueArk",
-      "intro": "面向个人与团队的 AI 情报聚合平台助手，围绕“话题监控”组织信息流，持续接入 RSS、网页爬虫与热点 API 等公开信源，并结合 LLM 富化、Embedding 语义匹配与相似报道聚类，帮助用户从高噪声信息中快速发现值得关注的线索",
-      "introMarkdown": "面向个人与团队的 AI 情报聚合平台助手，围绕“话题监控”组织信息流，持续接入 RSS、网页爬虫与热点 API 等公开信源，并结合 LLM 富化、Embedding 语义匹配与相似报道聚类，帮助用户从高噪声信息中快速发现值得关注的线索",
-      "status": "live",
-      "date": "2026-05-09",
-      "url": "https://github.com/lqomg/ClueArk",
-      "author": "lqomg",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/lqomg"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d5a8e67e7a70",
-      "board": "main",
-      "name": "OpenCMO",
-      "intro": "输入一行 URL，AI Agent 自动发现获客机会、分析竞品/SEO/GEO/社区信号，并持续撰写博客和营销任务。",
-      "introMarkdown": "输入一行 URL，AI Agent 自动发现获客机会、分析竞品/SEO/GEO/社区信号，并持续撰写博客和营销任务。",
-      "status": "live",
-      "date": "2026-05-09",
-      "url": "https://www.aidcmo.com/workspace",
-      "author": "study8677",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/study8677"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d699df5ea574",
-      "board": "main",
-      "name": "Readme.skill",
-      "intro": "Claude Code / Codex CLI Skill，本地只读生成默认脱敏的 AI-Native 开发者 README 与海报，让任何使用 AI Agent 的人都能量化展示自己的 AI 协作方式、项目分布和产出节奏",
-      "introMarkdown": "Claude Code / Codex CLI Skill，本地只读生成默认脱敏的 AI-Native 开发者 README 与海报，让任何使用 AI Agent 的人都能量化展示自己的 AI 协作方式、项目分布和产出节奏",
-      "status": "live",
-      "date": "2026-05-09",
-      "url": "https://github.com/study8677/Readme.skill",
-      "author": "study8677",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/study8677"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "49d8556ba36c",
-      "board": "main",
-      "name": "Xeramail",
-      "intro": "临时邮箱工具，可快速生成一次性邮箱地址，用于注册网站、接收验证码、避免垃圾邮件，并支持自定义邮箱名称与测试邮件发送功能。",
-      "introMarkdown": "临时邮箱工具，可快速生成一次性邮箱地址，用于注册网站、接收验证码、避免垃圾邮件，并支持自定义邮箱名称与测试邮件发送功能。",
-      "status": "live",
-      "date": "2026-05-09",
-      "url": "https://xeramail.com/",
-      "author": "RawandDev",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/RawandDev"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "709e27c69242",
-      "board": "main",
-      "name": "webp to svg",
-      "intro": "webp 转 svg 工具",
-      "introMarkdown": "webp 转 svg 工具",
-      "status": "live",
-      "date": "2026-05-09",
-      "url": "https://svgconverter.cloud/webp-to-jpg/",
-      "author": "coodersio",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/coodersio"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e21e4f5f93cf",
-      "board": "main",
-      "name": "行书指南",
-      "intro": "免费和开源软件列表，推荐高质量免费与开源软件，降低寻找软件的时间成本，用“人工精选 + 社区维护”的方式帮用户低成本、高效率地找到真正值得使用的开源软件",
-      "introMarkdown": "免费和开源软件列表，推荐高质量免费与开源软件，降低寻找软件的时间成本，用“人工精选 + 社区维护”的方式帮用户低成本、高效率地找到真正值得使用的开源软件",
-      "status": "live",
-      "date": "2026-05-09",
-      "url": "https://xszn.org/zh/",
-      "author": "Xingshu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xszn/xszn.github.io"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "15a6e0b5ef68",
-      "board": "main",
-      "name": "AI SVG Generator",
-      "intro": "AI SVG 生成器，可将文本即时转换为精美的 SVG 图标、Logo 和矢量图形。",
-      "introMarkdown": "AI SVG 生成器，可将文本即时转换为精美的 SVG 图标、Logo 和矢量图形。",
-      "status": "live",
-      "date": "2026-05-09",
-      "url": "https://svggenerator.org",
-      "author": "WilliamLevels",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/WilliamLevels"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "71510583dd33",
-      "board": "main",
-      "name": "古代灵魂测试",
-      "intro": "25 道题测一测你的古代灵魂",
-      "introMarkdown": "25 道题测一测你的古代灵魂",
-      "status": "live",
-      "date": "2026-05-09",
-      "url": "https://tonystark-ai.ccwu.cc/apti/",
-      "author": "gf1023456",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/gf1023456"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d9a56e49b96a",
-      "board": "main",
-      "name": "VideoSnap",
-      "intro": "视频处理工具，无需安装和登录，支持压缩、转码、提取音频等常用功能，文件在本地浏览器处理，兼顾隐私与速度。",
-      "introMarkdown": "视频处理工具，无需安装和登录，支持压缩、转码、提取音频等常用功能，文件在本地浏览器处理，兼顾隐私与速度。",
-      "status": "live",
-      "date": "2026-05-08",
-      "url": "https://videosnap.cc/",
-      "author": "jsxyzb",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jsxyzb"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f37cb040f1bf",
-      "board": "main",
-      "name": "GPT Image 2",
-      "intro": "AI 图片生成工具，支持快速生成高质量图片，适合用于设计灵感、内容创作、社交媒体配图等场景。",
-      "introMarkdown": "AI 图片生成工具，支持快速生成高质量图片，适合用于设计灵感、内容创作、社交媒体配图等场景。",
-      "status": "live",
-      "date": "2026-05-07",
-      "url": "https://gptimage2.dev",
-      "author": "suncoliner",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/suncoliner"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1ec16e996db4",
-      "board": "main",
-      "name": "My Lover Online",
-      "intro": "AI 虚拟伴侣平台，上传照片即可\"复活\"已故或离别的亲人、恋人、宠物，AI 会学习你们的共同记忆，越聊越像本人，还支持语音通话和生成合照。",
-      "introMarkdown": "AI 虚拟伴侣平台，上传照片即可\"复活\"已故或离别的亲人、恋人、宠物，AI 会学习你们的共同记忆，越聊越像本人，还支持语音通话和生成合照。",
-      "status": "live",
-      "date": "2026-05-07",
-      "url": "https://my-lover.online/",
-      "author": "Eason",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/diroverflow"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "cfe7e25c41e7",
-      "board": "main",
-      "name": "图片转链接工具",
-      "intro": "把本地图片快速转换成可分享的直链，面向真实使用场景设计，适合需要上传图片、获取 URL，并粘贴到网页、Markdown、工单系统、知识库或聊天工具中的用户。",
-      "introMarkdown": "把本地图片快速转换成可分享的直链，面向真实使用场景设计，适合需要上传图片、获取 URL，并粘贴到网页、Markdown、工单系统、知识库或聊天工具中的用户。",
-      "status": "live",
-      "date": "2026-05-07",
-      "url": "https://share-text.org/zh/image-to-url",
-      "author": "zhugezifang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zhugezifang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "51d95e3c5a0e",
-      "board": "main",
-      "name": "Rushi 如是",
-      "intro": "免费、无广告、全离线的 iOS 佛教工具，金刚经·心经·佛珠·抄经四合一，经文文本以 CC0 开源，独立开发者用 Codex AI 写的第一款 iOS App（仅美区/港区/台区上架）",
-      "introMarkdown": "免费、无广告、全离线的 iOS 佛教工具，金刚经·心经·佛珠·抄经四合一，经文文本以 CC0 开源，独立开发者用 Codex AI 写的第一款 iOS App（仅美区/港区/台区上架） - [开源地址](https://github.com/hooosberg/Rushi)",
-      "status": "live",
-      "date": "2026-05-07",
-      "url": "https://apps.apple.com/us/app/rushi-sutra-mala-meditation/id6766074713",
-      "author": "hooosberg",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hooosberg"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e4e7246b4f59",
-      "board": "main",
-      "name": "Dais",
-      "intro": "桌面 AI Agent 客户端/工作台，为非技术用户提供专业 Agent 工作流体验，Claude Cowork 的开源替代",
-      "introMarkdown": "桌面 AI Agent 客户端/工作台，为非技术用户提供专业 Agent 工作流体验，Claude Cowork 的开源替代",
-      "status": "live",
-      "date": "2026-05-07",
-      "url": "https://github.com/Dais-Project/Dais",
-      "author": "BHznJNs",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/BHznJNs"
-        },
-        {
-          "label": "博客",
-          "url": "https://bhznjns.github.io/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b585987dbb32",
-      "board": "main",
-      "name": "Voqusa",
-      "intro": "将 TikTok/YouTube/Instagram 视频即时转为文字稿，支持 7 大平台 14 种语言",
-      "introMarkdown": "将 TikTok/YouTube/Instagram 视频即时转为文字稿，支持 7 大平台 14 种语言",
-      "status": "live",
-      "date": "2026-05-07",
-      "url": "https://www.voqusa.com",
-      "author": "michael0127",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/michael0127"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "37b85bd1a476",
-      "board": "main",
-      "name": "BeeCount 蜜蜂记账",
-      "intro": "开源跨平台记账 App（Android/iOS/Web），主打数据自主与隐私优先 —— 支持自建 BeeCount Cloud / iCloud / Supabase / WebDAV / S3 多端同步，离线可用，可选 AI 识别账单图片自动记账，无广告无订阅",
-      "introMarkdown": "开源跨平台记账 App（Android/iOS/Web），主打数据自主与隐私优先 —— 支持自建 BeeCount Cloud / iCloud / Supabase / WebDAV / S3 多端同步，离线可用，可选 AI 识别账单图片自动记账，无广告无订阅 - [Github](https://github.com/TNT-Likely/BeeCount)",
-      "status": "live",
-      "date": "2026-05-06",
-      "url": "https://beecount-website.pages.dev",
-      "author": "TNT-Likely",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/TNT-Likely"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    }
-  ],
-  "game": [
     {
       "slug": "3d556274ecfd",
       "board": "game",
@@ -32312,6 +32189,44 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "654dccc6600d",
+      "board": "programmer",
+      "name": "SocialBatchAPI",
+      "intro": "覆盖 X、YouTube、TikTok、抖音、小红书等 16 个平台的公开社媒数据平台，通过 REST API 或 MCP 批量获取帖子、账号资料、评论和搜索结果，支持视频转写；一次可提交最多 1,000 条帖子链接，先估价，失败项不扣费",
+      "introMarkdown": "覆盖 X、YouTube、TikTok、抖音、小红书等 16 个平台的公开社媒数据平台，通过 REST API 或 MCP 批量获取帖子、账号资料、评论和搜索结果，支持视频转写；一次可提交最多 1,000 条帖子链接，先估价，失败项不扣费",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://socialbatchapi.com/zh",
+      "author": "mcncarl",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mcncarl"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "04a19d8b135f",
+      "board": "programmer",
+      "name": "AutoHorse",
+      "intro": "开发者免费本地速查工作台与 GitHub README 动态 SVG 卡片生成器，提供 4 主题个人/仓库规格卡（1 行替代 github-readme-stats）及 Cron、cURL 转 fetch、chmod、JWT 解码、JSON 转 TypeScript 等 9 款免注册浏览器离线小工具，零广告开源免费",
+      "introMarkdown": "开发者免费本地速查工作台与 GitHub README 动态 SVG 卡片生成器，提供 4 主题个人/仓库规格卡（1 行替代 github-readme-stats）及 Cron、cURL 转 fetch、chmod、JWT 解码、JSON 转 TypeScript 等 9 款免注册浏览器离线小工具，零广告开源免费 - [更多介绍](https://autohorse.top/guides/github-readme-stats-alternative)",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://autohorse.top/",
+      "author": "AutoHorse",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/autohorsetoplab/autohorse"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "4490a287541c",
       "board": "programmer",
