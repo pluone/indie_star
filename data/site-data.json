@@ -1,16 +1,92 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-12T10:52:21.037Z",
-    "statsSyncedAt": "2026-12-12T10:52:21.037Z",
-    "upstreamSha": "872b8d5b020cd4951cb8e8fcfd6b715bfb091eb4",
+    "contentSyncedAt": "2026-12-12T16:06:58.009Z",
+    "statsSyncedAt": "2026-12-12T16:06:58.009Z",
+    "upstreamSha": "fbaed698dbc66b0d4a065db3bb20569ceff29de0",
     "counts": {
-      "main": 1484,
-      "game": 225,
+      "main": 1488,
+      "game": 226,
       "programmer": 530,
-      "total": 2239
+      "total": 2244
     }
   },
   "main": [
+    {
+      "slug": "be04155fc496",
+      "board": "main",
+      "name": "DayDial",
+      "intro": "Windows 原生自动屏幕时间与专注复盘工具，开源免费（MIT），不用手动计时，自动把多款应用与网页归并到项目时间线，支持按 P 键一键脱敏、导出 Markdown 日报和 3:2 分享卡；1.75 MB 单文件、后台约 2 MB 内存，纯本地零联网",
+      "introMarkdown": "Windows 原生自动屏幕时间与专注复盘工具，开源免费（MIT），不用手动计时，自动把多款应用与网页归并到项目时间线，支持按 P 键一键脱敏、导出 Markdown 日报和 3:2 分享卡；1.75 MB 单文件、后台约 2 MB 内存，纯本地零联网",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://github.com/Yanagi42/daydial",
+      "author": "Yanagi42",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Yanagi42"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "859d1f24da54",
+      "board": "main",
+      "name": "毛孩時光 Fluffy Days",
+      "intro": "全家一起照顾宠物的记录 App，点一下记下喂饭、喝水、便便、散步、吃药，家人手机实时同步、每笔记录都看得到是谁记的，不用再在群里问“喂过了没”；免注册，数据只存在自己和家人的 iCloud，无广告、无追踪；免费版可记 1 只宠物并与 1 位家人共享，完整版一次买断 US$3.99、全家共用（没有中国区）",
+      "introMarkdown": "全家一起照顾宠物的记录 App，点一下记下喂饭、喝水、便便、散步、吃药，家人手机实时同步、每笔记录都看得到是谁记的，不用再在群里问“喂过了没”；免注册，数据只存在自己和家人的 iCloud，无广告、无追踪；免费版可记 1 只宠物并与 1 位家人共享，完整版一次买断 US$3.99、全家共用（没有中国区） - [更多介绍](https://apps.kennily.app/fluffydays/)",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://apps.apple.com/tw/app/id6844523389",
+      "author": "Ken",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ken80207"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6f028ad34a75",
+      "board": "main",
+      "name": "小倆口 Lovebooth",
+      "intro": "两个人一起用的情侣 App，每天同一道题（365+ 题、20 个分类），对方先答你也看不到，两人都答完才一起翻开，再拍成一格拍贴存进你们的拍贴簿；共享日历、想你和心情一直免费；免注册，数据只在两人自己的 iCloud，无广告；完整版一次买断 US$4.99，一人购买两人都能用（没有中国区）",
+      "introMarkdown": "两个人一起用的情侣 App，每天同一道题（365+ 题、20 个分类），对方先答你也看不到，两人都答完才一起翻开，再拍成一格拍贴存进你们的拍贴簿；共享日历、想你和心情一直免费；免注册，数据只在两人自己的 iCloud，无广告；完整版一次买断 US$4.99，一人购买两人都能用（没有中国区） - [更多介绍](https://apps.kennily.app/lovebooth/)",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://apps.apple.com/tw/app/id6846052718",
+      "author": "Ken",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ken80207"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6ce6dac99488",
+      "board": "main",
+      "name": "ZoomGrid",
+      "intro": "科研论文实验对比图与同步局部放大工作台，拖入多方法结果图后画框实时同步截取同坐标细节，支持像素无损放大、本地自动算 PSNR/SSIM 与 1:1 误差热力图 Colorbar，导出混合矢量 PDF 与 Overleaf LaTeX 代码；100% 浏览器本地处理不上传原图，MIT 开源",
+      "introMarkdown": "科研论文实验对比图与同步局部放大工作台，拖入多方法结果图后画框实时同步截取同坐标细节，支持像素无损放大、本地自动算 PSNR/SSIM 与 1:1 误差热力图 Colorbar，导出混合矢量 PDF 与 Overleaf LaTeX 代码；100% 浏览器本地处理不上传原图，MIT 开源 - [源码](https://github.com/yjh070311/zoomgrid)",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://yjh070311.github.io/zoomgrid/",
+      "author": "yjh070311",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yjh070311"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "c81f3488d072",
       "board": "main",
@@ -6865,10 +6941,10 @@
       "board": "main",
       "name": "Bazi Diff",
       "intro": "免费八字与紫微斗数排盘，可比较出生时段内哪些八字柱会变，也可用两张虚构盘对照夫妻宫。免注册，出生资料在浏览器内计算",
-      "introMarkdown": "免费八字与紫微斗数排盘，可比较出生时段内哪些八字柱会变，也可用两张虚构盘对照夫妻宫。免注册，出生资料在浏览器内计算 - [中文说明](https://bazi-diff.pages.dev/guides/bazi-without-exact-birth-time/zh-hans/) · [紫微夫妻宫算例](https://bazi-diff.pages.dev/guides/relationship-reflection/zh-hans/?utm_source=chinese_indie_dev&utm_medium=community&utm_campaign=spouse_example_zh#relationship-empty-star) · [两岗事业样稿](https://bazi-diff.pages.dev/sample-report/career/zh-hans/?utm_source=chinese_indie_dev&utm_medium=community&utm_campaign=career_sample_zh)",
+      "introMarkdown": "免费八字与紫微斗数排盘，可比较出生时段内哪些八字柱会变，也可用两张虚构盘对照夫妻宫。免注册，出生资料在浏览器内计算 - [中文说明](https://bazi.speechendings.com/guides/bazi-without-exact-birth-time/zh-hans/) · [紫微夫妻宫算例](https://bazi.speechendings.com/guides/relationship-reflection/zh-hans/?utm_source=chinese_indie_dev&utm_medium=community&utm_campaign=spouse_example_zh#relationship-empty-star) · [两岗事业样稿](https://bazi.speechendings.com/sample-report/career/zh-hans/?utm_source=chinese_indie_dev&utm_medium=community&utm_campaign=career_sample_zh)",
       "status": "live",
       "date": "2026-11-17",
-      "url": "https://bazi-diff.pages.dev/chart/?time=range&utm_source=chinese_indie_dev&utm_medium=community&utm_campaign=birth_time_zh",
+      "url": "https://bazi.speechendings.com/chart/?time=range&utm_source=chinese_indie_dev&utm_medium=community&utm_campaign=birth_time_zh",
       "author": "chilayt",
       "authorLinks": [
         {
@@ -28034,6 +28110,25 @@
     }
   ],
   "game": [
+    {
+      "slug": "3d556274ecfd",
+      "board": "game",
+      "name": "三国·天下弈",
+      "intro": "浏览器里玩的三国大战略游戏，36 城九州沙盘、74 位名将、5 个史实剧本，城池内政加亲手指挥的实时会战和武将单挑；免费、无广告、无需注册，中英双语，请用电脑浏览器打开；武将立绘由 AI 生成，代码和文字由 AI 辅助编写",
+      "introMarkdown": "浏览器里玩的三国大战略游戏，36 城九州沙盘、74 位名将、5 个史实剧本，城池内政加亲手指挥的实时会战和武将单挑；免费、无广告、无需注册，中英双语，请用电脑浏览器打开；武将立绘由 AI 生成，代码和文字由 AI 辅助编写",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://icodewoodsgames.github.io/sanguo-grand-stratagem/1c7.html",
+      "author": "iCodeWoods",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/iCodeWoodsGames"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "bae40578de33",
       "board": "game",
