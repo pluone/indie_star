@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-12T03:21:52.633Z",
-    "statsSyncedAt": "2026-12-12T03:21:52.633Z",
-    "upstreamSha": "e01e23ba3309ee0465c32b8756f48a2ef1a8b25d",
+    "contentSyncedAt": "2026-12-12T04:06:43.677Z",
+    "statsSyncedAt": "2026-12-12T04:06:43.677Z",
+    "upstreamSha": "872b8d5b020cd4951cb8e8fcfd6b715bfb091eb4",
     "counts": {
-      "main": 1483,
+      "main": 1484,
       "game": 225,
       "programmer": 530,
-      "total": 2238
+      "total": 2239
     }
   },
   "main": [
+    {
+      "slug": "c81f3488d072",
+      "board": "main",
+      "name": "Muffin Aurora",
+      "intro": "中文 AI 绘图工作台，从灵感画廊选图带入提示词，出图后可用一句话修改画面，也可沿用上次的提示词和设置再画一版",
+      "introMarkdown": "中文 AI 绘图工作台，从灵感画廊选图带入提示词，出图后可用一句话修改画面，也可沿用上次的提示词和设置再画一版",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://aimg.imufeng.cn/",
+      "author": "i-mufeng",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/i-mufeng"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "d7f0f6ec60e0",
       "board": "main",
