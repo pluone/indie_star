@@ -1,8 +1,8 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-13T04:36:46.866Z",
-    "statsSyncedAt": "2026-12-13T04:36:46.866Z",
-    "upstreamSha": "d2c8c21ba18ecb5b7203e72b3b86a5f8a0ab28b4",
+    "contentSyncedAt": "2026-12-13T04:46:53.349Z",
+    "statsSyncedAt": "2026-12-13T04:46:53.349Z",
+    "upstreamSha": "604a9b26573ffee4d789550919bf50bad3653941",
     "counts": {
       "main": 1477,
       "game": 228,
@@ -409,8 +409,8 @@
       "slug": "7e43d06aee35",
       "board": "main",
       "name": "MuseRay 沐光",
-      "intro": "一站式多模态 AI 创作平台，覆盖 AI 绘图（文生图/参考图编辑）、AI 视频生成（文生视频/图生视频）与 AI 音乐配音音效；集成 GPT Image 2.6、Nano Banana 3、FLUX 3、Midjourney、Kling 4.0、Seedance 2.5、Veo 3.1、Suno v6、ElevenLabs 等 50+ 模型，支持生成前实时积分报价、失败自动退还及开放 MCP 服务供 Claude/Cursor 直接调用；注册送 20 积分并支持每日签到，另有永不过期的按需积分包",
-      "introMarkdown": "一站式多模态 AI 创作平台，覆盖 AI 绘图（文生图/参考图编辑）、AI 视频生成（文生视频/图生视频）与 AI 音乐配音音效；集成 GPT Image 2.6、Nano Banana 3、FLUX 3、Midjourney、Kling 4.0、Seedance 2.5、Veo 3.1、Suno v6、ElevenLabs 等 50+ 模型，支持生成前实时积分报价、失败自动退还及开放 MCP 服务供 Claude/Cursor 直接调用；注册送 20 积分并支持每日签到，另有永不过期的按需积分包 - [中文版](https://museray.ai/zh/)",
+      "intro": "多模态 AI 创作平台，覆盖 AI 绘图（文生图/参考图编辑）、AI 视频生成（文生视频/图生视频）与 AI 音乐配音音效；集成 GPT Image 2.6、Nano Banana 3、FLUX 3、Midjourney、Kling 4.0、Seedance 2.5、Veo 3.1、Suno v6、ElevenLabs 等 50+ 模型，支持生成前实时积分报价、失败自动退还及开放 MCP 服务供 Claude/Cursor 直接调用；注册送 20 积分并支持每日签到，另有永不过期的按需积分包",
+      "introMarkdown": "多模态 AI 创作平台，覆盖 AI 绘图（文生图/参考图编辑）、AI 视频生成（文生视频/图生视频）与 AI 音乐配音音效；集成 GPT Image 2.6、Nano Banana 3、FLUX 3、Midjourney、Kling 4.0、Seedance 2.5、Veo 3.1、Suno v6、ElevenLabs 等 50+ 模型，支持生成前实时积分报价、失败自动退还及开放 MCP 服务供 Claude/Cursor 直接调用；注册送 20 积分并支持每日签到，另有永不过期的按需积分包 - [中文版](https://museray.ai/zh/)",
       "status": "live",
       "date": "2026-12-12",
       "url": "https://museray.ai/",
