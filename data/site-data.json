@@ -1,16 +1,92 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-13T08:58:24.347Z",
-    "statsSyncedAt": "2026-12-13T08:58:24.347Z",
-    "upstreamSha": "6d168c8fe0cc8347d1403f0707f2c913c0d1b5f7",
+    "contentSyncedAt": "2026-12-13T13:01:52.157Z",
+    "statsSyncedAt": "2026-12-13T13:01:52.157Z",
+    "upstreamSha": "c7047a6532189cbc5651269b65954e075dc88477",
     "counts": {
-      "main": 1480,
+      "main": 1485,
       "game": 229,
       "programmer": 534,
-      "total": 2243
+      "total": 2248
     }
   },
   "main": [
+    {
+      "slug": "d0f903644d17",
+      "board": "main",
+      "name": "SeedTopic",
+      "intro": "出海品牌自助 Reddit 营销与版规预检平台，发帖前自动检查 Subreddit 版规和报价，提供登出态公网可见性核验与 48 小时删帖自动退分，按次积分无订阅",
+      "introMarkdown": "出海品牌自助 Reddit 营销与版规预检平台，发帖前自动检查 Subreddit 版规和报价，提供登出态公网可见性核验与 48 小时删帖自动退分，按次积分无订阅 - [更多介绍](https://seedtopic.com/about)",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://seedtopic.com/home",
+      "author": "PocketAIGC",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Pocketaigc"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a8457b57d7cc",
+      "board": "main",
+      "name": "士恒钣金 SheetMetal OS",
+      "intro": "管道保温与白铁钣金展开下料软件，输入工地实测周长与外弧即可在本机离线生成弯头、三通、大小头、天方地圆等 20 种构件展开图与每站素线表，无需注册即可免费计算并导出无水印 1:1 分层 DXF 切割图（Android / Windows）",
+      "introMarkdown": "管道保温与白铁钣金展开下料软件，输入工地实测周长与外弧即可在本机离线生成弯头、三通、大小头、天方地圆等 20 种构件展开图与每站素线表，无需注册即可免费计算并导出无水印 1:1 分层 DXF 切割图（Android / Windows） - [20种构件工具库](https://sheetos.cn/tools/)",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://sheetos.cn/",
+      "author": "MuadibUsul",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/MuadibUsul"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "fb1a2c09167c",
+      "board": "main",
+      "name": "SheetMetal OS (North America)",
+      "intro": "面向北美 HVAC 风管与工业管道保温车间的英制钣金展开与自动套料软件，支持 1/16\" 分数英寸、ASTM NPS 管径表、1:1 R12 DXF 及 G20 激光/等离子数控切割程序输出",
+      "introMarkdown": "面向北美 HVAC 风管与工业管道保温车间的英制钣金展开与自动套料软件，支持 1/16\" 分数英寸、ASTM NPS 管径表、1:1 R12 DXF 及 G20 激光/等离子数控切割程序输出",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://sushiheng.com/",
+      "author": "MuadibUsul",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/MuadibUsul"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d3ff4a8c1665",
+      "board": "main",
+      "name": "Tilefold",
+      "intro": "像用手机文件夹一样整理 Windows 11 桌面，拖动图标分组，单击启动应用，文件留在原处。",
+      "introMarkdown": "像用手机文件夹一样整理 Windows 11 桌面，拖动图标分组，单击启动应用，文件留在原处。",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://github.com/jedzqer/Tilefold",
+      "author": "jedzqer",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jedzqer"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "b8f388a23ac9",
       "board": "main",
@@ -419,6 +495,25 @@
         {
           "label": "GitHub",
           "url": "https://github.com/DDG2023"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4aa3b48a163f",
+      "board": "main",
+      "name": "图片压缩/格式转换小工具",
+      "intro": "批量压缩图片、JPG/PNG/WebP 互转，可调质量、限最大边长或压到指定 KB 以内，逐张对比体积、可打包 ZIP 下载；纯浏览器本地处理、图片不上传，免注册打开即用",
+      "introMarkdown": "批量压缩图片、JPG/PNG/WebP 互转，可调质量、限最大边长或压到指定 KB 以内，逐张对比体积、可打包 ZIP 下载；纯浏览器本地处理、图片不上传，免注册打开即用 - [源码](https://github.com/ka-ggg/image-compress)",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://ka-ggg.github.io/image-compress/",
+      "author": "happy",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ka-ggg"
         }
       ],
       "likes": 0,
