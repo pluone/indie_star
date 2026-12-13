@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-13T13:06:47.728Z",
-    "statsSyncedAt": "2026-12-13T13:06:47.728Z",
-    "upstreamSha": "048dd36383ca7698f4b4299c6bc980652868cdb2",
+    "contentSyncedAt": "2026-12-13T16:06:43.569Z",
+    "statsSyncedAt": "2026-12-13T16:06:43.569Z",
+    "upstreamSha": "eee9de10cf153541134e9d657b58e6c6c9ee1641",
     "counts": {
       "main": 1473,
       "game": 230,
-      "programmer": 534,
-      "total": 2237
+      "programmer": 536,
+      "total": 2239
     }
   },
   "main": [
@@ -32105,6 +32105,39 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "fd0f9a0c93b5",
+      "board": "programmer",
+      "name": "Anagnoraxis Shop",
+      "intro": "基于现有商城框架定制和运营的中文订阅商城，提供适合本人账号的 ChatGPT 付费订阅，购买前可对照各套餐的适用条件、办理方式和售后说明",
+      "introMarkdown": "基于现有商城框架定制和运营的中文订阅商城，提供适合本人账号的 ChatGPT 付费订阅，购买前可对照各套餐的适用条件、办理方式和售后说明",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://shop.anagnoraxis.com/",
+      "author": "Anagnoraxis",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "94ba4d536b3c",
+      "board": "programmer",
+      "name": "ztxexp",
+      "intro": "Python 实验管理工具，把每组参数、运行状态和指标存到本地，扩充参数网格时可跳过已成功的组合，再用 pandas 比较新旧结果",
+      "introMarkdown": "Python 实验管理工具，把每组参数、运行状态和指标存到本地，扩充参数网格时可跳过已成功的组合，再用 pandas 比较新旧结果 - [更多介绍](https://ztxtech.github.io/ztxexp/)",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://github.com/ztxtech/ztxexp",
+      "author": "ztxtech",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ztxtech"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "32e16307165f",
       "board": "programmer",
