@@ -1,16 +1,73 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-13T04:46:53.349Z",
-    "statsSyncedAt": "2026-12-13T04:46:53.349Z",
-    "upstreamSha": "604a9b26573ffee4d789550919bf50bad3653941",
+    "contentSyncedAt": "2026-12-13T08:21:48.485Z",
+    "statsSyncedAt": "2026-12-13T08:21:48.485Z",
+    "upstreamSha": "6d168c8fe0cc8347d1403f0707f2c913c0d1b5f7",
     "counts": {
-      "main": 1477,
-      "game": 228,
-      "programmer": 533,
-      "total": 2238
+      "main": 1480,
+      "game": 229,
+      "programmer": 534,
+      "total": 2243
     }
   },
   "main": [
+    {
+      "slug": "b8f388a23ac9",
+      "board": "main",
+      "name": "账单体检官 2026 (BillWrapped)",
+      "intro": "100% 浏览器本地零上传合并微信支付（UTF-8）与支付宝（原版 GBK 自动转码）年度账单，自动剔除余额宝/提现/退款互转，3 秒生成 9:16 朋友圈可晒消费人格长图",
+      "introMarkdown": "100% 浏览器本地零上传合并微信支付（UTF-8）与支付宝（原版 GBK 自动转码）年度账单，自动剔除余额宝/提现/退款互转，3 秒生成 9:16 朋友圈可晒消费人格长图",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://dreamt-deer-waking-fish.github.io/billwrapped-2026/",
+      "author": "NovaDev Studio",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Dreamt-Deer-Waking-Fish"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9a08f7b527c3",
+      "board": "main",
+      "name": "发票合合 (InvoiceMerge)",
+      "intro": "纯浏览器本地将 PDF/图片电子发票一键排成 A4 二合一/四合一裁剪虚线打印版，自动识别发票号、开票日期与价税合计并防重复报销，导出 Excel 报销台账",
+      "introMarkdown": "纯浏览器本地将 PDF/图片电子发票一键排成 A4 二合一/四合一裁剪虚线打印版，自动识别发票号、开票日期与价税合计并防重复报销，导出 Excel 报销台账",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://dreamt-deer-waking-fish.github.io/invoice-merge/",
+      "author": "NovaDev Studio",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Dreamt-Deer-Waking-Fish"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "10efdbc362b9",
+      "board": "main",
+      "name": "SciPlot Studio 顶刊科研绘图工坊",
+      "intro": "在线预览 Nature/Science/Cell/IEEE/NeurIPS 顶刊配色与规范，一键生成 600 DPI 矢量级 Matplotlib/Seaborn 源码，原生解决中英文宋体+Times New Roman 混排乱码",
+      "introMarkdown": "在线预览 Nature/Science/Cell/IEEE/NeurIPS 顶刊配色与规范，一键生成 600 DPI 矢量级 Matplotlib/Seaborn 源码，原生解决中英文宋体+Times New Roman 混排乱码",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://dreamt-deer-waking-fish.github.io/sciplot-studio/",
+      "author": "NovaDev Studio",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Dreamt-Deer-Waking-Fish"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "9b754f716a8f",
       "board": "main",
@@ -27904,6 +27961,20 @@
   ],
   "game": [
     {
+      "slug": "2268774ea3df",
+      "board": "game",
+      "name": "游岛",
+      "intro": "微信聚会小游戏，朋友在同一块屏幕上各按一指选出先手，也能把常去的餐馆做成午饭转盘；官网可看玩法和演示，游戏在微信内运行",
+      "introMarkdown": "微信聚会小游戏，朋友在同一块屏幕上各按一指选出先手，也能把常去的餐馆做成午饭转盘；官网可看玩法和演示，游戏在微信内运行",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://island.whenly.top/",
+      "author": "游岛项目组",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "668f31552190",
       "board": "game",
       "name": "Anime Pixel Legends guides",
@@ -32138,6 +32209,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "32e16307165f",
+      "board": "programmer",
+      "name": "Piⁿ",
+      "intro": "开源的 Pi 编程工作台，修 bug 时在对话旁看代码差异、跑测试，跨模块开发时可让多个 Pi 并行改接口和页面，再把改动交给下游任务验证",
+      "introMarkdown": "开源的 Pi 编程工作台，修 bug 时在对话旁看代码差异、跑测试，跨模块开发时可让多个 Pi 并行改接口和页面，再把改动交给下游任务验证 - [更多介绍](https://github.com/zhexusun10/Pi-n/blob/main/README.zh-CN.md)",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://github.com/zhexusun10/Pi-n",
+      "author": "zhexusun10",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zhexusun10"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "67f26962cadb",
       "board": "programmer",
