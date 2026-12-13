@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-13T13:01:52.157Z",
-    "statsSyncedAt": "2026-12-13T13:01:52.157Z",
-    "upstreamSha": "c7047a6532189cbc5651269b65954e075dc88477",
+    "contentSyncedAt": "2026-12-13T13:06:47.728Z",
+    "statsSyncedAt": "2026-12-13T13:06:47.728Z",
+    "upstreamSha": "048dd36383ca7698f4b4299c6bc980652868cdb2",
     "counts": {
-      "main": 1485,
-      "game": 229,
+      "main": 1473,
+      "game": 230,
       "programmer": 534,
-      "total": 2248
+      "total": 2237
     }
   },
   "main": [
@@ -19,12 +19,69 @@
       "introMarkdown": "出海品牌自助 Reddit 营销与版规预检平台，发帖前自动检查 Subreddit 版规和报价，提供登出态公网可见性核验与 48 小时删帖自动退分，按次积分无订阅 - [更多介绍](https://seedtopic.com/about)",
       "status": "live",
       "date": "2026-12-13",
-      "url": "https://seedtopic.com/home",
+      "url": "https://seedtopic.com/",
       "author": "PocketAIGC",
       "authorLinks": [
         {
           "label": "GitHub",
           "url": "https://github.com/Pocketaigc"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9136b7ea3d7d",
+      "board": "main",
+      "name": "VideoToLive",
+      "intro": "把视频/静态照片/GIF 转成 iPhone 实况照片（Live Photo）和安卓动态照片，也支持实况转 MP4 与 GIF 透明去背的纯浏览器在线工具，单文件永久免费不限次、本地处理零上传；另开源实况元数据检测工具 live-photo-inspector（MIT 零依赖）",
+      "introMarkdown": "把视频/静态照片/GIF 转成 iPhone 实况照片（Live Photo）和安卓动态照片，也支持实况转 MP4 与 GIF 透明去背的纯浏览器在线工具，单文件永久免费不限次、本地处理零上传；另开源实况元数据检测工具 live-photo-inspector（MIT 零依赖） - [源码](https://github.com/liweitan2046-cyber/live-photo-inspector)",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://videotolive.app/zh/",
+      "author": "liweitan",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/liweitan2046-cyber"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "62059e87bd6f",
+      "board": "main",
+      "name": "Image Editor AI",
+      "intro": "在线 AI 修图网站，上传 JPEG、PNG 或 WebP 图片后用一句话描述要改的地方，就能去掉多余物体、换背景、调色调光或换一种画面风格，可选模型、画幅比例、分辨率和出图数量，下载前可与原图对比",
+      "introMarkdown": "在线 AI 修图网站，上传 JPEG、PNG 或 WebP 图片后用一句话描述要改的地方，就能去掉多余物体、换背景、调色调光或换一种画面风格，可选模型、画幅比例、分辨率和出图数量，下载前可与原图对比",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://imageeditor-ai.com/",
+      "author": "Image Editor AI 团队",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/andywang201212-design"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4aa3b48a163f",
+      "board": "main",
+      "name": "图片压缩/格式转换小工具",
+      "intro": "批量压缩图片、JPG/PNG/WebP 互转，可调质量、限最大边长或压到指定 KB 以内，逐张对比体积、可打包 ZIP 下载；纯浏览器本地处理、图片不上传，免注册打开即用",
+      "introMarkdown": "批量压缩图片、JPG/PNG/WebP 互转，可调质量、限最大边长或压到指定 KB 以内，逐张对比体积、可打包 ZIP 下载；纯浏览器本地处理、图片不上传，免注册打开即用 - [源码](https://github.com/ka-ggg/image-compress)",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://ka-ggg.github.io/image-compress/",
+      "author": "happy",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ka-ggg"
         }
       ],
       "likes": 0,
@@ -69,11 +126,30 @@
       "comments": 0
     },
     {
+      "slug": "348143817c15",
+      "board": "main",
+      "name": "Print Crop Proof",
+      "intro": "框住画里的签名或主体，一次导出五种相框比例；也能在一张 6 寸相纸上排好 24 个尺寸的心形吊坠照片；免费试用，图片只在本机处理；欢迎用示例图试裁，看看想留的部分能否完整保留",
+      "introMarkdown": "框住画里的签名或主体，一次导出五种相框比例；也能在一张 6 寸相纸上排好 24 个尺寸的心形吊坠照片；免费试用，图片只在本机处理；欢迎用示例图试裁，看看想留的部分能否完整保留",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://milddrunker.github.io/print-crop-proof/",
+      "author": "milddrunker",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/milddrunker"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "d3ff4a8c1665",
       "board": "main",
       "name": "Tilefold",
-      "intro": "像用手机文件夹一样整理 Windows 11 桌面，拖动图标分组，单击启动应用，文件留在原处。",
-      "introMarkdown": "像用手机文件夹一样整理 Windows 11 桌面，拖动图标分组，单击启动应用，文件留在原处。",
+      "intro": "像用手机文件夹一样整理 Windows 11 桌面，拖动图标分组，单击启动应用，文件留在原处",
+      "introMarkdown": "像用手机文件夹一样整理 Windows 11 桌面，拖动图标分组，单击启动应用，文件留在原处",
       "status": "live",
       "date": "2026-12-13",
       "url": "https://github.com/jedzqer/Tilefold",
@@ -82,6 +158,63 @@
         {
           "label": "GitHub",
           "url": "https://github.com/jedzqer"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a48c243f6a0c",
+      "board": "main",
+      "name": "EmoteFit",
+      "intro": "Twitch 和 Discord 表情尺寸工具，在浏览器里裁掉透明留白，预览 28 像素下的表情，一次打包下载三种尺寸，支持动态 GIF，无需注册（免费）",
+      "introMarkdown": "Twitch 和 Discord 表情尺寸工具，在浏览器里裁掉透明留白，预览 28 像素下的表情，一次打包下载三种尺寸，支持动态 GIF，无需注册（免费）",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://emotefit.com/",
+      "author": "LessSimpleSlow",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/LessSimpleSlow"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "82fa3edc3c09",
+      "board": "main",
+      "name": "FilamentQuote",
+      "intro": "3D 打印成本与报价计算器，在浏览器本地读取 G-code，分开估算满盘和尾盘的耗材与工时，可生成客户报价单，免费免注册",
+      "introMarkdown": "3D 打印成本与报价计算器，在浏览器本地读取 G-code，分开估算满盘和尾盘的耗材与工时，可生成客户报价单，免费免注册",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://filamentquote.com/",
+      "author": "LessSimpleSlow",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/LessSimpleSlow"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c5e9c1ef9c9a",
+      "board": "main",
+      "name": "uimg",
+      "intro": "AI 图片工具站，包含图片到图片生成、AI 滤镜等图片生成功能，支持每日免费额度",
+      "introMarkdown": "AI 图片工具站，包含图片到图片生成、AI 滤镜等图片生成功能，支持每日免费额度",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://uimg.app",
+      "author": "rain",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/wang1309"
         }
       ],
       "likes": 0,
@@ -495,25 +628,6 @@
         {
           "label": "GitHub",
           "url": "https://github.com/DDG2023"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4aa3b48a163f",
-      "board": "main",
-      "name": "图片压缩/格式转换小工具",
-      "intro": "批量压缩图片、JPG/PNG/WebP 互转，可调质量、限最大边长或压到指定 KB 以内，逐张对比体积、可打包 ZIP 下载；纯浏览器本地处理、图片不上传，免注册打开即用",
-      "introMarkdown": "批量压缩图片、JPG/PNG/WebP 互转，可调质量、限最大边长或压到指定 KB 以内，逐张对比体积、可打包 ZIP 下载；纯浏览器本地处理、图片不上传，免注册打开即用 - [源码](https://github.com/ka-ggg/image-compress)",
-      "status": "live",
-      "date": "2026-12-13",
-      "url": "https://ka-ggg.github.io/image-compress/",
-      "author": "happy",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/ka-ggg"
         }
       ],
       "likes": 0,
@@ -27720,341 +27834,28 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "2d536a42539b",
-      "board": "main",
-      "name": "novel-helper",
-      "intro": "网文小说助手，适合长篇连载作者，想自己掌控稿件与设定文件的写作者，希望用 AI 辅助校对与分析、但不想把书稿交给云平台的人。",
-      "introMarkdown": "网文小说助手，适合长篇连载作者，想自己掌控稿件与设定文件的写作者，希望用 AI 辅助校对与分析、但不想把书稿交给云平台的人。",
-      "status": "live",
-      "date": "2026-05-24",
-      "url": "https://github.com/XFSeven7/novel-helper",
-      "author": "XFSeven7",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/XFSeven7"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d03b68e9da1d",
-      "board": "main",
-      "name": "Gemini Omni",
-      "intro": "AI 视频生成工具，支持文本/图片/对话生成带原生同步音效的 4K 电影级短视频，提供多模态参考、角色一致性锁定和对话式编辑",
-      "introMarkdown": "AI 视频生成工具，支持文本/图片/对话生成带原生同步音效的 4K 电影级短视频，提供多模态参考、角色一致性锁定和对话式编辑",
-      "status": "live",
-      "date": "2026-05-23",
-      "url": "https://omni-gemini.ai/",
-      "author": "HaMuh",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/HarryMuh"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e5d49d18117b",
-      "board": "main",
-      "name": "随机头像",
-      "intro": "鸿蒙App，支持鸿蒙5.0以上系统，一键生成风格多样的搞怪头像，支持下载",
-      "introMarkdown": "鸿蒙App，支持鸿蒙5.0以上系统，一键生成风格多样的搞怪头像，支持下载",
-      "status": "live",
-      "date": "2026-05-22",
-      "url": "https://appgallery.huawei.com/app/detail?id=com.xing.suijitouxiang",
-      "author": "asui",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xingxingc"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7e68a60b636f",
-      "board": "main",
-      "name": "MeTool",
-      "intro": "纯前端在线工具箱，86+ 工具覆盖图片、视频、3D、文档、开发等六大分类，全程浏览器本地处理，文件不上传、无需注册",
-      "introMarkdown": "纯前端在线工具箱，86+ 工具覆盖图片、视频、3D、文档、开发等六大分类，全程浏览器本地处理，文件不上传、无需注册",
-      "status": "live",
-      "date": "2026-05-22",
-      "url": "https://metool.online",
-      "author": "morvanzhou",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d1ea9ab4a866",
-      "board": "main",
-      "name": "isCompress",
-      "intro": "隐私安全的在线图片压缩工具，完全在浏览器本地处理，支持批量压缩与ZIP打包下载",
-      "introMarkdown": "隐私安全的在线图片压缩工具，完全在浏览器本地处理，支持批量压缩与ZIP打包下载",
-      "status": "live",
-      "date": "2026-05-22",
-      "url": "https://www.iscompress.com/",
-      "author": "SnowPeakMa",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/SnowPeakMa"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3214c42c8443",
-      "board": "main",
-      "name": "Floaty",
-      "intro": "让 Mac 任意窗口一键置顶悬浮，专注看视频、写代码、对照文档时无需频繁切换窗口",
-      "introMarkdown": "让 Mac 任意窗口一键置顶悬浮，专注看视频、写代码、对照文档时无需频繁切换窗口",
-      "status": "live",
-      "date": "2026-05-20",
-      "url": "https://www.floatytool.com/",
-      "author": "fayecat",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/fayecat"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c62e6aef7f9e",
-      "board": "main",
-      "name": "Cloaky",
-      "intro": "在 Mac 上创建遮挡层，遮住指定区域或敏感内容，适合录屏、演示、线下办公等隐私场景",
-      "introMarkdown": "在 Mac 上创建遮挡层，遮住指定区域或敏感内容，适合录屏、演示、线下办公等隐私场景",
-      "status": "live",
-      "date": "2026-05-20",
-      "url": "https://www.cloakyapp.com/",
-      "author": "fayecat",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/fayecat"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4f0784f71613",
-      "board": "main",
-      "name": "Remindy",
-      "intro": "Mac 上的 Spotlight 风格极简提醒工具，键盘优先，输入自然语言快速创建提醒与待办事项",
-      "introMarkdown": "Mac 上的 Spotlight 风格极简提醒工具，键盘优先，输入自然语言快速创建提醒与待办事项",
-      "status": "live",
-      "date": "2026-05-20",
-      "url": "https://remindytool.com/",
-      "author": "fayecat",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/fayecat"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3d5e846331dd",
-      "board": "main",
-      "name": "Suno Funnel",
-      "intro": "AI 音乐翻唱/Remix 提示词一键生成工具，选艺人+填想法+选风格 → 3 秒生成 Suno prompt，内置汽水音乐上传过审攻略、100 条精选 Prompt 模板、15 位艺人风格参数库。零依赖，开箱即用，网页版/命令行双模式。",
-      "introMarkdown": "AI 音乐翻唱/Remix 提示词一键生成工具，选艺人+填想法+选风格 → 3 秒生成 Suno prompt，内置汽水音乐上传过审攻略、100 条精选 Prompt 模板、15 位艺人风格参数库。零依赖，开箱即用，网页版/命令行双模式。",
-      "status": "live",
-      "date": "2026-05-20",
-      "url": "https://2569658930.github.io/tan/",
-      "author": "2569658930",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/2569658930"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0dce473271f5",
-      "board": "main",
-      "name": "憩连",
-      "intro": "项目整理工具，按「空间→项目→时刻→事件→子事件」结构管理事件、文件和讨论，可按时间、主题或重要性灵活排列",
-      "introMarkdown": "项目整理工具，按「空间→项目→时刻→事件→子事件」结构管理事件、文件和讨论，可按时间、主题或重要性灵活排列",
-      "status": "live",
-      "date": "2026-05-19",
-      "url": "https://www.qliann.com",
-      "author": "Paul Peng",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "056ed388793a",
-      "board": "main",
-      "name": "Z3r0",
-      "intro": "基于多Agent协同的红队协作平台，内置安全领域专家团队和可控沙盒环境，自动化完成情报、渗透、逆向等工作",
-      "introMarkdown": "基于多Agent协同的红队协作平台，内置安全领域专家团队和可控沙盒环境，自动化完成情报、渗透、逆向等工作",
-      "status": "live",
-      "date": "2026-05-19",
-      "url": "https://z3r0.fans/",
-      "author": "yv1ing",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yv1ing"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c699a25e6231",
-      "board": "main",
-      "name": "Where Is This Place",
-      "intro": "基于人工智能的定位查找应用，能够从照片、截图和旅行图片中识别出地点，上传图片即可利用AI图像识别技术发现所在国家、城市、地标、旅游景点或确切位置",
-      "introMarkdown": "基于人工智能的定位查找应用，能够从照片、截图和旅行图片中识别出地点，上传图片即可利用AI图像识别技术发现所在国家、城市、地标、旅游景点或确切位置",
-      "status": "live",
-      "date": "2026-05-18",
-      "url": "https://whereisthisplace.app",
-      "author": "worminone",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/worminone"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2f178ae2c916",
-      "board": "main",
-      "name": "WhatsMyName App",
-      "intro": "在 700 多个社交媒体平台、游戏网站、论坛和网站上查找用户名，搜索社交资料并检查账户可用性。",
-      "introMarkdown": "在 700 多个社交媒体平台、游戏网站、论坛和网站上查找用户名，搜索社交资料并检查账户可用性。",
-      "status": "live",
-      "date": "2026-05-18",
-      "url": "https://whatsmynameapp.app/",
-      "author": "worminone",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/worminone"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "07941ef73c02",
-      "board": "main",
-      "name": "Leakscope",
-      "intro": "浏览器指纹检测工具，单 HTML 文件，零依赖，可离线使用",
-      "introMarkdown": "浏览器指纹检测工具，单 HTML 文件，零依赖，可离线使用",
-      "status": "live",
-      "date": "2026-05-18",
-      "url": "https://leakscope.surge.sh/",
-      "author": "godfengliang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/godfengliang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "73a63dcaf964",
-      "board": "main",
-      "name": "Pixelsqueeze",
-      "intro": "图片压缩工具，支持精确尺寸，单HTML文件，零依赖，可离线使用",
-      "introMarkdown": "图片压缩工具，支持精确尺寸，单HTML文件，零依赖，可离线使用",
-      "status": "live",
-      "date": "2026-05-18",
-      "url": "https://pixelsqueeze.surge.sh/",
-      "author": "godfengliang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/godfengliang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "aa24ae0d6e5d",
-      "board": "main",
-      "name": "Envguard",
-      "intro": "代码秘密扫描工具，单HTML文件，零依赖，支持离线使用",
-      "introMarkdown": "代码秘密扫描工具，单HTML文件，零依赖，支持离线使用 - [GitHub 仓库](https://github.com/godfengliang/envguard)",
-      "status": "live",
-      "date": "2026-05-18",
-      "url": "https://envguard.surge.sh/",
-      "author": "godfengliang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/godfengliang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0df207156727",
-      "board": "main",
-      "name": "Screencap Studio",
-      "intro": "截图注释工具，单个 HTML 文件，零依赖，可离线使用",
-      "introMarkdown": "截图注释工具，单个 HTML 文件，零依赖，可离线使用",
-      "status": "live",
-      "date": "2026-05-18",
-      "url": "https://screencap-studio.surge.sh/",
-      "author": "godfengliang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/godfengliang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2610a6705153",
-      "board": "main",
-      "name": "Billcraft",
-      "intro": "单 HTML 文件的发票生成工具，零依赖，支持离线使用",
-      "introMarkdown": "单 HTML 文件的发票生成工具，零依赖，支持离线使用",
-      "status": "live",
-      "date": "2026-05-18",
-      "url": "https://github.com/godfengliang/billcraft",
-      "author": "godfengliang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/godfengliang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "01d0a31ca187",
+      "board": "game",
+      "name": "Flash 保存计划",
+      "intro": "中文 Flash 档案馆，保存了 24 万多份 SWF 文件，可以搜名字、看截图找回老游戏和动画，浏览器里就能玩，无需安装插件",
+      "introMarkdown": "中文 Flash 档案馆，保存了 24 万多份 SWF 文件，可以搜名字、看截图找回老游戏和动画，浏览器里就能玩，无需安装插件",
+      "status": "live",
+      "date": "2026-12-13",
+      "url": "https://flash.homes/",
+      "author": "rwv",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/rwv"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "2268774ea3df",
       "board": "game",
