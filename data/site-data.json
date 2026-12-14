@@ -1,16 +1,149 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-14T04:11:34.343Z",
-    "statsSyncedAt": "2026-12-14T04:11:34.343Z",
-    "upstreamSha": "8c3175444046a1b9a6f8c6beca46fbd8079f905e",
+    "contentSyncedAt": "2026-12-14T06:01:28.019Z",
+    "statsSyncedAt": "2026-12-14T06:01:28.019Z",
+    "upstreamSha": "b6aa38af1e985985c0a4dbef81d8a2161f550ea8",
     "counts": {
-      "main": 1469,
+      "main": 1465,
       "game": 230,
-      "programmer": 537,
-      "total": 2236
+      "programmer": 538,
+      "total": 2233
     }
   },
   "main": [
+    {
+      "slug": "3f53024df75f",
+      "board": "main",
+      "name": "Self Coverflow",
+      "intro": "在桌面把专辑封面排成唱片架，滚动找到想听的一张双击播放，收进 Windows 11 任务栏后又能上拉看同步歌词；可跟随本机已登录的音乐 App，也能直接播放本地 MP3 与 FLAC，Windows、macOS、Debian/Ubuntu 都有安装包",
+      "introMarkdown": "在桌面把专辑封面排成唱片架，滚动找到想听的一张双击播放，收进 Windows 11 任务栏后又能上拉看同步歌词；可跟随本机已登录的音乐 App，也能直接播放本地 MP3 与 FLAC，Windows、macOS、Debian/Ubuntu 都有安装包 - [更多介绍](https://github.com/Flapflops3/Self-Coverflow/releases/tag/v1.0.0-beta.8)",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://github.com/Flapflops3/Self-Coverflow",
+      "author": "Flapflops3",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Flapflops3"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "52f2b139a6df",
+      "board": "main",
+      "name": "Virtue Test",
+      "intro": "七美德人格测验，28 条陈述分别算出七项美德分数并画成雷达图卡片，可下载 PNG 结果图、分享结果链接或和朋友比结果，不需要注册账号（免费）",
+      "introMarkdown": "七美德人格测验，28 条陈述分别算出七项美德分数并画成雷达图卡片，可下载 PNG 结果图、分享结果链接或和朋友比结果，不需要注册账号（免费）",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://virtuestest.app/",
+      "author": "gourdinthramer406-cyber",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gourdinthramer406-cyber"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "78482dacba76",
+      "board": "main",
+      "name": "明媚英语",
+      "intro": "跨平台离线英语学习软件，导入 MDX 词典和英文原版书后边读边查词，用字幕逐句精听跟读，按计划复习收藏的生词与例句，学习记录可跨设备同步；Windows 当前为 Alpha 体验版",
+      "introMarkdown": "跨平台离线英语学习软件，导入 MDX 词典和英文原版书后边读边查词，用字幕逐句精听跟读，按计划复习收藏的生词与例句，学习记录可跨设备同步；Windows 当前为 Alpha 体验版 - [下载页](https://english.mingmeilab.com/download/)",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://english.mingmeilab.com/",
+      "author": "明媚开发工作室",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/MingmeiEnglishStudio"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e4ddd2bdf478",
+      "board": "main",
+      "name": "Genjutsu AI",
+      "intro": "独立的网页版 AI 视频编辑与特效工具，做角色替换与跨帧场景重绘，保留原片段的构图、人物动作和镜头运动，只重写画面与风格；免登录可先免费生成 720p 首帧预览，Google 登录再送 1 次 4 秒 Lite 预览，正式视频按积分包购买、无订阅（与 Higgsfield Genjutsu 无关）",
+      "introMarkdown": "独立的网页版 AI 视频编辑与特效工具，做角色替换与跨帧场景重绘，保留原片段的构图、人物动作和镜头运动，只重写画面与风格；免登录可先免费生成 720p 首帧预览，Google 登录再送 1 次 4 秒 Lite 预览，正式视频按积分包购买、无订阅（与 Higgsfield Genjutsu 无关）",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://genjutsuai.dev/",
+      "author": "kaiorahubdesk-seo",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kaiorahubdesk-seo"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4a7d07aa8262",
+      "board": "main",
+      "name": "Image to Image AI",
+      "intro": "浏览器端 AI 图生图工具，上传照片、草图或商品图，用提示词或 25 种以上风格模板在保留构图的前提下重绘风格与背景，免注册、出图无水印，免费额度用完后按积分包购买",
+      "introMarkdown": "浏览器端 AI 图生图工具，上传照片、草图或商品图，用提示词或 25 种以上风格模板在保留构图的前提下重绘风格与背景，免注册、出图无水印，免费额度用完后按积分包购买",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://imagetoimageai.run/",
+      "author": "kaiorahubdesk-seo",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kaiorahubdesk-seo"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "29bf96a0a6f2",
+      "board": "main",
+      "name": "PetPicto",
+      "intro": "宠物与人像合拍影棚，把分开拍摄的宠物照和家人的照片合成一张光影自然的影棚肖像，先免费生成 3 张带水印预览，满意后单张 $19、3 张 $33 买断，无订阅",
+      "introMarkdown": "宠物与人像合拍影棚，把分开拍摄的宠物照和家人的照片合成一张光影自然的影棚肖像，先免费生成 3 张带水印预览，满意后单张 $19、3 张 $33 买断，无订阅",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://petpicto.com/",
+      "author": "kaiorahubdesk-seo",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kaiorahubdesk-seo"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "1efcf7c3c47a",
+      "board": "main",
+      "name": "JPEG to PDF",
+      "intro": "纯浏览器本地运行的 JPG/JPEG 转 PDF 与合并工具，拖拽排好顺序、选好纸张尺寸就导出单个 PDF，图片全程在本机转换不上传，不需要注册、无水印（免费）",
+      "introMarkdown": "纯浏览器本地运行的 JPG/JPEG 转 PDF 与合并工具，拖拽排好顺序、选好纸张尺寸就导出单个 PDF，图片全程在本机转换不上传，不需要注册、无水印（免费）",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://jpegtopdf.org/",
+      "author": "kaiorahubdesk-seo",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kaiorahubdesk-seo"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "6aac03a9f950",
       "board": "main",
@@ -27556,210 +27689,6 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "d35b737526d9",
-      "board": "main",
-      "name": "DropLink 传送门",
-      "intro": "选文件秒变链接，对方任意浏览器零安装下载",
-      "introMarkdown": "选文件秒变链接，对方任意浏览器零安装下载",
-      "status": "live",
-      "date": "2026-06-01",
-      "url": "https://idroplink.com/",
-      "author": "刀刀",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/sfss5362"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a215b8c58175",
-      "board": "main",
-      "name": "PaperCheck",
-      "intro": "论文提交前自查工具，提供 Turnitin 查重 + AI 写作检测报告，帮助学生在正式提交前发现问题",
-      "introMarkdown": "论文提交前自查工具，提供 Turnitin 查重 + AI 写作检测报告，帮助学生在正式提交前发现问题",
-      "status": "live",
-      "date": "2026-06-01",
-      "url": "https://aiturnitinchecker.com",
-      "author": "lumian2015",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/lumian2015"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1377c4df29cf",
-      "board": "main",
-      "name": "AIFlowMusic",
-      "intro": "AI 音乐生成网站",
-      "introMarkdown": "AI 音乐生成网站",
-      "status": "live",
-      "date": "2026-06-01",
-      "url": "https://aiflowmusic.com",
-      "author": "lumian2015",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/lumian2015"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f8873cc029ec",
-      "board": "main",
-      "name": "mbti types",
-      "intro": "16 型人格免费测试、认知功能详解、类型对比分析",
-      "introMarkdown": "16 型人格免费测试、认知功能详解、类型对比分析",
-      "status": "live",
-      "date": "2026-06-01",
-      "url": "https://www.typesmbti.com/",
-      "author": "mertenhindsman-source",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mertenhindsman-source"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "27fa05928063",
-      "board": "main",
-      "name": "RoomDecorFinds",
-      "intro": "家居装饰参考和房间规划网站，提供风格指南、配色参考、房间灵感和实用尺寸/布局工具",
-      "introMarkdown": "家居装饰参考和房间规划网站，提供风格指南、配色参考、房间灵感和实用尺寸/布局工具",
-      "status": "live",
-      "date": "2026-05-30",
-      "url": "https://roomdecorfinds.com/",
-      "author": "Jankaaa Rong",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jankarong"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "66fc0d10f3fc",
-      "board": "main",
-      "name": "MeowOut",
-      "intro": "macOS 原生菜单栏健康应用，通过系统级活跃度监测与灵动的像素宠物，引导用户规律休息、补水及正念呼吸",
-      "introMarkdown": "macOS 原生菜单栏健康应用，通过系统级活跃度监测与灵动的像素宠物，引导用户规律休息、补水及正念呼吸",
-      "status": "live",
-      "date": "2026-05-30",
-      "url": "https://meow.huangy.top/",
-      "author": "huangy7",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/huangy7"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b2a6fc5b7bae",
-      "board": "main",
-      "name": "Gemini Omni",
-      "intro": "AI 视频生成工具，支持文本/图片/对话生成带原生同步音效的 4K 电影级短视频，提供多模态参考、角色一致性锁定和对话式编辑，通过自然对话即可完全控制物理规律、角色和环境。",
-      "introMarkdown": "AI 视频生成工具，支持文本/图片/对话生成带原生同步音效的 4K 电影级短视频，提供多模态参考、角色一致性锁定和对话式编辑，通过自然对话即可完全控制物理规律、角色和环境。",
-      "status": "live",
-      "date": "2026-05-30",
-      "url": "https://omniflashai.video/",
-      "author": "azt1112",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/azt1112"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2d4acfa64013",
-      "board": "main",
-      "name": "ZOOOP",
-      "intro": "AI 原生创作平台，支持在浏览器端无限画布上生成图像、视频和音频，提供去背景、高清化等专项工具及即用型 AI 模板，支持发布模板赚取积分，并具备团队共享积分模式。",
-      "introMarkdown": "AI 原生创作平台，支持在浏览器端无限画布上生成图像、视频和音频，提供去背景、高清化等专项工具及即用型 AI 模板，支持发布模板赚取积分，并具备团队共享积分模式。",
-      "status": "live",
-      "date": "2026-05-29",
-      "url": "https://zooop.ai/",
-      "author": "yuhoayu-arch",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yuhoayu-arch"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9db8b1bd8f1a",
-      "board": "main",
-      "name": "World Holidays",
-      "intro": "出海团队一站式查看全球200多个国家的法定假期",
-      "introMarkdown": "出海团队一站式查看全球200多个国家的法定假期",
-      "status": "live",
-      "date": "2026-05-29",
-      "url": "https://worldholidays.me/",
-      "author": "weijunext",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weijunext"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d5f1a69bb299",
-      "board": "main",
-      "name": "StarVeil AI - 星河入梦",
-      "intro": "使用AI生成连续漫画的网站",
-      "introMarkdown": "使用AI生成连续漫画的网站",
-      "status": "live",
-      "date": "2026-05-29",
-      "url": "https://starveilai.com/",
-      "author": "Kajian",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/gdfsdjj145"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2e997bd56f34",
-      "board": "main",
-      "name": "Zilivo AI",
-      "intro": "AI 图片和视频创作平台",
-      "introMarkdown": "AI 图片和视频创作平台",
-      "status": "live",
-      "date": "2026-05-29",
-      "url": "https://zilivo.io",
-      "author": "tonik",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -32031,6 +31960,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "685ec61a3550",
+      "board": "programmer",
+      "name": "HiDesign",
+      "intro": "给产品、设计和前端团队用的产品原型工作台，把「梳理需求方向 → 内置 Excalidraw 画多页线框图 → 生成可交互 HTML 原型并直接拖拽改 DOM 或圈选批注改稿」放在同一套本地环境里；支持接入自有大模型 API、多人协作评论与版本树视觉对比，Node.js 或 Docker 一行命令即可本地自托管（Apache-2.0 开源）",
+      "introMarkdown": "给产品、设计和前端团队用的产品原型工作台，把「梳理需求方向 → 内置 Excalidraw 画多页线框图 → 生成可交互 HTML 原型并直接拖拽改 DOM 或圈选批注改稿」放在同一套本地环境里；支持接入自有大模型 API、多人协作评论与版本树视觉对比，Node.js 或 Docker 一行命令即可本地自托管（Apache-2.0 开源）",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://github.com/YujxZJCN/HiDesign",
+      "author": "YujxZJCN",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/YujxZJCN"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "48117ab6a797",
       "board": "programmer",
