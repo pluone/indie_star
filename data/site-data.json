@@ -1,16 +1,87 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-14T09:18:26.594Z",
-    "statsSyncedAt": "2026-12-14T09:18:26.594Z",
-    "upstreamSha": "b6aa38af1e985985c0a4dbef81d8a2161f550ea8",
+    "contentSyncedAt": "2026-12-14T09:56:36.970Z",
+    "statsSyncedAt": "2026-12-14T09:56:36.970Z",
+    "upstreamSha": "3b220e17aff9820e5535929ced65acf43fd8576c",
     "counts": {
-      "main": 1465,
-      "game": 230,
-      "programmer": 538,
-      "total": 2233
+      "main": 1460,
+      "game": 232,
+      "programmer": 539,
+      "total": 2231
     }
   },
   "main": [
+    {
+      "slug": "66ae8a44ba01",
+      "board": "main",
+      "name": "Textend",
+      "intro": "面向 AI 时代的 Markdown 编辑器，在原文旁核对前后矛盾的日期、数字，预览改动后逐条采纳或留作批注，支持 Mac 和 Windows，基础编辑免费，AI 功能需自配服务",
+      "introMarkdown": "面向 AI 时代的 Markdown 编辑器，在原文旁核对前后矛盾的日期、数字，预览改动后逐条采纳或留作批注，支持 Mac 和 Windows，基础编辑免费，AI 功能需自配服务 - [实机演示](https://textend.app/zh/videos#whole-draft-review)",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://textend.app/zh",
+      "author": "数字黑森林",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/i-smile"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "66fa4a4db891",
+      "board": "main",
+      "name": "Sonano",
+      "intro": "Mac 本地 AI 配音和转写工具，脚本改一句就只重做那一句，保留其他段落的原声，免费版每天可配音 5,000 字符、转写 30 分钟，需 Apple 芯片和 macOS 26 或更高版本",
+      "introMarkdown": "Mac 本地 AI 配音和转写工具，脚本改一句就只重做那一句，保留其他段落的原声，免费版每天可配音 5,000 字符、转写 30 分钟，需 Apple 芯片和 macOS 26 或更高版本 - [多角色试听](https://sonano.app/zh/agent#agent-case)",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://sonano.app/zh/",
+      "author": "数字黑森林",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/i-smile"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "82c787f61c27",
+      "board": "main",
+      "name": "SplitImageToLayers",
+      "intro": "浏览器端的 AI 分层工具，把一张平面 JPG/PNG/WebP 拆成 4 或 6 张对齐的透明 RGBA 图层，背景按被遮挡的层次重建而不是掏一个洞，可导出多图层 PSD 和透明 PNG 包；有 1 积分水印预览，正式出图按一次性积分包购买、无订阅",
+      "introMarkdown": "浏览器端的 AI 分层工具，把一张平面 JPG/PNG/WebP 拆成 4 或 6 张对齐的透明 RGBA 图层，背景按被遮挡的层次重建而不是掏一个洞，可导出多图层 PSD 和透明 PNG 包；有 1 积分水印预览，正式出图按一次性积分包购买、无订阅",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://splitimagetolayers.com",
+      "author": "Jacky",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "87d8307af264",
+      "board": "main",
+      "name": "AppPad",
+      "intro": "macOS 26 的启动台替代启动器，光标旁面板不遮当前窗口，也能切全屏应用网格；支持文件夹、拖拽排序、键盘导航与触控板手势，原生 SwiftUI、Apple 公证、免账号，免费版可日常使用，Pro 一次买断 $4.99 起（支持 Apple 芯片与 Intel）",
+      "introMarkdown": "macOS 26 的启动台替代启动器，光标旁面板不遮当前窗口，也能切全屏应用网格；支持文件夹、拖拽排序、键盘导航与触控板手势，原生 SwiftUI、Apple 公证、免账号，免费版可日常使用，Pro 一次买断 $4.99 起（支持 Apple 芯片与 Intel）",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://apppad.app/",
+      "author": "Pengtao",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/pengtao199"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "3f53024df75f",
       "board": "main",
@@ -27519,179 +27590,47 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "91c769eed9aa",
-      "board": "main",
-      "name": "AIGPTImage",
-      "intro": "基于 GPT Image 2 的私有、生产级 AI 图像工作室",
-      "introMarkdown": "基于 GPT Image 2 的私有、生产级 AI 图像工作室",
-      "status": "live",
-      "date": "2026-06-04",
-      "url": "https://aigptimage.org",
-      "author": "imsg",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/imsg"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b2b5eecd789a",
-      "board": "main",
-      "name": "ScrollShot",
-      "intro": "通过录屏自动生成像素级完美超长图的滚动截图工具",
-      "introMarkdown": "通过录屏自动生成像素级完美超长图的滚动截图工具 - [官方网站](https://scrollshot.work/zh)",
-      "status": "live",
-      "date": "2026-06-04",
-      "url": "https://apps.apple.com/cn/app/scrollshot-%E6%BB%9A%E5%8A%A8%E6%88%AA%E5%9B%BE-%E6%8B%BC%E6%8E%A5%E9%95%BF%E5%9B%BE/id6760192003",
-      "author": "willard-yuan",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/willard-yuan"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ebf4825f91aa",
-      "board": "main",
-      "name": "ChronosTimetable",
-      "intro": "面向国际教育行业的分析型 Timetable 管理系统",
-      "introMarkdown": "面向国际教育行业的分析型 Timetable 管理系统",
-      "status": "live",
-      "date": "2026-06-04",
-      "url": "https://chronostimetable.cloud/",
-      "author": "Incense",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/IncenseHou"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d1235263285b",
-      "board": "main",
-      "name": "Smart Match AI",
-      "intro": "自定义条件和精度来匹配两列不同的数据，更加自由的 Excel lookup/vlookup",
-      "introMarkdown": "自定义条件和精度来匹配两列不同的数据，更加自由的 Excel lookup/vlookup",
-      "status": "live",
-      "date": "2026-06-04",
-      "url": "https://www.smartmatchai.online/",
-      "author": "Incense",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/IncenseHou"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e16a0314e2cd",
-      "board": "main",
-      "name": "Pilipala",
-      "intro": "音乐播放器，支持本地音频，直连网盘，WebDAV等音源。支持iOS，Android，MacOS，Windows，Linux平台，自定义歌单，离线优先，多端同步。",
-      "introMarkdown": "音乐播放器，支持本地音频，直连网盘，WebDAV等音源。支持iOS，Android，MacOS，Windows，Linux平台，自定义歌单，离线优先，多端同步。",
-      "status": "live",
-      "date": "2026-06-04",
-      "url": "https://pilipala.app/",
-      "author": "Cheng",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3aac66b23c38",
-      "board": "main",
-      "name": "YiceKit",
-      "intro": "AI 工具导航与在线工具箱，按写作、绘画、视频、编程、办公、营销和 SEO 等场景整理 AI 工具，也提供 SEO 标题检查、Meta Description 检查、Slug 生成器和 robots.txt 生成器等可直接使用的小工具。",
-      "introMarkdown": "AI 工具导航与在线工具箱，按写作、绘画、视频、编程、办公、营销和 SEO 等场景整理 AI 工具，也提供 SEO 标题检查、Meta Description 检查、Slug 生成器和 robots.txt 生成器等可直接使用的小工具。",
-      "status": "live",
-      "date": "2026-06-03",
-      "url": "https://yicekit.com/",
-      "author": "YiceKit",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Yice-AI"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "910f057a1414",
-      "board": "main",
-      "name": "拼豆图纸生成器",
-      "intro": "上传图片，秒变拼豆图纸",
-      "introMarkdown": "上传图片，秒变拼豆图纸",
-      "status": "live",
-      "date": "2026-06-03",
-      "url": "https://pindou.amz-tools.xyz/",
-      "author": "bad-superman",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/bad-superman"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "bee06f1b35f3",
-      "board": "main",
-      "name": "Curlo",
-      "intro": "纯本地 AI 驱动的 Mac 端音频管理与搜索 App，支持语义搜索、相似音频搜索、元数据搜索与编辑、UCS 分类与标签与本地 API",
-      "introMarkdown": "纯本地 AI 驱动的 Mac 端音频管理与搜索 App，支持语义搜索、相似音频搜索、元数据搜索与编辑、UCS 分类与标签与本地 API",
-      "status": "live",
-      "date": "2026-06-03",
-      "url": "https://curlo.ahrisy.com",
-      "author": "Ahrisy",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Ahrisya"
-        },
-        {
-          "label": "博客",
-          "url": "https://ahrisy.com/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e30f0e2c1679",
-      "board": "main",
-      "name": "ch3 music editor",
-      "intro": "文本驱动的音乐编辑器，注重交互体验",
-      "introMarkdown": "文本驱动的音乐编辑器，注重交互体验",
-      "status": "live",
-      "date": "2026-06-02",
-      "url": "https://ch3graph.com",
-      "author": "ch3coohlink",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ch3coohlink"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "d6699bc4efa8",
+      "board": "game",
+      "name": "Grapes With Me",
+      "intro": "2027 跨年「桌下吃 12 颗葡萄」互动许愿盘与 12 声钟声节奏小游戏（英文/西语双轨），支持好友匿名贴愿望、0.95 秒节拍互动、2027 命运特调与 9:16 跨年海报免费导出，纯网页免注册即开即玩",
+      "introMarkdown": "2027 跨年「桌下吃 12 颗葡萄」互动许愿盘与 12 声钟声节奏小游戏（英文/西语双轨），支持好友匿名贴愿望、0.95 秒节拍互动、2027 命运特调与 9:16 跨年海报免费导出，纯网页免注册即开即玩 - [西语版](https://grapeswith.me/es)",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://grapeswith.me/",
+      "author": "Titanicccc",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Titanicccc"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "593a1fa794a5",
+      "board": "game",
+      "name": "PetThisCat",
+      "intro": "在手机或电脑上给猫挠下巴、梳毛，听着呼噜声调雨声和炉火声，还能分享猫窝让朋友挂礼物、留定时揭晓的纸条（英文网页游戏，基础玩法免费免登录，定制画像等另付费）",
+      "introMarkdown": "在手机或电脑上给猫挠下巴、梳毛，听着呼噜声调雨声和炉火声，还能分享猫窝让朋友挂礼物、留定时揭晓的纸条（英文网页游戏，基础玩法免费免登录，定制画像等另付费）",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://petthiscat.com/",
+      "author": "hongcsd",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hongcsd"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "01d0a31ca187",
       "board": "game",
@@ -31960,6 +31899,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "d69c1b22fd1f",
+      "board": "programmer",
+      "name": "Paperfold",
+      "intro": "在 Codex 里用产品截图和更新日志制作折页说明书，每个主题占两页，一页看图，一页看操作步骤，可导出 PDF 或单个 HTML 文件，读者用浏览器就能离线翻页、双击铺开、点击折痕收起",
+      "introMarkdown": "在 Codex 里用产品截图和更新日志制作折页说明书，每个主题占两页，一页看图，一页看操作步骤，可导出 PDF 或单个 HTML 文件，读者用浏览器就能离线翻页、双击铺开、点击折痕收起 - [更多介绍](https://github.com/Flapflops3/Paperfold/releases/tag/v1.0.0)",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://github.com/Flapflops3/Paperfold",
+      "author": "Flapflops3",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Flapflops3"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "685ec61a3550",
       "board": "programmer",
