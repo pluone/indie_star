@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-14T13:36:36.012Z",
-    "statsSyncedAt": "2026-12-14T13:36:36.012Z",
-    "upstreamSha": "c98c6d9a1b6dccd2447c34ac91402d25d91a149e",
+    "contentSyncedAt": "2026-12-14T16:21:30.638Z",
+    "statsSyncedAt": "2026-12-14T16:21:30.638Z",
+    "upstreamSha": "35ac37c200a4274eef257ae0b4f7ac7e041cf26d",
     "counts": {
-      "main": 1465,
-      "game": 232,
+      "main": 1454,
+      "game": 233,
       "programmer": 539,
-      "total": 2236
+      "total": 2226
     }
   },
   "main": [
+    {
+      "slug": "eba96dc423e4",
+      "board": "main",
+      "name": "方舟智管",
+      "intro": "教培校长的 AI 经营系统，把校区表格导进来后用大白话问一句，就能查出营收、续费、退费的变化并直接画成图表、出月度汇报，改动数据前先征求确认，可申请 14 天内测",
+      "introMarkdown": "教培校长的 AI 经营系统，把校区表格导进来后用大白话问一句，就能查出营收、续费、退费的变化并直接画成图表、出月度汇报，改动数据前先征求确认，可申请 14 天内测 - [免登记体验（虚构数据）](https://fangzhouzhiguan47.top/demo.html)",
+      "status": "live",
+      "date": "2026-12-15",
+      "url": "https://fangzhouzhiguan47.top/",
+      "author": "sam",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xiezhengyang1990-beep"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a058143480ab",
+      "board": "main",
+      "name": "AutoTyper",
+      "intro": "在 Google 文档里整理稿件时，按设定时长把已经写好的文字分几次录入，录入期间可以关掉标签页去忙别的，任务在后台继续，稿件保留原文，提供免费档可先试一次",
+      "introMarkdown": "在 Google 文档里整理稿件时，按设定时长把已经写好的文字分几次录入，录入期间可以关掉标签页去忙别的，任务在后台继续，稿件保留原文，提供免费档可先试一次",
+      "status": "live",
+      "date": "2026-12-15",
+      "url": "https://autotyper.net",
+      "author": "danaflatley100-lang",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/danaflatley100-lang"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "28461221986e",
       "board": "main",
@@ -27448,246 +27486,28 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "631312d3a3cc",
-      "board": "main",
-      "name": "Hello Kitty Coloring Pages",
-      "intro": "支持 Hello Kitty 填色纸下载、打印、在线填色、AI 自动填色、AI 定制填色纸等功能",
-      "introMarkdown": "支持 Hello Kitty 填色纸下载、打印、在线填色、AI 自动填色、AI 定制填色纸等功能",
-      "status": "live",
-      "date": "2026-06-06",
-      "url": "https://hellokittycoloringpages.com/",
-      "author": "wang1309",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/wang1309"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "bb125612f484",
-      "board": "main",
-      "name": "Messy2Sheet",
-      "intro": "AI 文档转表格工具，把截图、邮件订单和 PDF 价格表按自定义字段整理成 Excel/CSV，支持保存可复用 Recipe",
-      "introMarkdown": "AI 文档转表格工具，把截图、邮件订单和 PDF 价格表按自定义字段整理成 Excel/CSV，支持保存可复用 Recipe",
-      "status": "live",
-      "date": "2026-06-06",
-      "url": "https://messy2sheet.com/",
-      "author": "Alex Zheng",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9c216bc98b79",
-      "board": "main",
-      "name": "PIXAE",
-      "intro": "AI 原生创作平台，支持在浏览器端生成图像、视频，提供去背景、老照片修复、高清化、魔法擦除等专项工具及即用型 AI Prompt showcase。",
-      "introMarkdown": "AI 原生创作平台，支持在浏览器端生成图像、视频，提供去背景、老照片修复、高清化、魔法擦除等专项工具及即用型 AI Prompt showcase。",
-      "status": "live",
-      "date": "2026-06-06",
-      "url": "https://pixae.app/",
-      "author": "fishisnow",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/fishisnow"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b5d9af9999ca",
-      "board": "main",
-      "name": "2AI Tools",
-      "intro": "AI 工具导航与发现平台，按需求搜索和对比 AI 工具，支持按免费/免费增值/付费/开源筛选，提供工作流推荐和每日 AI 资讯，可社区提交新工具",
-      "introMarkdown": "AI 工具导航与发现平台，按需求搜索和对比 AI 工具，支持按免费/免费增值/付费/开源筛选，提供工作流推荐和每日 AI 资讯，可社区提交新工具",
-      "status": "live",
-      "date": "2026-06-06",
-      "url": "https://2ai.tools/",
-      "author": "EveryReach",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Zhangfengmo"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "79346352ed7f",
-      "board": "main",
-      "name": "MusiCard",
-      "intro": "音乐分享卡生成工具，Spotify / Apple Music 链接转高清图卡，自动拉歌词可选词嵌入，专为国内聊天场景设计",
-      "introMarkdown": "音乐分享卡生成工具，Spotify / Apple Music 链接转高清图卡，自动拉歌词可选词嵌入，专为国内聊天场景设计",
-      "status": "live",
-      "date": "2026-06-06",
-      "url": "https://musi-card-two.vercel.app",
-      "author": "shadycheer",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/shadycheer"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7a5bf9d5e293",
-      "board": "main",
-      "name": "PropertyPhotoVideo",
-      "intro": "将房产照片转换为惊艳视频",
-      "introMarkdown": "将房产照片转换为惊艳视频",
-      "status": "live",
-      "date": "2026-06-05",
-      "url": "https://propertyphotovideo.com",
-      "author": "carl4carter",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/carl4carter"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "35fea9cceb99",
-      "board": "main",
-      "name": "moyuHot",
-      "intro": "热搜聚合与新闻阅读平台，支持微博、知乎、B站、抖音、GitHub Trending、V2EX 等实时热榜",
-      "introMarkdown": "热搜聚合与新闻阅读平台，支持微博、知乎、B站、抖音、GitHub Trending、V2EX 等实时热榜 - [GitHub 仓库](https://github.com/z1991817/moyuhot)",
-      "status": "live",
-      "date": "2026-06-05",
-      "url": "https://moyuhot.com/",
-      "author": "z1991817",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/z1991817"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4af98c7f6532",
-      "board": "main",
-      "name": "AI Workdeck",
-      "intro": "面向法律和文档密集型工作流的 AI 原生 IDE 工作空间",
-      "introMarkdown": "面向法律和文档密集型工作流的 AI 原生 IDE 工作空间",
-      "status": "live",
-      "date": "2026-06-05",
-      "url": "https://github.com/zeweihan/aiworkdeck",
-      "author": "zeweihan",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zeweihan"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7f9fb733fcb7",
-      "board": "main",
-      "name": "恋するへびべあ診断",
-      "intro": "20问日语熊系恋爱类型诊断，提供16种结果、相性对比和MBTI差异说明。",
-      "introMarkdown": "20问日语熊系恋爱类型诊断，提供16种结果、相性对比和MBTI差异说明。",
-      "status": "live",
-      "date": "2026-06-05",
-      "url": "https://kumatype-shindan.xyz/",
-      "author": "nanos",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/cabbagehao"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f8e7e0b39336",
-      "board": "main",
-      "name": "独行录",
-      "intro": "一人公司的「大众点评」与交流网络，已收录上千个一人公司（OPC）主理人和他们的产品，可浏览发现、点评打分，主理人之间还能关注、私信、组队",
-      "introMarkdown": "一人公司的「大众点评」与交流网络，已收录上千个一人公司（OPC）主理人和他们的产品，可浏览发现、点评打分，主理人之间还能关注、私信、组队",
-      "status": "live",
-      "date": "2026-06-05",
-      "url": "https://opcmenu.com",
-      "author": "独行录",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yzlee"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "26d6b8cb729a",
-      "board": "main",
-      "name": "BulkPicTools",
-      "intro": "免费浏览器端图片批量处理工具，支持工具链串联（压缩→转格式→裁剪一次完成，无需重复上传），本地 AI 去背景/人脸模糊（WebGPU，无需 API Key），支持 200+ 张图片批量处理，文件不上传服务器。",
-      "introMarkdown": "免费浏览器端图片批量处理工具，支持**工具链串联**（压缩→转格式→裁剪一次完成，无需重复上传），本地 AI 去背景/人脸模糊（WebGPU，无需 API Key），支持 200+ 张图片批量处理，文件不上传服务器。",
-      "status": "live",
-      "date": "2026-06-05",
-      "url": "https://bulkpictools.com",
-      "author": "kbmjj123",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5d45b4892898",
-      "board": "main",
-      "name": "cv.cm",
-      "intro": "浏览器本地 PDF、图片和二维码工具，文件不上传；另有阅后即焚云剪切板",
-      "introMarkdown": "浏览器本地 PDF、图片和二维码工具，文件不上传；另有阅后即焚云剪切板",
-      "status": "live",
-      "date": "2026-06-05",
-      "url": "https://cv.cm",
-      "author": "馒头饭",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mantoufan"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "88059a3387c6",
-      "board": "main",
-      "name": "cv.cm 免费测试",
-      "intro": "125 个免费测试，有 MBTI、大五人格、骨架诊断、肤质测试、DND 阵营、哈利波特魔杖和动漫角色测试，9 种语言，答案只在浏览器里计分，不上传、不用注册",
-      "introMarkdown": "125 个免费测试，有 MBTI、大五人格、骨架诊断、肤质测试、DND 阵营、哈利波特魔杖和动漫角色测试，9 种语言，答案只在浏览器里计分，不上传、不用注册",
-      "status": "live",
-      "date": "2026-06-05",
-      "url": "https://cv.cm/zh-cn/tests/",
-      "author": "馒头饭",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mantoufan"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "f267703fa1c3",
+      "board": "game",
+      "name": "MiniGameGPT",
+      "intro": "网页小游戏合集，40 多款打开即玩，免下载免注册，五子棋、斗地主、快艇骰子等可和朋友联机，还有线上山寺、自习室和桌游咖啡馆等 3D 实时空间，支持中文等 16 种语言（游戏免费，寺庙里的求签、祈愿灯笼等少量项目付费可选）",
+      "introMarkdown": "网页小游戏合集，40 多款打开即玩，免下载免注册，五子棋、斗地主、快艇骰子等可和朋友联机，还有线上山寺、自习室和桌游咖啡馆等 3D 实时空间，支持中文等 16 种语言（游戏免费，寺庙里的求签、祈愿灯笼等少量项目付费可选）",
+      "status": "live",
+      "date": "2026-12-15",
+      "url": "https://minigamegpt.com/zh-cn/",
+      "author": "haley-park",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/haley-park"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "d6699bc4efa8",
       "board": "game",
