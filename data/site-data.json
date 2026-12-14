@@ -1,16 +1,92 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-14T09:56:36.970Z",
-    "statsSyncedAt": "2026-12-14T09:56:36.970Z",
-    "upstreamSha": "3b220e17aff9820e5535929ced65acf43fd8576c",
+    "contentSyncedAt": "2026-12-14T13:36:36.012Z",
+    "statsSyncedAt": "2026-12-14T13:36:36.012Z",
+    "upstreamSha": "c98c6d9a1b6dccd2447c34ac91402d25d91a149e",
     "counts": {
-      "main": 1460,
+      "main": 1465,
       "game": 232,
       "programmer": 539,
-      "total": 2231
+      "total": 2236
     }
   },
   "main": [
+    {
+      "slug": "28461221986e",
+      "board": "main",
+      "name": "Quotafoil",
+      "intro": "面向自由职业者和工作室的离线 AI 账单分摊工具，手填或导入 CSV 就能按项目用量把一张总账单拆分到各个客户名下，为每位客户单独导出只含自己项目的费用明细；解压后用浏览器打开即用、无需 API 密钥，免费体验版可试算 5 行，完整版 19.90 元买断",
+      "introMarkdown": "面向自由职业者和工作室的离线 AI 账单分摊工具，手填或导入 CSV 就能按项目用量把一张总账单拆分到各个客户名下，为每位客户单独导出只含自己项目的费用明细；解压后用浏览器打开即用、无需 API 密钥，免费体验版可试算 5 行，完整版 19.90 元买断",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://zhuankuai.com/o/bread/uEBXm3iPV",
+      "author": "rabbit-1014",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/rabbit-1014"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "360ee60d46ba",
+      "board": "main",
+      "name": "vivyTV",
+      "intro": "自己维护的番剧在线观看站，打开就能直接看，站内不放广告、没有弹窗，也不用注册账号",
+      "introMarkdown": "自己维护的番剧在线观看站，打开就能直接看，站内不放广告、没有弹窗，也不用注册账号",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://vivyv.com",
+      "author": "vivy",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/khk11030808-cmd"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "fc80da1b5e7c",
+      "board": "main",
+      "name": "星奈 Sena Prompt Pet",
+      "intro": "开源桌面应用，按 ⌥E 在任意文本框把粗糙草稿原地改写成结构化提示词，解决 AI 理解人类话语的最后一公里，桌宠会随打字弹钢琴，支持 macOS/Windows",
+      "introMarkdown": "开源桌面应用，按 ⌥E 在任意文本框把粗糙草稿原地改写成结构化提示词，解决 AI 理解人类话语的最后一公里，桌宠会随打字弹钢琴，支持 macOS/Windows - [源码](https://github.com/tomato-hug/sena-prompt-pet)",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://sena.douqu.online/",
+      "author": "胡方捷",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tomato-hug"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "48144b8e2a82",
+      "board": "main",
+      "name": "宅K",
+      "intro": "Apple Music 的 KTV 歌词 App，放歌时歌词像 KTV 一样逐字变色，日文歌汉字自动标振假名、可切罗马拼音，对唱歌曲按声部变色，Apple TV 版可用手机点歌、多人一起点，iPhone、iPad、Mac 都能装；歌词显示免费，MV 背景属进阶版（年订阅 NT$390、月订阅 NT$60 或 NT$790 买断，含 7 天试用），唱整首需订阅 Apple Music；仅台湾、日本、美国等区上架，中国大陆区暂未提供",
+      "introMarkdown": "Apple Music 的 KTV 歌词 App，放歌时歌词像 KTV 一样逐字变色，日文歌汉字自动标振假名、可切罗马拼音，对唱歌曲按声部变色，Apple TV 版可用手机点歌、多人一起点，iPhone、iPad、Mac 都能装；歌词显示免费，MV 背景属进阶版（年订阅 NT$390、月订阅 NT$60 或 NT$790 买断，含 7 天试用），唱整首需订阅 Apple Music；仅台湾、日本、美国等区上架，中国大陆区暂未提供 - [App Store](https://apps.apple.com/tw/app/id6825262422)",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://hitokara.app/zh-hant/",
+      "author": "宅K 开发者",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/h1431532403240"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "66ae8a44ba01",
       "board": "main",
@@ -300,6 +376,25 @@
       "status": "live",
       "date": "2026-12-14",
       "url": "https://magi2play.com",
+      "author": "kiya0908",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kiya0908"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "32d74aef1f6b",
+      "board": "main",
+      "name": "MakeHeadBop",
+      "intro": "浏览器里的点头动画生成器，上传 1 到 4 张照片（自拍、动漫 OC、宠物），选好风格和 phonk 节拍后自动把头部抠成透明图层跟着鼓点点头，支持单人或多头排队，导出 MP4 与 GIF，可实时调 BPM 和点头角度；免登录每天 1 次 AI 分层、本地快切不限次，积分包 $4.99 起一次买断、无订阅",
+      "introMarkdown": "浏览器里的点头动画生成器，上传 1 到 4 张照片（自拍、动漫 OC、宠物），选好风格和 phonk 节拍后自动把头部抠成透明图层跟着鼓点点头，支持单人或多头排队，导出 MP4 与 GIF，可实时调 BPM 和点头角度；免登录每天 1 次 AI 分层、本地快切不限次，积分包 $4.99 起一次买断、无订阅",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://makeheadbop.net",
       "author": "kiya0908",
       "authorLinks": [
         {
