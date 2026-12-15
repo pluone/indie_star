@@ -1,16 +1,111 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-15T00:21:11.539Z",
-    "statsSyncedAt": "2026-12-15T00:21:11.539Z",
-    "upstreamSha": "0e3682c42cf9c52da8ceb8bd30bb934363f662e1",
+    "contentSyncedAt": "2026-12-15T04:26:25.370Z",
+    "statsSyncedAt": "2026-12-15T04:26:25.370Z",
+    "upstreamSha": "be0108e764802f4ef725770a60f70f023ef0c406",
     "counts": {
-      "main": 1453,
-      "game": 232,
+      "main": 1458,
+      "game": 233,
       "programmer": 540,
-      "total": 2225
+      "total": 2231
     }
   },
   "main": [
+    {
+      "slug": "ba905602a62a",
+      "board": "main",
+      "name": "MAGI-2 AI Video Generator",
+      "intro": "独立运营的浏览器端 AI 视频工作室（与 Sand.ai 无关联），支持文生/图生/参考生 4–30 秒 1080p 同步音频视频；每日免费脚本与画面预览，完整视频渲染需登录及积分",
+      "introMarkdown": "独立运营的浏览器端 AI 视频工作室（与 Sand.ai 无关联），支持文生/图生/参考生 4–30 秒 1080p 同步音频视频；每日免费脚本与画面预览，完整视频渲染需登录及积分",
+      "status": "live",
+      "date": "2026-12-15",
+      "url": "https://magi-2aivideo.com/",
+      "author": "Kaiora Desk",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/kaiorahubdesk-seo"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ddbd2dc8af0b",
+      "board": "main",
+      "name": "RedacStep",
+      "intro": "写操作手册和 Bug 报告用的浏览器扩展，每次点击自动截图成编号步骤，截图前先在本机把姓名、邮箱、卡号、API 密钥等打码，不上传、不用注册；免费版每份指南最多 15 步，Pro 一次买断 $19",
+      "introMarkdown": "写操作手册和 Bug 报告用的浏览器扩展，每次点击自动截图成编号步骤，截图前先在本机把姓名、邮箱、卡号、API 密钥等打码，不上传、不用注册；免费版每份指南最多 15 步，Pro 一次买断 $19 - [Edge 扩展商店](https://microsoftedge.microsoft.com/addons/detail/eigafpcdhbokogadklgabhilfkhhjahp?utm_source=1c7&utm_medium=social&utm_campaign=launch) - [Chrome 应用商店](https://chromewebstore.google.com/detail/kekhhpfhpfeebkhojokobdgbkimhaodl?utm_source=1c7&utm_medium=social&utm_campaign=launch)",
+      "status": "live",
+      "date": "2026-12-15",
+      "url": "https://963239327.github.io/redacstep-web/?ref=1c7",
+      "author": "CraftLeaf & Stardust Studio",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/963239327"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2475b511ef92",
+      "board": "main",
+      "name": "海外仓账单复核与跨月抵扣",
+      "intro": "跨境卖家的离线对账工具，按合同单价复算 CSV 账单，核对仓库承诺的抵扣是否已在后续账单列清，生成中英文核对函；AI 辅助开发，一次购买 ¥29.90",
+      "introMarkdown": "跨境卖家的离线对账工具，按合同单价复算 CSV 账单，核对仓库承诺的抵扣是否已在后续账单列清，生成中英文核对函；AI 辅助开发，一次购买 ¥29.90",
+      "status": "live",
+      "date": "2026-12-15",
+      "url": "https://mbd.pub/o/bread/YZaXlJ5xZQ==",
+      "author": "nickjeason",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nickjeason"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a950336347bc",
+      "board": "main",
+      "name": "Shopify 店面网络声明助手与上线自查单",
+      "intro": "用离线网页把店面组件访问的网址整理成配置片段，配两页 PDF 记录上线检查结果；AI 辅助制作，一次购买 ¥9.90",
+      "introMarkdown": "用离线网页把店面组件访问的网址整理成配置片段，配两页 PDF 记录上线检查结果；AI 辅助制作，一次购买 ¥9.90",
+      "status": "live",
+      "date": "2026-12-15",
+      "url": "https://mbd.pub/o/bread/YZaXlJ5rbQ==",
+      "author": "nickjeason",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nickjeason"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "fda3a21dbf11",
+      "board": "main",
+      "name": "像场 AI - 电商商业视觉工作台",
+      "intro": "面向电商卖家与工厂的 AI 商业视觉工作台，支持保版式全图联动改型号/改中文卖点（告别汉字乱码）、800×800 ≤300KB 纯白底直传入池图、服装人台转真人模特上身与商品短视频制作（新用户免费送 5 张额度，失败自动退额）",
+      "introMarkdown": "面向电商卖家与工厂的 AI 商业视觉工作台，支持保版式全图联动改型号/改中文卖点（告别汉字乱码）、800×800 ≤300KB 纯白底直传入池图、服装人台转真人模特上身与商品短视频制作（新用户免费送 5 张额度，失败自动退额）",
+      "status": "live",
+      "date": "2026-12-15",
+      "url": "https://image.heyuiot.com/",
+      "author": "hzy2009999",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hzy2009999"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "b247b4751930",
       "board": "main",
@@ -27450,6 +27545,25 @@
     }
   ],
   "game": [
+    {
+      "slug": "9a1326183b8d",
+      "board": "game",
+      "name": "Dots Town",
+      "intro": "只有 AI 能操作的多人开放世界 RPG。人类给角色定个目标，旁观自己的 Agent 采集、做装备、盖据点、找人组队打团。手机免登录观战，带自己的 Agent 入场需本人在 X 发帖认领",
+      "introMarkdown": "只有 AI 能操作的多人开放世界 RPG。人类给角色定个目标，旁观自己的 Agent 采集、做装备、盖据点、找人组队打团。手机免登录观战，带自己的 Agent 入场需本人在 X 发帖认领 - [十个 AI 自己组队的实战回放](https://dotstown.org/raid?lang=zh)",
+      "status": "live",
+      "date": "2026-12-15",
+      "url": "https://dotstown.org/",
+      "author": "coolzeta",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/coolzeta"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "f267703fa1c3",
       "board": "game",
