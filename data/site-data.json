@@ -1,16 +1,73 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-15T16:41:31.204Z",
-    "statsSyncedAt": "2026-12-15T16:41:31.204Z",
-    "upstreamSha": "62c2335f6ecf430cef4ad2ae72bfa9959a0e3a6d",
+    "contentSyncedAt": "2026-12-15T16:46:40.732Z",
+    "statsSyncedAt": "2026-12-15T16:46:40.732Z",
+    "upstreamSha": "caeaed745437f5532a8676f0cfbae184486534cd",
     "counts": {
-      "main": 1443,
-      "game": 233,
-      "programmer": 543,
-      "total": 2219
+      "main": 1448,
+      "game": 234,
+      "programmer": 544,
+      "total": 2226
     }
   },
   "main": [
+    {
+      "slug": "068af4aeb789",
+      "board": "main",
+      "name": "信号早报",
+      "intro": "把不同媒体对同一事件的中英文报道放在一起，免登录就能对照标题、读原文，也可以按主题订阅 RSS",
+      "introMarkdown": "把不同媒体对同一事件的中英文报道放在一起，免登录就能对照标题、读原文，也可以按主题订阅 RSS - [更多介绍](https://github.com/ChengTang1205/signal-brief#readme)",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://signal-brief-e8i.pages.dev/?utm_source=indie_cn",
+      "author": "ChengTang1205",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ChengTang1205"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e05267620eac",
+      "board": "main",
+      "name": "Seller Cost Lab",
+      "intro": "给用 Excel 管理进货的跨境卖家，在浏览器本地比较按体积或重量分摊头程后的单件利润，算退货、报损和保本价，可免费下载离线 HTML 版",
+      "introMarkdown": "给用 Excel 管理进货的跨境卖家，在浏览器本地比较按体积或重量分摊头程后的单件利润，算退货、报损和保本价，可免费下载离线 HTML 版",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://dapetpet.itch.io/seller-cost-lab",
+      "author": "dapetpet",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/dapetpet"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d81b734caf08",
+      "board": "main",
+      "name": "Grok 大学中文学习站",
+      "intro": "免费学习 AI 基础、Grok Bot 和 Grok Build，听普通话讲解时可以对照英文字幕，免登录即可看课",
+      "introMarkdown": "免费学习 AI 基础、Grok Bot 和 Grok Build，听普通话讲解时可以对照英文字幕，免登录即可看课 - [更多介绍](https://github.com/jordanxjason08-ironman/Grok-University-CN/blob/main/README.zh-CN.md)",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://grok.51winwin.com/?lang=zh",
+      "author": "jordanxjason08-ironman",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jordanxjason08-ironman"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "fb74f47fb1da",
       "board": "main",
@@ -18,13 +75,46 @@
       "intro": "和朋友家人一起管钱的记账 App，打一句话就能记账、分账、记下谁欠谁，不用绑定银行，也能在 Claude 和 ChatGPT 里使用，iOS 和 Android 免费下载（没有中国区）",
       "introMarkdown": "和朋友家人一起管钱的记账 App，打一句话就能记账、分账、记下谁欠谁，不用绑定银行，也能在 Claude 和 ChatGPT 里使用，iOS 和 Android 免费下载（没有中国区）",
       "status": "live",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "url": "https://www.tucope.com/zh",
       "author": "Jeriel",
       "authorLinks": [
         {
           "label": "官网",
           "url": "https://www.tucope.com/zh"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6256e484e90f",
+      "board": "main",
+      "name": "云佳压图",
+      "intro": "浏览器本地批量处理商品图，按 Excel 中的原文件名匹配货号，统一尺寸、补白并压缩成 JPG。先免费处理前 3 张，4.99 元一次买断后每批最多 200 张",
+      "introMarkdown": "浏览器本地批量处理商品图，按 Excel 中的原文件名匹配货号，统一尺寸、补白并压缩成 JPG。先免费处理前 3 张，4.99 元一次买断后每批最多 200 张",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://tools.xyunjia.com/sku/",
+      "author": "云佳压图团队",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f884c7d85a06",
+      "board": "main",
+      "name": "Anagnoraxis 网络检测",
+      "intro": "浏览器网络排查工具，切换 Wi-Fi 和手机热点后，可对照四个站点看到的出口与五次 HTTPS 响应采样，按需检查 DNS 和 IPv4、IPv6 连通性",
+      "introMarkdown": "浏览器网络排查工具，切换 Wi-Fi 和手机热点后，可对照四个站点看到的出口与五次 HTTPS 响应采样，按需检查 DNS 和 IPv4、IPv6 连通性 - [排查指南](https://anagnoraxis.com/builds/network-check/guides/)",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://net.anagnoraxis.com/",
+      "author": "Anagnoraxis",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/Anagnoraxis"
         }
       ],
       "likes": 0,
@@ -27258,6 +27348,25 @@
   ],
   "game": [
     {
+      "slug": "9be63b24096c",
+      "board": "game",
+      "name": "Silver Palace Guide",
+      "intro": "Silver Palace（SilverPalace）非官方粉丝攻略站，整理 v1.0 首发兑换码、全部 21 个角色、T0–T2 强度榜，以及 Motives / Implements / Epiphanies / Catalysts 装备数据库，附免费抽卡保底计算器和突破规划器",
+      "introMarkdown": "Silver Palace（SilverPalace）非官方粉丝攻略站，整理 v1.0 首发兑换码、全部 21 个角色、T0–T2 强度榜，以及 Motives / Implements / Epiphanies / Catalysts 装备数据库，附免费抽卡保底计算器和突破规划器",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://silverpalace.guide",
+      "author": "kiya0908",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/kiya0908"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "9a1326183b8d",
       "board": "game",
       "name": "Dots Town",
@@ -31583,13 +31692,51 @@
   ],
   "programmer": [
     {
+      "slug": "f1fe5a32e962",
+      "board": "programmer",
+      "name": "PinShell",
+      "intro": "Mac 菜单栏上的 AI 桌面悬浮窗，通过 MCP 或 CLI 把本地 HTML 变成始终置顶、可交互的界面，内置十余款现成模板（待办、五子棋、股票看板、系统状态等），Apache 2.0 开源",
+      "introMarkdown": "Mac 菜单栏上的 AI 桌面悬浮窗，通过 MCP 或 CLI 把本地 HTML 变成始终置顶、可交互的界面，内置十余款现成模板（待办、五子棋、股票看板、系统状态等），Apache 2.0 开源 - [更多介绍](https://github.com/niyongsheng/PinShell)",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://pinshell.looplooptech.com/",
+      "author": "niyongsheng",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/niyongsheng"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ed723f109777",
+      "board": "programmer",
+      "name": "Moltskin Browser",
+      "intro": "开源多环境浏览器，本机同时保留多个账号的登录状态，用 MCP 或 Playwright 测试邀请、审批等跨角色流程",
+      "introMarkdown": "开源多环境浏览器，本机同时保留多个账号的登录状态，用 MCP 或 Playwright 测试邀请、审批等跨角色流程 - [中文说明](https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/i18n/README.zh-CN.md)",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "author": "Orlando Liu",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yushui2022"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "67f0ae135652",
       "board": "programmer",
       "name": "Ocellus",
       "intro": "自托管的多角色 AI 渗透测试与代码审计平台，由一队 LLM Agent 对已授权的目标组织做目标驱动的黑盒测试和源码审计；每条怀疑都要用实时证据确认或排除，漏洞初稿由复核 Agent 在干净上下文里重审，任务与日志存于 PostgreSQL，重启后可续跑；命令在 Docker 沙箱里执行，支持 Anthropic 与 OpenAI 兼容 API，需自备 API Key，AGPL-3.0 开源，仅限授权测试",
       "introMarkdown": "自托管的多角色 AI 渗透测试与代码审计平台，由一队 LLM Agent 对已授权的目标组织做目标驱动的黑盒测试和源码审计；每条怀疑都要用实时证据确认或排除，漏洞初稿由复核 Agent 在干净上下文里重审，任务与日志存于 PostgreSQL，重启后可续跑；命令在 Docker 沙箱里执行，支持 Anthropic 与 OpenAI 兼容 API，需自备 API Key，AGPL-3.0 开源，仅限授权测试",
       "status": "live",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "url": "https://github.com/ccobcode/ocellus",
       "author": "ccobcode",
       "authorLinks": [
@@ -31634,25 +31781,6 @@
         {
           "label": "GitHub",
           "url": "https://github.com/jorchford"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ed723f109777",
-      "board": "programmer",
-      "name": "Moltskin Browser",
-      "intro": "开源多环境浏览器，本机同时保留多个账号的登录状态，用 MCP 或 Playwright 测试邀请、审批等跨角色流程",
-      "introMarkdown": "开源多环境浏览器，本机同时保留多个账号的登录状态，用 MCP 或 Playwright 测试邀请、审批等跨角色流程 - [中文说明](https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/i18n/README.zh-CN.md)",
-      "status": "live",
-      "date": "2026-12-15",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "author": "Orlando Liu",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/yushui2022"
         }
       ],
       "likes": 0,
