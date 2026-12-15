@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-15T15:14:38.674Z",
-    "statsSyncedAt": "2026-12-15T15:14:38.674Z",
-    "upstreamSha": "4e890c629fdea420cc6145b329a90836d6a70f6b",
+    "contentSyncedAt": "2026-12-15T16:41:31.204Z",
+    "statsSyncedAt": "2026-12-15T16:41:31.204Z",
+    "upstreamSha": "62c2335f6ecf430cef4ad2ae72bfa9959a0e3a6d",
     "counts": {
-      "main": 1442,
+      "main": 1443,
       "game": 233,
-      "programmer": 541,
-      "total": 2216
+      "programmer": 543,
+      "total": 2219
     }
   },
   "main": [
+    {
+      "slug": "fb74f47fb1da",
+      "board": "main",
+      "name": "Tucope",
+      "intro": "和朋友家人一起管钱的记账 App，打一句话就能记账、分账、记下谁欠谁，不用绑定银行，也能在 Claude 和 ChatGPT 里使用，iOS 和 Android 免费下载（没有中国区）",
+      "introMarkdown": "和朋友家人一起管钱的记账 App，打一句话就能记账、分账、记下谁欠谁，不用绑定银行，也能在 Claude 和 ChatGPT 里使用，iOS 和 Android 免费下载（没有中国区）",
+      "status": "live",
+      "date": "2026-12-15",
+      "url": "https://www.tucope.com/zh",
+      "author": "Jeriel",
+      "authorLinks": [
+        {
+          "label": "官网",
+          "url": "https://www.tucope.com/zh"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "b582f4b330ef",
       "board": "main",
@@ -31564,6 +31583,25 @@
   ],
   "programmer": [
     {
+      "slug": "67f0ae135652",
+      "board": "programmer",
+      "name": "Ocellus",
+      "intro": "自托管的多角色 AI 渗透测试与代码审计平台，由一队 LLM Agent 对已授权的目标组织做目标驱动的黑盒测试和源码审计；每条怀疑都要用实时证据确认或排除，漏洞初稿由复核 Agent 在干净上下文里重审，任务与日志存于 PostgreSQL，重启后可续跑；命令在 Docker 沙箱里执行，支持 Anthropic 与 OpenAI 兼容 API，需自备 API Key，AGPL-3.0 开源，仅限授权测试",
+      "introMarkdown": "自托管的多角色 AI 渗透测试与代码审计平台，由一队 LLM Agent 对已授权的目标组织做目标驱动的黑盒测试和源码审计；每条怀疑都要用实时证据确认或排除，漏洞初稿由复核 Agent 在干净上下文里重审，任务与日志存于 PostgreSQL，重启后可续跑；命令在 Docker 沙箱里执行，支持 Anthropic 与 OpenAI 兼容 API，需自备 API Key，AGPL-3.0 开源，仅限授权测试",
+      "status": "live",
+      "date": "2026-12-15",
+      "url": "https://github.com/ccobcode/ocellus",
+      "author": "ccobcode",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ccobcode"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "09a93f75bfca",
       "board": "programmer",
       "name": "MediaInsight",
@@ -31596,6 +31634,25 @@
         {
           "label": "GitHub",
           "url": "https://github.com/jorchford"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ed723f109777",
+      "board": "programmer",
+      "name": "Moltskin Browser",
+      "intro": "开源多环境浏览器，本机同时保留多个账号的登录状态，用 MCP 或 Playwright 测试邀请、审批等跨角色流程",
+      "introMarkdown": "开源多环境浏览器，本机同时保留多个账号的登录状态，用 MCP 或 Playwright 测试邀请、审批等跨角色流程 - [中文说明](https://github.com/yushui2022/Moltskin-Browser/blob/main/docs/i18n/README.zh-CN.md)",
+      "status": "live",
+      "date": "2026-12-15",
+      "url": "https://github.com/yushui2022/Moltskin-Browser",
+      "author": "Orlando Liu",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yushui2022"
         }
       ],
       "likes": 0,
