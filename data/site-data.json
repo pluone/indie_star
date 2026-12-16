@@ -1,16 +1,130 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-16T14:36:41.968Z",
-    "statsSyncedAt": "2026-12-16T14:36:41.968Z",
-    "upstreamSha": "e4abdacfc7a8a3a371a96ac7de18a1df19e685f6",
+    "contentSyncedAt": "2026-12-16T14:56:39.918Z",
+    "statsSyncedAt": "2026-12-16T14:56:39.918Z",
+    "upstreamSha": "4cd07a0233e9a118304cba4922373b03bcf930d6",
     "counts": {
-      "main": 1443,
+      "main": 1438,
       "game": 235,
-      "programmer": 546,
-      "total": 2224
+      "programmer": 547,
+      "total": 2220
     }
   },
   "main": [
+    {
+      "slug": "5d13bd0c5c33",
+      "board": "main",
+      "name": "WordCut 字剪",
+      "intro": "浏览器音视频剪辑器，像改 Word 文档一样删掉说错的那句话，画面、声音和字幕一起剪，支持本地转写",
+      "introMarkdown": "浏览器音视频剪辑器，像改 Word 文档一样删掉说错的那句话，画面、声音和字幕一起剪，支持本地转写 - [开源仓库](https://github.com/zzgtylor/WordCut)",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://zzgtylor.github.io/WordCut/",
+      "author": "zzgtylor",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/zzgtylor"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "634b1a5f2f03",
+      "board": "main",
+      "name": "好AI导演",
+      "intro": "Windows 短视频制作工具，导入朗读音频后按节奏拆分镜头，先看各镜头首帧和制作报价，再决定是否生成。标准版 39 元/月",
+      "introMarkdown": "Windows 短视频制作工具，导入朗读音频后按节奏拆分镜头，先看各镜头首帧和制作报价，再决定是否生成。标准版 39 元/月",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://haoaicenter.com/",
+      "author": "好AI导演团队",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/haoc2986-cpu"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "85718f5e96f5",
+      "board": "main",
+      "name": "PredictScope",
+      "intro": "在地球上点选城市，免登录查看 AI 榜单、央行决议等事件的预测概率和相关新闻，注册后可设置概率变动提醒",
+      "introMarkdown": "在地球上点选城市，免登录查看 AI 榜单、央行决议等事件的预测概率和相关新闻，注册后可设置概率变动提醒",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://predictscope.app/",
+      "author": "mark-timeless",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mark-timeless"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d2685bd356c9",
+      "board": "main",
+      "name": "SoloConvert",
+      "intro": "把 iPhone 的 HEIC 转成 JPG、从视频里提取 MP3、把图片压到 100 KB 以内，打开网页就能做，文件在自己电脑上处理、不上传，免注册，每天免费 5 次",
+      "introMarkdown": "把 iPhone 的 HEIC 转成 JPG、从视频里提取 MP3、把图片压到 100 KB 以内，打开网页就能做，文件在自己电脑上处理、不上传，免注册，每天免费 5 次",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://soloconvert.com/zh",
+      "author": "iiwish",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/iiwish"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e83cca088378",
+      "board": "main",
+      "name": "接单成本计算器",
+      "intro": "为接到一单免费试做了好几次？输入试做次数、工时和工具费，算出保本报价和再改两小时能剩多少钱",
+      "introMarkdown": "为接到一单免费试做了好几次？输入试做次数、工时和工具费，算出保本报价和再改两小时能剩多少钱 - [离线版和算例](https://github.com/metaeye51-cmd/first-sale-arena)",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://d349gmtlk3a606.cloudfront.net/calculator.html?lang=zh&src=indielist",
+      "author": "First Sale Arena",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/metaeye51-cmd"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "60e66719160f",
+      "board": "main",
+      "name": "SoundStickerHub",
+      "intro": "免费在线声音贴纸编辑器，可以给贴纸、GIF 或短视频配音效，在浏览器本地预览并导出视频，无需注册",
+      "introMarkdown": "免费在线声音贴纸编辑器，可以给贴纸、GIF 或短视频配音效，在浏览器本地预览并导出视频，无需注册",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://soundstickerhub.com/",
+      "author": "Canoe",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hiETsang"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "616c48002106",
       "board": "main",
@@ -442,6 +556,25 @@
       "status": "live",
       "date": "2026-12-15",
       "url": "https://meetnewai.com/zh",
+      "author": "Kai Jiang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/jiangqizheng"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b196dfaa68b6",
+      "board": "main",
+      "name": "Dotslug",
+      "intro": "域名与品牌用户名查重网站，输入一个名字，并发核验 30 精选后缀与 30 平台句柄，诚实三态结果，7 家注册商零联盟中立年续费与 3 年总价，免登录即可试用",
+      "introMarkdown": "域名与品牌用户名查重网站，输入一个名字，并发核验 30 精选后缀与 30 平台句柄，诚实三态结果，7 家注册商零联盟中立年续费与 3 年总价，免登录即可试用",
+      "status": "live",
+      "date": "2026-12-15",
+      "url": "https://dotslug.com",
       "author": "Kai Jiang",
       "authorLinks": [
         {
@@ -1102,6 +1235,25 @@
       "status": "live",
       "date": "2026-12-14",
       "url": "https://www.screenissues.com/",
+      "author": "Feng Zeng",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xiaofengzii"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "41331b4c720b",
+      "board": "main",
+      "name": "Left and Right Sound Test",
+      "intro": "在浏览器里分别播放左声道、右声道或双声道，快速排查耳机、耳塞和音箱的左右接反或单侧无声。免注册，也可下载立体声 WAV 在其他播放器里复查",
+      "introMarkdown": "在浏览器里分别播放左声道、右声道或双声道，快速排查耳机、耳塞和音箱的左右接反或单侧无声。免注册，也可下载立体声 WAV 在其他播放器里复查",
+      "status": "live",
+      "date": "2026-12-14",
+      "url": "https://leftrightsoundtest.com/",
       "author": "Feng Zeng",
       "authorLinks": [
         {
@@ -27007,243 +27159,6 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "4fda171f15ed",
-      "board": "main",
-      "name": "Snaptium",
-      "intro": "面向深度写作与知识管理的 Markdown 智能工作空间，本地优先架构，融合 AI 辅助写作、知识库智能体与端到端加密同步，支持 Windows/macOS/Linux",
-      "introMarkdown": "面向深度写作与知识管理的 Markdown 智能工作空间，本地优先架构，融合 AI 辅助写作、知识库智能体与端到端加密同步，支持 Windows/macOS/Linux",
-      "status": "live",
-      "date": "2026-06-28",
-      "url": "https://snaptium.com",
-      "author": "jetyu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jetyu"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3812cba78e24",
-      "board": "main",
-      "name": "TimedSubs",
-      "intro": "免费字幕检查工具，上传 SRT/VTT 后在浏览器本地检查时间轴、重叠、行长和阅读速度，并安全修复长行换行，无需注册、不上传文件",
-      "introMarkdown": "免费字幕检查工具，上传 SRT/VTT 后在浏览器本地检查时间轴、重叠、行长和阅读速度，并安全修复长行换行，无需注册、不上传文件",
-      "status": "live",
-      "date": "2026-06-28",
-      "url": "https://timedsubs.com/en/tools/subtitle-checker",
-      "author": "woshiliyana",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/woshiliyana"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b84114e95a4d",
-      "board": "main",
-      "name": "Fableclip",
-      "intro": "AI 视频自动化工具，输入创意即可自动写脚本、生成配音与配图，并按排期自动发布到 YouTube、TikTok 等平台",
-      "introMarkdown": "AI 视频自动化工具，输入创意即可自动写脚本、生成配音与配图，并按排期自动发布到 YouTube、TikTok 等平台",
-      "status": "live",
-      "date": "2026-06-27",
-      "url": "https://fableclip.com",
-      "author": "Lessur",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/lessurlx"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c42d12524eb7",
-      "board": "main",
-      "name": "Detector de IA",
-      "intro": "西班牙语优先的 AI 文本复核网站，可检查粘贴文本和文档，查看概率信号、句子高亮和可导出报告",
-      "introMarkdown": "西班牙语优先的 AI 文本复核网站，可检查粘贴文本和文档，查看概率信号、句子高亮和可导出报告",
-      "status": "live",
-      "date": "2026-06-26",
-      "url": "https://detector-de-ia.net/",
-      "author": "ethanjamescolez",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ethanjamescolez"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6397ad379066",
-      "board": "main",
-      "name": "seedance 2.5",
-      "intro": "AI 视频生成平台，支持文生视频和图生视频，依托 Seedance 2.5 模型生成流畅自然的 AI 视频",
-      "introMarkdown": "AI 视频生成平台，支持文生视频和图生视频，依托 Seedance 2.5 模型生成流畅自然的 AI 视频",
-      "status": "live",
-      "date": "2026-06-26",
-      "url": "https://seedance25ai.run/",
-      "author": "azt1112",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9722429581d6",
-      "board": "main",
-      "name": "计算器3000",
-      "intro": "面向国内用户的免费在线计算器工具站，覆盖房贷、个税、工资到手、车贷落地价、复利、BMI 等场景，页面包含公式说明、来源依据和更新时间",
-      "introMarkdown": "面向国内用户的免费在线计算器工具站，覆盖房贷、个税、工资到手、车贷落地价、复利、BMI 等场景，页面包含公式说明、来源依据和更新时间",
-      "status": "live",
-      "date": "2026-06-26",
-      "url": "https://jsq3000.com",
-      "author": "tain082888",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "991c040d0b00",
-      "board": "main",
-      "name": "VisioArt",
-      "intro": "AI 图片和视频创作平台",
-      "introMarkdown": "AI 图片和视频创作平台",
-      "status": "live",
-      "date": "2026-06-25",
-      "url": "https://visioart.ai",
-      "author": "camaker",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/camaker"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ee37342c9c5e",
-      "board": "main",
-      "name": "Lang Study",
-      "intro": "中文汉字描红练习平台，支持描红、复习和练习题",
-      "introMarkdown": "中文汉字描红练习平台，支持描红、复习和练习题",
-      "status": "live",
-      "date": "2026-06-25",
-      "url": "https://getlangstudy.com",
-      "author": "camaker",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/camaker"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0df250d01acc",
-      "board": "main",
-      "name": "ClassGamifyy",
-      "intro": "把课堂内容变成互动学习游戏的教学平台",
-      "introMarkdown": "把课堂内容变成互动学习游戏的教学平台",
-      "status": "live",
-      "date": "2026-06-25",
-      "url": "https://classgamify.com",
-      "author": "camaker",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/camaker"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "18c742f056a8",
-      "board": "main",
-      "name": "xtimer",
-      "intro": "用于演讲、工作坊、课堂和现场活动的远程计时器",
-      "introMarkdown": "用于演讲、工作坊、课堂和现场活动的远程计时器",
-      "status": "live",
-      "date": "2026-06-25",
-      "url": "https://xtimer.app",
-      "author": "camaker",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/camaker"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "bf29ba7efac8",
-      "board": "main",
-      "name": "Mobyform",
-      "intro": "表单构建工具，支持问卷调查、工作流和回复收集",
-      "introMarkdown": "表单构建工具，支持问卷调查、工作流和回复收集",
-      "status": "live",
-      "date": "2026-06-25",
-      "url": "https://mobyform.com",
-      "author": "camaker",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/camaker"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "85c689b273bc",
-      "board": "main",
-      "name": "Seedance 2.5",
-      "intro": "Seedance 2.5 视频生成模型在线体验，输入文字或图片即可生成高质量 AI 视频",
-      "introMarkdown": "Seedance 2.5 视频生成模型在线体验，输入文字或图片即可生成高质量 AI 视频",
-      "status": "live",
-      "date": "2026-06-25",
-      "url": "https://aiseedance25.ai",
-      "author": "aivideolab12",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/aivideolab12"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8186e4a60f3f",
-      "board": "main",
-      "name": "aniv",
-      "intro": "AI 创作工具站，浏览器打开即用：AI 文生图、AI 文生视频、视频画质增强、字幕合成",
-      "introMarkdown": "AI 创作工具站，浏览器打开即用：AI 文生图、AI 文生视频、视频画质增强、字幕合成",
-      "status": "live",
-      "date": "2026-06-25",
-      "url": "https://aniv.ai",
-      "author": "junwei000",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/junwei000"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -31605,6 +31520,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "42089e6c9406",
+      "board": "programmer",
+      "name": "Moordeck",
+      "intro": "本地优先的隔离浏览器工作区与 Zero-CDP AI 运行时，提供签名 macOS 桌面端（Moordeck.app）、Linux 无头守护（mdkd）、12 工具本地 MCP 与标准 Local API，支持独立代理隔离与团队加密同步（本地免费 5 个工作区免登录使用）",
+      "introMarkdown": "本地优先的隔离浏览器工作区与 Zero-CDP AI 运行时，提供签名 macOS 桌面端（Moordeck.app）、Linux 无头守护（mdkd）、12 工具本地 MCP 与标准 Local API，支持独立代理隔离与团队加密同步（本地免费 5 个工作区免登录使用） - [更多介绍](https://moordeck.com/zh/ai)",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://moordeck.com/zh",
+      "author": "Moordeck",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/moordeck"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "7cc1d5f4a55d",
       "board": "programmer",
