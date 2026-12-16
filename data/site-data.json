@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-16T06:06:23.027Z",
-    "statsSyncedAt": "2026-12-16T06:06:23.027Z",
-    "upstreamSha": "d7e6eb1d6502512dbea1be55460320a9f2497d66",
+    "contentSyncedAt": "2026-12-16T06:51:32.366Z",
+    "statsSyncedAt": "2026-12-16T06:51:32.366Z",
+    "upstreamSha": "59275502ba246bceb127ecb8100cdb4cf7a3f859",
     "counts": {
-      "main": 1439,
+      "main": 1441,
       "game": 234,
-      "programmer": 544,
-      "total": 2217
+      "programmer": 545,
+      "total": 2220
     }
   },
   "main": [
+    {
+      "slug": "74d8405d8242",
+      "board": "main",
+      "name": "Weekend 周末",
+      "intro": "不用登录就能按区、日期、年龄和费用找北京亲子活动，查看场馆公告和官方预约入口；站内也可以切换到展览",
+      "introMarkdown": "不用登录就能按区、日期、年龄和费用找北京亲子活动，查看场馆公告和官方预约入口；站内也可以切换到展览",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://weekend.my-ai.club/",
+      "author": "Weekend 项目",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zhangwen9229"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "53aee2b5e4a7",
       "board": "main",
@@ -1976,6 +1995,25 @@
       "status": "live",
       "date": "2026-12-12",
       "url": "https://aimg.imufeng.cn/",
+      "author": "i-mufeng",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/i-mufeng"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "67ba6a78e911",
+      "board": "main",
+      "name": "Swoop",
+      "intro": "开源桌面下载器，可以把大文件排到夜间下载，暂停后继续，更新同名文件时先保留旧版，支持 Windows x64 和 Apple 芯片 Mac（免费）",
+      "introMarkdown": "开源桌面下载器，可以把大文件排到夜间下载，暂停后继续，更新同名文件时先保留旧版，支持 Windows x64 和 Apple 芯片 Mac（免费） - [更多介绍](https://github.com/i-mufeng/muffin-swoop/blob/main/README.zh-CN.md)",
+      "status": "live",
+      "date": "2026-12-12",
+      "url": "https://swoop.muffin.xin/",
       "author": "i-mufeng",
       "authorLinks": [
         {
@@ -31520,6 +31558,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "519d8d4e3c8d",
+      "board": "programmer",
+      "name": "OneFeedAPI",
+      "intro": "社交媒体数据 API，可用同一套参数格式查询小红书笔记、抖音热榜和公众号文章。支持 MCP，查接口和价格免费，实时查询按次计费",
+      "introMarkdown": "社交媒体数据 API，可用同一套参数格式查询小红书笔记、抖音热榜和公众号文章。支持 MCP，查接口和价格免费，实时查询按次计费 - [接入示例](https://github.com/onefeedapi/onefeedapi-mcp)",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://onefeedapi.com/zh/",
+      "author": "OneFeedAPI",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/onefeedapi"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "f1fe5a32e962",
       "board": "programmer",
