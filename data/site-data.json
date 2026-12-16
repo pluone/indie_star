@@ -1,16 +1,134 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-16T14:56:39.918Z",
-    "statsSyncedAt": "2026-12-16T14:56:39.918Z",
-    "upstreamSha": "4cd07a0233e9a118304cba4922373b03bcf930d6",
+    "contentSyncedAt": "2026-12-16T16:41:30.071Z",
+    "statsSyncedAt": "2026-12-16T16:41:30.071Z",
+    "upstreamSha": "a6ca64db02d6391b3d08ccb2376d5b37efe98055",
     "counts": {
-      "main": 1438,
-      "game": 235,
-      "programmer": 547,
-      "total": 2220
+      "main": 1433,
+      "game": 236,
+      "programmer": 548,
+      "total": 2217
     }
   },
   "main": [
+    {
+      "slug": "61f60d02dabb",
+      "board": "main",
+      "name": "年会抽签台",
+      "intro": "离线大屏抽奖工具，名单在本机处理。有人缺席只补一个名额，能用独立页面复算每轮结果。AI 辅助开发，20 人免费试用，正式版 29.90 元",
+      "introMarkdown": "离线大屏抽奖工具，名单在本机处理。有人缺席只补一个名额，能用独立页面复算每轮结果。AI 辅助开发，20 人免费试用，正式版 29.90 元",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://zhuankuai.com/o/bread/u6qxsczhf",
+      "author": "jinbinyang",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jinbinyang"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e4b8dae9cf66",
+      "board": "main",
+      "name": "EntryKite",
+      "intro": "签证查询网站，在 3D 地球上选护照和目的地，就能看到要不要签证、能待多久、要花多少钱；30 个主要目的地附来源和核对日期，另有申根 90/180 天计算器和多国行程检查，免费、免注册",
+      "introMarkdown": "签证查询网站，在 3D 地球上选护照和目的地，就能看到要不要签证、能待多久、要花多少钱；30 个主要目的地附来源和核对日期，另有申根 90/180 天计算器和多国行程检查，免费、免注册",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://entrykite.com/zh/",
+      "author": "EntryKite",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/marynicholk"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4c0cfca563a0",
+      "board": "main",
+      "name": "运费侦探",
+      "intro": "跨境物流对账工具，在浏览器本地合并多期 Excel 或 CSV，按运单核对重复扣费、补扣和跨月退款，可追溯到原表行号",
+      "introMarkdown": "跨境物流对账工具，在浏览器本地合并多期 Excel 或 CSV，按运单核对重复扣费、补扣和跨月退款，可追溯到原表行号",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://yunfei-zhentan.deed.page/reader.html",
+      "author": "zhuangyuan8585-spec",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/zhuangyuan8585-spec"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "62f4f960dce1",
+      "board": "main",
+      "name": "GitSteam",
+      "intro": "像逛 Steam 一样逛 GitHub，先看桌宠、音乐工具等项目的演示，再读中英双语指南，找到作者的官方下载",
+      "introMarkdown": "像逛 Steam 一样逛 GitHub，先看桌宠、音乐工具等项目的演示，再读中英双语指南，找到作者的官方下载 - [项目仓库](https://github.com/jordanxjason08-ironman/GitSteam)",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://gitsteam.51winwin.com/",
+      "author": "jordanxjason08-ironman",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jordanxjason08-ironman"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5e692b7f5d4b",
+      "board": "main",
+      "name": "AI Image to Image",
+      "intro": "在线 AI 图生图与分层画布工作台，上传参考图即可换背景、画笔局部重绘、拆分图层并输出原生透明 PNG 和最高 8K 成品，不设月付订阅，一次性积分包 $3.90 起，画布分层示例免登录直接体验",
+      "introMarkdown": "在线 AI 图生图与分层画布工作台，上传参考图即可换背景、画笔局部重绘、拆分图层并输出原生透明 PNG 和最高 8K 成品，不设月付订阅，一次性积分包 $3.90 起，画布分层示例免登录直接体验",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://aiimagetoimage.dev/zh",
+      "author": "Horace",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/horace68"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "50c68fd33c87",
+      "board": "main",
+      "name": "VPS叮",
+      "intro": "免登录海外 VPS 实时补货监控与网络自查工具，覆盖 24 家主机商 1,000+ 套餐库存和 25 家官方优惠码，内置 32 源 IP 纯净度与双源 DNS/WebRTC 泄露检测",
+      "introMarkdown": "免登录海外 VPS 实时补货监控与网络自查工具，覆盖 24 家主机商 1,000+ 套餐库存和 25 家官方优惠码，内置 32 源 IP 纯净度与双源 DNS/WebRTC 泄露检测 - [DNS 防漏直测](https://vpsding.com/dns/)",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://vpsding.com/",
+      "author": "0xkaka",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/0xkaka"
+        },
+        {
+          "label": "博客",
+          "url": "https://vpsding.com/blog"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "5d13bd0c5c33",
       "board": "main",
@@ -26965,203 +27083,28 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "a9d6f2bf10e3",
-      "board": "main",
-      "name": "AppRank",
-      "intro": "查看 App Store 各国 App 排行榜，汲取爆款 App 思路，支持搜索任意国家 App",
-      "introMarkdown": "查看 App Store 各国 App 排行榜，汲取爆款 App 思路，支持搜索任意国家 App",
-      "status": "live",
-      "date": "2026-07-03",
-      "url": "https://apprank.aibit.im",
-      "author": "zxcHolmes",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zxcHolmes"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "281b2e719594",
-      "board": "main",
-      "name": "AiSiteLink",
-      "intro": "传统网址导航与 AI 网址导航结合，注册后可自定义个人导航网站",
-      "introMarkdown": "传统网址导航与 AI 网址导航结合，注册后可自定义个人导航网站",
-      "status": "live",
-      "date": "2026-07-02",
-      "url": "https://www.aisitelink.com/",
-      "author": "AntHome",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b8f42ec026b9",
-      "board": "main",
-      "name": "ImgToSTL",
-      "intro": "面向 3D 打印的 AI 图片转 STL 转换器",
-      "introMarkdown": "面向 3D 打印的 AI 图片转 STL 转换器",
-      "status": "live",
-      "date": "2026-07-02",
-      "url": "https://imgtostl.com/",
-      "author": "qqxufo",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4d220406fb76",
-      "board": "main",
-      "name": "email signature generator",
-      "intro": "专业邮件签名生成器（免费）",
-      "introMarkdown": "专业邮件签名生成器（免费）",
-      "status": "live",
-      "date": "2026-07-02",
-      "url": "https://email-signature-generator.online/",
-      "author": "pi",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "81f98755953b",
-      "board": "main",
-      "name": "ToolGarden",
-      "intro": "全能工具箱，免费在线，包含 JSON、PDF、图片、二维码、信息编解码、字幕制作等常用工具，完全本地浏览器处理，隐私安全",
-      "introMarkdown": "全能工具箱，免费在线，包含 JSON、PDF、图片、二维码、信息编解码、字幕制作等常用工具，完全本地浏览器处理，隐私安全",
-      "status": "live",
-      "date": "2026-07-02",
-      "url": "https://toolgarden.xyz",
-      "author": "Jimmy",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0e304a2ca047",
-      "board": "main",
-      "name": "AudienceCue",
-      "intro": "YouTube 公开视频评论下载和受众分析工具，粘贴视频或 Shorts 链接即可导出 CSV，并把评论整理成带证据的受众报告",
-      "introMarkdown": "YouTube 公开视频评论下载和受众分析工具，粘贴视频或 Shorts 链接即可导出 CSV，并把评论整理成带证据的受众报告",
-      "status": "live",
-      "date": "2026-07-01",
-      "url": "https://audiencecue.com/zh/tools/youtube-comment-downloader",
-      "author": "woshiliyana",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/woshiliyana"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "579a94580068",
-      "board": "main",
-      "name": "叉叉笔记",
-      "intro": "本地工作台，集成笔记、待办、日程、工具和密码管理，macOS App Store 桌面端可搜索安装",
-      "introMarkdown": "本地工作台，集成笔记、待办、日程、工具和密码管理，macOS App Store 桌面端可搜索安装",
-      "status": "live",
-      "date": "2026-06-30",
-      "url": "https://blog.yeshimin.com/2026/05/12/product-todo5/",
-      "author": "yeshimin",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yeshimin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "93bd5f8200d4",
-      "board": "main",
-      "name": "VideoMonkey",
-      "intro": "直接在浏览器中运行的本地视频工具箱，支持压缩、格式转换、提取音频，无需安装软件，本地运行",
-      "introMarkdown": "直接在浏览器中运行的本地视频工具箱，支持压缩、格式转换、提取音频，无需安装软件，本地运行",
-      "status": "live",
-      "date": "2026-06-30",
-      "url": "https://videomonkey.cc",
-      "author": "JDK9762",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/JDK9762"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "bf8c538120ba",
-      "board": "main",
-      "name": "Attachment Style Test",
-      "intro": "深度情感依恋关系测验网站",
-      "introMarkdown": "深度情感依恋关系测验网站",
-      "status": "live",
-      "date": "2026-06-30",
-      "url": "https://attachmentstyletest.app/",
-      "author": "hwlvipone",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hwlvipone"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5d5da7cd9559",
-      "board": "main",
-      "name": "Seed Audio",
-      "intro": "AI 语音生成与在线音乐创作工具",
-      "introMarkdown": "AI 语音生成与在线音乐创作工具",
-      "status": "live",
-      "date": "2026-06-30",
-      "url": "https://seed-audio.org",
-      "author": "yoga666996",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yoga666996"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a1f100f63842",
-      "board": "main",
-      "name": "Wan3Pro",
-      "intro": "AI 在线视频生成工具",
-      "introMarkdown": "AI 在线视频生成工具",
-      "status": "live",
-      "date": "2026-06-30",
-      "url": "https://wan3pro.video",
-      "author": "yoga666996",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yoga666996"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "d9e8af47b535",
+      "board": "game",
+      "name": "《现代战线 HD》",
+      "intro": "PC 离线即时战略游戏。选中己方单位按 E 切进第一人称，AI 接手基地建设和生产，再按 E 回到同一局指挥。个人非商用免费，源码试玩需 Node.js 和 WebGL",
+      "introMarkdown": "PC 离线即时战略游戏。选中己方单位按 E 切进第一人称，AI 接手基地建设和生产，再按 E 回到同一局指挥。个人非商用免费，源码试玩需 Node.js 和 WebGL",
+      "status": "developing",
+      "date": "2026-12-17",
+      "url": "https://github.com/834392934-create/ModernFrontHD",
+      "author": "AYUAN",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/834392934-create"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "31580a43ad7c",
       "board": "game",
@@ -31520,6 +31463,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "1969a0e70488",
+      "board": "programmer",
+      "name": "EveryInfra",
+      "intro": "面向开发者与 AI Agent 的公开数据 API 与托管 MCP 服务，单个 Key 接入 121 个平台（小红书、抖音、TikTok、Instagram、Amazon 等）888 项数据能力、17 个全网搜索工具和 52 种验证码识别，按次计费",
+      "introMarkdown": "面向开发者与 AI Agent 的公开数据 API 与托管 MCP 服务，单个 Key 接入 121 个平台（小红书、抖音、TikTok、Instagram、Amazon 等）888 项数据能力、17 个全网搜索工具和 52 种验证码识别，按次计费 - [接入文档](https://github.com/everyinfra/everyinfra-agent-plugins)",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://everyinfra.com/zh",
+      "author": "EveryInfra",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/everyinfra"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "42089e6c9406",
       "board": "programmer",
