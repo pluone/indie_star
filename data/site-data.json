@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-16T16:41:30.071Z",
-    "statsSyncedAt": "2026-12-16T16:41:30.071Z",
-    "upstreamSha": "a6ca64db02d6391b3d08ccb2376d5b37efe98055",
+    "contentSyncedAt": "2026-12-16T16:46:33.425Z",
+    "statsSyncedAt": "2026-12-16T16:46:33.425Z",
+    "upstreamSha": "702a6d2930d18437651e84a31dbd2c3c8111efc3",
     "counts": {
-      "main": 1433,
+      "main": 1434,
       "game": 236,
       "programmer": 548,
-      "total": 2217
+      "total": 2218
     }
   },
   "main": [
+    {
+      "slug": "52658cd822c5",
+      "board": "main",
+      "name": "Skydive Guide",
+      "intro": "Mac 用户可以查 ChatGPT Skydive 的开通条件、跟着步骤设置语音操控，再按 Excel、Finder 等应用复制示例指令。中英文独立指南，免费阅读，与 OpenAI 无隶属关系",
+      "introMarkdown": "Mac 用户可以查 ChatGPT Skydive 的开通条件、跟着步骤设置语音操控，再按 Excel、Finder 等应用复制示例指令。中英文独立指南，免费阅读，与 OpenAI 无隶属关系",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://skydiveopenai.com/zh",
+      "author": "liuzhen264",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/liuzhen264"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "61f60d02dabb",
       "board": "main",
