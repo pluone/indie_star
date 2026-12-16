@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-16T06:51:32.366Z",
-    "statsSyncedAt": "2026-12-16T06:51:32.366Z",
-    "upstreamSha": "59275502ba246bceb127ecb8100cdb4cf7a3f859",
+    "contentSyncedAt": "2026-12-16T08:31:36.737Z",
+    "statsSyncedAt": "2026-12-16T08:31:36.737Z",
+    "upstreamSha": "422d47d7c8379d824b9ea62469f397ed8cf7220e",
     "counts": {
-      "main": 1441,
-      "game": 234,
-      "programmer": 545,
-      "total": 2220
+      "main": 1442,
+      "game": 235,
+      "programmer": 546,
+      "total": 2223
     }
   },
   "main": [
+    {
+      "slug": "16fe6c9b03a7",
+      "board": "main",
+      "name": "碳基生存指南",
+      "intro": "免费双语交互指南，47 条分级策略教你牵稳绳子驾驭 AI、留住肉身爽感，含免登录页内自查与不插电抽卡",
+      "introMarkdown": "免费双语交互指南，47 条分级策略教你牵稳绳子驾驭 AI、留住肉身爽感，含免登录页内自查与不插电抽卡 - [更多介绍](https://github.com/pkuhanchao-lgtm/Carbon-Survival-Guide)",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://pkuhanchao-lgtm.github.io/Carbon-Survival-Guide/",
+      "author": "pkuhanchao-lgtm",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/pkuhanchao-lgtm"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "74d8405d8242",
       "board": "main",
@@ -27215,6 +27234,20 @@
   ],
   "game": [
     {
+      "slug": "31580a43ad7c",
+      "board": "game",
+      "name": "猫猫赶海",
+      "intro": "微信休闲经营小游戏，白天带橘猫翻石抓蟹、挖花甲，晚上同时照看两个烤位，给排队的猫客人烤海鲜。官网可看实录，用微信扫码或搜「猫猫赶海」游玩",
+      "introMarkdown": "微信休闲经营小游戏，白天带橘猫翻石抓蟹、挖花甲，晚上同时照看两个烤位，给排队的猫客人烤海鲜。官网可看实录，用微信扫码或搜「猫猫赶海」游玩",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://maomao-ganhai.ikkag.chatgpt.site/",
+      "author": "Jackson0413",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "9be63b24096c",
       "board": "game",
       "name": "Silver Palace Guide",
@@ -31558,6 +31591,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "7cc1d5f4a55d",
+      "board": "programmer",
+      "name": "Light RSI",
+      "intro": "面向编程智能体的 Agent Skill，把目标和可复现的验收条件写进项目，由另一个空白会话的智能体独立运行检查，没通过就把失败带进下一轮",
+      "introMarkdown": "面向编程智能体的 Agent Skill，把目标和可复现的验收条件写进项目，由另一个空白会话的智能体独立运行检查，没通过就把失败带进下一轮 - [更多介绍](https://ztxtech.github.io/light-rsi/)",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://github.com/ztxtech/light-rsi",
+      "author": "ztxtech",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ztxtech"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "519d8d4e3c8d",
       "board": "programmer",
