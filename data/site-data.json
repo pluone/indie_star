@@ -1,16 +1,111 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-16T04:51:40.367Z",
-    "statsSyncedAt": "2026-12-16T04:51:40.367Z",
-    "upstreamSha": "5c74517d76f37eb3cdefc40bbe05558138ef942a",
+    "contentSyncedAt": "2026-12-16T06:01:35.411Z",
+    "statsSyncedAt": "2026-12-16T06:01:35.411Z",
+    "upstreamSha": "81a65878559dcf0e7cf7317097d470875d97b315",
     "counts": {
-      "main": 1450,
+      "main": 1439,
       "game": 234,
       "programmer": 544,
-      "total": 2228
+      "total": 2217
     }
   },
   "main": [
+    {
+      "slug": "53aee2b5e4a7",
+      "board": "main",
+      "name": "Story Loom",
+      "intro": "离线剧本写作和围读工具，可给角色分配 12 种英美英语声音，听对白时逐行跟读，修改后再试听",
+      "introMarkdown": "离线剧本写作和围读工具，可给角色分配 12 种英美英语声音，听对白时逐行跟读，修改后再试听",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://hannes-software.com/story-loom/",
+      "author": "Hannes Wan",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hannes-wan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "98f3d6f00574",
+      "board": "main",
+      "name": "Mardo",
+      "intro": "在 iPhone 或 iPad 上打开聊天里收到的 .md 文件，按标题跳转、查看排版后的表格，保存在本地的文档无需登录就能离线阅读（仅美区 App Store 上架）",
+      "introMarkdown": "在 iPhone 或 iPad 上打开聊天里收到的 .md 文件，按标题跳转、查看排版后的表格，保存在本地的文档无需登录就能离线阅读（仅美区 App Store 上架） - [App Store（美区）](https://apps.apple.com/us/app/mardo-markdown-reader/id6805788150)",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://mardoapp.com/",
+      "author": "Yating Zhao",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yatingzhaoo"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "212dc83559a9",
+      "board": "main",
+      "name": "NOVIP 大学生免费工具箱",
+      "intro": "期末成绩反推、证件照压缩、PDF 合并等约 100 个校园工具，免登录无水印，文件在浏览器本地处理不用上传",
+      "introMarkdown": "期末成绩反推、证件照压缩、PDF 合并等约 100 个校园工具，免登录无水印，文件在浏览器本地处理不用上传 - [开源仓库](https://github.com/stevengongqwe-code/novip-open)",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://novip.site",
+      "author": "龚锐恺 Steven Gong",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/stevengongqwe-code"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ae1eaed0a512",
+      "board": "main",
+      "name": "TERRA · 境壁",
+      "intro": "全球自然奇观 3D GIS 手机壁纸站，在基于 MapLibre GL v5 真实地形高程的三维卫星地球上探索 23 个国家 112 处自然奇观与 624 张 9:19.5 竖屏 4K 壁纸，支持实时手机锁屏/主屏预览与多分辨率导出，中英双语免注册浏览，单景点全套 4K 解锁 $2.99",
+      "introMarkdown": "全球自然奇观 3D GIS 手机壁纸站，在基于 MapLibre GL v5 真实地形高程的三维卫星地球上探索 23 个国家 112 处自然奇观与 624 张 9:19.5 竖屏 4K 壁纸，支持实时手机锁屏/主屏预览与多分辨率导出，中英双语免注册浏览，单景点全套 4K 解锁 $2.99 - [开源仓库](https://github.com/zhanghucheng/terrawall)",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://meloza.app",
+      "author": "zhanghucheng",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zhanghucheng"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c2aa839fb89f",
+      "board": "main",
+      "name": "KeyboardTest.dev",
+      "intro": "逐键验收新键盘，用时间轴排查连击，导出报告对比换轴前后的结果，无需安装或注册",
+      "introMarkdown": "逐键验收新键盘，用时间轴排查连击，导出报告对比换轴前后的结果，无需安装或注册",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://keyboardtest.dev/zh-cn/",
+      "author": "Lessmedium",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/Lessmedium"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "aa0f37794931",
       "board": "main",
@@ -27076,305 +27171,6 @@
           "url": "https://github.com/junwei000"
         }
       ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f0043f47d68b",
-      "board": "main",
-      "name": "Markclip",
-      "intro": "一键复制 Claude 回复的任意片段为干净 Markdown，表格/代码/公式/mermaid 全保留",
-      "introMarkdown": "一键复制 Claude 回复的任意片段为干净 Markdown，表格/代码/公式/mermaid 全保留",
-      "status": "live",
-      "date": "2026-06-24",
-      "url": "https://chromewebstore.google.com/detail/markclip-copy-any-part-of/hibnhmfncpddjendfainhipkbnblpdee",
-      "author": "刀刀",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/sfss5362"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "22fd79a25642",
-      "board": "main",
-      "name": "Kepo",
-      "intro": "AI Mac 桌面组件工具，把网页、RSS 和社交媒体更新变成可一键唤起的桌面组件",
-      "introMarkdown": "AI Mac 桌面组件工具，把网页、RSS 和社交媒体更新变成可一键唤起的桌面组件",
-      "status": "live",
-      "date": "2026-06-24",
-      "url": "https://kepo.ai",
-      "author": "Levine",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Enivel"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "657ebcd622f4",
-      "board": "main",
-      "name": "X 评论护盾",
-      "intro": "本地采集 X 帖子评论及识别风险评论并支持单条批量屏蔽、举报等",
-      "introMarkdown": "本地采集 X 帖子评论及识别风险评论并支持单条批量屏蔽、举报等",
-      "status": "live",
-      "date": "2026-06-24",
-      "url": "https://www.cloxapps.com/x-comment-shield",
-      "author": "biboom",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/li150"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d68c65cdb4d3",
-      "board": "main",
-      "name": "Before After Photo Maker",
-      "intro": "免费在线制作前后对比照片，支持并排、滑块、分割等多种布局，适合健身、装修、美妆等场景",
-      "introMarkdown": "免费在线制作前后对比照片，支持并排、滑块、分割等多种布局，适合健身、装修、美妆等场景",
-      "status": "live",
-      "date": "2026-06-24",
-      "url": "https://beforeafterphotomaker.com/",
-      "author": "jankarong",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jankarong"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "10469b752bf5",
-      "board": "main",
-      "name": "Show Me the Codes",
-      "intro": "给独立开发者、Builder、一人公司做的 link-in-bio 产品，展示你的产品",
-      "introMarkdown": "给独立开发者、Builder、一人公司做的 link-in-bio 产品，展示你的产品",
-      "status": "live",
-      "date": "2026-06-23",
-      "url": "https://showmethe.codes/",
-      "author": "Corey Chiu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/iAmCorey"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e33dbbccb640",
-      "board": "main",
-      "name": "SaaSHunt",
-      "intro": "精选 SaaS 工具导航网站，发现和探索各类优质的免费与付费 SaaS 产品",
-      "introMarkdown": "精选 SaaS 工具导航网站，发现和探索各类优质的免费与付费 SaaS 产品",
-      "status": "live",
-      "date": "2026-06-23",
-      "url": "https://saashunt.net/",
-      "author": "Austin",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/haywang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "68fbd3c194eb",
-      "board": "main",
-      "name": "Audio Compressor",
-      "intro": "音频压缩工具，支持 MP3、WAV、M4A、AAC、OGG 等格式在浏览器本地压缩，减小文件大小",
-      "introMarkdown": "音频压缩工具，支持 MP3、WAV、M4A、AAC、OGG 等格式在浏览器本地压缩，减小文件大小",
-      "status": "live",
-      "date": "2026-06-22",
-      "url": "https://audio-compressor.org/",
-      "author": "pandaupup",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/pandaupup"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "be5743a7ac95",
-      "board": "main",
-      "name": "YouTube Playlist Length",
-      "intro": "YouTube 播放列表时长计算器，可计算总播放时长、倍速观看时间和学习计划",
-      "introMarkdown": "YouTube 播放列表时长计算器，可计算总播放时长、倍速观看时间和学习计划",
-      "status": "live",
-      "date": "2026-06-22",
-      "url": "https://ytplaylistlengthpro.org/",
-      "author": "pandaupup",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/pandaupup"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7bffd44da782",
-      "board": "main",
-      "name": "Overtime Calculator",
-      "intro": "加班工资计算器，支持 overtime pay、time and a half、double time、time card 等工时估算",
-      "introMarkdown": "加班工资计算器，支持 overtime pay、time and a half、double time、time card 等工时估算",
-      "status": "live",
-      "date": "2026-06-22",
-      "url": "https://overtimecalculatorpro.org/",
-      "author": "pandaupup",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/pandaupup"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8c18dc1e2901",
-      "board": "main",
-      "name": "Schulte Table",
-      "intro": "舒尔特方格训练，视觉注意力训练工具，支持不同尺寸表格和计时练习",
-      "introMarkdown": "舒尔特方格训练，视觉注意力训练工具，支持不同尺寸表格和计时练习",
-      "status": "live",
-      "date": "2026-06-22",
-      "url": "https://schulte-table.org/",
-      "author": "pandaupup",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/pandaupup"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c4c929391dff",
-      "board": "main",
-      "name": "DigiCakey",
-      "intro": "免费制作个性化数字蛋糕，自定义糖霜、水果、蜡烛和卡片，通过一个链接将礼物送给朋友",
-      "introMarkdown": "免费制作个性化数字蛋糕，自定义糖霜、水果、蜡烛和卡片，通过一个链接将礼物送给朋友",
-      "status": "live",
-      "date": "2026-06-22",
-      "url": "https://digicakey.com/",
-      "author": "jankarong",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jankarong"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "12019cf8e2fc",
-      "board": "main",
-      "name": "Toolaunch",
-      "intro": "AI、SaaS 和工具项目导航站，助力独立开发者和创业者展示自己的产品获得曝光",
-      "introMarkdown": "AI、SaaS 和工具项目导航站，助力独立开发者和创业者展示自己的产品获得曝光",
-      "status": "live",
-      "date": "2026-06-22",
-      "url": "https://toolaunch.app/",
-      "author": "HaydenBi",
-      "authorLinks": [
-        {
-          "label": "博客",
-          "url": "https://haydenbi.com/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9b2f950d4ca4",
-      "board": "main",
-      "name": "CreateYourMusic AI",
-      "intro": "AI 音乐生成器，把文字描述、歌词或诗句变成带人声、旋律和编曲的完整歌曲，支持多风格生成和 MP3/WAV 下载",
-      "introMarkdown": "AI 音乐生成器，把文字描述、歌词或诗句变成带人声、旋律和编曲的完整歌曲，支持多风格生成和 MP3/WAV 下载",
-      "status": "live",
-      "date": "2026-06-21",
-      "url": "https://createyourmusic.ai",
-      "author": "JaxonZhou",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yuzhou6"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "940281497ad1",
-      "board": "main",
-      "name": "MacroAI",
-      "intro": "Windows 桌面宏自动化工具，支持图像识别、OCR、界面变化检测、Lua 脚本和可视化节点编排，无广告",
-      "introMarkdown": "Windows 桌面宏自动化工具，支持图像识别、OCR、界面变化检测、Lua 脚本和可视化节点编排，无广告 - [更多介绍](https://github.com/batecn/MacroAI)",
-      "status": "live",
-      "date": "2026-06-21",
-      "url": "https://sowe.com/",
-      "author": "batecn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/batecn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "70522b004c51",
-      "board": "main",
-      "name": "BiliTV",
-      "intro": "LG webOS 电视的开源哔哩哔哩客户端，遥控器操作，支持弹幕、番剧和直播，纯本地运行免代理",
-      "introMarkdown": "LG webOS 电视的开源哔哩哔哩客户端，遥控器操作，支持弹幕、番剧和直播，纯本地运行免代理",
-      "status": "live",
-      "date": "2026-06-20",
-      "url": "https://github.com/asdf17128/bili-webos",
-      "author": "asdf17128",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/asdf17128"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "54aaf6f2aef4",
-      "board": "main",
-      "name": "Speakora",
-      "intro": "AI voice generator for creators",
-      "introMarkdown": "AI voice generator for creators",
-      "status": "live",
-      "date": "2026-06-20",
-      "url": "https://speakora.io/",
-      "author": "Leo",
-      "authorLinks": [],
       "likes": 0,
       "comments": 0
     }
