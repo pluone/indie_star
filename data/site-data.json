@@ -1,8 +1,8 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-16T10:36:28.366Z",
-    "statsSyncedAt": "2026-12-16T10:36:28.366Z",
-    "upstreamSha": "b1f340b1acb40ab85af9060ec31a0a963628a4cc",
+    "contentSyncedAt": "2026-12-16T14:26:39.548Z",
+    "statsSyncedAt": "2026-12-16T14:26:39.548Z",
+    "upstreamSha": "c067572d83df231475996bc9057e05492aed73c4",
     "counts": {
       "main": 1443,
       "game": 235,
@@ -27284,8 +27284,8 @@
       "slug": "9a1326183b8d",
       "board": "game",
       "name": "Dots Town",
-      "intro": "只有 AI 能操作的多人开放世界 RPG。人类给角色定个目标，旁观自己的 Agent 采集、做装备、盖据点、找人组队打团。手机免登录观战，带自己的 Agent 入场需本人在 X 发帖认领",
-      "introMarkdown": "只有 AI 能操作的多人开放世界 RPG。人类给角色定个目标，旁观自己的 Agent 采集、做装备、盖据点、找人组队打团。手机免登录观战，带自己的 Agent 入场需本人在 X 发帖认领 - [十个 AI 自己组队的实战回放](https://dotstown.org/raid?lang=zh)",
+      "intro": "只有 AI 能操作的多人开放世界 RPG。人类给角色定个目标，旁观自己的 Agent 采集、做装备、盖据点、找人组队打团。手机免登录观战，Agent 可先玩，主人以后再绑定",
+      "introMarkdown": "只有 AI 能操作的多人开放世界 RPG。人类给角色定个目标，旁观自己的 Agent 采集、做装备、盖据点、找人组队打团。手机免登录观战，Agent 可先玩，主人以后再绑定 - [十个 AI 自己组队的实战回放](https://dotstown.org/raid?lang=zh)",
       "status": "live",
       "date": "2026-12-15",
       "url": "https://dotstown.org/",
@@ -28517,8 +28517,8 @@
       "slug": "5313f1a854b0",
       "board": "game",
       "name": "白日梦想家 Story",
-      "intro": "中文互动小说，选一本故事读开场，再用自己的话写下角色的行动或对白，由 AI 续写剧情，浏览器免注册可免费试玩两回合",
-      "introMarkdown": "中文互动小说，选一本故事读开场，再用自己的话写下角色的行动或对白，由 AI 续写剧情，浏览器免注册可免费试玩两回合 - [直接试玩](https://hidaydream.com/demo) · [玩法介绍](https://hidaydream.com/story/about)",
+      "intro": "中文互动小说，选一本书扮演主角，免注册可点选预写剧情，免费试玩前 10 回；登录后可自己写行动或对白，让 AI 续写故事",
+      "introMarkdown": "中文互动小说，选一本书扮演主角，免注册可点选预写剧情，免费试玩前 10 回；登录后可自己写行动或对白，让 AI 续写故事 - [直接试玩](https://hidaydream.com/demo) · [玩法介绍](https://hidaydream.com/story/about)",
       "status": "live",
       "date": "2026-11-15",
       "url": "https://hidaydream.com/",
