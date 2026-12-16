@@ -1,16 +1,49 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-15T16:46:40.732Z",
-    "statsSyncedAt": "2026-12-15T16:46:40.732Z",
-    "upstreamSha": "caeaed745437f5532a8676f0cfbae184486534cd",
+    "contentSyncedAt": "2026-12-16T04:01:34.566Z",
+    "statsSyncedAt": "2026-12-16T04:01:34.566Z",
+    "upstreamSha": "8149d1074b29b58165ecab42132bd4aa3defc2b4",
     "counts": {
-      "main": 1448,
+      "main": 1450,
       "game": 234,
       "programmer": 544,
-      "total": 2226
+      "total": 2228
     }
   },
   "main": [
+    {
+      "slug": "aa0f37794931",
+      "board": "main",
+      "name": "羊毛堆",
+      "intro": "购物查券 App，粘贴商品链接可看券后价和预估返利，网页版还能免登录比较外卖凑单前后的实付差额",
+      "introMarkdown": "购物查券 App，粘贴商品链接可看券后价和预估返利，网页版还能免登录比较外卖凑单前后的实付差额 - [外卖凑单计算器](https://yangmaodui.com/guide/waimai-hongbao#coupon-tool)",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://yangmaodui.com/",
+      "author": "羊毛堆团队",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "58b0f8eec52d",
+      "board": "main",
+      "name": "她形 FORMA",
+      "intro": "面向成年女性的运动计划网站，按自己的空闲时间安排下一次训练，练完记下感受，下次调整计划时再翻回来看",
+      "introMarkdown": "面向成年女性的运动计划网站，按自己的空闲时间安排下一次训练，练完记下感受，下次调整计划时再翻回来看 - [项目源码与自托管说明](https://github.com/corrie0871-commits/forma)",
+      "status": "live",
+      "date": "2026-12-16",
+      "url": "https://formacoach.top/?utm_source=indie_cn",
+      "author": "Corrie Nova",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/corrie0871-commits"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "068af4aeb789",
       "board": "main",
