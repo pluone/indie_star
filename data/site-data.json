@@ -1,16 +1,130 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-17T03:36:37.470Z",
-    "statsSyncedAt": "2026-12-17T03:36:37.470Z",
-    "upstreamSha": "0ec23829c26060ef7c4a00763c0814b1b4080e49",
+    "contentSyncedAt": "2026-12-17T04:41:27.379Z",
+    "statsSyncedAt": "2026-12-17T04:41:27.379Z",
+    "upstreamSha": "c9662bf5e9fad571b86140a483a2386139adc09a",
     "counts": {
-      "main": 1424,
+      "main": 1430,
       "game": 237,
       "programmer": 550,
-      "total": 2211
+      "total": 2217
     }
   },
   "main": [
+    {
+      "slug": "3d5fd77936f3",
+      "board": "main",
+      "name": "CleanIP.cc",
+      "intro": "浏览器出口 IP 风险与 ASN 自查工具（Chrome 扩展 + 网页），扩展弹窗只测浏览器这一侧（出口 IP 默认打码、网络类型、ASN 与所属组织、声誉或时区一致性，以及面向 AI 编程/支付等服务的规则型提示分），权限仅 storage 和 cleanip.cc；官网另提供可选免费深审，含完整 WebRTC ICE 检查与「浏览器 vs 终端」双列对照（该对照在官网深审内，不在扩展弹窗里）（免费）",
+      "introMarkdown": "浏览器出口 IP 风险与 ASN 自查工具（Chrome 扩展 + 网页），扩展弹窗只测浏览器这一侧（出口 IP 默认打码、网络类型、ASN 与所属组织、声誉或时区一致性，以及面向 AI 编程/支付等服务的规则型提示分），权限仅 storage 和 cleanip.cc；官网另提供可选免费深审，含完整 WebRTC ICE 检查与「浏览器 vs 终端」双列对照（该对照在官网深审内，不在扩展弹窗里）（免费） - [Chrome 扩展](https://chromewebstore.google.com/detail/fbekddlhpdfaplibaipjaekajkdlkhgi)",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://cleanip.cc",
+      "author": "vuuihc",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vuuihc"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c2fb9414e0af",
+      "board": "main",
+      "name": "猛男相册",
+      "intro": "手机选片工具，从一组相似照片中自动挑一张、裁好构图发朋友圈，不加滤镜；原片默认保留，可按需清理；内置示例免费，处理自己的照片需订阅或买断",
+      "introMarkdown": "手机选片工具，从一组相似照片中自动挑一张、裁好构图发朋友圈，不加滤镜；原片默认保留，可按需清理；内置示例免费，处理自己的照片需订阅或买断 - [更多介绍](https://machoroll-otters.sageoriole16.chatgpt.site/?lang=zh)",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://apps.apple.com/cn/app/id6821314693?pt=127615569&ct=mr1219-1c7&mt=8",
+      "author": "Sven Shi",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/SvenShii"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "0af91135cedf",
+      "board": "main",
+      "name": "三分熟字幕",
+      "intro": "外语听力练习插件，看 YouTube 时只模糊译文，先听原声，没听懂再悬停核对；也能用 B 站已有字幕练听力",
+      "introMarkdown": "外语听力练习插件，看 YouTube 时只模糊译文，先听原声，没听懂再悬停核对；也能用 B 站已有字幕练听力",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://chromewebstore.google.com/detail/ialajinbcabkjompgcbedlbbaknbfjki?hl=zh-CN",
+      "author": "Himi",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/HIMISGOOD"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "36ebacfa1f41",
+      "board": "main",
+      "name": "Audio Reverser",
+      "intro": "浏览器本地音频倒放工具，文件不上传，打开网页就能倒放播放",
+      "introMarkdown": "浏览器本地音频倒放工具，文件不上传，打开网页就能倒放播放",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://www.audio-reverser.com/",
+      "author": "Hou Weijun",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aaomino233-cmd"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7d6e8cba37b3",
+      "board": "main",
+      "name": "Dream Interpreter",
+      "intro": "AI 梦境解读工具，根据你写下的梦境做象征性反思，不预测未来、也不做诊断",
+      "introMarkdown": "AI 梦境解读工具，根据你写下的梦境做象征性反思，不预测未来、也不做诊断",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://www.dream-interpreter.app/",
+      "author": "Hou Weijun",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aaomino233-cmd"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b645fa0f0b75",
+      "board": "main",
+      "name": "Free Psychic Reading",
+      "intro": "自助三张塔罗解读工具，分别看现状、盲点和下一步，不是真人占卜或健康服务",
+      "introMarkdown": "自助三张塔罗解读工具，分别看现状、盲点和下一步，不是真人占卜或健康服务",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://www.free-psychic-reading.app/",
+      "author": "Hou Weijun",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aaomino233-cmd"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "a928bd3bc5f6",
       "board": "main",
