@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-17T16:46:33.356Z",
-    "statsSyncedAt": "2026-12-17T16:46:33.356Z",
-    "upstreamSha": "82f641e7ad5bd10a579a13276236b2bc0f594c37",
+    "contentSyncedAt": "2026-12-17T22:36:38.458Z",
+    "statsSyncedAt": "2026-12-17T22:36:38.458Z",
+    "upstreamSha": "d70ae668c8cc6f2f86dbc2c3d3c3bc492ac32112",
     "counts": {
-      "main": 1422,
+      "main": 1423,
       "game": 238,
       "programmer": 564,
-      "total": 2224
+      "total": 2225
     }
   },
   "main": [
+    {
+      "slug": "0cf1706bb6dc",
+      "board": "main",
+      "name": "igtrackr",
+      "intro": "Instagram 公开账号数据查看工具，输入用户名查看粉丝变化、近期关注、互动率和发帖时段，不需要 Instagram 密码；注册免费账号后每天 1 次账号分析，Pro 付费版 $12/月（英文界面）",
+      "introMarkdown": "Instagram 公开账号数据查看工具，输入用户名查看粉丝变化、近期关注、互动率和发帖时段，不需要 Instagram 密码；注册免费账号后每天 1 次账号分析，Pro 付费版 $12/月（英文界面）",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://igtrackr.com",
+      "author": "michael0127",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/michael0127"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "ddfb57b9c920",
       "board": "main",
