@@ -1,49 +1,30 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-17T10:51:16.764Z",
-    "statsSyncedAt": "2026-12-17T10:51:16.764Z",
-    "upstreamSha": "c470192e981f811979ab585b32f2a9f9f1130b4c",
+    "contentSyncedAt": "2026-12-17T11:01:17.128Z",
+    "statsSyncedAt": "2026-12-17T11:01:17.128Z",
+    "upstreamSha": "4e92cc5afa3dcb6edd2ca41cd457122f3f38a688",
     "counts": {
-      "main": 1438,
+      "main": 1413,
       "game": 237,
-      "programmer": 551,
-      "total": 2226
+      "programmer": 561,
+      "total": 2211
     }
   },
   "main": [
     {
-      "slug": "20642753dd65",
+      "slug": "6a511dad64ad",
       "board": "main",
-      "name": "LarkSIM",
-      "intro": "面向中国大陆用户的海外电话卡和 eSIM 网站，提供英国 giffgaff、Lebara、美国号码卡和新西兰 One NZ，附中文激活、充值与保号教程",
-      "introMarkdown": "面向中国大陆用户的海外电话卡和 eSIM 网站，提供英国 giffgaff、Lebara、美国号码卡和新西兰 One NZ，附中文激活、充值与保号教程",
+      "name": "Offline Micro-Tools",
+      "intro": "纯本地零依赖离线单文件 HTML 工具合集，包含 SheetForge（RFC-4180 CSV/TSV 清洗去重与透视）、Resume2Site（简历实时预览与 PDF）和 InvoiceForge（多币种发票与 PDF），内置中英双语切换，无后端零上传；Lite 版 MIT 开源免费，可选一次性买断 Pro 版（$9–$16）",
+      "introMarkdown": "纯本地零依赖离线单文件 HTML 工具合集，包含 SheetForge（RFC-4180 CSV/TSV 清洗去重与透视）、Resume2Site（简历实时预览与 PDF）和 InvoiceForge（多币种发票与 PDF），内置中英双语切换，无后端零上传；Lite 版 MIT 开源免费，可选一次性买断 Pro 版（$9–$16） - [GitHub 开源](https://github.com/qiuaoyang2655-png/offline-micro-tools)",
       "status": "live",
       "date": "2026-12-17",
-      "url": "https://larksim.com/",
-      "author": "饭团",
+      "url": "https://stunning-pixie-69caa5.netlify.app",
+      "author": "qiuaoyang",
       "authorLinks": [
         {
           "label": "GitHub",
-          "url": "https://github.com/fantuan-lab"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6122f4e8603c",
-      "board": "main",
-      "name": "脉高 mindGo",
-      "intro": "区别于 WorkBuddy 等通用智能体，独创内置「星鉴台」多维质量雷达（自动诊断短板、交前自检）、科研工作流与成果网盘的桌面 AI 智能体——在本地工作区跑完 PRISMA 系统综述、样本量计算、Meta 分析，直接产出可交付的 DOCX/XLSX/PDF 与可复现脚本，数据不离开本机；桌面版免费（macOS Apple Silicon / Windows x64，预览版）",
-      "introMarkdown": "区别于 WorkBuddy 等通用智能体，独创内置「星鉴台」多维质量雷达（自动诊断短板、交前自检）、科研工作流与成果网盘的桌面 AI 智能体——在本地工作区跑完 PRISMA 系统综述、样本量计算、Meta 分析，直接产出可交付的 DOCX/XLSX/PDF 与可复现脚本，数据不离开本机；桌面版免费（macOS Apple Silicon / Windows x64，预览版）",
-      "status": "live",
-      "date": "2026-12-17",
-      "url": "https://www.mindgoai.com/discover/",
-      "author": "lemoncn",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/lemoncn"
+          "url": "https://github.com/qiuaoyang2655-png"
         }
       ],
       "likes": 0,
@@ -82,6 +63,52 @@
         {
           "label": "GitHub",
           "url": "https://github.com/hunqiulu"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a23f1827d4a8",
+      "board": "main",
+      "name": "PwnCamera",
+      "intro": "面向 IP 摄像头（ONVIF / RTSP）的授权安全评估 App 与命令行工具，发现设备、验证凭据、枚举配置、提取 RTSP 流地址并录像抓拍，内置 466 条厂商知识库；Android APK 可直接安装，也提供 Windows / macOS / Linux 二进制与 MCP 服务端",
+      "introMarkdown": "面向 IP 摄像头（ONVIF / RTSP）的授权安全评估 App 与命令行工具，发现设备、验证凭据、枚举配置、提取 RTSP 流地址并录像抓拍，内置 466 条厂商知识库；Android APK 可直接安装，也提供 Windows / macOS / Linux 二进制与 MCP 服务端",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://github.com/ctkqiang/PwnCamera",
+      "author": "钟智强",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ctkqiang"
+        },
+        {
+          "label": "博客",
+          "url": "https://ctkqiang.xin"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "cf2d67b5ecd7",
+      "board": "main",
+      "name": "DeauthCtrl",
+      "intro": "面向授权安全研究与无线协议实验的 Android 战术终端，6 大战场共 61 个战术模块，集成 LiteRT-LM 本地离线大模型、VpnService Wireshark 式逐包解析与 39 支队伍换装主题系统 — 纯 Kotlin，提供独立 APK 下载",
+      "introMarkdown": "面向授权安全研究与无线协议实验的 Android 战术终端，6 大战场共 61 个战术模块，集成 LiteRT-LM 本地离线大模型、VpnService Wireshark 式逐包解析与 39 支队伍换装主题系统 — 纯 Kotlin，提供独立 APK 下载",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://github.com/ctkqiang/DeauthCtrl",
+      "author": "钟智强",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ctkqiang"
+        },
+        {
+          "label": "博客",
+          "url": "https://ctkqiang.xin"
         }
       ],
       "likes": 0,
@@ -139,6 +166,44 @@
         {
           "label": "GitHub",
           "url": "https://github.com/qgongsun315-arch"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "20642753dd65",
+      "board": "main",
+      "name": "LarkSIM",
+      "intro": "面向中国大陆用户的海外电话卡和 eSIM 网站，提供英国 giffgaff、Lebara、美国号码卡和新西兰 One NZ，附中文激活、充值与保号教程",
+      "introMarkdown": "面向中国大陆用户的海外电话卡和 eSIM 网站，提供英国 giffgaff、Lebara、美国号码卡和新西兰 One NZ，附中文激活、充值与保号教程",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://larksim.com/",
+      "author": "饭团",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fantuan-lab"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6122f4e8603c",
+      "board": "main",
+      "name": "脉高 mindGo",
+      "intro": "区别于 WorkBuddy 等通用智能体，独创内置「星鉴台」多维质量雷达（自动诊断短板、交前自检）、科研工作流与成果网盘的桌面 AI 智能体——在本地工作区跑完 PRISMA 系统综述、样本量计算、Meta 分析，直接产出可交付的 DOCX/XLSX/PDF 与可复现脚本，数据不离开本机；桌面版免费（macOS Apple Silicon / Windows x64，预览版）",
+      "introMarkdown": "区别于 WorkBuddy 等通用智能体，独创内置「星鉴台」多维质量雷达（自动诊断短板、交前自检）、科研工作流与成果网盘的桌面 AI 智能体——在本地工作区跑完 PRISMA 系统综述、样本量计算、Meta 分析，直接产出可交付的 DOCX/XLSX/PDF 与可复现脚本，数据不离开本机；桌面版免费（macOS Apple Silicon / Windows x64，预览版）",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://www.mindgoai.com/discover/",
+      "author": "lemoncn",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lemoncn"
         }
       ],
       "likes": 0,
@@ -26697,522 +26762,6 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "06c24c33f8e6",
-      "board": "main",
-      "name": "Aural",
-      "intro": "开源 AI 面试平台，支持语音、聊天和视频面试，提供自适应追问、结构化评分、面试练习与自托管",
-      "introMarkdown": "开源 AI 面试平台，支持语音、聊天和视频面试，提供自适应追问、结构化评分、面试练习与自托管 - [查看仓库](https://github.com/1146345502/aural-oss)",
-      "status": "live",
-      "date": "2026-07-14",
-      "url": "https://aural-ai.com",
-      "author": "1146345502",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/1146345502"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "45e35fc755f6",
-      "board": "main",
-      "name": "TrendingAI",
-      "intro": "海外技术热点中文情报站，AI 每日从 GitHub Trending、Hacker News、Product Hunt 精选并深度解读，支持 App、网页、邮件和 RSS 订阅",
-      "introMarkdown": "海外技术热点中文情报站，AI 每日从 GitHub Trending、Hacker News、Product Hunt 精选并深度解读，支持 App、网页、邮件和 RSS 订阅 - [查看仓库](https://github.com/HarlonWang/TrendingAI)",
-      "status": "live",
-      "date": "2026-07-14",
-      "url": "https://trendingai.cn/app/",
-      "author": "HarlonWang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/HarlonWang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "43ef77d193eb",
-      "board": "main",
-      "name": "Tono",
-      "intro": "极简 Android 待办与笔记 App，打开即记，想法和任务一处捕捉、永不丢失",
-      "introMarkdown": "极简 Android 待办与笔记 App，打开即记，想法和任务一处捕捉、永不丢失",
-      "status": "live",
-      "date": "2026-07-14",
-      "url": "https://tonote.app/",
-      "author": "HarlonWang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/HarlonWang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "705633db0550",
-      "board": "main",
-      "name": "Text Tray",
-      "intro": "原生 macOS 临时文本托盘，无需打开完整文本编辑器即可快速查看、编辑、清理、统计、翻译、复制和保存临时文本，并可修复从 PDF 复制产生的断行",
-      "introMarkdown": "原生 macOS 临时文本托盘，无需打开完整文本编辑器即可快速查看、编辑、清理、统计、翻译、复制和保存临时文本，并可修复从 PDF 复制产生的断行 - [更多介绍](https://github.com/Jingyuan-Zheng/TextTray)",
-      "status": "live",
-      "date": "2026-07-14",
-      "url": "https://github.com/Jingyuan-Zheng/TextTray",
-      "author": "Jingyuan Zheng",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Jingyuan-Zheng"
-        },
-        {
-          "label": "博客",
-          "url": "https://jingyuan-zheng.github.io/zh/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "efab08261a67",
-      "board": "main",
-      "name": "Agent Island",
-      "intro": "免费、MIT 开源的原生 AI 编程伴侣，统一支持 Claude Code、Codex、Antigravity、Grok 与 Cursor，提供本地会话状态、轮到你提醒和服务商用量视图；无需 Agent Island 账号，无产品遥测",
-      "introMarkdown": "免费、MIT 开源的原生 AI 编程伴侣，统一支持 Claude Code、Codex、Antigravity、Grok 与 Cursor，提供本地会话状态、轮到你提醒和服务商用量视图；无需 Agent Island 账号，无产品遥测 - [查看仓库](https://github.com/tristan666666/agent-island)",
-      "status": "live",
-      "date": "2026-07-14",
-      "url": "https://agent-island.dev/",
-      "author": "Tristan Tang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/tristan666666"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7d2a234216e3",
-      "board": "main",
-      "name": "claude-i18n",
-      "intro": "Claude.ai 网页端简体中文 / 繁體中文语言包，提供接近原生的语言切换与国际化体验，并为新语言包贡献提供完整加载支持",
-      "introMarkdown": "[Claude.ai](https://claude.ai) 网页端简体中文 / 繁體中文语言包，提供接近原生的语言切换与国际化体验，并为新语言包贡献提供完整加载支持 - [查看仓库](https://github.com/Pectics/claude-i18n)",
-      "status": "live",
-      "date": "2026-07-14",
-      "url": "https://chromewebstore.google.com/detail/claude-i18n/fkfmbjccelbeolkoekeaegajhhdndajj",
-      "author": "Pectics",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/Pectics"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9fb9dc80a39b",
-      "board": "main",
-      "name": "Beancount-Trans",
-      "intro": "上传账单，自动转换为可审计的 Beancount 复式记账数据，并在几分钟内查看财务报表",
-      "introMarkdown": "上传账单，自动转换为可审计的 Beancount 复式记账数据，并在几分钟内查看财务报表",
-      "status": "live",
-      "date": "2026-07-14",
-      "url": "https://trans.dhr2333.cn/",
-      "author": "dhr2333",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/dhr2333/Beancount-Trans"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "78c5e59c744a",
-      "board": "main",
-      "name": "Atomi",
-      "intro": "AI 工具与数字服务的验证交易市场——沙箱执行，回执为凭，验后放款",
-      "introMarkdown": "AI 工具与数字服务的验证交易市场——沙箱执行，回执为凭，验后放款",
-      "status": "live",
-      "date": "2026-07-14",
-      "url": "https://atomi.chat",
-      "author": "dhr2333",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/dhr2333/Beancount-Trans"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9eddb00e1e34",
-      "board": "main",
-      "name": "ieltssh",
-      "intro": "基于 AI 的雅思口语素材库，定制个人专属素材",
-      "introMarkdown": "基于 AI 的雅思口语素材库，定制个人专属素材",
-      "status": "live",
-      "date": "2026-07-14",
-      "url": "https://ieltssh.com/",
-      "author": "gtn1024",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/gtn1024"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1957296dfc36",
-      "board": "main",
-      "name": "MarkIt",
-      "intro": "在网页上圈选元素、截图并写需求，生成含页面位置、元素信息和验收标准的结构化反馈",
-      "introMarkdown": "在网页上圈选元素、截图并写需求，生成含页面位置、元素信息和验收标准的结构化反馈",
-      "status": "live",
-      "date": "2026-07-14",
-      "url": "https://chromewebstore.google.com/detail/markit-%E7%BD%91%E9%A1%B5%E6%A0%87%E6%B3%A8%E4%B8%8E%E5%8F%8D%E9%A6%88%EF%BC%8C%E8%AE%A9-ai-%E5%B0%91%E7%8C%9C%E4%B8%80%E7%82%B9/dndiinkkhpmdipaffabjkaagoogjlome",
-      "author": "pasca520",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7929a86d305c",
-      "board": "main",
-      "name": "AgentCeres",
-      "intro": "给独立开发者和出海产品的 AI 增长团队，自动做竞品研究、起草 SEO 文章与社媒帖子，所有对外发布由你审批，14 天免费试用无需绑卡",
-      "introMarkdown": "给独立开发者和出海产品的 AI 增长团队，自动做竞品研究、起草 SEO 文章与社媒帖子，所有对外发布由你审批，14 天免费试用无需绑卡",
-      "status": "live",
-      "date": "2026-07-14",
-      "url": "https://agentceres.com",
-      "author": "Jake",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jakeluo734"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8f2147606674",
-      "board": "main",
-      "name": "小野AI",
-      "intro": "开源多模态 AI 内容创作平台，支持 Gemini、Seedream、Seedance 和 Veo 等模型生成图片与视频，并提供电商图片批量生成和提示词优化",
-      "introMarkdown": "开源多模态 AI 内容创作平台，支持 Gemini、Seedream、Seedance 和 Veo 等模型生成图片与视频，并提供电商图片批量生成和提示词优化 - [更多介绍](https://github.com/capybara-zy/xiaoye-ai)",
-      "status": "live",
-      "date": "2026-07-13",
-      "url": "https://xiaoye.io/",
-      "author": "capybara-zy",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/capybara-zy"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "aec30ba6c8af",
-      "board": "main",
-      "name": "MeshRefinery",
-      "intro": "在浏览器中修复、转换和优化 3D 文件，免费使用，文件不离开本地设备",
-      "introMarkdown": "在浏览器中修复、转换和优化 3D 文件，免费使用，文件不离开本地设备",
-      "status": "live",
-      "date": "2026-07-13",
-      "url": "https://meshrefinery.com/",
-      "author": "yaowei",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/lumian2015"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "290875fa9dbc",
-      "board": "main",
-      "name": "野果子",
-      "intro": "电影家居美学灵感库，从精选剧照提取墙面软装配色参考，支持按色彩浏览和配色长图分享，覆盖 87 部电影 4400+ 张截图",
-      "introMarkdown": "电影家居美学灵感库，从精选剧照提取墙面软装配色参考，支持按色彩浏览和配色长图分享，覆盖 87 部电影 4400+ 张截图 - [更多介绍](https://github.com/yeguozi/yeguozi)",
-      "status": "live",
-      "date": "2026-07-13",
-      "url": "https://www.yeguozi.com",
-      "author": "yeguozi",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yeguozi"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "09c15b35cb3e",
-      "board": "main",
-      "name": "独立淘金地图",
-      "intro": "面向小白的赚钱路子汇总，整合一个人也能做的独立创收机会",
-      "introMarkdown": "面向小白的赚钱路子汇总，整合一个人也能做的独立创收机会",
-      "status": "live",
-      "date": "2026-07-13",
-      "url": "https://berich.aichi.food",
-      "author": "HankGuo",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/HankGuo"
-        }
-      ],
-      "likes": 1,
-      "comments": 1
-    },
-    {
-      "slug": "8f1aa046d022",
-      "board": "main",
-      "name": "卡网大全 · CardNav",
-      "intro": "AI 大模型账号购买导航，聚合中转站、卡网、官方订阅比价、模型排行、使用指南和实用工具",
-      "introMarkdown": "AI 大模型账号购买导航，聚合中转站、卡网、官方订阅比价、模型排行、使用指南和实用工具 - [更多介绍](https://github.com/charleslee8266/cardnav-web)",
-      "status": "live",
-      "date": "2026-07-13",
-      "url": "https://cardnav.xyz",
-      "author": "charles",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/charleslee8266"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6b88b82d6218",
-      "board": "main",
-      "name": "Listlift",
-      "intro": "面向 Etsy 卖家的内容引擎，将自有商品 Listing 转成符合卖家口吻、可审核编辑的 Pinterest 与 Instagram 内容",
-      "introMarkdown": "面向 Etsy 卖家的内容引擎，将自有商品 Listing 转成符合卖家口吻、可审核编辑的 Pinterest 与 Instagram 内容",
-      "status": "live",
-      "date": "2026-07-13",
-      "url": "https://listlift.dev",
-      "author": "xsf0221",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9e9d0ffd2548",
-      "board": "main",
-      "name": "璞奇",
-      "intro": "将书本、B 站、得到等学习内容生成练习，帮助掌握新知，支持 App、Chrome 插件和 Agent Skill",
-      "introMarkdown": "将书本、B 站、得到等学习内容生成练习，帮助掌握新知，支持 App、Chrome 插件和 Agent Skill - [更多介绍](https://mp.weixin.qq.com/s/HRRpKg2oAt_toZNTpY-foA)",
-      "status": "live",
-      "date": "2026-07-13",
-      "url": "https://www.zendong.com.cn",
-      "author": "evertrain",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/evertrain"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "88a1ab5e45de",
-      "board": "main",
-      "name": "Markra",
-      "intro": "所见即所得 Markdown 编辑器，本地优先、开源，支持 Web、macOS、Windows 和 Linux，AI 修改可预览后应用",
-      "introMarkdown": "所见即所得 Markdown 编辑器，本地优先、开源，支持 Web、macOS、Windows 和 Linux，AI 修改可预览后应用 - [更多介绍](https://github.com/markrahq/markra/blob/main/README.zh-CN.md)",
-      "status": "live",
-      "date": "2026-07-13",
-      "url": "https://editor.markra.app/",
-      "author": "MuRong",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/murongg"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "372c65cd2fcb",
-      "board": "main",
-      "name": "SaaSCity",
-      "intro": "免费提交 SaaS 产品，每个产品会变成等距城市地图上的一栋建筑，24 小时内人工审核上线，付费版附带 dofollow 外链",
-      "introMarkdown": "免费提交 SaaS 产品，每个产品会变成等距城市地图上的一栋建筑，24 小时内人工审核上线，付费版附带 dofollow 外链",
-      "status": "live",
-      "date": "2026-07-13",
-      "url": "https://saascity.io",
-      "author": "ghosty",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/n1-ghosty"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a67b53b3879f",
-      "board": "main",
-      "name": "upload",
-      "intro": "跨 AI 的长期记忆层，让 ChatGPT、Claude、Codex、Hermes、OpenClaw、WorkBuddy 等共用同一份记忆，换工具换设备都接着上次继续，注册即用免装插件",
-      "introMarkdown": "跨 AI 的长期记忆层，让 ChatGPT、Claude、Codex、Hermes、OpenClaw、WorkBuddy 等共用同一份记忆，换工具换设备都接着上次继续，注册即用免装插件",
-      "status": "live",
-      "date": "2026-07-12",
-      "url": "https://upload.one",
-      "author": "Banlon",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Banlon"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "25b364da1d2a",
-      "board": "main",
-      "name": "Vivify 实时视频换脸",
-      "intro": "AI 实时视频换脸，支持一键换脸、变装和风格重绘",
-      "introMarkdown": "AI 实时视频换脸，支持一键换脸、变装和风格重绘",
-      "status": "live",
-      "date": "2026-07-11",
-      "url": "https://vivify.video/zh/realtime-face-swap",
-      "author": "cabbagehao",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/vivifyvideo/vivify"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "692457dc6194",
-      "board": "main",
-      "name": "Dramily",
-      "intro": "真人短剧生成工厂",
-      "introMarkdown": "真人短剧生成工厂",
-      "status": "live",
-      "date": "2026-07-11",
-      "url": "https://dramily.com",
-      "author": "lvning",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8a27ed6cbbab",
-      "board": "main",
-      "name": "AI YouTube Transcript",
-      "intro": "无需注册的 YouTube 转录工具，可搜索 transcript、跳转时间戳，并导出 TXT、SRT、VTT",
-      "introMarkdown": "无需注册的 YouTube 转录工具，可搜索 transcript、跳转时间戳，并导出 TXT、SRT、VTT",
-      "status": "live",
-      "date": "2026-07-11",
-      "url": "https://aiyoutubetranscript.com/",
-      "author": "ethanjamescolez",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ethanjamescolez"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "742f858ab274",
-      "board": "main",
-      "name": "GeoMock",
-      "intro": "全球地址生成器，覆盖美国免税州等 40+ 国家，生成地址、姓名、电话和邮箱，支持复制分享和浏览器本地保存，免费使用",
-      "introMarkdown": "全球地址生成器，覆盖美国免税州等 40+ 国家，生成地址、姓名、电话和邮箱，支持复制分享和浏览器本地保存，免费使用",
-      "status": "live",
-      "date": "2026-07-10",
-      "url": "https://geomock.com/zh",
-      "author": "kasslly",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/kasslly"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b2e9d6cb185c",
-      "board": "main",
-      "name": "AI 信息差",
-      "intro": "AI 产品解读站，聚焦模型横测、AI 图片生成 SaaS、提示词工作流和深度评测",
-      "introMarkdown": "AI 产品解读站，聚焦模型横测、AI 图片生成 SaaS、提示词工作流和深度评测",
-      "status": "live",
-      "date": "2026-07-10",
-      "url": "https://news.maynorai.asia/",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "65953480dcff",
-      "board": "main",
-      "name": "MediaInsight",
-      "intro": "媒体格式解析工具，支持 MP4、MKV、AVI 等格式和 H264、H265、AAC 等编解码分析",
-      "introMarkdown": "媒体格式解析工具，支持 MP4、MKV、AVI 等格式和 H264、H265、AAC 等编解码分析 - [更多介绍](https://github.com/duiniuluantanqin/MediaInsightHub/blob/main/README_zh.md)",
-      "status": "live",
-      "date": "2026-07-09",
-      "url": "https://www.mediainsight360.com/",
-      "author": "haibo.chen",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/duiniuluantanqin/MediaInsightHub/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ca428307315c",
-      "board": "main",
-      "name": "Image Clipboard",
-      "intro": "免费网页工具，搜索、保存和复制 Discord emoji / sticker 图片链接，支持 JSON 导入导出和多语言",
-      "introMarkdown": "免费网页工具，搜索、保存和复制 Discord emoji / sticker 图片链接，支持 JSON 导入导出和多语言",
-      "status": "live",
-      "date": "2026-07-09",
-      "url": "https://www.imageclipboard.xyz/",
-      "author": "JeremyGDM",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -31612,6 +31161,236 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "40869ecdb1d7",
+      "board": "programmer",
+      "name": "NezhaVault 哪吒密库",
+      "intro": "自托管、零 GUI 的密钥管理引擎，AArch64 汇编核心直接调用 Darwin 系统调用，内置 SM3 / HMAC-SM3 / PBKDF2 / AES-256-GCM，经 Unix 套接字原始二进制帧协议通信且无需 SDK，支持密钥版本化、能力密钥与回复前持久化哈希链审计",
+      "introMarkdown": "自托管、零 GUI 的密钥管理引擎，AArch64 汇编核心直接调用 Darwin 系统调用，内置 SM3 / HMAC-SM3 / PBKDF2 / AES-256-GCM，经 Unix 套接字原始二进制帧协议通信且无需 SDK，支持密钥版本化、能力密钥与回复前持久化哈希链审计",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://github.com/ctkqiang/NezhaVault",
+      "author": "钟智强",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ctkqiang"
+        },
+        {
+          "label": "博客",
+          "url": "https://ctkqiang.xin"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c77621411bcb",
+      "board": "programmer",
+      "name": "乾坤圈 QianKunQuan",
+      "intro": "面向红队的侦察作战平台，集成高并发端口扫描、服务与版本识别、CNVD 与 1,000+ CVE 指纹关联、Web 侦察、子域名枚举与攻击路径推荐，支持一键全量侦察与红队报告输出 — Go 单文件",
+      "introMarkdown": "面向红队的侦察作战平台，集成高并发端口扫描、服务与版本识别、CNVD 与 1,000+ CVE 指纹关联、Web 侦察、子域名枚举与攻击路径推荐，支持一键全量侦察与红队报告输出 — Go 单文件",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://github.com/ctkqiang/QianKunQuan",
+      "author": "钟智强",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ctkqiang"
+        },
+        {
+          "label": "博客",
+          "url": "https://ctkqiang.xin"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "bfde4566ba2a",
+      "board": "programmer",
+      "name": "capybara",
+      "intro": "轻量本地容器运行时宿主，在 Apple Silicon macOS 上用 AArch64 汇编实现宿主控制器、kqueue 代理、CLI 与客户机 init，经 Unix 套接字代理 dockerd，同时提供 Linux / Termux / Windows 的零依赖 C11 实现",
+      "introMarkdown": "轻量本地容器运行时宿主，在 Apple Silicon macOS 上用 AArch64 汇编实现宿主控制器、kqueue 代理、CLI 与客户机 init，经 Unix 套接字代理 dockerd，同时提供 Linux / Termux / Windows 的零依赖 C11 实现",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://github.com/NezhaCyber/capybara",
+      "author": "钟智强",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ctkqiang"
+        },
+        {
+          "label": "博客",
+          "url": "https://ctkqiang.xin"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "90baa0e164bf",
+      "board": "programmer",
+      "name": "warden",
+      "intro": "本地优先的蓝队 IOC 工作台，单个静态 Go 二进制内置嵌入式 SQLite 威胁情报语料库、Web 仪表盘与被动 OSINT 采集器，支持多源 IOC 去重关联、STIX 2.1 导出与中英双语界面",
+      "introMarkdown": "本地优先的蓝队 IOC 工作台，单个静态 Go 二进制内置嵌入式 SQLite 威胁情报语料库、Web 仪表盘与被动 OSINT 采集器，支持多源 IOC 去重关联、STIX 2.1 导出与中英双语界面",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://github.com/ctkqiang/warden",
+      "author": "钟智强",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ctkqiang"
+        },
+        {
+          "label": "博客",
+          "url": "https://ctkqiang.xin"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "740fc6ea2ad9",
+      "board": "programmer",
+      "name": "nezha_cyber_bounty_mcp",
+      "intro": "面向补天、CNVD、腾讯 TSRC、小米 MiSRC 等 33 家国内漏洞赏金平台的纯 Ruby MCP 服务端，44 个工具涵盖授权登记、范围守卫、BAN=DDoS 拦截、AES-256-GCM 加密保险库、技能驱动测试计划、中文漏洞报告七道门校验与浏览器扩展自动填表提交",
+      "introMarkdown": "面向补天、CNVD、腾讯 TSRC、小米 MiSRC 等 33 家国内漏洞赏金平台的纯 Ruby MCP 服务端，44 个工具涵盖授权登记、范围守卫、BAN=DDoS 拦截、AES-256-GCM 加密保险库、技能驱动测试计划、中文漏洞报告七道门校验与浏览器扩展自动填表提交",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://github.com/ctkqiang/nezha_cyber_bounty_mcp",
+      "author": "钟智强",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ctkqiang"
+        },
+        {
+          "label": "博客",
+          "url": "https://ctkqiang.xin"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "af3c715b7f9e",
+      "board": "programmer",
+      "name": "Vexora",
+      "intro": "面向授权安全测试的模块化侦察控制台与 MCP 服务端，内置 84 个被动侦察、主动探测、TLS/DNS、威胁情报富化与平台专项模块，提供 Metasploit 风格交互终端、MITRE ATT&CK 映射与 JSON 日志输出 — 纯 Ruby 零运行时依赖",
+      "introMarkdown": "面向授权安全测试的模块化侦察控制台与 MCP 服务端，内置 84 个被动侦察、主动探测、TLS/DNS、威胁情报富化与平台专项模块，提供 Metasploit 风格交互终端、MITRE ATT&CK 映射与 JSON 日志输出 — 纯 Ruby 零运行时依赖",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://github.com/ctkqiang/Vexora",
+      "author": "钟智强",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ctkqiang"
+        },
+        {
+          "label": "博客",
+          "url": "https://ctkqiang.xin"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e84710652c58",
+      "board": "programmer",
+      "name": "nzhackeronemcp",
+      "intro": "本地 HackerOne REST API v1 MCP 服务端与漏洞赏金 CLI，纯 Ruby 零运行时依赖，覆盖 21 个 Hacker API 与 152 个 Customer API 接口，内置项目范围分析、报告起草与中文说明文档工作流，密钥与数据不经第三方中转",
+      "introMarkdown": "本地 HackerOne REST API v1 MCP 服务端与漏洞赏金 CLI，纯 Ruby 零运行时依赖，覆盖 21 个 Hacker API 与 152 个 Customer API 接口，内置项目范围分析、报告起草与中文说明文档工作流，密钥与数据不经第三方中转",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://github.com/ctkqiang/nzhackeronemcp",
+      "author": "钟智强",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ctkqiang"
+        },
+        {
+          "label": "博客",
+          "url": "https://ctkqiang.xin"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d2f9e3e5f46c",
+      "board": "programmer",
+      "name": "spectre",
+      "intro": "离线优先的应急响应 OSINT 分诊 CLI，基于本地 SQLite 缓存对 IP、域名、URL、文件哈希、JA3 指纹与 CVE 做亚毫秒级研判，默认不联网、无需 API Key，可选 --live 查询 RDAP / 反向 DNS / ASN 并缓存结果",
+      "introMarkdown": "离线优先的应急响应 OSINT 分诊 CLI，基于本地 SQLite 缓存对 IP、域名、URL、文件哈希、JA3 指纹与 CVE 做亚毫秒级研判，默认不联网、无需 API Key，可选 `--live` 查询 RDAP / 反向 DNS / ASN 并缓存结果",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://github.com/ctkqiang/spectre",
+      "author": "钟智强",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ctkqiang"
+        },
+        {
+          "label": "博客",
+          "url": "https://ctkqiang.xin"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ae87fe5bff8b",
+      "board": "programmer",
+      "name": "nezha_cyber_firmware",
+      "intro": "基于 Bruce Firmware 独立演进的 ESP32 / ESP32-S3 开源硬件安全固件分支，集成 Wi-Fi / BLE / RF / RFID / IR / Sub-GHz 工具、Wi-Fi 与 BLE 雷达、诊断日志、哪吒主题界面与默认简体中文 / 英文双语，适配 LilyGO T-Deck、M5StickC Plus 等开发板",
+      "introMarkdown": "基于 Bruce Firmware 独立演进的 ESP32 / ESP32-S3 开源硬件安全固件分支，集成 Wi-Fi / BLE / RF / RFID / IR / Sub-GHz 工具、Wi-Fi 与 BLE 雷达、诊断日志、哪吒主题界面与默认简体中文 / 英文双语，适配 LilyGO T-Deck、M5StickC Plus 等开发板",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://github.com/NezhaCyber/nezha_cyber_firmware",
+      "author": "钟智强",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ctkqiang"
+        },
+        {
+          "label": "博客",
+          "url": "https://ctkqiang.xin"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b3e6b81880a9",
+      "board": "programmer",
+      "name": "wifisec",
+      "intro": "六边形架构的 Go 无线安全测试工具，帧注入交给 ESP8266 / ESP32 协处理器，宿主机在 macOS / Linux / Windows / Termux 免 root 运行，支持授权环境下的 PMKID 主动获取、EAPOL 握手包捕获与 Hashcat 22000/16800 离线导出",
+      "introMarkdown": "六边形架构的 Go 无线安全测试工具，帧注入交给 ESP8266 / ESP32 协处理器，宿主机在 macOS / Linux / Windows / Termux 免 root 运行，支持授权环境下的 PMKID 主动获取、EAPOL 握手包捕获与 Hashcat 22000/16800 离线导出",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://github.com/ctkqiang/wifisec",
+      "author": "钟智强",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ctkqiang"
+        },
+        {
+          "label": "博客",
+          "url": "https://ctkqiang.xin"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "f04084d8e24e",
       "board": "programmer",
