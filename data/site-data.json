@@ -1,16 +1,168 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-17T04:41:27.379Z",
-    "statsSyncedAt": "2026-12-17T04:41:27.379Z",
-    "upstreamSha": "c9662bf5e9fad571b86140a483a2386139adc09a",
+    "contentSyncedAt": "2026-12-17T10:51:16.764Z",
+    "statsSyncedAt": "2026-12-17T10:51:16.764Z",
+    "upstreamSha": "c470192e981f811979ab585b32f2a9f9f1130b4c",
     "counts": {
-      "main": 1430,
+      "main": 1438,
       "game": 237,
-      "programmer": 550,
-      "total": 2217
+      "programmer": 551,
+      "total": 2226
     }
   },
   "main": [
+    {
+      "slug": "20642753dd65",
+      "board": "main",
+      "name": "LarkSIM",
+      "intro": "面向中国大陆用户的海外电话卡和 eSIM 网站，提供英国 giffgaff、Lebara、美国号码卡和新西兰 One NZ，附中文激活、充值与保号教程",
+      "introMarkdown": "面向中国大陆用户的海外电话卡和 eSIM 网站，提供英国 giffgaff、Lebara、美国号码卡和新西兰 One NZ，附中文激活、充值与保号教程",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://larksim.com/",
+      "author": "饭团",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fantuan-lab"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6122f4e8603c",
+      "board": "main",
+      "name": "脉高 mindGo",
+      "intro": "区别于 WorkBuddy 等通用智能体，独创内置「星鉴台」多维质量雷达（自动诊断短板、交前自检）、科研工作流与成果网盘的桌面 AI 智能体——在本地工作区跑完 PRISMA 系统综述、样本量计算、Meta 分析，直接产出可交付的 DOCX/XLSX/PDF 与可复现脚本，数据不离开本机；桌面版免费（macOS Apple Silicon / Windows x64，预览版）",
+      "introMarkdown": "区别于 WorkBuddy 等通用智能体，独创内置「星鉴台」多维质量雷达（自动诊断短板、交前自检）、科研工作流与成果网盘的桌面 AI 智能体——在本地工作区跑完 PRISMA 系统综述、样本量计算、Meta 分析，直接产出可交付的 DOCX/XLSX/PDF 与可复现脚本，数据不离开本机；桌面版免费（macOS Apple Silicon / Windows x64，预览版）",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://www.mindgoai.com/discover/",
+      "author": "lemoncn",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lemoncn"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2b2d3bbcc5d0",
+      "board": "main",
+      "name": "岚屿 Isle",
+      "intro": "免费开源的 Windows 桌面美化工具，能给壁纸配一款可换皮肤的时钟，把常用应用放进液态玻璃快捷栏；点一下小猫就能隐藏桌面图标，不移动文件",
+      "introMarkdown": "免费开源的 Windows 桌面美化工具，能给壁纸配一款可换皮肤的时钟，把常用应用放进液态玻璃快捷栏；点一下小猫就能隐藏桌面图标，不移动文件 - [功能介绍和三张效果图](https://github.com/XIAOY20/Isle#readme)",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://github.com/XIAOY20/Isle/releases/tag/v0.2.4-portable",
+      "author": "XIAOY20",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/XIAOY20"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7908556064ca",
+      "board": "main",
+      "name": "FreeCompressJPG",
+      "intro": "图片压缩工具，输入目标大小（如 50KB）自动找出不超过该大小的最高画质，适合报名照、签证照等有大小限制的上传；支持 HEIC 转 JPG、PNG/GIF 压缩、视频转 GIF，浏览器本地处理不上传，免费无需注册",
+      "introMarkdown": "图片压缩工具，输入目标大小（如 50KB）自动找出不超过该大小的最高画质，适合报名照、签证照等有大小限制的上传；支持 HEIC 转 JPG、PNG/GIF 压缩、视频转 GIF，浏览器本地处理不上传，免费无需注册",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://freecompressjpg.com/zh-cn",
+      "author": "FreeCompressJPG",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hunqiulu"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "01df668c38bb",
+      "board": "main",
+      "name": "SKU Review",
+      "intro": "供应商报价核对工具，按货号比对 Excel 和 CSV，标出重复报价、漏报和涨跌异常，保留原表行号供复核（在线示例，电脑离线版 29.90 元买断）",
+      "introMarkdown": "供应商报价核对工具，按货号比对 Excel 和 CSV，标出重复报价、漏报和涨跌异常，保留原表行号供复核（在线示例，电脑离线版 29.90 元买断）",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://mi9-tools.deed.page/#sku",
+      "author": "米9",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/qgongsun315-arch"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5b5f4ade45b1",
+      "board": "main",
+      "name": "出图台",
+      "intro": "商品图批处理工具，一次最多处理 60 张静态图，可批量留边、加文字水印、按序号命名并打包下载（在线示例，电脑离线版 9.90 元买断）",
+      "introMarkdown": "商品图批处理工具，一次最多处理 60 张静态图，可批量留边、加文字水印、按序号命名并打包下载（在线示例，电脑离线版 9.90 元买断）",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://mi9-tools.deed.page/#photo",
+      "author": "米9",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/qgongsun315-arch"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "82c6f69c97a2",
+      "board": "main",
+      "name": "折一封生日信",
+      "intro": "生日贺卡制作工具，把合照和祝福做成能拆信、点按吹蜡烛的 HTML 贺卡，也可导出 PNG 分享（在线示例，电脑离线版 9.90 元买断）",
+      "introMarkdown": "生日贺卡制作工具，把合照和祝福做成能拆信、点按吹蜡烛的 HTML 贺卡，也可导出 PNG 分享（在线示例，电脑离线版 9.90 元买断）",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://mi9-tools.deed.page/#gift",
+      "author": "米9",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/qgongsun315-arch"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "51f9907254e4",
+      "board": "main",
+      "name": "IAP Break-Even",
+      "intro": "面向产品和运营团队的订阅应用商业测算网站，输入投放预算、订阅价格和 AI 用量，估算还要准备多少资金、几个月能回本，免费免注册，可离线使用",
+      "introMarkdown": "面向产品和运营团队的订阅应用商业测算网站，输入投放预算、订阅价格和 AI 用量，估算还要准备多少资金、几个月能回本，免费免注册，可离线使用 - [互动案例](https://dot1226.github.io/iap-break-even/tokens/?lang=zh)",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://dot1226.github.io/iap-break-even/",
+      "author": "Dot1226",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Dot1226"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "3d5fd77936f3",
       "board": "main",
@@ -31460,6 +31612,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "f04084d8e24e",
+      "board": "programmer",
+      "name": "AnyApp to Personal Agents",
+      "intro": "开源 MIT Agent Skill，给 Claude Code、Codex、Hermes Agent、OpenClaw 等宿主安装，把 30 个中美常用 App 的工作流改造成个人 Agent 可复用的 Skill，只用公开来源和用户自己的文件，不替用户登录、发布、发送、付款或预订，附 Python 3.9+ 标准库 CLI",
+      "introMarkdown": "开源 MIT Agent Skill，给 Claude Code、Codex、Hermes Agent、OpenClaw 等宿主安装，把 30 个中美常用 App 的工作流改造成个人 Agent 可复用的 Skill，只用公开来源和用户自己的文件，不替用户登录、发布、发送、付款或预订，附 Python 3.9+ 标准库 CLI - [开源仓库](https://github.com/yuzhang-zhong/AnyAPP-to-PersonalAgents)",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://yuzhang-zhong.github.io/AnyAPP-to-PersonalAgents/zh/",
+      "author": "yuzhang-zhong",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yuzhang-zhong"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "48d64fee3e40",
       "board": "programmer",
