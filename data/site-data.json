@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-17T03:31:42.102Z",
-    "statsSyncedAt": "2026-12-17T03:31:42.102Z",
-    "upstreamSha": "d0054095b758829fc928ecdf67f9c9dc016787a5",
+    "contentSyncedAt": "2026-12-17T03:36:37.470Z",
+    "statsSyncedAt": "2026-12-17T03:36:37.470Z",
+    "upstreamSha": "0ec23829c26060ef7c4a00763c0814b1b4080e49",
     "counts": {
-      "main": 1423,
+      "main": 1424,
       "game": 237,
       "programmer": 550,
-      "total": 2210
+      "total": 2211
     }
   },
   "main": [
+    {
+      "slug": "a928bd3bc5f6",
+      "board": "main",
+      "name": "SendMailAs",
+      "intro": "Gmail 网页版浏览器扩展，多个域名的来信转到同一个 Gmail 收件箱后，可在原会话里选择对应的域名地址回复，首个自定义发件地址免费",
+      "introMarkdown": "Gmail 网页版浏览器扩展，多个域名的来信转到同一个 Gmail 收件箱后，可在原会话里选择对应的域名地址回复，首个自定义发件地址免费 - [更多介绍](https://sendmailas.byteloop.me/zh/blog/cloudflare-routing-reply-from-gmail/)",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://sendmailas.byteloop.me/",
+      "author": "lockeforo",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lockeforo"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "e9fd8b611faa",
       "board": "main",
