@@ -1,16 +1,92 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-17T01:41:20.973Z",
-    "statsSyncedAt": "2026-12-17T01:41:20.973Z",
-    "upstreamSha": "1742522fcb36fc38aa363683d1489c547b401c66",
+    "contentSyncedAt": "2026-12-17T03:31:42.102Z",
+    "statsSyncedAt": "2026-12-17T03:31:42.102Z",
+    "upstreamSha": "d0054095b758829fc928ecdf67f9c9dc016787a5",
     "counts": {
-      "main": 1436,
+      "main": 1423,
       "game": 237,
-      "programmer": 549,
-      "total": 2222
+      "programmer": 550,
+      "total": 2210
     }
   },
   "main": [
+    {
+      "slug": "e9fd8b611faa",
+      "board": "main",
+      "name": "Foreverse 新梦",
+      "intro": "原生安卓/iOS AI 小说分支续写与手机酒馆 App，导入 EPUB/TXT 可在不改原文的前提下开平行剧情分支，兼容 SillyTavern 角色卡/世界书/预设/正则，支持直连 60+ 模型供应商自带 API Key，无月费订阅",
+      "introMarkdown": "原生安卓/iOS AI 小说分支续写与手机酒馆 App，导入 EPUB/TXT 可在不改原文的前提下开平行剧情分支，兼容 SillyTavern 角色卡/世界书/预设/正则，支持直连 60+ 模型供应商自带 API Key，无月费订阅 - [免费在线角色卡工具](https://foreverse.app/labs)",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://foreverse.app",
+      "author": "Foreverse",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/foreverse-app"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ddb1d031f359",
+      "board": "main",
+      "name": "SpokesX",
+      "intro": "AI 口播与短视频营销工作台，支持用固定形象和声线的可复用虚拟演员或纯提示词制作产品视频，生成前展示精确积分报价并内置发布前人工审阅与本地 MP4 导出，月付套餐 $49 起，另提供 5 款免登录浏览器规划工具",
+      "introMarkdown": "AI 口播与短视频营销工作台，支持用固定形象和声线的可复用虚拟演员或纯提示词制作产品视频，生成前展示精确积分报价并内置发布前人工审阅与本地 MP4 导出，月付套餐 $49 起，另提供 5 款免登录浏览器规划工具 - [免费工具](https://www.spokesx.com/tools)",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://www.spokesx.com",
+      "author": "LanternW",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/LanternW"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7f86aec3f2da",
+      "board": "main",
+      "name": "猫窝 Meow",
+      "intro": "GPL-3.0 开源跨端影视客户端，手机/电脑/电视/NAS 同源同进度，支持弹幕、直播、个人片库与投屏；导入 TVBox / FongMi / CatVod 源包即可跨端播放",
+      "introMarkdown": "GPL-3.0 开源跨端影视客户端，手机/电脑/电视/NAS 同源同进度，支持弹幕、直播、个人片库与投屏；导入 TVBox / FongMi / CatVod 源包即可跨端播放 - [下载](https://github.com/upchr/meow/releases/latest)",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://github.com/upchr/meow",
+      "author": "upchr",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/upchr"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e39ec57a8bd6",
+      "board": "main",
+      "name": "货号出图台 · 单图免费版",
+      "intro": "给网店卖家做商品图，点一下商品选好裁切位置，或选择白底留边，一次下载 800 × 800 方图和 900 × 1200 竖图；图片在浏览器本地处理，无需登录",
+      "introMarkdown": "给网店卖家做商品图，点一下商品选好裁切位置，或选择白底留边，一次下载 800 × 800 方图和 900 × 1200 竖图；图片在浏览器本地处理，无需登录",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://sku-photo-pair.tingjian666.chatgpt.site/",
+      "author": "tingjian666-afk",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tingjian666-afk"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "e69fbe83a4f3",
       "board": "main",
@@ -26852,294 +26928,6 @@
       "authorLinks": [],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "d8e65ac159d8",
-      "board": "main",
-      "name": "OkkMax",
-      "intro": "AI API 中转站评测与监测工具，聚合模型纯度、在线率、延迟、价格、用户点评和福利活动",
-      "introMarkdown": "AI API 中转站评测与监测工具，聚合模型纯度、在线率、延迟、价格、用户点评和福利活动 - [更多介绍](https://github.com/fanbidog/okkmax-web)",
-      "status": "live",
-      "date": "2026-07-08",
-      "url": "https://www.okkmax.com/",
-      "author": "fanbidog",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/fanbidog"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "337a4f538e0c",
-      "board": "main",
-      "name": "MusicAura AI",
-      "intro": "AI 音乐生成器，把情绪、场景、歌词或文字提示变成原创歌曲和背景音乐，支持试听和下载",
-      "introMarkdown": "AI 音乐生成器，把情绪、场景、歌词或文字提示变成原创歌曲和背景音乐，支持试听和下载",
-      "status": "live",
-      "date": "2026-07-08",
-      "url": "https://musicaura.ai",
-      "author": "zhouwan9001",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "35be3fdd05f7",
-      "board": "main",
-      "name": "CraftMusic AI",
-      "intro": "AI 音乐和歌词生成器，从提示词、歌词想法或项目需求生成歌曲与纯音乐，支持风格控制、草稿比较和下载",
-      "introMarkdown": "AI 音乐和歌词生成器，从提示词、歌词想法或项目需求生成歌曲与纯音乐，支持风格控制、草稿比较和下载",
-      "status": "live",
-      "date": "2026-07-08",
-      "url": "https://craftmusic.ai/",
-      "author": "alexyuetmout",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/alexyuetmout"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3edf7555203e",
-      "board": "main",
-      "name": "BGChanger - AI 视频背景移除与换脸",
-      "intro": "在浏览器中一键替换或移除视频背景，支持高精度 AI 换脸与基础视频剪辑，无需安装客户端与绿幕",
-      "introMarkdown": "在浏览器中一键替换或移除视频背景，支持高精度 AI 换脸与基础视频剪辑，无需安装客户端与绿幕",
-      "status": "live",
-      "date": "2026-07-08",
-      "url": "https://bgchanger.video",
-      "author": "andytu8866(深圳) - Github",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0048be3c8bb8",
-      "board": "main",
-      "name": "PicText - 图片文字编辑器",
-      "intro": "AI 驱动的图片文本编辑器，检测并替换照片、截图和产品图中的文本，同时保留原始布局和字体",
-      "introMarkdown": "AI 驱动的图片文本编辑器，检测并替换照片、截图和产品图中的文本，同时保留原始布局和字体",
-      "status": "live",
-      "date": "2026-07-08",
-      "url": "https://imagetexteditor.net/",
-      "author": "axuan",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3f42807f8d50",
-      "board": "main",
-      "name": "Musefy - AI 音乐制作",
-      "intro": "将提示词转化为 AI 歌曲、歌词和背景音乐",
-      "introMarkdown": "将提示词转化为 AI 歌曲、歌词和背景音乐",
-      "status": "live",
-      "date": "2026-07-08",
-      "url": "https://music-generator.net",
-      "author": "axuan",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f614d56d0278",
-      "board": "main",
-      "name": "Seedance 2.5",
-      "intro": "字节跳动推出的 AI 视频生成器，输入提示词生成原生 4K 画质、时长达 30 秒的视频，支持最多 50 个参考输入，免费使用",
-      "introMarkdown": "字节跳动推出的 AI 视频生成器，输入提示词生成原生 4K 画质、时长达 30 秒的视频，支持最多 50 个参考输入，免费使用",
-      "status": "live",
-      "date": "2026-07-08",
-      "url": "https://seedance25ai.im",
-      "author": "xbaicai0",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "14c2b0babd08",
-      "board": "main",
-      "name": "Gptimage2",
-      "intro": "AI 图片生成工具",
-      "introMarkdown": "AI 图片生成工具",
-      "status": "live",
-      "date": "2026-07-07",
-      "url": "https://gptimage2.asia/",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "50b33be9d12e",
-      "board": "main",
-      "name": "抛骰子",
-      "intro": "3D 抛骰子网站，支持多种类型骰子",
-      "introMarkdown": "3D 抛骰子网站，支持多种类型骰子",
-      "status": "live",
-      "date": "2026-07-06",
-      "url": "https://wheelpage.com/dice-roller/",
-      "author": "萝卜",
-      "authorLinks": [
-        {
-          "label": "WheelPage",
-          "url": "https://wheelpage.com/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "02e4bfd40c64",
-      "board": "main",
-      "name": "SignalTo",
-      "intro": "TradingView webhook 提醒转发工具，将策略警报自动发送到 Telegram、Discord 和飞书，支持自动重试、投递日志和去重",
-      "introMarkdown": "TradingView webhook 提醒转发工具，将策略警报自动发送到 Telegram、Discord 和飞书，支持自动重试、投递日志和去重",
-      "status": "live",
-      "date": "2026-07-06",
-      "url": "https://signalto.io/",
-      "author": "SignalTo Team",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a1480817b60b",
-      "board": "main",
-      "name": "Image Prompt Generator",
-      "intro": "免费 AI 图像提示词生成器和提示词库，支持多模型筛选和提示词生成",
-      "introMarkdown": "免费 AI 图像提示词生成器和提示词库，支持多模型筛选和提示词生成 - [更多介绍](https://github.com/xianyu110/image-prompt-generator)",
-      "status": "live",
-      "date": "2026-07-06",
-      "url": "https://image-prompt-generator.com/",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "78c609cb9961",
-      "board": "main",
-      "name": "GrokTask",
-      "intro": "基于 Grok AI 的智能任务自动化平台，支持定时任务、AI 自动执行、信息收集与分析",
-      "introMarkdown": "基于 Grok AI 的智能任务自动化平台，支持定时任务、AI 自动执行、信息收集与分析",
-      "status": "live",
-      "date": "2026-07-06",
-      "url": "https://trygroktask.asia/",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4987f2cefe96",
-      "board": "main",
-      "name": "HN 每日精选",
-      "intro": "每日更新 Hacker News 热门话题和讨论，支持多语言",
-      "introMarkdown": "每日更新 Hacker News 热门话题和讨论，支持多语言",
-      "status": "live",
-      "date": "2026-07-06",
-      "url": "https://pageslabs.com/zh",
-      "author": "zxcHolmes",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zxcHolmes"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d9c2278a3b5e",
-      "board": "main",
-      "name": "Passport Size Photo",
-      "intro": "证件照制作工具，上传照片后选择国家/证件预设，预览尺寸、背景和人脸裁剪，下载数字文件或 4x6 打印排版",
-      "introMarkdown": "证件照制作工具，上传照片后选择国家/证件预设，预览尺寸、背景和人脸裁剪，下载数字文件或 4x6 打印排版",
-      "status": "live",
-      "date": "2026-07-06",
-      "url": "https://passportsizephoto.net",
-      "author": "Felix",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/greek-zzf"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "25643089b602",
-      "board": "main",
-      "name": "IELTS Writing Checker",
-      "intro": "雅思作文批改和辅导",
-      "introMarkdown": "雅思作文批改和辅导",
-      "status": "live",
-      "date": "2026-07-05",
-      "url": "https://ieltswritingchecker.org/",
-      "author": "Ian",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d2a402fe9228",
-      "board": "main",
-      "name": "黄油单词",
-      "intro": "背单词工具，免费，每张单词卡配有 AI 插图、单词发音和例句朗读，支持西班牙语、法语、德语、日语",
-      "introMarkdown": "背单词工具，免费，每张单词卡配有 AI 插图、单词发音和例句朗读，支持西班牙语、法语、德语、日语",
-      "status": "live",
-      "date": "2026-07-05",
-      "url": "https://waiyuka.cc",
-      "author": "my19940202",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/my19940202"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d2611a850761",
-      "board": "main",
-      "name": "Loomet",
-      "intro": "网页端串珠图案制作工具，支持图片导入、精准珠子用量统计、真实珠子预览、手机端 Build Mode 和 PDF 导出",
-      "introMarkdown": "网页端串珠图案制作工具，支持图片导入、精准珠子用量统计、真实珠子预览、手机端 Build Mode 和 PDF 导出",
-      "status": "live",
-      "date": "2026-07-04",
-      "url": "https://loomet.app/",
-      "author": "Felix",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/greek-zzf"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -31539,6 +31327,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "48d64fee3e40",
+      "board": "programmer",
+      "name": "Gold VM Manager",
+      "intro": "把 Claude Code / Codex 等 AI 编码 agent 跑进隔离 Debian/macOS 虚拟机——一台 Apple Silicon Mac 或 Windows 机器多开互不串扰，带专用代理出口围栏；免费底座，$29 买断小 C Sub-Agent 编排",
+      "introMarkdown": "把 Claude Code / Codex 等 AI 编码 agent 跑进隔离 Debian/macOS 虚拟机——一台 Apple Silicon Mac 或 Windows 机器多开互不串扰，带专用代理出口围栏；免费底座，$29 买断小 C Sub-Agent 编排 - [开源仓库](https://github.com/wbw20000/gold-vm-manager)",
+      "status": "live",
+      "date": "2026-12-17",
+      "url": "https://goldvmmanager.com",
+      "author": "Gold VM Manager",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wbw20000"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "c76404520e41",
       "board": "programmer",
