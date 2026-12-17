@@ -1,16 +1,187 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-17T11:01:17.128Z",
-    "statsSyncedAt": "2026-12-17T11:01:17.128Z",
-    "upstreamSha": "4e92cc5afa3dcb6edd2ca41cd457122f3f38a688",
+    "contentSyncedAt": "2026-12-17T16:46:33.356Z",
+    "statsSyncedAt": "2026-12-17T16:46:33.356Z",
+    "upstreamSha": "82f641e7ad5bd10a579a13276236b2bc0f594c37",
     "counts": {
-      "main": 1413,
-      "game": 237,
-      "programmer": 561,
-      "total": 2211
+      "main": 1422,
+      "game": 238,
+      "programmer": 564,
+      "total": 2224
     }
   },
   "main": [
+    {
+      "slug": "ddfb57b9c920",
+      "board": "main",
+      "name": "incake",
+      "intro": "Apple 芯片 Mac 上的开源个人记账软件，能把支付宝、微信支付和银行卡里的同一笔消费对上，按月查看现金和净资产变化（公开测试版）",
+      "introMarkdown": "Apple 芯片 Mac 上的开源个人记账软件，能把支付宝、微信支付和银行卡里的同一笔消费对上，按月查看现金和净资产变化（公开测试版） - [使用指南](https://guide.incake.app/)",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://incake.app/",
+      "author": "Leslie",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/leslieeeth"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d80c4584b1b3",
+      "board": "main",
+      "name": "FFolioApply",
+      "intro": "设计求职工具，按岗位从整本 PDF 中推荐作品页并标注原页码，方便核对后连同简历一起导出（官网可体验样例，桌面版付费）",
+      "introMarkdown": "设计求职工具，按岗位从整本 PDF 中推荐作品页并标注原页码，方便核对后连同简历一起导出（官网可体验样例，桌面版付费）",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://ffolioapply.cn/",
+      "author": "xiaofanfanethan0417-droid",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xiaofanfanethan0417-droid"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e836831ab38a",
+      "board": "main",
+      "name": "PicNook 图角落",
+      "intro": "浏览器图片工具箱，13 大分类共 53 个工具，覆盖裁切、调色、动画制作与批量压缩，全部在浏览器本地处理",
+      "introMarkdown": "浏览器图片工具箱，13 大分类共 53 个工具，覆盖裁切、调色、动画制作与批量压缩，全部在浏览器本地处理",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://picnook.itea.dev/",
+      "author": "isixe",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/isixe"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f7c44516e687",
+      "board": "main",
+      "name": "VoiceNook 声角落",
+      "intro": "浏览器音频工具箱，6 大分类共 22 个工具，覆盖剪辑、混缩、格式转换与变体生成，全部在浏览器本地处理",
+      "introMarkdown": "浏览器音频工具箱，6 大分类共 22 个工具，覆盖剪辑、混缩、格式转换与变体生成，全部在浏览器本地处理",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://voicenook.itea.dev/",
+      "author": "isixe",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/isixe"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a3ebb702d256",
+      "board": "main",
+      "name": "VideoNook 视角落",
+      "intro": "浏览器视频工具箱，9 大分类共 21 个工具，覆盖剪辑、拼接、转码压缩与 AI 视频放大，全部在浏览器本地处理",
+      "introMarkdown": "浏览器视频工具箱，9 大分类共 21 个工具，覆盖剪辑、拼接、转码压缩与 AI 视频放大，全部在浏览器本地处理",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://videonook.itea.dev/",
+      "author": "isixe",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/isixe"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "cc25315c0105",
+      "board": "main",
+      "name": "FluentCopy",
+      "intro": "更快的 Windows 文件传输工具，支持资源管理器拖放、进度可见、停止并回滚。Windows 10/11 x64 · MIT",
+      "introMarkdown": "更快的 Windows 文件传输工具，支持资源管理器拖放、进度可见、停止并回滚。Windows 10/11 x64 · MIT",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://luminayun.cn/fluentcopy/",
+      "author": "cao123-2024",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/cao123-2024"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4dc844eb0578",
+      "board": "main",
+      "name": "WordTap",
+      "intro": "把正在读的英文粘贴进来，点词查中文释义、听整句，再跟打一遍找出拼错的字母，免费使用，无需注册",
+      "introMarkdown": "把正在读的英文粘贴进来，点词查中文释义、听整句，再跟打一遍找出拼错的字母，免费使用，无需注册 - [更多介绍](https://github.com/hawkhai/wordtap.cn)",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://wordtap.cn/",
+      "author": "hawkhai",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hawkhai"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "0b282f0d238e",
+      "board": "main",
+      "name": "BoringRank",
+      "intro": "出海独立站白帽外链管理工具，提供免登录免费外链验活（退登视角检查 HTTP 200、隐藏 noindex、真实 <a> 链接与 rel 属性）、910 个实测可用免费目录表（另含 98 个日韩西港台目录）及 Day 1/7/14/30 自动复查，绝不绕过验证码",
+      "introMarkdown": "出海独立站白帽外链管理工具，提供免登录免费外链验活（退登视角检查 HTTP 200、隐藏 noindex、真实 `<a>` 链接与 rel 属性）、910 个实测可用免费目录表（另含 98 个日韩西港台目录）及 Day 1/7/14/30 自动复查，绝不绕过验证码 - [免登录验链工具](https://boringrank.com/zh/backlink-check)",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://boringrank.com/zh",
+      "author": "BoringRank",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/boringrank"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5d05389405fe",
+      "board": "main",
+      "name": "Wan-Animate",
+      "intro": "用参考视频里的动作驱动角色图片，或在保留原动作的同时替换视频主体，适合做角色动画和短片原型，生成前可查看积分报价",
+      "introMarkdown": "用参考视频里的动作驱动角色图片，或在保留原动作的同时替换视频主体，适合做角色动画和短片原型，生成前可查看积分报价",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://wan-animate.com/",
+      "author": "Canoe",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hiETsang"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "6a511dad64ad",
       "board": "main",
@@ -26766,6 +26937,25 @@
   ],
   "game": [
     {
+      "slug": "bacd5b0a81ae",
+      "board": "game",
+      "name": "NFL Krillion",
+      "intro": "每日七道 NFL 球员竞猜题，为每条线索猜一名球员，答案越冷门获得的码数越多，向 60 码目标推进；浏览器内免费游玩，支持英文与简体中文",
+      "introMarkdown": "每日七道 NFL 球员竞猜题，为每条线索猜一名球员，答案越冷门获得的码数越多，向 60 码目标推进；浏览器内免费游玩，支持英文与简体中文",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://nflkrillion.net/",
+      "author": "Anoxia Liu",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bobkingdom"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "b131e28d7d6d",
       "board": "game",
       "name": "Celery Leaf Lab",
@@ -31161,6 +31351,63 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "3d7f1f53faf8",
+      "board": "programmer",
+      "name": "VA",
+      "intro": "开源 3D 桌面伙伴，绑定 Codex、Claude Code 或 DeepSeek Harness 后，直接开口提问，AI 娘会读出回复、显示字幕，还能挥手、跳舞。支持 macOS 和 Windows",
+      "introMarkdown": "开源 3D 桌面伙伴，绑定 Codex、Claude Code 或 DeepSeek Harness 后，直接开口提问，AI 娘会读出回复、显示字幕，还能挥手、跳舞。支持 macOS 和 Windows - [下载](https://github.com/yincongcyincong/VA/releases/latest)",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://github.com/yincongcyincong/VA",
+      "author": "yincongcyincong",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yincongcyincong"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3adce11dfc04",
+      "board": "programmer",
+      "name": "AI Panel",
+      "intro": "开源自部署的 Token 中转站系统（Go + React，MIT），一个兼容 OpenAI / Anthropic 的入口接自己的上游密钥，自定卖价，给每个客户发独立密钥、余额和账单，内置充值套餐与订单管理；一条命令 Docker 部署，也支持内网离线安装",
+      "introMarkdown": "开源自部署的 Token 中转站系统（Go + React，MIT），一个兼容 OpenAI / Anthropic 的入口接自己的上游密钥，自定卖价，给每个客户发独立密钥、余额和账单，内置充值套餐与订单管理；一条命令 Docker 部署，也支持内网离线安装 - [在线演示](https://demo.ai.dtok.io) · [开源仓库](https://github.com/ai-dashboad/ai-panel)",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://ai.dtok.io",
+      "author": "Charlie W",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/charliewwdev"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e1dd8cdb0675",
+      "board": "programmer",
+      "name": "A7s Builder",
+      "intro": "MIT 开源的 Cloudflare 原生 AI 产品全栈脚手架，基于 TanStack Start + Workers/D1/R2/Containers 与官方 cf CLI（无需 wrangler），把 START.md 发给 Codex、Orca、Claude Code 等编程智能体即可免 Docker 本地预览，内置 8 语、Waffo / Dodo / Stripe 支付、订阅/积分/买断与 A7s Analytics 增长闭环（代码免费开源，上线后的云资源、AI 模型与支付费用按第三方定价另计）",
+      "introMarkdown": "MIT 开源的 Cloudflare 原生 AI 产品全栈脚手架，基于 TanStack Start + Workers/D1/R2/Containers 与官方 `cf` CLI（无需 wrangler），把 `START.md` 发给 Codex、Orca、Claude Code 等编程智能体即可免 Docker 本地预览，内置 8 语、Waffo / Dodo / Stripe 支付、订阅/积分/买断与 A7s Analytics 增长闭环（代码免费开源，上线后的云资源、AI 模型与支付费用按第三方定价另计） - [开源仓库](https://github.com/A7s-AI/a7s-builder)",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://builder.a7s.ai/zh/",
+      "author": "刘小排",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/liuxiaopai-ai"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "40869ecdb1d7",
       "board": "programmer",
