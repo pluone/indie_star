@@ -1,16 +1,172 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-18T00:06:46.999Z",
-    "statsSyncedAt": "2026-12-18T00:06:46.999Z",
-    "upstreamSha": "d70ae668c8cc6f2f86dbc2c3d3c3bc492ac32112",
+    "contentSyncedAt": "2026-12-18T04:21:39.363Z",
+    "statsSyncedAt": "2026-12-18T04:21:39.363Z",
+    "upstreamSha": "d5520a2b55a435926b7653956d3681e84bf22ec1",
     "counts": {
-      "main": 1423,
-      "game": 238,
-      "programmer": 564,
-      "total": 2225
+      "main": 1383,
+      "game": 239,
+      "programmer": 566,
+      "total": 2188
     }
   },
   "main": [
+    {
+      "slug": "adb21499b37b",
+      "board": "main",
+      "name": "人生窗口期",
+      "intro": "人生选择查询工具，按年龄和近况从 108 个窗口中找出三件可以先试的事，支持离线阅读和本地日记",
+      "introMarkdown": "人生选择查询工具，按年龄和近况从 108 个窗口中找出三件可以先试的事，支持离线阅读和本地日记 - [更多介绍](https://github.com/pkuhanchao-lgtm/LifeWindows)",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://pkuhanchao-lgtm.github.io/LifeWindows/",
+      "author": "pkuhanchao-lgtm",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/pkuhanchao-lgtm"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2564151ae3cc",
+      "board": "main",
+      "name": "TextBench",
+      "intro": "无需登录的免费在线文本工具箱，可去除多余换行、检测并清除隐形字符，生成上标和下标等功能",
+      "introMarkdown": "无需登录的免费在线文本工具箱，可去除多余换行、检测并清除隐形字符，生成上标和下标等功能",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://textbench.net/",
+      "author": "Mason Lowe",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/lmxjw3"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4c0558e372ef",
+      "board": "main",
+      "name": "GradeCalculator.study",
+      "intro": "面向美国学生的在线成绩计算器，输入作业、测验和考试的分数及权重，即可算出当前课程成绩",
+      "introMarkdown": "面向美国学生的在线成绩计算器，输入作业、测验和考试的分数及权重，即可算出当前课程成绩",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://gradecalculator.study/",
+      "author": "Mason Lowe",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/lmxjw3"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "cca98f118282",
+      "board": "main",
+      "name": "BreezyWheel",
+      "intro": "打开网页就能转的随机转盘，可以在 Yes 和 No 之间随机选一个，也可以填入自己的选项并保存转盘，适合抽签、选活动或做日常决定",
+      "introMarkdown": "打开网页就能转的随机转盘，可以在 Yes 和 No 之间随机选一个，也可以填入自己的选项并保存转盘，适合抽签、选活动或做日常决定",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://yesornowheel.fun/",
+      "author": "Mason Lowe",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/lmxjw3"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8d8bbcda8f57",
+      "board": "main",
+      "name": "Sweep",
+      "intro": "开源的 macOS 清理与空间整理工具，扫描只读，结果默认不勾选，确认后才移入废纸篓",
+      "introMarkdown": "开源的 macOS 清理与空间整理工具，扫描只读，结果默认不勾选，确认后才移入废纸篓 - [更多介绍](https://github.com/amlun/sweep)",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://sweep.amlun.com",
+      "author": "amlun",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/amlun"
+        },
+        {
+          "label": "博客",
+          "url": "https://www.amlun.com"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6c321e60e595",
+      "board": "main",
+      "name": "风口雷达",
+      "intro": "每天早上扫描最近 24 小时新出现的副业风口与独立站选品热点，每条机会标注真实触发日期、做四层深挖并给出 7 天执行 SOP；30 天后公开复盘对账，命中和窗口关闭都公开，不藏结果。已连发 43 期、750 条机会，免费订阅周报",
+      "introMarkdown": "每天早上扫描最近 24 小时新出现的副业风口与独立站选品热点，每条机会标注真实触发日期、做四层深挖并给出 7 天执行 SOP；30 天后公开复盘对账，命中和窗口关闭都公开，不藏结果。已连发 43 期、750 条机会，免费订阅周报",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://radar.huy4ng.com",
+      "author": "hywh0y0ung-debug",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hywh0y0ung-debug"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9c2f45c90d9b",
+      "board": "main",
+      "name": "Lovevoice",
+      "intro": "浏览器文字转语音工作台，粘贴脚本或上传文本文件即可生成配音，提供约 300 种语音、70+ 种语言，可调语速和音调，支持导出 MP3，访客可试听短样本，无需订阅",
+      "introMarkdown": "浏览器文字转语音工作台，粘贴脚本或上传文本文件即可生成配音，提供约 300 种语音、70+ 种语言，可调语速和音调，支持导出 MP3，访客可试听短样本，无需订阅",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://lovevoice.ai/",
+      "author": "John",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jhonhsk7-droid"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a2d22b2d89f7",
+      "board": "main",
+      "name": "Nano Banana 3",
+      "intro": "在线 AI 图片生成与编辑工具，支持文生图和上传照片按文字指令修改，可选多种画幅比例并一次生成多张效果",
+      "introMarkdown": "在线 AI 图片生成与编辑工具，支持文生图和上传照片按文字指令修改，可选多种画幅比例并一次生成多张效果",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://nanobanana3-ai.org/",
+      "author": "andywang201212-design",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/andywang201212-design"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "0cf1706bb6dc",
       "board": "main",
@@ -26004,957 +26160,28 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "da2c3929adca",
-      "board": "main",
-      "name": "历史图轴",
-      "intro": "历史时间轴与地图的结合，把通史/断代史/历史人物、时间、地图联动起来，有网页版和微信小程序",
-      "introMarkdown": "历史时间轴与地图的结合，把通史/断代史/历史人物、时间、地图联动起来，有网页版和微信小程序",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://www.congta.com/maptime",
-      "author": "zeplios",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zeplios"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1c76013e0abb",
-      "board": "main",
-      "name": "历史人物传记",
-      "intro": "可视化网站，基于中国历史人物传记数据库（CBDB）构建，包括历史人物信息、人际关系图、世系图、五朝任职图",
-      "introMarkdown": "可视化网站，基于中国历史人物传记数据库（CBDB）构建，包括历史人物信息、人际关系图、世系图、五朝任职图",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://www.congta.com/biog",
-      "author": "zeplios",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zeplios"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ad215be85e44",
-      "board": "main",
-      "name": "一字成名",
-      "intro": "给宝宝起名的微信小程序，集成国学起名、诗词取名、AI 取名，支持候选集功能和家人投票",
-      "introMarkdown": "给宝宝起名的微信小程序，集成国学起名、诗词取名、AI 取名，支持候选集功能和家人投票",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://www.congta.com/app/naming",
-      "author": "zeplios",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zeplios"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b5b7f95d93a8",
-      "board": "main",
-      "name": "玻璃涂鸦",
-      "intro": "全屏标记软件，屏蔽数位笔默认鼠标行为，实现在显示器前加了一面玻璃做笔记",
-      "introMarkdown": "全屏标记软件，屏蔽数位笔默认鼠标行为，实现在显示器前加了一面玻璃做笔记",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://glaspen2.liuluopeng.site",
-      "author": "liuluopeng",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/liuluopeng"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "939dd9211d5b",
-      "board": "main",
-      "name": "Haven",
-      "intro": "vibe coding 部署平台，上传 ZIP 或连接 GitHub/Gitee，AI 梳理需求并补齐支付、多用户、日志安全、运维等环节，一天内交付可对外服务的产品",
-      "introMarkdown": "vibe coding 部署平台，上传 ZIP 或连接 GitHub/Gitee，AI 梳理需求并补齐支付、多用户、日志安全、运维等环节，一天内交付可对外服务的产品",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://havenai.cn/",
-      "author": "ethanethan",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9ccd8e04b17b",
-      "board": "main",
-      "name": "ExcaliRec",
-      "intro": "浏览器白板录屏工具，面向 Excalidraw 风格讲解视频，支持自动聚焦缩放和本地录制，无需安装或注册",
-      "introMarkdown": "浏览器白板录屏工具，面向 Excalidraw 风格讲解视频，支持自动聚焦缩放和本地录制，无需安装或注册",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://excalirec.com/",
-      "author": "清溪",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/qingxi2058"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "059b9c1458f8",
-      "board": "main",
-      "name": "Orkas",
-      "intro": "AI 团队桌面 App，开源、本地优先，通过对话下达目标，由指挥官协调专业 Agent 完成调研、文档、数据分析、编程和视频等复杂任务；支持官方模型，也可接入自己的模型",
-      "introMarkdown": "AI 团队桌面 App，开源、本地优先，通过对话下达目标，由指挥官协调专业 Agent 完成调研、文档、数据分析、编程和视频等复杂任务；支持官方模型，也可接入自己的模型",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://orkas.ai?source=github",
-      "author": "Orkas",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Orkas-AI/Orkas"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e0eb01add7b1",
-      "board": "main",
-      "name": "MkImage",
-      "intro": "AI 生图工具站，内置 1000+ 优质提示词，支持 GPT Image 和 NanoBanana 等模型",
-      "introMarkdown": "AI 生图工具站，内置 1000+ 优质提示词，支持 GPT Image 和 NanoBanana 等模型",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://mkimage.ai",
-      "author": "Indie Fox",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/open-fox"
-        },
-        {
-          "label": "Blog",
-          "url": "https://mkdollar.com"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "551572fc660c",
-      "board": "main",
-      "name": "AI Buddy",
-      "intro": "Chrome 侧边栏 AI 助手，选中文本或截图直接提问，自定义快捷键和提示词，支持 ChatGPT / Claude / Telegram 等 10 个平台，完全免费开源",
-      "introMarkdown": "Chrome 侧边栏 AI 助手，选中文本或截图直接提问，自定义快捷键和提示词，支持 ChatGPT / Claude / Telegram 等 10 个平台，完全免费开源 - [查看仓库](https://github.com/mnbqwe10/ai_buddy)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://chromewebstore.google.com/detail/eigpaeoigklelmfgnkljhbjjbpohenpn",
-      "author": "mnbqwe10",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mnbqwe10"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "737603821d5c",
-      "board": "main",
-      "name": "Moler",
-      "intro": "Mac 磁盘清理工具，NASA-Punk 风格，支持重复文件扫描、大文件检测、应用卸载和磁盘概览",
-      "introMarkdown": "Mac 磁盘清理工具，NASA-Punk 风格，支持重复文件扫描、大文件检测、应用卸载和磁盘概览 - [更多介绍](https://niyongsheng.github.io/moler/)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://github.com/niyongsheng/moler",
-      "author": "NiYongsheng",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/niyongsheng"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "605f2f9a5288",
-      "board": "main",
-      "name": "MythPen",
-      "intro": "桌面端 AI 辅助小说创作工具，管理角色、世界观、章节、伏笔和时间线等写作要素",
-      "introMarkdown": "桌面端 AI 辅助小说创作工具，管理角色、世界观、章节、伏笔和时间线等写作要素 - [更多介绍](https://niyongsheng.github.io/mythpen/index.html)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://github.com/niyongsheng/mythpen",
-      "author": "NiYongsheng",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/niyongsheng"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6338c9416a66",
-      "board": "main",
-      "name": "嘶好冷",
-      "intro": "每日一则冷笑话，附 Android 客户端",
-      "introMarkdown": "每日一则冷笑话，附 Android 客户端 - [更多介绍](https://github.com/luolinila/sihaolen/tree/main)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "http://8.134.62.33:8000/",
-      "author": "luolinila",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/luolinila"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c93755312f8e",
-      "board": "main",
-      "name": "Nimclip",
-      "intro": "macOS 剪贴板历史工具，免费开源、本地优先，支持文本、链接、代码、图片和富文本历史，所有数据只保存在当前 Mac",
-      "introMarkdown": "macOS 剪贴板历史工具，免费开源、本地优先，支持文本、链接、代码、图片和富文本历史，所有数据只保存在当前 Mac - [更多介绍](https://github.com/hukdoesn/Nimclip)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://hukdoesn.github.io/Nimclip/",
-      "author": "胡图图不涂涂",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hukdoesn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "302aaf56f7e5",
-      "board": "main",
-      "name": "Google Trends Explorer",
-      "intro": "Google 趋势关键词词根探索器，从 38 个行业 800+ 精选关键词中挑选短词根，自动扩展为真实长尾短语，最多选 8 个词根一键打开",
-      "introMarkdown": "Google 趋势关键词词根探索器，从 38 个行业 800+ 精选关键词中挑选短词根，自动扩展为真实长尾短语，最多选 8 个词根一键打开",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://keywords.aibit.im/zh/",
-      "author": "zxcHolmes",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zxcHolmes"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8800f627c677",
-      "board": "main",
-      "name": "TranAI",
-      "intro": "聚合海外主流应用的多开翻译器，支持沉浸式翻译、有道/百度/Google/DeepL/ChatGPT 等翻译通道和 AI 智能回复",
-      "introMarkdown": "聚合海外主流应用的多开翻译器，支持沉浸式翻译、有道/百度/Google/DeepL/ChatGPT 等翻译通道和 AI 智能回复",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://tranai.app/",
-      "author": "liumengniu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/liumengniu"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "207c07eecb51",
-      "board": "main",
-      "name": "猿音（Primuse）",
-      "intro": "面向自建音乐库的 Apple 多端音乐播放器，把 NAS、云盘、本地文件和自托管媒体服务器统一到一个资料库，支持无损串流、歌词与元数据刮削，无广告无订阅",
-      "introMarkdown": "面向自建音乐库的 Apple 多端音乐播放器，把 NAS、云盘、本地文件和自托管媒体服务器统一到一个资料库，支持无损串流、歌词与元数据刮削，无广告无订阅 - [查看仓库](https://github.com/chenqi92/primuse)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://apps.apple.com/cn/app/%E7%8C%BF%E9%9F%B3/id6761675450",
-      "author": "chenqi92",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/chenqi92/primuse"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1b0dcb027b4e",
-      "board": "main",
-      "name": "otpbox",
-      "intro": "Android 两步验证认证器，注重隐私与安全，支持端到端加密同步",
-      "introMarkdown": "Android 两步验证认证器，注重隐私与安全，支持端到端加密同步 - [更多介绍](https://github.com/adra2n/otpbox/blob/master/readme_cn.md)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://github.com/adra2n/otpbox",
-      "author": "adra2n",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/adra2n"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "abd0b9daad85",
-      "board": "main",
-      "name": "耳虫日记",
-      "intro": "记录每日脑海中循环的“耳虫”旋律，支持单日多首记录、可视化专辑封面日历和本地离线无账号存储",
-      "introMarkdown": "记录每日脑海中循环的“耳虫”旋律，支持单日多首记录、可视化专辑封面日历和本地离线无账号存储 - [更多介绍](https://github.com/WatanabeChika/EarwormDiary/blob/master/README.md)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://github.com/WatanabeChika/EarwormDiary/releases",
-      "author": "WatanabeChika",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/WatanabeChika"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "06eea59ae484",
-      "board": "main",
-      "name": "上海City不City",
-      "intro": "上海城市玩法发现站，按地点和主题搜索路线，也可用 AI 规划约会、亲子、夜景等 City Walk",
-      "introMarkdown": "上海城市玩法发现站，按地点和主题搜索路线，也可用 AI 规划约会、亲子、夜景等 City Walk",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://shanghaicitycity-web.havenai.online/",
-      "author": "ethanethan",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2d219a132885",
-      "board": "main",
-      "name": "SkillTry",
-      "intro": "电商 AI Skill 服务市场，按次调用视频、选品、Listing、广告诊断等薄服务，无需购买整套 SaaS",
-      "introMarkdown": "电商 AI Skill 服务市场，按次调用视频、选品、Listing、广告诊断等薄服务，无需购买整套 SaaS",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://skilltry.aimos.cloud/",
-      "author": "ethanethan",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "63400c61d814",
-      "board": "main",
-      "name": "EasyLaunch",
-      "intro": "能力产品化平台，把专家方法论和 AI Skill 一键上线成带登录、收款与数据统计的可售服务",
-      "introMarkdown": "能力产品化平台，把专家方法论和 AI Skill 一键上线成带登录、收款与数据统计的可售服务",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://easylaunch.aimos.cloud/",
-      "author": "ethanethan",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f14677cbebd7",
-      "board": "main",
-      "name": "RetroWin",
-      "intro": "在 Mac 上还原 Windows 98/XP/7/8.1/10 经典任务栏",
-      "introMarkdown": "在 Mac 上还原 Windows 98/XP/7/8.1/10 经典任务栏",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://retrowin-site.pages.dev/",
-      "author": "a1245582339",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/a1245582339"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "079a71fa2cc3",
-      "board": "main",
-      "name": "FocuSD Island",
-      "intro": "Windows 桌面悬浮灵动岛效率工具，把待办、每日笔记、剪贴板历史、媒体控制和 Codex 状态提示放在屏幕顶部",
-      "introMarkdown": "Windows 桌面悬浮灵动岛效率工具，把待办、每日笔记、剪贴板历史、媒体控制和 Codex 状态提示放在屏幕顶部 - [查看仓库](https://github.com/zzliu93-debug/FocuSD)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://github.com/zzliu93-debug/FocuSD/releases/latest",
-      "author": "zzliu93-debug",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zzliu93-debug"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "94318bbe1e1b",
-      "board": "main",
-      "name": "BrowSync",
-      "intro": "macOS 跨浏览器书签、标签页与浏览状态实时同步工具",
-      "introMarkdown": "macOS 跨浏览器书签、标签页与浏览状态实时同步工具",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://browsync.ct106.com",
-      "author": "网遐",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/chentao1006"
-        },
-        {
-          "label": "博客",
-          "url": "https://ct106.com"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "99c15af9b5c7",
-      "board": "main",
-      "name": "Agnes 视频生成器",
-      "intro": "AI 视频生成工作流，完全免费，基于 agnes 视频模型，无需本地 GPU，可网页体验或下载一键启动 GUI 完整版",
-      "introMarkdown": "AI 视频生成工作流，完全免费，基于 agnes 视频模型，无需本地 GPU，可网页体验或下载一键启动 GUI 完整版 - [更多介绍](https://lichuanyang.top/posts/22470/)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://video.lichuanyang.top/zh/demo",
-      "author": "SandGrid",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/lcy362"
-        },
-        {
-          "label": "博客",
-          "url": "https://lichuanyang.top/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ee43f78785c1",
-      "board": "main",
-      "name": "Image to Editable Diagram",
-      "intro": "将图表截图、白板照片转换为可编辑的 Draw.io、Mermaid 或 Excalidraw 文件",
-      "introMarkdown": "将图表截图、白板照片转换为可编辑的 Draw.io、Mermaid 或 Excalidraw 文件",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://imagetoeditable.com/",
-      "author": "carl4carter",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/carl4carter"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "773240a72270",
-      "board": "main",
-      "name": "iOS 截图装饰",
-      "intro": "截图美化生成器，免费在线，浏览器中把 iOS 应用截图变成规范的 App Store 上架素材",
-      "introMarkdown": "截图美化生成器，免费在线，浏览器中把 iOS 应用截图变成规范的 App Store 上架素材",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://app-shots.aibit.im/",
-      "author": "zxcHolmes",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zxcHolmes"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "93e10fcb90bf",
-      "board": "main",
-      "name": "Sillage",
-      "intro": "旅行 App，把足迹、火车、飞机、酒店放在一起记录，可按时间轴与照片一起回放探索过程，支持导入航旅纵横、12306 等数据",
-      "introMarkdown": "旅行 App，把足迹、火车、飞机、酒店放在一起记录，可按时间轴与照片一起回放探索过程，支持导入航旅纵横、12306 等数据",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://github.com/ZingLix/Sillage/blob/main/README.zh-CN.md",
-      "author": "ZingLix",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ZingLix"
-        },
-        {
-          "label": "博客",
-          "url": "https://zinglix.xyz"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f0f2328ad786",
-      "board": "main",
-      "name": "F-Curator",
-      "intro": "跨平台网络收藏夹管理 App，支持 Mac 和 Windows，永久保存数据，可在 Electron 官网下载",
-      "introMarkdown": "跨平台网络收藏夹管理 App，支持 Mac 和 Windows，永久保存数据，可在 Electron 官网下载",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://xizon.github.io/F-Curator-Official-Website/",
-      "author": "Chuckie Chang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xizon/F-Curator"
-        },
-        {
-          "label": "博客",
-          "url": "https://www.c945.com/default.html"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1cb2fc981729",
-      "board": "main",
-      "name": "AniShelf",
-      "intro": "免费 iOS 追番管理工具，集中管理番剧和动画电影，记录观看状态、日期与感想，查看剧集信息和评分",
-      "introMarkdown": "免费 iOS 追番管理工具，集中管理番剧和动画电影，记录观看状态、日期与感想，查看剧集信息和评分",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://apps.apple.com/us/app/anishelf/id6759359144",
-      "author": "samuelhe52",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/samuelhe52"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "76f810055eb3",
-      "board": "main",
-      "name": "ShangBackground",
-      "intro": "Windows 桌面右键壁纸管理工具，实现\"上一个桌面背景\"的右键菜单，并且有多种壁纸模式，直接切换到某一壁纸、还可以自定义切换动画等实用功能",
-      "introMarkdown": "Windows 桌面右键壁纸管理工具，实现\"上一个桌面背景\"的右键菜单，并且有多种壁纸模式，直接切换到某一壁纸、还可以自定义切换动画等实用功能",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://github.com/xxdz-Official/ShangBackground",
-      "author": "小小电子xxdz",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xxdz-Official"
-        },
-        {
-          "label": "哔哩哔哩",
-          "url": "https://space.bilibili.com/3461569935575626"
-        },
-        {
-          "label": "博客",
-          "url": "https://xxdz-official.github.io/x"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e9bf59bbfddd",
-      "board": "main",
-      "name": "xxdz-Itoc",
-      "intro": "可视化 Crazy Error 真程序制作软件，全球首款，基础部分无需编程，导入 MIDI 即可快速搭建卡点 Windows 弹窗可执行程序",
-      "introMarkdown": "可视化 Crazy Error 真程序制作软件，全球首款，基础部分无需编程，导入 MIDI 即可快速搭建卡点 Windows 弹窗可执行程序",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://github.com/xxdz-Official/xxdz-Itoc",
-      "author": "小小电子xxdz",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xxdz-Official"
-        },
-        {
-          "label": "哔哩哔哩",
-          "url": "https://space.bilibili.com/3461569935575626"
-        },
-        {
-          "label": "博客",
-          "url": "https://xxdz-official.github.io/x"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a9d59f2f4e96",
-      "board": "main",
-      "name": "biliJiyin",
-      "intro": "浏览器油猴脚本，改造 B 站收藏夹播放列表页，调整为音乐列表播放器，且做了性能优化、音频可视化",
-      "introMarkdown": "浏览器油猴脚本，改造 B 站收藏夹播放列表页，调整为音乐列表播放器，且做了性能优化、音频可视化",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://github.com/xxdz-Official/biliJiyin",
-      "author": "小小电子xxdz",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xxdz-Official"
-        },
-        {
-          "label": "哔哩哔哩",
-          "url": "https://space.bilibili.com/3461569935575626"
-        },
-        {
-          "label": "博客",
-          "url": "https://xxdz-official.github.io/x"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e0bb793ce4ab",
-      "board": "main",
-      "name": "BiliLike-Counter",
-      "intro": "浏览器油猴脚本，一键统计 B 站账号各种点赞数据，直观展示账号获赞总量",
-      "introMarkdown": "浏览器油猴脚本，一键统计 B 站账号各种点赞数据，直观展示账号获赞总量",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://github.com/xxdz-Official/BiliLike-Counter",
-      "author": "小小电子xxdz",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xxdz-Official"
-        },
-        {
-          "label": "哔哩哔哩",
-          "url": "https://space.bilibili.com/3461569935575626"
-        },
-        {
-          "label": "博客",
-          "url": "https://xxdz-official.github.io/x"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "54aa7333e7c5",
-      "board": "main",
-      "name": "WillowTab",
-      "intro": "极简浏览器新标签页扩展，支持多搜索引擎切换、本地壁纸、深浅色主题和外观自定义，无需账号且不收集个人数据",
-      "introMarkdown": "极简浏览器新标签页扩展，支持多搜索引擎切换、本地壁纸、深浅色主题和外观自定义，无需账号且不收集个人数据 - [Edge 商店安装](https://microsoftedge.microsoft.com/addons/detail/willowtab/ljkgjcbecpanckomdgebinggfhpkmmph) - [查看仓库](https://github.com/Un1quer23/WillowTab)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://chromewebstore.google.com/detail/willowtab/gfigaeaddejhmnlkeppgccklahgepapm",
-      "author": "Un1quer",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Un1quer23"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ffa7214fec80",
-      "board": "main",
-      "name": "123pan",
-      "intro": "开源第三方 123 云盘桌面客户端，支持 Windows 和 Linux，提供文件管理、多账号、多线程传输、限速和代理设置",
-      "introMarkdown": "开源第三方 123 云盘桌面客户端，支持 Windows 和 Linux，提供文件管理、多账号、多线程传输、限速和代理设置 - [查看仓库](https://github.com/123panNextGen/123pan)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://github.com/123panNextGen/123pan/releases/latest",
-      "author": "喜欢电脑的猫咪",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xhdndmm"
-        },
-        {
-          "label": "博客",
-          "url": "https://blog.xhdndmm.net"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2935c01ab23a",
-      "board": "main",
-      "name": "玉兔远程控制",
-      "intro": "开源跨平台远程管理 App，支持远程桌面、文件传输、SSH、TELNET、RDP 和 VNC 等协议",
-      "introMarkdown": "开源跨平台远程管理 App，支持远程桌面、文件传输、SSH、TELNET、RDP 和 VNC 等协议 - [查看仓库](https://github.com/KangLin/RabbitRemoteControl)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://github.com/KangLin/RabbitRemoteControl/releases/latest",
-      "author": "康林",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/KangLin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "af0e2d32ca1b",
-      "board": "main",
-      "name": "微信 PGP 加密助手",
-      "intro": "在微信等即时通讯 App 中通过悬浮窗加密和解密 PGP 消息，密钥与加解密操作保留在本地",
-      "introMarkdown": "在微信等即时通讯 App 中通过悬浮窗加密和解密 PGP 消息，密钥与加解密操作保留在本地 - [查看仓库](https://github.com/619dev/weixin_e2ee_crypt)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://github.com/619dev/weixin_e2ee_crypt/releases/latest",
-      "author": "619dev",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/619dev"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b2df2ba52af5",
-      "board": "main",
-      "name": "PaperPhonePlus",
-      "intro": "即时通讯 App，支持端到端加密、前向保密和音视频通话，可使用官方网页端或自托管",
-      "introMarkdown": "即时通讯 App，支持端到端加密、前向保密和音视频通话，可使用官方网页端或自托管 - [查看仓库](https://github.com/619dev/Paperphone-plus)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://paperphone.app",
-      "author": "619dev",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/619dev"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e40df1975dbc",
-      "board": "main",
-      "name": "归灯",
-      "intro": "家庭位置共享 App，支持 Android、iOS 和自托管服务器",
-      "introMarkdown": "家庭位置共享 App，支持 Android、iOS 和自托管服务器 - [查看仓库](https://github.com/619dev/guideng)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://guideng.vercel.app",
-      "author": "619dev",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/619dev"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "11eae7d6cc49",
-      "board": "main",
-      "name": "问墨",
-      "intro": "完全离线的 Android 中文输入法，不申请网络或录音权限，APK 约 1.3 MB",
-      "introMarkdown": "完全离线的 Android 中文输入法，不申请网络或录音权限，APK 约 1.3 MB - [查看仓库](https://github.com/619dev/wenmo-android)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://github.com/619dev/wenmo-android/releases/latest",
-      "author": "619dev",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/619dev"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6b0c3a8ab4f5",
-      "board": "main",
-      "name": "KinMate",
-      "intro": "本地优先的家庭健康档案库，把全家人（含宠物）的化验单、病历、体检报告集中安全地存在自己设备上；AI 用大白话帮你读懂每项指标是什么、是否正常，全部数据不出本机、不上传云端",
-      "introMarkdown": "本地优先的家庭健康档案库，把全家人（含宠物）的化验单、病历、体检报告集中安全地存在自己设备上；AI 用大白话帮你读懂每项指标是什么、是否正常，全部数据不出本机、不上传云端",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://kinmate.elolin.com",
-      "author": "EloLin",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/DevEloLin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "761ed7062bee",
-      "board": "main",
-      "name": "TestHive",
-      "intro": "面向开发者的众测/内测市场，发布测试活动即可招募真实用户帮你试用挑 bug；测试者完成任务赚取平台积分奖励，测试报告可一键公开分享，让产品在上线前就拿到真实反馈",
-      "introMarkdown": "面向开发者的众测/内测市场，发布测试活动即可招募真实用户帮你试用挑 bug；测试者完成任务赚取平台积分奖励，测试报告可一键公开分享，让产品在上线前就拿到真实反馈",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://testhive.elolin.com",
-      "author": "EloLin",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/DevEloLin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f7f4e1cfe50d",
-      "board": "main",
-      "name": "小米设备价格天梯 & 代号速查",
-      "intro": "Xiaomi / Redmi / POCO 设备价格天梯与代号速查工具，覆盖 245 台设备，支持品牌/系列/类型多维筛选、代号一键复制、中英双语、Material You 风格，纯静态零依赖",
-      "introMarkdown": "Xiaomi / Redmi / POCO 设备价格天梯与代号速查工具，覆盖 245 台设备，支持品牌/系列/类型多维筛选、代号一键复制、中英双语、Material You 风格，纯静态零依赖 - [查看仓库](https://github.com/Beihai10078/xiaomi-price-tier)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://beihai10078.github.io/xiaomi-price-tier/",
-      "author": "Beihai10078",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Beihai10078"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "825a08e3aac4",
-      "board": "main",
-      "name": "Mindwtr",
-      "intro": "本地优先的 GTD 待办 App，几秒收集脑中的任务和想法，再通过整理、执行和每周回顾始终看清下一步；免费开源、无需账号，数据留在自己的设备上",
-      "introMarkdown": "本地优先的 GTD 待办 App，几秒收集脑中的任务和想法，再通过整理、执行和每周回顾始终看清下一步；免费开源、无需账号，数据留在自己的设备上 - [查看仓库](https://github.com/dongdongbh/Mindwtr)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://mindwtr.app",
-      "author": "dongdongbh",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/dongdongbh"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e6fd8ca8629a",
-      "board": "main",
-      "name": "回音堂",
-      "intro": "借助 AI，用对话的方式讲述历史故事",
-      "introMarkdown": "借助 AI，用对话的方式讲述历史故事 - [更多介绍](https://github.com/ruanqizhen/anachron)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://anachron.qizhen.xyz/",
-      "author": "ruanqizhen",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ruanqizhen/ruanqizhen"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6e20ce77cd06",
-      "board": "main",
-      "name": "CloudSSH",
-      "intro": "打开浏览器即可连接和管理自己的所有服务器，连接信息云端同步，内置 SFTP 文件管理与 AI 运维助手",
-      "introMarkdown": "打开浏览器即可连接和管理自己的所有服务器，连接信息云端同步，内置 SFTP 文件管理与 AI 运维助手 - [更多介绍](https://github.com/newbietan/CloudSSH)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://ssh.newbietan.cn",
-      "author": "newbietan",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/newbietan"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9a8812dc677c",
-      "board": "main",
-      "name": "SeatView",
-      "intro": "日本及部分海外演唱会场馆的真实座位视角图集，在坐席图上点击标注即可查看该位置的实拍视野，浏览和上传均无需注册",
-      "introMarkdown": "日本及部分海外演唱会场馆的真实座位视角图集，在坐席图上点击标注即可查看该位置的实拍视野，浏览和上传均无需注册 - [查看仓库](https://github.com/Sallyn0225/seatview)",
-      "status": "live",
-      "date": "2026-07-15",
-      "url": "https://seat.genchi.top",
-      "author": "Sallyn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Sallyn0225"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "c1d224128226",
+      "board": "game",
+      "name": "萌鱼奇遇记",
+      "intro": "微信单机休闲小游戏，划线护送小鱼，把游过的轨迹连成明信片，还能解每日水道谜题，布置自己的水族馆（免费，含广告）",
+      "introMarkdown": "微信单机休闲小游戏，划线护送小鱼，把游过的轨迹连成明信片，还能解每日水道谜题，布置自己的水族馆（免费，含广告）",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://mengyu-qiyuji.tuftedode8.chatgpt.site/",
+      "author": "itqzw",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/itqzw"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "bacd5b0a81ae",
       "board": "game",
@@ -31370,6 +30597,48 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "463c96b75695",
+      "board": "programmer",
+      "name": "cite-or-die",
+      "intro": "开源 Claude Code 调研插件，生成报告和逐条核查引用的账本，按编号查看原文摘录和删改理由，支持 Python 离线查看示例",
+      "introMarkdown": "开源 Claude Code 调研插件，生成报告和逐条核查引用的账本，按编号查看原文摘录和删改理由，支持 Python 离线查看示例 - [在线试判](https://velvet8418.github.io/cite-or-die/)",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://github.com/VelVet8418/cite-or-die",
+      "author": "VelVet8418",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/VelVet8418"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b8af16190027",
+      "board": "programmer",
+      "name": "AgentLens",
+      "intro": "开源的 macOS 本地会话查看器，按项目浏览 Codex、Claude Code 和 Cursor 的会话，可搜索消息、命令和文件路径，并查看 Token 用量和估算费用",
+      "introMarkdown": "开源的 macOS 本地会话查看器，按项目浏览 Codex、Claude Code 和 Cursor 的会话，可搜索消息、命令和文件路径，并查看 Token 用量和估算费用 - [更多介绍](https://github.com/amlun/agentlens)",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://agentlens.amlun.com",
+      "author": "amlun",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/amlun"
+        },
+        {
+          "label": "博客",
+          "url": "https://www.amlun.com"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "3d7f1f53faf8",
       "board": "programmer",
