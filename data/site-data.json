@@ -1,16 +1,92 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-19T13:51:20.598Z",
-    "statsSyncedAt": "2026-12-19T13:51:20.598Z",
-    "upstreamSha": "65def16fe8d3df5e72f226083f9d424c3826641b",
+    "contentSyncedAt": "2026-12-19T16:36:38.438Z",
+    "statsSyncedAt": "2026-12-19T16:36:38.438Z",
+    "upstreamSha": "48145dfd80535206b3ad6c642e3d894c0775b563",
     "counts": {
-      "main": 1416,
+      "main": 1420,
       "game": 242,
       "programmer": 569,
-      "total": 2227
+      "total": 2231
     }
   },
   "main": [
+    {
+      "slug": "721955eb9a76",
+      "board": "main",
+      "name": "getgiffgaff 海外手机卡工具与指南",
+      "intro": "英国 giffgaff 与海外手机卡独立第三方实用工具站，内置 11 款免费免登录纯本地浏览器工具（国行手机 eSIM/实体卡兼容速查、每 6 个自然月保号日历 .ics 导出、断号风险自查、英国邮编与号码格式化、漫游资费估算等），配套中英双语激活与排障文档，全部数据本地计算不上传",
+      "introMarkdown": "英国 giffgaff 与海外手机卡独立第三方实用工具站，内置 11 款免费免登录纯本地浏览器工具（国行手机 eSIM/实体卡兼容速查、每 6 个自然月保号日历 .ics 导出、断号风险自查、英国邮编与号码格式化、漫游资费估算等），配套中英双语激活与排障文档，全部数据本地计算不上传 - [11 款免费工具](https://getgiffgaff.com/tools/)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://getgiffgaff.com/",
+      "author": "siuser小伟",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/siuserxiaowei"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3973287dc692",
+      "board": "main",
+      "name": "轻机 PhoneTidy",
+      "intro": "免 root、免刷机，照着提示点几下，就能卸载安卓手机自带软件。每个应用都写了它是干什么的、卸了会怎样，卸了随时能恢复。Windows 版用数据线连接，另有安卓版（Android 11 及以上）。软件限时免费",
+      "introMarkdown": "免 root、免刷机，照着提示点几下，就能卸载安卓手机自带软件。每个应用都写了它是干什么的、卸了会怎样，卸了随时能恢复。Windows 版用数据线连接，另有安卓版（Android 11 及以上）。软件限时免费",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://qingji.123wen.cn/",
+      "author": "江南",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/heeziGEO"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "dc50f1f55f6d",
+      "board": "main",
+      "name": "SayLater",
+      "intro": "iPhone 语音提醒工具，说一句话就能设置提醒，可选先振动，没响应时一分钟后响铃。需 iOS 26 或更高版本，暂未在中国大陆上架",
+      "introMarkdown": "iPhone 语音提醒工具，说一句话就能设置提醒，可选先振动，没响应时一分钟后响铃。需 iOS 26 或更高版本，暂未在中国大陆上架 - [App Store](https://apps.apple.com/app/id6845489688)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://saylater.qiayanai.com/",
+      "author": "liu-cn",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/liu-cn"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "73cc04e7e71e",
+      "board": "main",
+      "name": "逐单核对",
+      "intro": "订单回款核对工具。从 Excel 或 WPS 粘贴两张表，把同一订单的分笔回款与退款合并，找出总额相同却一单少结、另一单多结的情况",
+      "introMarkdown": "订单回款核对工具。从 Excel 或 WPS 粘贴两张表，把同一订单的分笔回款与退款合并，找出总额相同却一单少结、另一单多结的情况",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://zhudan-check.normalcob64.chatgpt.site/",
+      "author": "he-le-an",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/he-le-an"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "c17125345f36",
       "board": "main",
