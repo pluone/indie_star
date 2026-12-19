@@ -1,16 +1,130 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-19T12:06:15.102Z",
-    "statsSyncedAt": "2026-12-19T12:06:15.102Z",
-    "upstreamSha": "e216d42828d12243c885e38fbd6329322af71dca",
+    "contentSyncedAt": "2026-12-19T12:11:13.247Z",
+    "statsSyncedAt": "2026-12-19T12:11:13.247Z",
+    "upstreamSha": "d075df809a249b12ad641c1eb8c10a813120ce80",
     "counts": {
-      "main": 1413,
+      "main": 1415,
       "game": 242,
-      "programmer": 568,
-      "total": 2223
+      "programmer": 569,
+      "total": 2226
     }
   },
   "main": [
+    {
+      "slug": "9ea81e005157",
+      "board": "main",
+      "name": "拾卷",
+      "intro": "Windows 教师组卷工具，把旧试卷中的题目和配图存到本机，按知识点选题，分别导出学生卷和含解析的教师版",
+      "introMarkdown": "Windows 教师组卷工具，把旧试卷中的题目和配图存到本机，按知识点选题，分别导出学生卷和含解析的教师版",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://37lh1eyl9pp3lgf5qvv.traesite.cn/",
+      "author": "panzidila",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/panzidila"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d7c620171b7f",
+      "board": "main",
+      "name": "LyricVideoMaker",
+      "intro": "在线歌词视频制作工具，上传歌曲或公开 Suno 链接，自动转录歌词后可调整逐行时间轴与字幕样式，导出歌词视频",
+      "introMarkdown": "在线歌词视频制作工具，上传歌曲或公开 Suno 链接，自动转录歌词后可调整逐行时间轴与字幕样式，导出歌词视频",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://lyricvideomaker.app/",
+      "author": "nico",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/nico267"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f50c34dfebc2",
+      "board": "main",
+      "name": "打字赢",
+      "intro": "在线打字速度测试，中文按「字/分」计速，拼音练习不打声调也算对；另有英文、繁体中文和 60 多种编程语言词库，计时、名句、禅模式等多种模式，免费无需注册，基于 Monkeytype 中文化改造并开源",
+      "introMarkdown": "在线打字速度测试，中文按「字/分」计速，拼音练习不打声调也算对；另有英文、繁体中文和 60 多种编程语言词库，计时、名句、禅模式等多种模式，免费无需注册，基于 Monkeytype 中文化改造并开源 - [GitHub 开源](https://github.com/clzttt/dazi.win)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://dazi.win",
+      "author": "clzttt",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/clzttt"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6e18b2f9dde0",
+      "board": "main",
+      "name": "TypePilot",
+      "intro": "按应用自动切换输入法的桌面工具，支持 Windows 11 与 macOS，无需浏览器扩展即可让 Chrome 地址栏用英文、网页用中文；Rust 原生双进程，后台常驻极轻且完全离线开源（GPL-3.0）",
+      "introMarkdown": "按应用自动切换输入法的桌面工具，支持 Windows 11 与 macOS，无需浏览器扩展即可让 Chrome 地址栏用英文、网页用中文；Rust 原生双进程，后台常驻极轻且完全离线开源（GPL-3.0） - [下载最新版](https://github.com/Adonis0123/typepilot/releases)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://github.com/Adonis0123/typepilot",
+      "author": "Adonis0123",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Adonis0123"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5753f4a1f518",
+      "board": "main",
+      "name": "aiclip",
+      "intro": "无需上传、免登录、无水印的浏览器本地长视频切片工具，自动识别音量峰值与画面切换点，拖拽重构 9:16 竖屏 Shorts/Reels/TikTok 短片并生成 FFmpeg 批量命令",
+      "introMarkdown": "无需上传、免登录、无水印的浏览器本地长视频切片工具，自动识别音量峰值与画面切换点，拖拽重构 9:16 竖屏 Shorts/Reels/TikTok 短片并生成 FFmpeg 批量命令",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://clippingaifree.com/",
+      "author": "Avrinkong",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Avrinkong"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "69fecb005470",
+      "board": "main",
+      "name": "中学英语精读",
+      "intro": "用初中英语动画练精读、翻译、听写和朗读背诵，免登录可自测、看错因和完整练习《八百米》，完整片库按学年付费",
+      "introMarkdown": "用初中英语动画练精读、翻译、听写和朗读背诵，免登录可自测、看错因和完整练习《八百米》，完整片库按学年付费",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://englearndeep.cn/?src=directory",
+      "author": "FurshawFu",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/FurshawFu"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "ea84bf8a342a",
       "board": "main",
@@ -44,6 +158,25 @@
         {
           "label": "GitHub",
           "url": "https://github.com/Xiwei753"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "696ff524dab2",
+      "board": "main",
+      "name": "FrameMint",
+      "intro": "切片精灵帧对齐工具，自动按脚底/中心锚点把每张帧摆正，修掉走路动画的上下抖动，浏览器纯本地处理、免注册、零上传",
+      "introMarkdown": "切片精灵帧对齐工具，自动按脚底/中心锚点把每张帧摆正，修掉走路动画的上下抖动，浏览器纯本地处理、免注册、零上传",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://fsy1sfas.github.io/FrameMint/",
+      "author": "fsy1sfas",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fsy1sfas"
         }
       ],
       "likes": 0,
@@ -101,6 +234,82 @@
         {
           "label": "GitHub",
           "url": "https://github.com/ylty1516"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2659d96f97ed",
+      "board": "main",
+      "name": "1cat 猫咪收藏馆",
+      "intro": "翻看有立体景深的像素猫卡，沿世界地图探访 16 个有猫的地方，还能用自己的猫照片在本机制作手机壁纸，无需注册",
+      "introMarkdown": "翻看有立体景深的像素猫卡，沿世界地图探访 16 个有猫的地方，还能用自己的猫照片在本机制作手机壁纸，无需注册",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://1cat.cat/",
+      "author": "summerlx-me",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/summerlx-me"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "993d4d2f8b13",
+      "board": "main",
+      "name": "字卡便當",
+      "intro": "动态字幕工具，把 SRT 或 WebVTT 做成透明 MOV 和单独的 WAV 音效，免费版可导出 3 句、最长 15 秒",
+      "introMarkdown": "动态字幕工具，把 SRT 或 WebVTT 做成透明 MOV 和单独的 WAV 音效，免费版可导出 3 句、最长 15 秒 - [更多介绍](https://github.com/a88132100/RowReceipt/tree/main/media/cuebento)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://a88132100.github.io/RowReceipt/cuebento/",
+      "author": "RowReceipt",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/a88132100"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "01e0e480f292",
+      "board": "main",
+      "name": "開蓋快報",
+      "intro": "店铺公告制作工具，改几行字就能做售罄、店休或预购通知，用内置小笼包动画免费导出 5 秒 MP4 或一张 PNG",
+      "introMarkdown": "店铺公告制作工具，改几行字就能做售罄、店休或预购通知，用内置小笼包动画免费导出 5 秒 MP4 或一张 PNG - [更多介绍](https://github.com/a88132100/RowReceipt/tree/main/media/night-market)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://a88132100.github.io/RowReceipt/steam-pop/",
+      "author": "RowReceipt",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/a88132100"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "aae4b3aa3a4d",
+      "board": "main",
+      "name": "定格厨房",
+      "intro": "把收藏的做菜视频和图文整理成菜谱的微信小程序，支持按食材重量换算用量、分步跟做、家庭共享和生成采购清单；官网可直接试用换算和计时工具",
+      "introMarkdown": "把收藏的做菜视频和图文整理成菜谱的微信小程序，支持按食材重量换算用量、分步跟做、家庭共享和生成采购清单；官网可直接试用换算和计时工具 - [官网源码](https://github.com/null-object-0000/frame-kitchen-web)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://kitchen.snewbie.site/",
+      "author": "null-object-0000",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/null-object-0000"
         }
       ],
       "likes": 0,
@@ -26546,185 +26755,6 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "9f4fa7105c63",
-      "board": "main",
-      "name": "IPTV Player",
-      "intro": "收看世界各地新闻、体育和娱乐节目（超过一万个频道），无需注册、下载或订阅",
-      "introMarkdown": "收看世界各地新闻、体育和娱乐节目（超过一万个频道），无需注册、下载或订阅",
-      "status": "live",
-      "date": "2026-07-16",
-      "url": "https://iptv.aibit.im/zh",
-      "author": "zxcHolmes",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zxcHolmes"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b6673bd18673",
-      "board": "main",
-      "name": "ghost-proxifier-pro",
-      "intro": "进程级透明代理引擎，专为 Windows 打造、免费使用，拖拽进程快捷方式即可完成注入，支持进程树自动递归注入",
-      "introMarkdown": "进程级透明代理引擎，专为 Windows 打造、免费使用，拖拽进程快捷方式即可完成注入，支持进程树自动递归注入 - [查看仓库](https://github.com/liliBestCoder/ghost-proxifier-pro)",
-      "status": "live",
-      "date": "2026-07-16",
-      "url": "https://ghostproxifier.com",
-      "author": "liliBestCoder",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/liliBestCoder"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5b30da80ddbb",
-      "board": "main",
-      "name": "oh-my-ppt",
-      "intro": "描述你的需求（演示、课程或故事），AI 为你生成简洁美观的 HTML 幻灯片，本地优先、离线可用",
-      "introMarkdown": "描述你的需求（演示、课程或故事），AI 为你生成简洁美观的 HTML 幻灯片，本地优先、离线可用 - [查看仓库](https://github.com/arcsin1/oh-my-ppt)",
-      "status": "live",
-      "date": "2026-07-16",
-      "url": "https://www.ohmyppt.cc/",
-      "author": "arcsin1",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/arcsin1"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "01cb4ee649ce",
-      "board": "main",
-      "name": "BigBanana-AI-Director",
-      "intro": "AI 短剧 / AI 漫剧 / AI 导演平台，工业级一站式生产工具，面向创作者；采用 Script-to-Asset-to-Keyframe 工业化工作流替代传统“抽卡式”生成，一句话生成完整短剧、从剧本到成片全自动化，同时精准控制角色一致性、场景连续性与镜头运动",
-      "introMarkdown": "AI 短剧 / AI 漫剧 / AI 导演平台，工业级一站式生产工具，面向创作者；采用 Script-to-Asset-to-Keyframe 工业化工作流替代传统“抽卡式”生成，一句话生成完整短剧、从剧本到成片全自动化，同时精准控制角色一致性、场景连续性与镜头运动",
-      "status": "live",
-      "date": "2026-07-16",
-      "url": "https://github.com/shuyu-labs/BigBanana-AI-Director",
-      "author": "XuZeyu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xuzeyu91"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9afd097fe166",
-      "board": "main",
-      "name": "WebCode",
-      "intro": "AI 编程平台，基于浏览器运行，支持远程运行 Claude Code 和 Codex 等 CLI 助手，打开浏览器即可随时随地编写代码；新增办公助理模式，支持规划、调研 / 总结、会议记录及文档 / 邮件草稿撰写，并可联动项目上下文",
-      "introMarkdown": "AI 编程平台，基于浏览器运行，支持远程运行 Claude Code 和 Codex 等 CLI 助手，打开浏览器即可随时随地编写代码；新增办公助理模式，支持规划、调研 / 总结、会议记录及文档 / 邮件草稿撰写，并可联动项目上下文",
-      "status": "live",
-      "date": "2026-07-16",
-      "url": "https://github.com/shuyu-labs/WebCode",
-      "author": "XuZeyu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xuzeyu91"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "803fbfc523a2",
-      "board": "main",
-      "name": "SmartRSS",
-      "intro": "全平台 RSS 阅读器，无缝集成 FreshRSS 等服务，AI 自定义指令帮你高效处理信息，一站式内容订阅（Blog / Podcast / YouTube / Reddit 等），阅读体验出色",
-      "introMarkdown": "全平台 RSS 阅读器，无缝集成 FreshRSS 等服务，AI 自定义指令帮你高效处理信息，一站式内容订阅（Blog / Podcast / YouTube / Reddit 等），阅读体验出色",
-      "status": "live",
-      "date": "2026-07-16",
-      "url": "https://vinsonguo.github.io/introducing-smartrss",
-      "author": "VinsonGuo",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/VinsonGuo"
-        },
-        {
-          "label": "Blog",
-          "url": "https://vinsonguo.github.io/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "658be16196e7",
-      "board": "main",
-      "name": "记账tracker",
-      "intro": "投资记账与持仓复盘工具，分开呈现持仓浮盈亏和已实现盈亏，支持组合视图、微信小程序、开源本地桌面版及只读 MCP 分析",
-      "introMarkdown": "投资记账与持仓复盘工具，分开呈现持仓浮盈亏和已实现盈亏，支持组合视图、微信小程序、开源本地桌面版及只读 MCP 分析",
-      "status": "live",
-      "date": "2026-07-16",
-      "url": "https://claw.investtracker.ai",
-      "author": "Ivy",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Goodfun-Studio"
-        },
-        {
-          "label": "工作室官网",
-          "url": "https://goodfun.studio"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "fb5bbe5fd093",
-      "board": "main",
-      "name": "Synthesizer Flow",
-      "intro": "浏览器端模块化合成器，通过可视化节点和连线搭建音频工作流，支持实时声音合成、MIDI 音序及 AI Agent 辅助修改工程",
-      "introMarkdown": "浏览器端模块化合成器，通过可视化节点和连线搭建音频工作流，支持实时声音合成、MIDI 音序及 AI Agent 辅助修改工程",
-      "status": "live",
-      "date": "2026-07-16",
-      "url": "https://synthesizer-flow.misakif.uk/",
-      "author": "Misaki-Akeno",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Misaki-Akeno"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a3415536469b",
-      "board": "main",
-      "name": "拼图编辑器 Puzzle Builder",
-      "intro": "纯前端零依赖的可视化拼图低代码编辑器，在画布上拖拽矩形即可创建文本/图片/视频/按钮/卡片，支持多页面与按钮跳转、撤销重做、本地保存及一键导出可独立部署的 HTML 文件",
-      "introMarkdown": "纯前端零依赖的可视化拼图低代码编辑器，在画布上拖拽矩形即可创建文本/图片/视频/按钮/卡片，支持多页面与按钮跳转、撤销重做、本地保存及一键导出可独立部署的 HTML 文件",
-      "status": "live",
-      "date": "2026-07-16",
-      "url": "https://github.com/jaychouchannel/Front-Pattern",
-      "author": "jaychouchannel",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jaychouchannel"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -31219,6 +31249,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "44790532134e",
+      "board": "programmer",
+      "name": "sideby",
+      "intro": "AI 编程 CLI 多账号并行管理器，同时运行工作号、个人号和 API 账号（支持 Claude Code、Codex、Grok Build、pi、Antigravity），软链接共享 skills 与 hooks，内置本地 5h/7d 额度面板和 macOS 状态栏，纯本地不读凭据（MIT 开源）",
+      "introMarkdown": "AI 编程 CLI 多账号并行管理器，同时运行工作号、个人号和 API 账号（支持 Claude Code、Codex、Grok Build、pi、Antigravity），软链接共享 skills 与 hooks，内置本地 5h/7d 额度面板和 macOS 状态栏，纯本地不读凭据（MIT 开源） - [npm](https://www.npmjs.com/package/sideby)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://github.com/Adonis0123/sideby",
+      "author": "Adonis0123",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Adonis0123"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "3017f21a905e",
       "board": "programmer",
