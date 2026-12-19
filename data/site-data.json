@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-19T16:36:38.438Z",
-    "statsSyncedAt": "2026-12-19T16:36:38.438Z",
-    "upstreamSha": "48145dfd80535206b3ad6c642e3d894c0775b563",
+    "contentSyncedAt": "2026-12-19T22:41:31.519Z",
+    "statsSyncedAt": "2026-12-19T22:41:31.519Z",
+    "upstreamSha": "4e7ccc2573c6acf15ca87c24e3de5828df7095fd",
     "counts": {
-      "main": 1420,
-      "game": 242,
-      "programmer": 569,
-      "total": 2231
+      "main": 1408,
+      "game": 243,
+      "programmer": 570,
+      "total": 2221
     }
   },
   "main": [
+    {
+      "slug": "611561699e66",
+      "board": "main",
+      "name": "Dubelf",
+      "intro": "网页版视频编辑器，可在浏览器里编辑带字幕的视频，并添加英语或西班牙语配音",
+      "introMarkdown": "网页版视频编辑器，可在浏览器里编辑带字幕的视频，并添加英语或西班牙语配音",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://dubelf.com/",
+      "author": "weiyuan zhou",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ayithub"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7d91b13a9ef5",
+      "board": "main",
+      "name": "TokenBigKing",
+      "intro": "AI 接口中转站比价，搜模型名就能找 GPT/Claude/Gemini/DeepSeek 等接口哪家便宜，收录 4417 家商家、28212 个模型、256404 条真实去重报价，每 6 小时自动采集更新，方便找接口、比价格",
+      "introMarkdown": "AI 接口中转站比价，搜模型名就能找 GPT/Claude/Gemini/DeepSeek 等接口哪家便宜，收录 4417 家商家、28212 个模型、256404 条真实去重报价，每 6 小时自动采集更新，方便找接口、比价格 - [数据仓库](https://github.com/aether-quill05/tokenbigking-prices)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://tokenbigking.com",
+      "author": "aether-quill05",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aether-quill05"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "721955eb9a76",
       "board": "main",
@@ -26578,281 +26616,28 @@
       "authorLinks": [],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "0142683d89b4",
-      "board": "main",
-      "name": "XPhotos",
-      "intro": "iOS 相册整理工具，按月或随机清理照片、截图和视频，记录整理进度与释放空间，处理完全在本地",
-      "introMarkdown": "iOS 相册整理工具，按月或随机清理照片、截图和视频，记录整理进度与释放空间，处理完全在本地",
-      "status": "live",
-      "date": "2026-07-17",
-      "url": "https://apps.apple.com/cn/app/xphotos-%E7%85%A7%E7%89%87%E6%95%B4%E7%90%86%E4%B8%8E%E6%B8%85%E7%90%86/id6748490278",
-      "author": "chuo0817",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e1271c8c8815",
-      "board": "main",
-      "name": "晨笙阅读",
-      "intro": "书籍解读平台，AI 辅助+人工校审，提炼经典书籍的核心问题、论证框架与实践洞见，支持分类浏览、全文搜索和主题阅读",
-      "introMarkdown": "书籍解读平台，AI 辅助+人工校审，提炼经典书籍的核心问题、论证框架与实践洞见，支持分类浏览、全文搜索和主题阅读",
-      "status": "live",
-      "date": "2026-07-17",
-      "url": "https://read.cearl.cc",
-      "author": "晨笙Cearl",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/chess99"
-        },
-        {
-          "label": "网站",
-          "url": "https://cearl.cc"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "aac7506ebd94",
-      "board": "main",
-      "name": "太玄OS",
-      "intro": "赛博算命、占卜",
-      "introMarkdown": "赛博算命、占卜",
-      "status": "live",
-      "date": "2026-07-17",
-      "url": "https://xuan.phaeris.xyz/",
-      "author": "Phaeris",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/PhaerisWakfu"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "00276e4e3733",
-      "board": "main",
-      "name": "Stub Lab",
-      "intro": "票根生成工具，上传照片配上标题、日期和编号即可做出可导出的纪念票根",
-      "introMarkdown": "票根生成工具，上传照片配上标题、日期和编号即可做出可导出的纪念票根",
-      "status": "live",
-      "date": "2026-07-17",
-      "url": "https://stub-lab.terenzzzz.cn/",
-      "author": "Terenzzzz",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/terenzzzz"
-        },
-        {
-          "label": "网站",
-          "url": "https://www.terenzzzz.cn/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2f9a96c33f52",
-      "board": "main",
-      "name": "AFTERSHOT",
-      "intro": "复盘照片的技术与审美表现，含直方图、EXIF、美学评分、视觉显著性与 HDR 模拟",
-      "introMarkdown": "复盘照片的技术与审美表现，含直方图、EXIF、美学评分、视觉显著性与 HDR 模拟",
-      "status": "live",
-      "date": "2026-07-17",
-      "url": "https://aftershot.terenzzzz.cn/",
-      "author": "Terenzzzz",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/terenzzzz"
-        },
-        {
-          "label": "网站",
-          "url": "https://www.terenzzzz.cn/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6c8abd21dc85",
-      "board": "main",
-      "name": "Fork & Pour",
-      "intro": "把鸡尾酒配方当作代码协作的开源项目，用 JSON 管理配方、用 PR 贡献内容、前端自动展示结果",
-      "introMarkdown": "把鸡尾酒配方当作代码协作的开源项目，用 JSON 管理配方、用 PR 贡献内容、前端自动展示结果",
-      "status": "live",
-      "date": "2026-07-17",
-      "url": "https://fork-and-pour.terenzzzz.cn/",
-      "author": "Terenzzzz",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/terenzzzz"
-        },
-        {
-          "label": "网站",
-          "url": "https://www.terenzzzz.cn/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "fbe2ca64ba1c",
-      "board": "main",
-      "name": "大字白板",
-      "intro": "跟听障老人交流的小程序，将输入文字放大展示方便老人阅读，支持横竖屏、语音输入和交流历史记录，内容不离开本地",
-      "introMarkdown": "跟听障老人交流的小程序，将输入文字放大展示方便老人阅读，支持横竖屏、语音输入和交流历史记录，内容不离开本地",
-      "status": "live",
-      "date": "2026-07-17",
-      "url": "https://bigfont.dnskill.cn/",
-      "author": "chl",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "db4729781f98",
-      "board": "main",
-      "name": "澄镜塔罗",
-      "intro": "沉浸式在线塔罗占卜网站，按问题类型进入 Silver、Flower、Cathedral、Aurora 四套完整视觉场域，支持多牌阵 AI 解读、每日单牌「今日一镜」、镜札回望与隐私分享图，无需注册",
-      "introMarkdown": "沉浸式在线塔罗占卜网站，按问题类型进入 Silver、Flower、Cathedral、Aurora 四套完整视觉场域，支持多牌阵 AI 解读、每日单牌「今日一镜」、镜札回望与隐私分享图，无需注册",
-      "status": "live",
-      "date": "2026-07-17",
-      "url": "https://chengjingtarot.xyz/",
-      "author": "chuweixuan2-afk",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/chuweixuan2-afk"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7272e9792853",
-      "board": "main",
-      "name": "轻屿课表",
-      "intro": "Android 校园课表 App，深度对接 HyperOS 超级岛与焦点通知，支持 100+ 高校教务导入、情侣课表、WebDAV 云同步与桌面小组件，免费开源无广告",
-      "introMarkdown": "Android 校园课表 App，深度对接 HyperOS 超级岛与焦点通知，支持 100+ 高校教务导入、情侣课表、WebDAV 云同步与桌面小组件，免费开源无广告 - [查看仓库](https://github.com/Mutx163/mikcb)",
-      "status": "live",
-      "date": "2026-07-17",
-      "url": "https://mutx.ccwu.cc",
-      "author": "Mutx163",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Mutx163"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b5c9a3a73871",
-      "board": "main",
-      "name": "Chaty",
-      "intro": "本地 AI 助手桌面应用（Windows / macOS），大模型在自己电脑上运行，无需 API Key、数据不联网；内置模型商店一键下载开源模型，聊天、识图、语音通话、文档知识库、编程智能体全部离线可用",
-      "introMarkdown": "本地 AI 助手桌面应用（Windows / macOS），大模型在自己电脑上运行，无需 API Key、数据不联网；内置模型商店一键下载开源模型，聊天、识图、语音通话、文档知识库、编程智能体全部离线可用 - [查看仓库](https://github.com/Fangyuan025/Chaty)",
-      "status": "live",
-      "date": "2026-07-17",
-      "url": "https://chaty.ca",
-      "author": "Fangyuan025",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Fangyuan025"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "45604d2639cc",
-      "board": "main",
-      "name": "Onin",
-      "intro": "macOS 应用启动器，支持应用启动、文件搜索和命令执行，全程无需离开键盘",
-      "introMarkdown": "macOS 应用启动器，支持应用启动、文件搜索和命令执行，全程无需离开键盘 - [更多介绍](https://onin-app.github.io/Onin/)",
-      "status": "live",
-      "date": "2026-07-17",
-      "url": "https://github.com/b-yp/Onin",
-      "author": "Byper",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/b-yp"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "46084c8af24b",
-      "board": "main",
-      "name": "谷物OJ",
-      "intro": "在线评测平台，支持多语言自动评测和竞赛功能",
-      "introMarkdown": "在线评测平台，支持多语言自动评测和竞赛功能",
-      "status": "live",
-      "date": "2026-07-17",
-      "url": "http://guwu.camluni.cn:3001",
-      "author": "alphadamn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/alphadamn"
-        }
-      ],
-      "likes": 1,
-      "comments": 1
-    },
-    {
-      "slug": "688381a4f61a",
-      "board": "main",
-      "name": "咖啡奶茶喝什么",
-      "intro": "收录国内主流连锁咖啡奶茶品牌饮品和门店数据，小程序版可打卡记录评分",
-      "introMarkdown": "收录国内主流连锁咖啡奶茶品牌饮品和门店数据，小程序版可打卡记录评分",
-      "status": "live",
-      "date": "2026-07-17",
-      "url": "https://nckfhsm.com/",
-      "author": "Jw",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zjwshisb"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2cb56fc0e2bc",
-      "board": "main",
-      "name": "秒折立方",
-      "intro": "专治行测/公考图形推理里的立体空间题，平面展开图点一下就折成正方体，相对面、相邻面自动标注；截面切割、三视图联动、立体拼合全都能动手转着看，练的不是死记口诀，是真正把「在脑子里转动图形」的能力练出来 — 免费微信小程序，微信搜「秒折立方」即可使用",
-      "introMarkdown": "专治行测/公考图形推理里的立体空间题，平面展开图点一下就折成正方体，相对面、相邻面自动标注；截面切割、三视图联动、立体拼合全都能动手转着看，练的不是死记口诀，是真正把「在脑子里转动图形」的能力练出来 — 免费微信小程序，微信搜「秒折立方」即可使用",
-      "status": "live",
-      "date": "2026-07-17",
-      "url": "https://foldcube.cn/",
-      "author": "AngKernel",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/AngKernel"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "3d556274ecfd",
+      "board": "game",
+      "name": "三国·天下弈",
+      "intro": "浏览器里玩的三国大战略游戏，在 Y8 上玩，国内可以打开；36 城九州沙盘、74 位名将、5 个史实剧本，城池内政加亲手指挥的实时会战和武将单挑；免费、含广告、无需注册，中英双语，请用电脑浏览器打开；武将立绘由 AI 生成，代码和文字由 AI 辅助编写",
+      "introMarkdown": "浏览器里玩的三国大战略游戏，在 Y8 上玩，国内可以打开；36 城九州沙盘、74 位名将、5 个史实剧本，城池内政加亲手指挥的实时会战和武将单挑；免费、含广告、无需注册，中英双语，请用电脑浏览器打开；武将立绘由 AI 生成，代码和文字由 AI 辅助编写",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://zh.y8.com/games/three_kingdoms_grand_stratagem",
+      "author": "iCodeWoods",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/iCodeWoodsGames"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "6eaf16f1e65a",
       "board": "game",
@@ -31344,6 +31129,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "ea2f4471a9de",
+      "board": "programmer",
+      "name": "KitKoi",
+      "intro": "面向 Claude Code、Codex 和 Cursor 的创意技能库，可先预览成品，再按指南安装技能，用于制作网站、演示文稿、图形和视频脚本，免费技能提供 ZIP 下载",
+      "introMarkdown": "面向 Claude Code、Codex 和 Cursor 的创意技能库，可先预览成品，再按指南安装技能，用于制作网站、演示文稿、图形和视频脚本，免费技能提供 ZIP 下载",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://kitkoi.com/",
+      "author": "weiyuan zhou",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zhouweiyuan51-spec"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "44790532134e",
       "board": "programmer",
