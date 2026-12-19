@@ -1,16 +1,277 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-19T03:41:39.463Z",
-    "statsSyncedAt": "2026-12-19T03:41:39.463Z",
-    "upstreamSha": "82853aa4bb46c0ff03e84e8f9ca90dbb16861e23",
+    "contentSyncedAt": "2026-12-19T03:46:27.996Z",
+    "statsSyncedAt": "2026-12-19T03:46:27.996Z",
+    "upstreamSha": "0c0469d929e63e6fb77d0e62f3a6c6ebaa7e8c8d",
     "counts": {
-      "main": 1393,
-      "game": 239,
+      "main": 1408,
+      "game": 242,
       "programmer": 568,
-      "total": 2200
+      "total": 2218
     }
   },
   "main": [
+    {
+      "slug": "bc47ff936d89",
+      "board": "main",
+      "name": "超星学习通课件下载",
+      "intro": "Chrome 和 Edge 扩展，最多 6 个课节并行扫描，跨章节预览 PDF、PPT，勾选后按类型打包，中途关页也能接着下",
+      "introMarkdown": "Chrome 和 Edge 扩展，最多 6 个课节并行扫描，跨章节预览 PDF、PPT，勾选后按类型打包，中途关页也能接着下",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://makelifeasier.github.io/chaoxing-pdfdownloader-courseware/",
+      "author": "makelifeasier",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/makelifeasier"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8690d29c262f",
+      "board": "main",
+      "name": "Clash Kill Switch",
+      "intro": "Windows 11 上的 Clash Verge Rev 防直连工具，配套内核切换规则和全局保护时先断流再改路由，还能为指定应用核验出口 IP",
+      "introMarkdown": "Windows 11 上的 Clash Verge Rev 防直连工具，配套内核切换规则和全局保护时先断流再改路由，还能为指定应用核验出口 IP",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://makelifeasier.github.io/Clash-Kill-Switch-SuperPower/zh/",
+      "author": "makelifeasier",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/makelifeasier"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "046001c7396b",
+      "board": "main",
+      "name": "兰大课表",
+      "intro": "兰州大学非官方 Android 12+ 桌面小组件，用学校统一身份认证导入课表，在桌面查看下节课的时间和教室，临时调课可只改当天",
+      "introMarkdown": "兰州大学非官方 Android 12+ 桌面小组件，用学校统一身份认证导入课表，在桌面查看下节课的时间和教室，临时调课可只改当天",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://makelifeasier.github.io/LZU-timetable-manager/",
+      "author": "makelifeasier",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/makelifeasier"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6c7cbd20d244",
+      "board": "main",
+      "name": "像素斑斑 Pixel Banban",
+      "intro": "Windows 10/11 像素风三花猫桌宠，会沿屏幕底边散步、爬窗口、玩逗猫棒和毛线球，偶尔触发可选分支的小故事，免费下载安装",
+      "introMarkdown": "Windows 10/11 像素风三花猫桌宠，会沿屏幕底边散步、爬窗口、玩逗猫棒和毛线球，偶尔触发可选分支的小故事，免费下载安装",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://github.com/yuzhang-zhong/banban-desktop-releases",
+      "author": "Yuzhang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/yuzhang-zhong"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5c703ecec392",
+      "board": "main",
+      "name": "Nano Banana 3",
+      "intro": "在线 AI 图像生成与照片编辑工具，输入文字描述即可生成图片，也可以上传照片并用文字说明想要的修改，生成前可选画幅比例、输出分辨率和图片数量",
+      "introMarkdown": "在线 AI 图像生成与照片编辑工具，输入文字描述即可生成图片，也可以上传照片并用文字说明想要的修改，生成前可选画幅比例、输出分辨率和图片数量",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://nanobanana-3.me/",
+      "author": "Andy",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/weichen2049"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "861fabe92e1e",
+      "board": "main",
+      "name": "漫页AI",
+      "intro": "在线小说转漫画工作台，粘贴正文或导入 TXT 自动拆镜，内置 366 款原创漫画画风，支持角色定妆、单页重绘与顺序 ZIP 导出",
+      "introMarkdown": "在线小说转漫画工作台，粘贴正文或导入 TXT 自动拆镜，内置 366 款原创漫画画风，支持角色定妆、单页重绘与顺序 ZIP 导出 - [更多介绍](https://manye.cc/learn)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://manye.cc",
+      "author": "yaogengzhu",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/yaogengzhu"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8e957a68cc22",
+      "board": "main",
+      "name": "ChipRank",
+      "intro": "显卡、CPU 和手机性能天梯图，可按型号或显存规格搜索，支持 MCP 查询，免费登录后能同时对比 4 款",
+      "introMarkdown": "显卡、CPU 和手机性能天梯图，可按型号或显存规格搜索，支持 MCP 查询，免费登录后能同时对比 4 款 - [对比示例](https://chiprank.mereith.com/?compare=nvidia-geforce-rtx-4090,nvidia-geforce-rtx-5090)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://chiprank.mereith.com/",
+      "author": "Mereithhh",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/Mereithhh"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "fbf92048ad14",
+      "board": "main",
+      "name": "生日夜班车",
+      "intro": "把三段回忆写成三张谜题车票，免费生成题卡和生日信两张图，先发题，猜对再发信，另可预约付费代写",
+      "introMarkdown": "把三段回忆写成三张谜题车票，免费生成题卡和生日信两张图，先发题，猜对再发信，另可预约付费代写",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://birthday-nightbus.deed.page/",
+      "author": "AYUAN",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/834392934-create"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "06443c712718",
+      "board": "main",
+      "name": "Coding Plan",
+      "intro": "一站对比国内外 AI 编程订阅套餐的价格、模型支持和使用额度，支持按模型和预算筛选，提供额度实测与套餐选购参考",
+      "introMarkdown": "一站对比国内外 AI 编程订阅套餐的价格、模型支持和使用额度，支持按模型和预算筛选，提供额度实测与套餐选购参考 - [开源项目](https://github.com/wmpeng/codingplan)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://codingplan.fyi/",
+      "author": "wmpeng",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/wmpeng"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "fac01ad7c47a",
+      "board": "main",
+      "name": "Skyrocket",
+      "intro": "Mac 桌面股价小窗，常驻屏幕一角看价格和分时，到了自己设的价就发系统通知，不连券商、不能下单，开源免费",
+      "introMarkdown": "Mac 桌面股价小窗，常驻屏幕一角看价格和分时，到了自己设的价就发系统通知，不连券商、不能下单，开源免费 - [更多介绍](https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://skyrocket-downloads.pages.dev/",
+      "author": "1056572031-boop",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/1056572031-boop"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2b8d3a8b2d7f",
+      "board": "main",
+      "name": "PSL Score Test",
+      "intro": "可选完整报告解释七个面部区域的 40 多项测量，在免费评分区间所用的几何指标之外还能看更多面部指标",
+      "introMarkdown": "可选完整报告解释七个面部区域的 40 多项测量，在免费评分区间所用的几何指标之外还能看更多面部指标",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://faceanalysis.io/tools/psl-score",
+      "author": "Nick",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/litao82122911-glitch"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d82338093c26",
+      "board": "main",
+      "name": "Poppin Cue",
+      "intro": "iPhone 语音笔记，每晚 9 点把当天的记录串成一封信，也能跨日期提问、回听原声；支持中文，转写和 AI 需同意云端处理；含 30 分钟免费录音，可选订阅（仅美、英、加、澳、新西兰和新加坡区）",
+      "introMarkdown": "iPhone 语音笔记，每晚 9 点把当天的记录串成一封信，也能跨日期提问、回听原声；支持中文，转写和 AI 需同意云端处理；含 30 分钟免费录音，可选订阅（仅美、英、加、澳、新西兰和新加坡区） - [App Store](https://apps.apple.com/us/app/poppin-cue-ai-voice-notes/id6845627477?ppid=c1964a31-b156-4a99-a27e-bb7b340c1188&pt=129966164&ct=CueOrganic1217&mt=8)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://www.igrowth.cc/cue",
+      "author": "Poppin Cue 团队",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "87ac8533c942",
+      "board": "main",
+      "name": "一码成名",
+      "intro": "独立开发者产品上架与发现平台，免费上架、不收佣金，新上架送 7 天助推，按推荐榜、新品榜、高分榜和热度榜展示产品",
+      "introMarkdown": "独立开发者产品上架与发现平台，免费上架、不收佣金，新上架送 7 天助推，按推荐榜、新品榜、高分榜和热度榜展示产品",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://ymacm.cn",
+      "author": "一码成名",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/26IMT"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "164d0edb7e3d",
+      "board": "main",
+      "name": "OpenDive",
+      "intro": "Mac 桌面 AI 助手，能按指令打开应用和网页，也能录下常用操作反复执行，遇到高风险动作会在目标位置等你确认。适用于 macOS 14 及以上的 Apple Silicon Mac",
+      "introMarkdown": "Mac 桌面 AI 助手，能按指令打开应用和网页，也能录下常用操作反复执行，遇到高风险动作会在目标位置等你确认。适用于 macOS 14 及以上的 Apple Silicon Mac - [更多介绍](https://github.com/tony-sha/opendive)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://tony-sha.github.io/opendive/?lang=zh",
+      "author": "tony-sha",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tony-sha"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "1870f93ba281",
       "board": "main",
@@ -53,8 +314,8 @@
       "slug": "3f71fabb209c",
       "board": "main",
       "name": "interval timer",
-      "intro": "intervalcue.com 免费在线间歇计时器，支持语音动作提示、倒计时提示音、屏幕保持常亮和无需器材的 HIIT 训练生成器，无需注册，打开即用",
-      "introMarkdown": "intervalcue.com 免费在线间歇计时器，支持语音动作提示、倒计时提示音、屏幕保持常亮和无需器材的 HIIT 训练生成器，无需注册，打开即用",
+      "intro": "免费在线间歇计时器，支持语音动作提示、倒计时提示音、屏幕保持常亮和无需器材的 HIIT 训练生成器，无需注册，打开即用",
+      "introMarkdown": "免费在线间歇计时器，支持语音动作提示、倒计时提示音、屏幕保持常亮和无需器材的 HIIT 训练生成器，无需注册，打开即用",
       "status": "live",
       "date": "2026-12-19",
       "url": "https://intervalcue.com",
@@ -97,7 +358,12 @@
       "date": "2026-12-18",
       "url": "https://tools.qiayanai.com/zh/",
       "author": "liu-cn",
-      "authorLinks": [],
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/liu-cn"
+        }
+      ],
       "likes": 0,
       "comments": 0
     },
@@ -1185,8 +1451,8 @@
       "slug": "85718f5e96f5",
       "board": "main",
       "name": "PredictScope",
-      "intro": "在地球上点选城市，免登录查看 AI 榜单、央行决议等事件的预测概率和相关新闻，注册后可设置概率变动提醒",
-      "introMarkdown": "在地球上点选城市，免登录查看 AI 榜单、央行决议等事件的预测概率和相关新闻，注册后可设置概率变动提醒",
+      "intro": "用 AI 研报读懂 Polymarket 和 Kalshi 事件的结算规则和正反证据，在「聪明钱」里查看 Polymarket 的大额交易和钱包持仓，登录后可关注事件并接收变动提醒",
+      "introMarkdown": "用 AI 研报读懂 Polymarket 和 Kalshi 事件的结算规则和正反证据，在「聪明钱」里查看 Polymarket 的大额交易和钱包持仓，登录后可关注事件并接收变动提醒",
       "status": "live",
       "date": "2026-12-16",
       "url": "https://predictscope.app/",
@@ -5578,6 +5844,25 @@
       "status": "live",
       "date": "2026-12-05",
       "url": "https://hbgsc.com/guides/kickstarter-us-fulfillment/",
+      "author": "海拔供应链团队",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/KJAI123"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d23e7b679a21",
+      "board": "main",
+      "name": "众筹首批交仓对账工具",
+      "intro": "给 Kickstarter 实物项目做发货对账，填入同一时点的六个订单数，算出待放行、待拣配、待承运商接收和暂缓各有几单，无需上传订单明细",
+      "introMarkdown": "给 Kickstarter 实物项目做发货对账，填入同一时点的六个订单数，算出待放行、待拣配、待承运商接收和暂缓各有几单，无需上传订单明细",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://hbgsc.com/guides/kickstarter-first-batch-check/#reconcile-first-batch",
       "author": "海拔供应链团队",
       "authorLinks": [
         {
@@ -26348,6 +26633,63 @@
     }
   ],
   "game": [
+    {
+      "slug": "6eaf16f1e65a",
+      "board": "game",
+      "name": "薯条建筑师 FriesCraft",
+      "intro": "浏览器 3D 物理堆叠小游戏，用薯条搭塔并在风里稳住 5 秒，Three.js + cannon-es，免安装免构建，开源 MIT",
+      "introMarkdown": "浏览器 3D 物理堆叠小游戏，用薯条搭塔并在风里稳住 5 秒，Three.js + cannon-es，免安装免构建，开源 MIT - [源码](https://github.com/yuzhang-zhong/mcd-fries-architect)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://yuzhang-zhong.github.io/mcd-fries-architect/",
+      "author": "Yuzhang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/yuzhang-zhong"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "449c37f79909",
+      "board": "game",
+      "name": "口袋精灵·Click",
+      "intro": "像素抓宠放置页游，手机和电脑均可游客试玩；支持画中画的电脑浏览器里能直接拖球抓宠，关页后有时长上限的离线巡游；免费删档内测，结束清档，正式开放重新开始，AI 辅助开发",
+      "introMarkdown": "像素抓宠放置页游，手机和电脑均可游客试玩；支持画中画的电脑浏览器里能直接拖球抓宠，关页后有时长上限的离线巡游；免费删档内测，结束清档，正式开放重新开始，AI 辅助开发",
+      "status": "developing",
+      "date": "2026-12-19",
+      "url": "https://koudaiclick.com/",
+      "author": "卷死得了工作室",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Ryeblablabla"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7bff84bb63ec",
+      "board": "game",
+      "name": "NBA Krillion",
+      "intro": "每日七道 NBA 球员竞猜题，为每条线索猜一名球员，答案越冷门得分越高，七次机会内争取拿到 12 分；浏览器内免费游玩，支持英文与简体中文，无需注册",
+      "introMarkdown": "每日七道 NBA 球员竞猜题，为每条线索猜一名球员，答案越冷门得分越高，七次机会内争取拿到 12 分；浏览器内免费游玩，支持英文与简体中文，无需注册",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://nbakrillion.org/",
+      "author": "Anoxia Liu",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bobkingdom"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "c1d224128226",
       "board": "game",
