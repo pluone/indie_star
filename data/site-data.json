@@ -1,16 +1,106 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-19T00:03:00.776Z",
-    "statsSyncedAt": "2026-12-19T00:03:00.776Z",
-    "upstreamSha": "796f03281928462831c753a505cc4cc0293de40b",
+    "contentSyncedAt": "2026-12-19T03:41:39.463Z",
+    "statsSyncedAt": "2026-12-19T03:41:39.463Z",
+    "upstreamSha": "82853aa4bb46c0ff03e84e8f9ca90dbb16861e23",
     "counts": {
-      "main": 1388,
+      "main": 1393,
       "game": 239,
-      "programmer": 567,
-      "total": 2194
+      "programmer": 568,
+      "total": 2200
     }
   },
   "main": [
+    {
+      "slug": "1870f93ba281",
+      "board": "main",
+      "name": "天空云短链",
+      "intro": "免费无广告的短链与二维码工具，长链接一键缩成 6 位短链，可自定义后缀、设访问密码，带点击统计和批量二维码，另有 50 个免登录在线小工具",
+      "introMarkdown": "免费无广告的短链与二维码工具，长链接一键缩成 6 位短链，可自定义后缀、设访问密码，带点击统计和批量二维码，另有 50 个免登录在线小工具",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://06t.cn/",
+      "author": "吉训学",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jixunxue"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "70dca093732a",
+      "board": "main",
+      "name": "06t 在线小工具",
+      "intro": "50 个打开就能用的网页工具，二维码生成与识别、Base64 与 URL 编解码、时间戳转换、JSON 格式化、MD5/SHA 哈希、图片压缩等，全部本地计算不上传数据",
+      "introMarkdown": "50 个打开就能用的网页工具，二维码生成与识别、Base64 与 URL 编解码、时间戳转换、JSON 格式化、MD5/SHA 哈希、图片压缩等，全部本地计算不上传数据",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://06t.cn/tools",
+      "author": "吉训学",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jixunxue"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3f71fabb209c",
+      "board": "main",
+      "name": "interval timer",
+      "intro": "intervalcue.com 免费在线间歇计时器，支持语音动作提示、倒计时提示音、屏幕保持常亮和无需器材的 HIIT 训练生成器，无需注册，打开即用",
+      "introMarkdown": "intervalcue.com 免费在线间歇计时器，支持语音动作提示、倒计时提示音、屏幕保持常亮和无需器材的 HIIT 训练生成器，无需注册，打开即用",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://intervalcue.com",
+      "author": "Jacky",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wujieli0207"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7707a5197349",
+      "board": "main",
+      "name": "FreeVideoGenerator",
+      "intro": "浏览器端多模型 AI 短视频生成工作台，汇总 Seedance 2.5/2.0、Veo 3.1、Sora 2、Wan 3.0、Kling 3.0 等 36 条视频模型路线，提供永久不过期的一次性积分包（$4.90 试水包起，免订阅绑定），失败任务自动退还积分、导出 MP4 不加平台可见水印，并支持 Remote MCP 接入",
+      "introMarkdown": "浏览器端多模型 AI 短视频生成工作台，汇总 Seedance 2.5/2.0、Veo 3.1、Sora 2、Wan 3.0、Kling 3.0 等 36 条视频模型路线，提供永久不过期的一次性积分包（$4.90 试水包起，免订阅绑定），失败任务自动退还积分、导出 MP4 不加平台可见水印，并支持 Remote MCP 接入",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://freevideogenerator.app/zh",
+      "author": "Horace",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/horace68"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4021fd8d0ac8",
+      "board": "main",
+      "name": "恰研工具",
+      "intro": "无需注册，在浏览器里给 PDF 加密码、把图片压到指定大小，或检查字幕时间是否重叠",
+      "introMarkdown": "无需注册，在浏览器里给 PDF 加密码、把图片压到指定大小，或检查字幕时间是否重叠",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://tools.qiayanai.com/zh/",
+      "author": "liu-cn",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "f6ac3d17ed85",
       "board": "main",
@@ -30692,6 +30782,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "3017f21a905e",
+      "board": "programmer",
+      "name": "码探 CodeDigger",
+      "intro": "接手陌生仓库前先算一笔账——输入任意 GitHub 仓库，10 秒得到新人要读几小时、先看哪几个文件；附 78 个前端库实测读数可横向对比，免费免注册，浏览器直连 GitHub",
+      "introMarkdown": "接手陌生仓库前先算一笔账——输入任意 GitHub 仓库，10 秒得到新人要读几小时、先看哪几个文件；附 78 个前端库实测读数可横向对比，免费免注册，浏览器直连 GitHub - [数据与方法](https://codedigger.leongao.me/dataset/)",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://codedigger.leongao.me/appraise/?src=github&via=1c7",
+      "author": "leongaooo",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/leongaooo"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "b9ca12a55d52",
       "board": "programmer",
