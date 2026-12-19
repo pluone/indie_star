@@ -1,16 +1,111 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-19T03:46:27.996Z",
-    "statsSyncedAt": "2026-12-19T03:46:27.996Z",
-    "upstreamSha": "0c0469d929e63e6fb77d0e62f3a6c6ebaa7e8c8d",
+    "contentSyncedAt": "2026-12-19T12:06:15.102Z",
+    "statsSyncedAt": "2026-12-19T12:06:15.102Z",
+    "upstreamSha": "e216d42828d12243c885e38fbd6329322af71dca",
     "counts": {
-      "main": 1408,
+      "main": 1413,
       "game": 242,
       "programmer": 568,
-      "total": 2218
+      "total": 2223
     }
   },
   "main": [
+    {
+      "slug": "ea84bf8a342a",
+      "board": "main",
+      "name": "YT to Text",
+      "intro": "YouTube 字幕与逐字稿提取工具，支持单视频、Shorts、整条播放列表与 @handle 频道批量提取，网页端提供最长 180 分钟无字幕 AI 语音转写，可导出 TXT/SRT/VTT/Markdown/CSV/JSON 及适配 NotebookLM 的合并文档，并提供 REST API、Chrome 扩展与远程托管 MCP 服务器；支持中英西日法意 6 种语言，免登录即可提取单条视频字幕",
+      "introMarkdown": "YouTube 字幕与逐字稿提取工具，支持单视频、Shorts、整条播放列表与 `@handle` 频道批量提取，网页端提供最长 180 分钟无字幕 AI 语音转写，可导出 TXT/SRT/VTT/Markdown/CSV/JSON 及适配 NotebookLM 的合并文档，并提供 REST API、Chrome 扩展与远程托管 MCP 服务器；支持中英西日法意 6 种语言，免登录即可提取单条视频字幕",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://yttotext.com/zh",
+      "author": "Nuco",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Nuco1231231321"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6457804b29c1",
+      "board": "main",
+      "name": "素笺写作",
+      "intro": "面向长篇创作的开源写作软件，正文以纯文本保存在本地，提供 HarmonyOS 与 Linux/Windows 桌面客户端，可组织项目、卷和章节",
+      "introMarkdown": "面向长篇创作的开源写作软件，正文以纯文本保存在本地，提供 HarmonyOS 与 Linux/Windows 桌面客户端，可组织项目、卷和章节 - [下载](https://github.com/Xiwei753/xiezuoruanjian/releases/latest)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://github.com/Xiwei753/xiezuoruanjian",
+      "author": "曦微",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Xiwei753"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5a74cff818e0",
+      "board": "main",
+      "name": "星耀年会 3D",
+      "intro": "离线 3D 球体年会大屏抽奖工具，支持 Excel/CSV 导入名单、防重复抽奖、3 套主题与 Web Audio 合成音效，30 人内免登录在线即用，支持中英切换",
+      "introMarkdown": "离线 3D 球体年会大屏抽奖工具，支持 Excel/CSV 导入名单、防重复抽奖、3 套主题与 Web Audio 合成音效，30 人内免登录在线即用，支持中英切换 - [开源源码](https://github.com/ylty1516/xingyao-lottery-3d)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://jungal.live/lottery/",
+      "author": "轻舟效率工坊",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ylty1516"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5104faa3f10d",
+      "board": "main",
+      "name": "票汇通",
+      "intro": "浏览器纯本地数电发票批量解析工具，零上传解析 PDF/OFD/XML 发票并导出带公式 Excel 报销汇总表，支持重复发票标红、规范重命名与 A4 二合一/四合一打印拼版",
+      "introMarkdown": "浏览器纯本地数电发票批量解析工具，零上传解析 PDF/OFD/XML 发票并导出带公式 Excel 报销汇总表，支持重复发票标红、规范重命名与 A4 二合一/四合一打印拼版 - [开源源码](https://github.com/ylty1516/piaohuitong-invoice-excel)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://jungal.live/invoice/",
+      "author": "轻舟效率工坊",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ylty1516"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ebdd5adea2a4",
+      "board": "main",
+      "name": "极速离线办公箱",
+      "intro": "零上传的本地 PDF 与 Excel 批量处理工具箱，涵盖 PDF 合并拆分压缩中文水印，以及多表 Excel 合并、按列拆分和两表差异对账，打开即用不上传服务器",
+      "introMarkdown": "零上传的本地 PDF 与 Excel 批量处理工具箱，涵盖 PDF 合并拆分压缩中文水印，以及多表 Excel 合并、按列拆分和两表差异对账，打开即用不上传服务器 - [开源源码](https://github.com/ylty1516/local-office-toolbox)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://jungal.live/office/",
+      "author": "轻舟效率工坊",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ylty1516"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "bc47ff936d89",
       "board": "main",
