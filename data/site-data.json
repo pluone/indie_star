@@ -1,16 +1,130 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-20T16:26:40.272Z",
-    "statsSyncedAt": "2026-12-20T16:26:40.272Z",
-    "upstreamSha": "04684296ffc919b41d1afe40808db7d88009dd7d",
+    "contentSyncedAt": "2026-12-20T22:41:44.319Z",
+    "statsSyncedAt": "2026-12-20T22:41:44.319Z",
+    "upstreamSha": "732d7509dc32f0873b2f2701521ab394fc97bda2",
     "counts": {
-      "main": 1402,
-      "game": 248,
-      "programmer": 579,
-      "total": 2229
+      "main": 1408,
+      "game": 250,
+      "programmer": 580,
+      "total": 2238
     }
   },
   "main": [
+    {
+      "slug": "319f2880a3bd",
+      "board": "main",
+      "name": "超慢跑节奏",
+      "intro": "0.53MB 的超慢跑节拍器，180 步频可调、锁屏不断声、跑完自动记录看日历，离线无广告不注册，数据只存手机本地",
+      "introMarkdown": "0.53MB 的超慢跑节拍器，180 步频可调、锁屏不断声、跑完自动记录看日历，离线无广告不注册，数据只存手机本地 - [更多介绍](https://japps.loc.cc/#slowjogging)",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://appgallery.huawei.com/app/detail?id=com.j.slowjogging",
+      "author": "borrrrring",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/borrrrring"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f83bafb69f41",
+      "board": "main",
+      "name": "格星仔舒尔特",
+      "intro": "舒尔特方格专注力训练，多种规格计时挑战、记录进步曲线，离线无广告不注册",
+      "introMarkdown": "舒尔特方格专注力训练，多种规格计时挑战、记录进步曲线，离线无广告不注册 - [更多介绍](https://japps.loc.cc/#flashbrain)",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://appgallery.huawei.com/app/detail?id=com.j.flashbrain",
+      "author": "borrrrring",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/borrrrring"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "181c35204123",
+      "board": "main",
+      "name": "温故闪卡",
+      "intro": "间隔重复闪卡背诵，自己建卡组按遗忘曲线复习，离线无广告不注册，数据只存手机本地",
+      "introMarkdown": "间隔重复闪卡背诵，自己建卡组按遗忘曲线复习，离线无广告不注册，数据只存手机本地 - [更多介绍](https://japps.loc.cc/#wencue)",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://appgallery.huawei.com/app/detail?id=com.j.wencue",
+      "author": "borrrrring",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/borrrrring"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ee6360812be2",
+      "board": "main",
+      "name": "FreeAIGenerator.ai",
+      "intro": "免费 AI 图片生成器，打开浏览器即可在线生成图片，无需注册登录，支持中文界面与多种模型",
+      "introMarkdown": "免费 AI 图片生成器，打开浏览器即可在线生成图片，无需注册登录，支持中文界面与多种模型",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://freeaigenerator.ai/zh-CN/ai-image-generator-no-signup/",
+      "author": "FreeAIGenerator.ai",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/YAN555999"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b4765405b2fc",
+      "board": "main",
+      "name": "80 转 60 风道尺寸核对",
+      "intro": "把 80 mm 风扇换成 60 mm 时，输入两端孔距、中心偏移和机箱净高度，检查孔位能否对应 X6 转接件的四种安装方向，算出扣除转接件本体后剩余的高度；免费离线网页，附 A4 等比例孔位纸样，页面另列可选的付费模型",
+      "introMarkdown": "把 80 mm 风扇换成 60 mm 时，输入两端孔距、中心偏移和机箱净高度，检查孔位能否对应 X6 转接件的四种安装方向，算出扣除转接件本体后剩余的高度；免费离线网页，附 A4 等比例孔位纸样，页面另列可选的付费模型 - [下载试配包](https://gist.github.com/superbigtomato/7e7edc2a951f07508967451ff4fd5019/archive/HEAD.zip)",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://gist.github.com/superbigtomato/7e7edc2a951f07508967451ff4fd5019",
+      "author": "智核工坊",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/superbigtomato"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f176e96196b9",
+      "board": "main",
+      "name": "Ace Data Cloud Studio",
+      "intro": "在浏览器用已有商品照片试做菜单海报，配置品牌子站后可让客户带着自己的照片试用，生成按用量计费",
+      "introMarkdown": "在浏览器用已有商品照片试做菜单海报，配置品牌子站后可让客户带着自己的照片试用，生成按用量计费 - [中文案例](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-studio-poster-workflow.mdx)",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://studio.acedata.cloud/",
+      "author": "Ace Data Cloud",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/AceDataCloud"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "e0d39bd88709",
       "board": "main",
@@ -26506,6 +26620,44 @@
   ],
   "game": [
     {
+      "slug": "030829154d7b",
+      "board": "game",
+      "name": "迷你数独",
+      "intro": "极简数独，打开就能玩、自动存档续玩，离线无广告不注册",
+      "introMarkdown": "极简数独，打开就能玩、自动存档续玩，离线无广告不注册 - [更多介绍](https://japps.loc.cc/#minisudoku)",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://appgallery.huawei.com/app/detail?id=com.j.minisudoku",
+      "author": "borrrrring",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/borrrrring"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "0fe22167d4d6",
+      "board": "game",
+      "name": "命运军团 Fate Legion",
+      "intro": "浏览器里玩的单人肉鸽自走棋，在 Playgama 上玩，国内可以打开；不用匹配和注册，一局十几分钟；酒馆招募英雄、阵营羁绊、站位光环、Boss 战和无尽模式，像素奇幻画风，手机电脑都能玩；免费、含广告，游戏内中英等 5 种语言（Playgama 页面为英文）；像素画由 AI 辅助编写的代码绘制，代码和文字也由 AI 辅助编写",
+      "introMarkdown": "浏览器里玩的单人肉鸽自走棋，在 Playgama 上玩，国内可以打开；不用匹配和注册，一局十几分钟；酒馆招募英雄、阵营羁绊、站位光环、Boss 战和无尽模式，像素奇幻画风，手机电脑都能玩；免费、含广告，游戏内中英等 5 种语言（Playgama 页面为英文）；像素画由 AI 辅助编写的代码绘制，代码和文字也由 AI 辅助编写",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://playgama.ai/play/bekt2bnfo3rbgc?ref=1c7",
+      "author": "iCodeWoods",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/iCodeWoodsGames"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "f535e2c563ea",
       "board": "game",
       "name": "Smartest Contry",
@@ -31105,6 +31257,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "8b2dd5562a9d",
+      "board": "programmer",
+      "name": "BoxZ Office",
+      "intro": "AI 编程工具协作 Mac App，让 Claude Code、Codex、OpenCode、Pi、Antigravity、DeepSeek Harness 互相写信派活，一张图看谁在做什么、用了多少 token，额度用完时把岗位交给另一个工具接着干，窗口和账号都用原来的，免费开源",
+      "introMarkdown": "AI 编程工具协作 Mac App，让 Claude Code、Codex、OpenCode、Pi、Antigravity、DeepSeek Harness 互相写信派活，一张图看谁在做什么、用了多少 token，额度用完时把岗位交给另一个工具接着干，窗口和账号都用原来的，免费开源 - [更多介绍](https://github.com/Atomheart-Father/BOXZ-Office)",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://boxzstudio.xyz/projects/boxz-office/",
+      "author": "Atomheart-Father",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/Atomheart-Father"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "87b1c6466213",
       "board": "programmer",
