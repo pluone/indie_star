@@ -1,16 +1,111 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-19T23:41:25.103Z",
-    "statsSyncedAt": "2026-12-19T23:41:25.103Z",
-    "upstreamSha": "4e7ccc2573c6acf15ca87c24e3de5828df7095fd",
+    "contentSyncedAt": "2026-12-20T01:46:36.541Z",
+    "statsSyncedAt": "2026-12-20T01:46:36.541Z",
+    "upstreamSha": "3d6e0bd2d4f1b890c6a40a0ae35a1f696925c36e",
     "counts": {
-      "main": 1408,
-      "game": 243,
-      "programmer": 570,
-      "total": 2221
+      "main": 1413,
+      "game": 244,
+      "programmer": 571,
+      "total": 2228
     }
   },
   "main": [
+    {
+      "slug": "3819e787144e",
+      "board": "main",
+      "name": "Editorial Doc Studio",
+      "intro": "在线年终汇报与出版级图表工作台，内置 4 套无 AI 味色盘，浏览器本地免费导出 300 DPI PNG、16:9 PPTX 与带公式 Excel，配套 MIT 开源 MCP Server",
+      "introMarkdown": "在线年终汇报与出版级图表工作台，内置 4 套无 AI 味色盘，浏览器本地免费导出 300 DPI PNG、16:9 PPTX 与带公式 Excel，配套 MIT 开源 MCP Server - [开源仓库](https://github.com/taibaosen/editorial-doc-mcp)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://taibaosen.github.io/editorial-doc-mcp/",
+      "author": "taibaosen",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/taibaosen"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "0e459dc9b548",
+      "board": "main",
+      "name": "EHS 年终汇报工作台 2026",
+      "intro": "企业安全环保工程师免费工具，纯本地核算 TRIR/LTIR/隐患闭环率与 LEC 四色风险矩阵，一键导出述职 PPTX 和动态公式 Excel 台账",
+      "introMarkdown": "企业安全环保工程师免费工具，纯本地核算 TRIR/LTIR/隐患闭环率与 LEC 四色风险矩阵，一键导出述职 PPTX 和动态公式 Excel 台账 - [开源仓库](https://github.com/taibaosen/ehs-yearend-studio)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://taibaosen.github.io/ehs-yearend-studio/",
+      "author": "taibaosen",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/taibaosen"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c4d422b94e41",
+      "board": "main",
+      "name": "2026 年终奖个税优化器",
+      "intro": "年终奖个税全局最优拆分计算器，对比单独计税、合并计税与最优拆分并可视化 6 大多发少拿断崖盲区，浏览器本地处理无需注册",
+      "introMarkdown": "年终奖个税全局最优拆分计算器，对比单独计税、合并计税与最优拆分并可视化 6 大多发少拿断崖盲区，浏览器本地处理无需注册 - [开源仓库](https://github.com/taibaosen/yearend-bonus-tax-optimizer)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://taibaosen.github.io/yearend-bonus-tax-optimizer/",
+      "author": "taibaosen",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/taibaosen"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8ff0be160017",
+      "board": "main",
+      "name": "满堂彩",
+      "intro": "离线年会抽奖工具，按人数打印双联券或粘贴名单，支持主持人与观众分屏、缺席补抽和打印签收单，网页可用示例号码免费试抽，电脑离线版一次购买 9.90 元",
+      "introMarkdown": "离线年会抽奖工具，按人数打印双联券或粘贴名单，支持主持人与观众分屏、缺席补抽和打印签收单，网页可用示例号码免费试抽，电脑离线版一次购买 9.90 元",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://mantangcai.sassythistle16.chatgpt.site/",
+      "author": "满堂彩",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zhanghonglinhust-png"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "0eb239776d03",
+      "board": "main",
+      "name": "IDCD",
+      "intro": "在浏览器里输入网址，对比各地的 Ping 延迟、DNS 解析、网页响应和 SSL 证书，排查为什么部分地区打不开，也能为网站和 API 设置定时监控与异常提醒",
+      "introMarkdown": "在浏览器里输入网址，对比各地的 Ping 延迟、DNS 解析、网页响应和 SSL 证书，排查为什么部分地区打不开，也能为网站和 API 设置定时监控与异常提醒",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://www.idcd.com/zh",
+      "author": "kitesky",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kitesky"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "611561699e66",
       "board": "main",
@@ -26620,6 +26715,25 @@
   ],
   "game": [
     {
+      "slug": "e1814f7784ef",
+      "board": "game",
+      "name": "Color Matching Game",
+      "intro": "网页调色谜题，用调色刀混合颜料，按与目标色的相似度得分，支持每日同题、五色挑战和自定义色卡，可把题目发给好友比拼，手机和桌面浏览器直接玩（免费）",
+      "introMarkdown": "网页调色谜题，用调色刀混合颜料，按与目标色的相似度得分，支持每日同题、五色挑战和自定义色卡，可把题目发给好友比拼，手机和桌面浏览器直接玩（免费）",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://colormatchinggame.app/?utm_source=github",
+      "author": "littlePig",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/littlePig-zzf"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "3d556274ecfd",
       "board": "game",
       "name": "三国·天下弈",
@@ -31129,6 +31243,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "67c555616216",
+      "board": "programmer",
+      "name": "听潮 Tingchao",
+      "intro": "免费开源的 Mac 菜单栏应用，等 Codex 跑测试时，当前对话的回复逐句浮在海面上，任务结束时日出，多屏只在一块屏幕显示文字，其他屏幕留给风景",
+      "introMarkdown": "免费开源的 Mac 菜单栏应用，等 Codex 跑测试时，当前对话的回复逐句浮在海面上，任务结束时日出，多屏只在一块屏幕显示文字，其他屏幕留给风景 - [开源仓库](https://github.com/seeyouwzy-sketch/tingchao)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://tingchao.space.mcode.cn/",
+      "author": "seeyouwzy-sketch",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/seeyouwzy-sketch"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "ea2f4471a9de",
       "board": "programmer",
