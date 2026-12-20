@@ -1,16 +1,111 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-20T10:41:31.324Z",
-    "statsSyncedAt": "2026-12-20T10:41:31.324Z",
-    "upstreamSha": "54585d7263760b9caeca2ca3702eea49fa90d083",
+    "contentSyncedAt": "2026-12-20T14:06:15.248Z",
+    "statsSyncedAt": "2026-12-20T14:06:15.248Z",
+    "upstreamSha": "e7b3299a0fd36873aaba227e80c999055c4930a7",
     "counts": {
-      "main": 1389,
-      "game": 247,
-      "programmer": 577,
-      "total": 2213
+      "main": 1394,
+      "game": 248,
+      "programmer": 578,
+      "total": 2220
     }
   },
   "main": [
+    {
+      "slug": "5bd28da61cb7",
+      "board": "main",
+      "name": "逐单核对",
+      "intro": "网店对账工具，在浏览器本地按订单号比对两张表，找出多结、少结、单边记录和重复单，标出原表行号并导出差异。免费版每表 300 行，另有付费版，Codex 辅助开发",
+      "introMarkdown": "网店对账工具，在浏览器本地按订单号比对两张表，找出多结、少结、单边记录和重复单，标出原表行号并导出差异。免费版每表 300 行，另有付费版，Codex 辅助开发",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://zhudan-ledger-26.choicecrumb65.chatgpt.site",
+      "author": "Heyian123",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Heyian123"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "aebcd9a8020d",
+      "board": "main",
+      "name": "改到哪",
+      "intro": "视频改稿工具，用旧版留言的时间找出新版中的同一幕，逐项核对后导出文字清单，免费版每次 4 条、每段 60 秒以内",
+      "introMarkdown": "视频改稿工具，用旧版留言的时间找出新版中的同一幕，逐项核对后导出文字清单，免费版每次 4 条、每段 60 秒以内 - [更多介绍](https://github.com/a88132100/RowReceipt/tree/main/docs/repoint)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://a88132100.github.io/RowReceipt/repoint/",
+      "author": "RowReceipt",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/a88132100"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "15cf05f756e5",
+      "board": "main",
+      "name": "補拍簿",
+      "intro": "施工照片整理工具，按点位核对施工前、中、后的照片，免费版可整理 3 个点位、打印补拍单并下载 Word 报告",
+      "introMarkdown": "施工照片整理工具，按点位核对施工前、中、后的照片，免费版可整理 3 个点位、打印补拍单并下载 Word 报告 - [更多介绍](https://a88132100.github.io/RowReceipt/bupai/48/)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://a88132100.github.io/RowReceipt/bupai/",
+      "author": "RowReceipt",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/a88132100"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e1e49caa228a",
+      "board": "main",
+      "name": "LearnFlow AI",
+      "intro": "面向大学生与考研党的交互式 AI 理科学习工作台，内置 2D 动态活板书、A4 考前速查册与 FSRS 复习",
+      "introMarkdown": "面向大学生与考研党的交互式 AI 理科学习工作台，内置 2D 动态活板书、A4 考前速查册与 FSRS 复习 - [免登录理科微实验台](https://learn.sqzai.top/lab)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://learn.sqzai.top",
+      "author": "Lucas67stark",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/Lucas67stark"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "468d4702a02b",
+      "board": "main",
+      "name": "分类淘",
+      "intro": "购物优惠券与返利信息 App，供用户浏览商品及优惠信息",
+      "introMarkdown": "购物优惠券与返利信息 App，供用户浏览商品及优惠信息",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://apps.apple.com/cn/app/id1441423349",
+      "author": "youxingge",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/youxingge"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "0f2aa53ed7c6",
       "board": "main",
@@ -26264,6 +26359,25 @@
   ],
   "game": [
     {
+      "slug": "f535e2c563ea",
+      "board": "game",
+      "name": "Smartest Contry",
+      "intro": "全球在线答题竞技小测试",
+      "introMarkdown": "全球在线答题竞技小测试",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "http://smartest-country.com/",
+      "author": "JiYe",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/chenminjie24"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "5f0d35c68f95",
       "board": "game",
       "name": "西湖飞车 · 多人联机",
@@ -30845,11 +30959,25 @@
   ],
   "programmer": [
     {
+      "slug": "f350c566a019",
+      "board": "programmer",
+      "name": "WorkLoop",
+      "intro": "AI 任务交接 Skill，可在 Codex CLI 用 /goal 拆分制作和验收步骤，改稿时可撤销单项任务并拒收迟到的旧结果。需 Python 3.10+ 和兼容宿主，模型、调度和飞书另配，当前版本 9.90 元买断。",
+      "introMarkdown": "AI 任务交接 Skill，可在 Codex CLI 用 `/goal` 拆分制作和验收步骤，改稿时可撤销单项任务并拒收迟到的旧结果。需 Python 3.10+ 和兼容宿主，模型、调度和飞书另配，当前版本 9.90 元买断。",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000217889268&merchantId=2088622216716821",
+      "author": "一人工作室",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "5d61826788b7",
       "board": "programmer",
       "name": "随造社区版",
-      "intro": "用自然语言制作和修改轻应用。正在开发的语音账本能把一句话拆成多笔开销，核对后再保存。Android 增强版（X）提供实验功能，装好引擎和模型后，轻应用可在运行时调用手机上的语音识别和语言模型",
-      "introMarkdown": "用自然语言制作和修改轻应用。正在开发的语音账本能把一句话拆成多笔开销，核对后再保存。Android 增强版（X）提供实验功能，装好引擎和模型后，轻应用可在运行时调用手机上的语音识别和语言模型 - [版本说明](https://github.com/Sepzok/sepzok/blob/main/pocket-system/docs/DISTRIBUTION.md#android-oss-x-sideload)",
+      "intro": "开源的 App 开发工具。装上 Android 增强版，一部手机就能用自然语言开发 App，边试边改，打包成独立 APK 并安装使用。自己做的 App 还能内置端侧 AI，调用本机的语音识别模型和语言模型（实验功能，需另装引擎和模型）",
+      "introMarkdown": "开源的 App 开发工具。装上 Android 增强版，一部手机就能用自然语言开发 App，边试边改，打包成独立 APK 并安装使用。自己做的 App 还能内置端侧 AI，调用本机的语音识别模型和语言模型（实验功能，需另装引擎和模型） - [版本说明](https://github.com/Sepzok/sepzok/blob/main/pocket-system/docs/DISTRIBUTION.md#android-oss-x-sideload)",
       "status": "live",
       "date": "2026-12-20",
       "url": "https://github.com/Sepzok/sepzok",
