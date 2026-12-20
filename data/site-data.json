@@ -1,16 +1,73 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-20T14:06:15.248Z",
-    "statsSyncedAt": "2026-12-20T14:06:15.248Z",
-    "upstreamSha": "e7b3299a0fd36873aaba227e80c999055c4930a7",
+    "contentSyncedAt": "2026-12-20T16:21:33.031Z",
+    "statsSyncedAt": "2026-12-20T16:21:33.031Z",
+    "upstreamSha": "af3e0f0d4c553f1252a956c07d1b45cb80d29c9b",
     "counts": {
-      "main": 1394,
+      "main": 1397,
       "game": 248,
-      "programmer": 578,
-      "total": 2220
+      "programmer": 579,
+      "total": 2224
     }
   },
   "main": [
+    {
+      "slug": "e0d39bd88709",
+      "board": "main",
+      "name": "CivicsTutor",
+      "intro": "美国公民入籍考试双语备考网站，覆盖 2025 版 128 题与 2008 版 100 题、5 位美国邮编查当地官员和 50 句读写听写，支持中文等 17 种语言，题库免费无广告（可选 Pro 语音练习），开源 CC0 题库",
+      "introMarkdown": "美国公民入籍考试双语备考网站，覆盖 2025 版 128 题与 2008 版 100 题、5 位美国邮编查当地官员和 50 句读写听写，支持中文等 17 种语言，题库免费无广告（可选 Pro 语音练习），开源 CC0 题库 - [开源数据集](https://github.com/ByKite/uscis-civics-test-dataset)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://civicstutor.com/zh-Hans",
+      "author": "ByKite",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ByKite"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "01ba4b7f5bff",
+      "board": "main",
+      "name": "ExtCrate",
+      "intro": "Chrome 与 Edge Manifest V3 扩展权限查询目录，已审查 512 款扩展的宿主访问范围与数据去向，附不适合场景说明和浏览器本地 .crx/.zip 权限检测器，免费无 Cookie 追踪",
+      "introMarkdown": "Chrome 与 Edge Manifest V3 扩展权限查询目录，已审查 512 款扩展的宿主访问范围与数据去向，附不适合场景说明和浏览器本地 `.crx`/`.zip` 权限检测器，免费无 Cookie 追踪",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://extcrate.com/zh-cn/",
+      "author": "ByKite",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ByKite"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "62722518c55a",
+      "board": "main",
+      "name": "Shelfup",
+      "intro": "搜索与 AI 可见度检查工具，分析网站和 iOS App 在 Google 与 ChatGPT、Perplexity、Gemini、Claude、DeepSeek、Qwen 等 AI 回答中的表现，支持与最多两个竞品对比并给出改进建议，可按全球、中国大陆、日本和韩国市场检查，提供免费单页检查",
+      "introMarkdown": "搜索与 AI 可见度检查工具，分析网站和 iOS App 在 Google 与 ChatGPT、Perplexity、Gemini、Claude、DeepSeek、Qwen 等 AI 回答中的表现，支持与最多两个竞品对比并给出改进建议，可按全球、中国大陆、日本和韩国市场检查，提供免费单页检查",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://shelfup.fyi/",
+      "author": "A1ecJ",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/A1ecJ"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "5bd28da61cb7",
       "board": "main",
@@ -30958,6 +31015,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "87b1c6466213",
+      "board": "programmer",
+      "name": "DataToll",
+      "intro": "商业数据实时 API 与远程 MCP 网关，免注册免 API Key，一条 URL 或 npx -y datatoll-mcp 接入查询 Google Ads 广告、四大 ATS 职位、Shopify 商品、YouTube 字幕、应用评论、Google 专利、Telegram 频道和英国公司注册记录",
+      "introMarkdown": "商业数据实时 API 与远程 MCP 网关，免注册免 API Key，一条 URL 或 `npx -y datatoll-mcp` 接入查询 Google Ads 广告、四大 ATS 职位、Shopify 商品、YouTube 字幕、应用评论、Google 专利、Telegram 频道和英国公司注册记录 - [开源仓库](https://github.com/ByKite/datatoll-mcp)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://datatoll.app/zh",
+      "author": "ByKite",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ByKite"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "f350c566a019",
       "board": "programmer",
