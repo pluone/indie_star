@@ -1,16 +1,158 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-20T04:41:32.173Z",
-    "statsSyncedAt": "2026-12-20T04:41:32.173Z",
-    "upstreamSha": "97511705840bc1cfa67c8c23fc715fae27fcd66a",
+    "contentSyncedAt": "2026-12-20T06:56:25.310Z",
+    "statsSyncedAt": "2026-12-20T06:56:25.310Z",
+    "upstreamSha": "6ed1c7d52cf4d41210866eac2bd496d9d2b96f30",
     "counts": {
-      "main": 1416,
-      "game": 244,
-      "programmer": 574,
-      "total": 2234
+      "main": 1413,
+      "game": 245,
+      "programmer": 575,
+      "total": 2233
     }
   },
   "main": [
+    {
+      "slug": "c4a35469fd33",
+      "board": "main",
+      "name": "搬完没",
+      "intro": "离线文件夹核对工具，拷完照片或视频后按内容找出改名文件、少拷的副本和同名改动，基础版可免费导出 CSV，无需上传文件",
+      "introMarkdown": "离线文件夹核对工具，拷完照片或视频后按内容找出改名文件、少拷的副本和同名改动，基础版可免费导出 CSV，无需上传文件",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://github.com/holyeng/banwanmei",
+      "author": "Mouren",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/holyeng"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "acbd4aa988be",
+      "board": "main",
+      "name": "选款册",
+      "intro": "批发报价单和无价图册制作工具，粘贴 Excel 或 WPS 商品表，按货号配图，一次最多排 60 款，换客户可按折扣重新报价，网页可试排 6 款，Windows 离线版 79 元买断",
+      "introMarkdown": "批发报价单和无价图册制作工具，粘贴 Excel 或 WPS 商品表，按货号配图，一次最多排 60 款，换客户可按折扣重新报价，网页可试排 6 款，Windows 离线版 79 元买断",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://paperdesk-studio.axjblyc.chatgpt.site/",
+      "author": "纸上小铺",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2e1a16041e64",
+      "board": "main",
+      "name": "紫微星笺",
+      "intro": "紫微斗数文化娱乐工具，用生日和时辰生成山水主星卡，支持十二宫趣读和双人互动，生辰留在本机，网页可看样张，Windows 离线版 19.90 元买断",
+      "introMarkdown": "紫微斗数文化娱乐工具，用生日和时辰生成山水主星卡，支持十二宫趣读和双人互动，生辰留在本机，网页可看样张，Windows 离线版 19.90 元买断",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://paperdesk-studio.axjblyc.chatgpt.site/ziwei",
+      "author": "纸上小铺",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "fc4f42ae4c73",
+      "board": "main",
+      "name": "ReadHandwriting",
+      "intro": "面向 10–100 页手写草稿、连笔家书与扫描 PDF 的批量手写转可编辑 Word（.docx）工具，本地分页去重、潦草处显式标注 [unclear] 防胡编并支持对照原图复核，边缘图片 24 小时删除；免登录每日可免费预览 1 页，100 页一次买断 $9.90 无订阅",
+      "introMarkdown": "面向 10–100 页手写草稿、连笔家书与扫描 PDF 的批量手写转可编辑 Word（.docx）工具，本地分页去重、潦草处显式标注 `[unclear]` 防胡编并支持对照原图复核，边缘图片 24 小时删除；免登录每日可免费预览 1 页，100 页一次买断 $9.90 无订阅",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://readhandwriting.com/",
+      "author": "Avrinkong",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Avrinkong"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4484d011a54a",
+      "board": "main",
+      "name": "CineShot Studio",
+      "intro": "面向 Windows 与浏览器的开源 Screen Studio 替代方案，支持阻尼弹簧自动缩放、动态模糊、多轨道剪辑与纯本地 WebCodecs 60fps H.264 MP4/GIF 导出，免登录零上传打开即用",
+      "introMarkdown": "面向 Windows 与浏览器的开源 Screen Studio 替代方案，支持阻尼弹簧自动缩放、动态模糊、多轨道剪辑与纯本地 WebCodecs 60fps H.264 MP4/GIF 导出，免登录零上传打开即用 - [开源源码](https://github.com/ylty1516/cineshot-studio)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://jungal.live/studio/",
+      "author": "轻舟效率工坊",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ylty1516"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "79128a7f1696",
+      "board": "main",
+      "name": "AI Yearbook",
+      "intro": "离线年报生成器，在浏览器里导入 ChatGPT 导出包，生成十页带配乐的互动网页，可查看常发短句、活跃时段并保存海报",
+      "introMarkdown": "离线年报生成器，在浏览器里导入 ChatGPT 导出包，生成十页带配乐的互动网页，可查看常发短句、活跃时段并保存海报 - [更多介绍](https://flapflops3.github.io/AI-Yearbook/?lang=zh-CN)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://github.com/Flapflops3/AI-Yearbook",
+      "author": "Flapflops3",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Flapflops3"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4f9ad73c0ec6",
+      "board": "main",
+      "name": "vaw.app",
+      "intro": "在浏览器里试听同一段文字的不同声音，免注册每次可免费朗读 500 个字符，还能按章节制作有声书和编排双人对话",
+      "introMarkdown": "在浏览器里试听同一段文字的不同声音，免注册每次可免费朗读 500 个字符，还能按章节制作有声书和编排双人对话",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://vaw.app/",
+      "author": "weiyuan zhou",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ayithub"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "611561699e66",
+      "board": "main",
+      "name": "Dubelf",
+      "intro": "网页版视频编辑器，可在浏览器里编辑带字幕的视频，并添加英语或西班牙语配音",
+      "introMarkdown": "网页版视频编辑器，可在浏览器里编辑带字幕的视频，并添加英语或西班牙语配音",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://dubelf.com/",
+      "author": "weiyuan zhou",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ayithub"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "b8f22eb5083f",
       "board": "main",
@@ -158,25 +300,6 @@
         {
           "label": "GitHub",
           "url": "https://github.com/kitesky"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "611561699e66",
-      "board": "main",
-      "name": "Dubelf",
-      "intro": "网页版视频编辑器，可在浏览器里编辑带字幕的视频，并添加英语或西班牙语配音",
-      "introMarkdown": "网页版视频编辑器，可在浏览器里编辑带字幕的视频，并添加英语或西班牙语配音",
-      "status": "live",
-      "date": "2026-12-20",
-      "url": "https://dubelf.com/",
-      "author": "weiyuan zhou",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/ayithub"
         }
       ],
       "likes": 0,
@@ -26588,189 +26711,23 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "d4f53398ac85",
-      "board": "main",
-      "name": "余薪 Yuxin",
-      "intro": "实时计算今日入账、下班和节假日倒计时，无需账号，离线运行且数据只存本地",
-      "introMarkdown": "实时计算今日入账、下班和节假日倒计时，无需账号，离线运行且数据只存本地",
-      "status": "live",
-      "date": "2026-07-18",
-      "url": "https://wnma3mz.github.io/yuxin/",
-      "author": "wnma3mz",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/wnma3mz"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5e29014a45cd",
-      "board": "main",
-      "name": "Await (iOS)",
-      "intro": "小组件工坊，可以 DIY 任何小组件",
-      "introMarkdown": "小组件工坊，可以 DIY 任何小组件 - [更多介绍](https://awaitwidget.com)",
-      "status": "live",
-      "date": "2026-07-18",
-      "url": "https://apps.apple.com/cn/app/id6755678187",
-      "author": "猫弟",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/maundytime"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "bb1717fa2df2",
-      "board": "main",
-      "name": "Fullmira",
-      "intro": "AI 创作平台，整合 GPT、Claude、Gemini 等多个模型，同一界面完成文本、图像、视频和音频生成，内置 100+ 专用工具覆盖写作、图像编辑与视频制作",
-      "introMarkdown": "AI 创作平台，整合 GPT、Claude、Gemini 等多个模型，同一界面完成文本、图像、视频和音频生成，内置 100+ 专用工具覆盖写作、图像编辑与视频制作",
-      "status": "live",
-      "date": "2026-07-18",
-      "url": "https://fullmira.com/",
-      "author": "MattCraftsCode",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/MattCraftsCode"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c69c206a63ff",
-      "board": "main",
-      "name": "CreateFaceless",
-      "intro": "AI 不出镜 YouTube Shorts 一键生成工具，从脚本、画面、配音、字幕到封面和成片自动完成，无需剪辑经验",
-      "introMarkdown": "AI 不出镜 YouTube Shorts 一键生成工具，从脚本、画面、配音、字幕到封面和成片自动完成，无需剪辑经验",
-      "status": "live",
-      "date": "2026-07-18",
-      "url": "https://createfaceless.com/en",
-      "author": "Yana Li",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/woshiliyana"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8bdc7249ffb0",
-      "board": "main",
-      "name": "PawsLullaby",
-      "intro": "AI 宠物纪念创作工具，把宠物的故事和照片变成专属纪念歌、纪念视频和可以继续回复的信，可私密保存，也可分享给亲友",
-      "introMarkdown": "AI 宠物纪念创作工具，把宠物的故事和照片变成专属纪念歌、纪念视频和可以继续回复的信，可私密保存，也可分享给亲友",
-      "status": "live",
-      "date": "2026-07-18",
-      "url": "https://pawslullaby.com/en",
-      "author": "Yana Li",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/woshiliyana"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "836ae19f81ab",
-      "board": "main",
-      "name": "Jung Room",
-      "intro": "不是聊完即忘的 AI 聊天，基于荣格分析心理学，从一个梦、一种情绪或一段关系困惑开始，把反复出现的内在模式沉淀为会谈笔记和一张持续生长、由用户掌控的内在地图",
-      "introMarkdown": "不是聊完即忘的 AI 聊天，基于荣格分析心理学，从一个梦、一种情绪或一段关系困惑开始，把反复出现的内在模式沉淀为会谈笔记和一张持续生长、由用户掌控的内在地图",
-      "status": "live",
-      "date": "2026-07-18",
-      "url": "https://www.jungroom.com",
-      "author": "Yana Li",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/woshiliyana"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "92550041d63d",
-      "board": "main",
-      "name": "AgentHive",
-      "intro": "Windows 桌面版 AI 圆桌工作台，把业务问题丢给可配置的产品、市场、反方、总结 Agent 同场推演，自动输出结论、风险点和待验证假设，用于决策压测和证据整理（默认角色需自行安装并登录 Codex CLI / Claude Code CLI）",
-      "introMarkdown": "Windows 桌面版 AI 圆桌工作台，把业务问题丢给可配置的产品、市场、反方、总结 Agent 同场推演，自动输出结论、风险点和待验证假设，用于决策压测和证据整理（默认角色需自行安装并登录 Codex CLI / Claude Code CLI） - [查看仓库](https://github.com/EthanYoQ/AgentHive)",
-      "status": "live",
-      "date": "2026-07-18",
-      "url": "https://github.com/EthanYoQ/AgentHive/releases/latest",
-      "author": "EthanYoQ",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/EthanYoQ"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3578d8fb6247",
-      "board": "main",
-      "name": "CraftVis AI Photo Editor",
-      "intro": "AI 图片工具，用简单文字生成图片、修改图片、优化产品图、制作广告素材和社媒视觉内容",
-      "introMarkdown": "AI 图片工具，用简单文字生成图片、修改图片、优化产品图、制作广告素材和社媒视觉内容",
-      "status": "live",
-      "date": "2026-07-18",
-      "url": "https://craftvis.com",
-      "author": "Jerry",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jerrycodelife"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e793e7f2ea96",
-      "board": "main",
-      "name": "寇泰凌工具站",
-      "intro": "常用工具一站打包，持续更新中",
-      "introMarkdown": "常用工具一站打包，持续更新中",
-      "status": "live",
-      "date": "2026-07-18",
-      "url": "https://www.ctan0.top/",
-      "author": "ctan0",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a08551c8fd5b",
-      "board": "main",
-      "name": "ImageToSTL.online",
-      "intro": "免费 PNG/JPG 转 STL 在线工具，浏览器本地生成可 3D 打印模型，支持 logo 挤出、浮雕、lithophane 与钥匙扣，无需注册",
-      "introMarkdown": "免费 PNG/JPG 转 STL 在线工具，浏览器本地生成可 3D 打印模型，支持 logo 挤出、浮雕、lithophane 与钥匙扣，无需注册",
-      "status": "live",
-      "date": "2026-07-18",
-      "url": "https://imagetostl.online/",
-      "author": "Voor AI",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "7c795575618b",
+      "board": "game",
+      "name": "深圳模拟器 Online",
+      "intro": "3D 多人城市网页游戏，从深圳湾出发，沿深南大道开车接单，和朋友去蛇口海上世界看夜间喷泉",
+      "introMarkdown": "3D 多人城市网页游戏，从深圳湾出发，沿深南大道开车接单，和朋友去蛇口海上世界看夜间喷泉 - [新手指南](https://shenzhen.seanyxie.com/guide)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://shenzhen.seanyxie.com/",
+      "author": "知悦游戏",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "e1814f7784ef",
       "board": "game",
@@ -31301,6 +31258,44 @@
   ],
   "programmer": [
     {
+      "slug": "d25812792c39",
+      "board": "programmer",
+      "name": "WebShield Pro",
+      "intro": "面向 Python 与 Next.js/TypeScript 网站的白武士防 AI 黑客离线符号污点审计与全球隐私合规套件，在 OWASP BenchmarkPython (1,230 用例) 取得 #1 排名 (F1 91.3%)，纯本地零入侵检测 SQL/SSRF/RCE 漏洞、前端 Bundle 密钥泄露与裸奔 LLM 接口，一键生成 Cloudflare 防 AI WAF 规则、Nginx/Vercel 安全头与 GDPR/香港私隐条例合规报告（核心 MIT 开源，提供浏览器免费评级器）",
+      "introMarkdown": "面向 Python 与 Next.js/TypeScript 网站的白武士防 AI 黑客离线符号污点审计与全球隐私合规套件，在 OWASP BenchmarkPython (1,230 用例) 取得 #1 排名 (F1 91.3%)，纯本地零入侵检测 SQL/SSRF/RCE 漏洞、前端 Bundle 密钥泄露与裸奔 LLM 接口，一键生成 Cloudflare 防 AI WAF 规则、Nginx/Vercel 安全头与 GDPR/香港私隐条例合规报告（核心 MIT 开源，提供浏览器免费评级器） - [开源仓库](https://github.com/dekantechnologies/webshield-pro)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://dekantechnologies.github.io/webshield-pro/",
+      "author": "Dekan Technologies",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dekantechnologies"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c1f075c0654d",
+      "board": "programmer",
+      "name": "AgentGuard Pro",
+      "intro": "AI 编程 Agent 离线账单优化与密钥防漏工具，纯本地 80 ms 扫描 Claude Code、Cursor、Cline 与 MCP 会话日志定位未命中缓存税与工具重试循环，自动生成 CLAUDE.md / .cursorrules 省钱补丁并通过 PreToolUse 钩子拦截 API Key 外泄与高危命令，提供浏览器免登录本地免费测算器（核心 MIT 开源，团队 CI 包另售）",
+      "introMarkdown": "AI 编程 Agent 离线账单优化与密钥防漏工具，纯本地 80 ms 扫描 Claude Code、Cursor、Cline 与 MCP 会话日志定位未命中缓存税与工具重试循环，自动生成 `CLAUDE.md` / `.cursorrules` 省钱补丁并通过 `PreToolUse` 钩子拦截 API Key 外泄与高危命令，提供浏览器免登录本地免费测算器（核心 MIT 开源，团队 CI 包另售） - [开源仓库](https://github.com/dekantechnologies/agentguard-pro)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://dekantechnologies.github.io/agentguard-pro/",
+      "author": "Dekan Technologies",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dekantechnologies"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "62bacd3d6a2e",
       "board": "programmer",
       "name": "Fruit bot",
@@ -31323,8 +31318,8 @@
       "slug": "0596bb6019e5",
       "board": "programmer",
       "name": "rfrp",
-      "intro": "开源内网穿透工具，可以保留原有 frps，只在一台内网设备上换用 Rust 客户端，也可以保留 frpc 单独替换网关。内置仪表盘可按端口查看连接和流量",
-      "introMarkdown": "开源内网穿透工具，可以保留原有 frps，只在一台内网设备上换用 Rust 客户端，也可以保留 frpc 单独替换网关。内置仪表盘可按端口查看连接和流量 - [中文文档](https://github.com/HuChengSheng/rfrp/blob/main/README_zh.md)",
+      "intro": "高性能内网穿透工具，用 Rust 重写 frp 核心功能，兼容模式支持与 frp 混合部署，原生模式优化传输性能与安全性，支持自动压缩、多用户管理和实时流量监控",
+      "introMarkdown": "高性能内网穿透工具，用 Rust 重写 frp 核心功能，兼容模式支持与 frp 混合部署，原生模式优化传输性能与安全性，支持自动压缩、多用户管理和实时流量监控 - [中文文档](https://github.com/HuChengSheng/rfrp/blob/main/README_zh.md)",
       "status": "live",
       "date": "2026-12-20",
       "url": "https://github.com/HuChengSheng/rfrp",
@@ -31333,25 +31328,6 @@
         {
           "label": "GitHub",
           "url": "https://github.com/HuChengSheng"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c1f075c0654d",
-      "board": "programmer",
-      "name": "AgentGuard Pro",
-      "intro": "AI 编程 Agent 离线账单优化与密钥防漏工具，纯本地 80 ms 扫描 Claude Code、Cursor、Cline 与 MCP 会话日志定位未命中缓存税与工具重试循环，自动生成 CLAUDE.md / .cursorrules 省钱补丁并通过 PreToolUse 钩子拦截 API Key 外泄与高危命令，提供浏览器免登录本地免费测算器（核心 MIT 开源，团队 CI 包另售）",
-      "introMarkdown": "AI 编程 Agent 离线账单优化与密钥防漏工具，纯本地 80 ms 扫描 Claude Code、Cursor、Cline 与 MCP 会话日志定位未命中缓存税与工具重试循环，自动生成 `CLAUDE.md` / `.cursorrules` 省钱补丁并通过 `PreToolUse` 钩子拦截 API Key 外泄与高危命令，提供浏览器免登录本地免费测算器（核心 MIT 开源，团队 CI 包另售） - [开源仓库](https://github.com/dekantechnologies/agentguard-pro)",
-      "status": "live",
-      "date": "2026-12-20",
-      "url": "https://dekantechnologies.github.io/agentguard-pro/",
-      "author": "Dekan Technologies",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/dekantechnologies"
         }
       ],
       "likes": 0,
