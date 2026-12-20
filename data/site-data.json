@@ -1,16 +1,168 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-20T06:56:25.310Z",
-    "statsSyncedAt": "2026-12-20T06:56:25.310Z",
-    "upstreamSha": "6ed1c7d52cf4d41210866eac2bd496d9d2b96f30",
+    "contentSyncedAt": "2026-12-20T10:41:31.324Z",
+    "statsSyncedAt": "2026-12-20T10:41:31.324Z",
+    "upstreamSha": "54585d7263760b9caeca2ca3702eea49fa90d083",
     "counts": {
-      "main": 1413,
-      "game": 245,
-      "programmer": 575,
-      "total": 2233
+      "main": 1389,
+      "game": 247,
+      "programmer": 577,
+      "total": 2213
     }
   },
   "main": [
+    {
+      "slug": "0f2aa53ed7c6",
+      "board": "main",
+      "name": "图文店报价单",
+      "intro": "喷绘写真报价工具，最低计价面积可按张或整行起算，安装费可按件另计，在 Windows 上离线打印或存为 PDF，Codex 辅助开发，19.90 元一次购买",
+      "introMarkdown": "喷绘写真报价工具，最低计价面积可按张或整行起算，安装费可按件另计，在 Windows 上离线打印或存为 PDF，Codex 辅助开发，19.90 元一次购买",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://xiaostarfire.com/creators/lightdesk-tools/products/pdf/",
+      "author": "轻量办公工具箱",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/q352814890-stack"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3fe16ece6ed7",
+      "board": "main",
+      "name": "Excel 订单合并与去重",
+      "intro": "把最多 3 张同结构订单表合成一份核对报告，同号同额只算一次，同号不同额单列并标出原行号，Windows 离线使用，Codex 辅助开发，9.90 元一次购买",
+      "introMarkdown": "把最多 3 张同结构订单表合成一份核对报告，同号同额只算一次，同号不同额单列并标出原行号，Windows 离线使用，Codex 辅助开发，9.90 元一次购买",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://xiaostarfire.com/creators/lightdesk-tools/products/excel/",
+      "author": "轻量办公工具箱",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/q352814890-stack"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4f51a553786d",
+      "board": "main",
+      "name": "商品图片批处理",
+      "intro": "商品主图制作工具，一批最多 30 张，可选白底留边或居中裁切，加店名水印后在 Windows 上离线打包成方形 JPG，Codex 辅助开发，9.90 元一次购买",
+      "introMarkdown": "商品主图制作工具，一批最多 30 张，可选白底留边或居中裁切，加店名水印后在 Windows 上离线打包成方形 JPG，Codex 辅助开发，9.90 元一次购买",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://xiaostarfire.com/creators/lightdesk-tools/products/squarephoto/",
+      "author": "轻量办公工具箱",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/q352814890-stack"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d3f170a98e18",
+      "board": "main",
+      "name": "A4 商品价签排版",
+      "intro": "从 Excel 或 WPS 粘贴商品清单，半张标签纸也能指定起印格，支持 3 种尺寸，每批最多 300 张，Windows 离线打印，Codex 辅助开发，9.90 元一次购买",
+      "introMarkdown": "从 Excel 或 WPS 粘贴商品清单，半张标签纸也能指定起印格，支持 3 种尺寸，每批最多 300 张，Windows 离线打印，Codex 辅助开发，9.90 元一次购买",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://xiaostarfire.com/creators/lightdesk-tools/products/a4labels/",
+      "author": "轻量办公工具箱",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/q352814890-stack"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b3690f4e846f",
+      "board": "main",
+      "name": "电商单品利润试算",
+      "intro": "单件订单定价工具，计入运费、投放、平台费和全额退货损耗，在 Windows 上离线比较两套方案的保本标价与投放上限，Codex 辅助开发，9.90 元一次购买",
+      "introMarkdown": "单件订单定价工具，计入运费、投放、平台费和全额退货损耗，在 Windows 上离线比较两套方案的保本标价与投放上限，Codex 辅助开发，9.90 元一次购买",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://xiaostarfire.com/creators/lightdesk-tools/products/itemmargin/",
+      "author": "轻量办公工具箱",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/q352814890-stack"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "39605cdc3c6f",
+      "board": "main",
+      "name": "AI 投研家园",
+      "intro": "对话式投研 Agent，查数据、找 Skill、建 Skill；一站接入 520+ 个体系内 Skill、2.3 万+ 全球 Skill、70+ 个数据集与 1000 万+ 指标，支持 MCP 接入，已列入官方 MCP Registry",
+      "introMarkdown": "对话式投研 Agent，查数据、找 Skill、建 Skill；一站接入 520+ 个体系内 Skill、2.3 万+ 全球 Skill、70+ 个数据集与 1000 万+ 指标，支持 MCP 接入，已列入官方 MCP Registry",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://ai.researches.cn",
+      "author": "叶青",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/timyefi"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e30197ce18f8",
+      "board": "main",
+      "name": "Number Tells",
+      "intro": "从你书写数字的方式猜你是什么地区的人",
+      "introMarkdown": "从你书写数字的方式猜你是什么地区的人",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://number-tells.com/",
+      "author": "JiYe",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/chenminjie24"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "92dc4918b785",
+      "board": "main",
+      "name": "山隐观 · 山中笺集",
+      "intro": "免费民俗工具集，按春节查生肖、按立春排年柱，交节当天时辰不详时可对照两组结果，另有七个离线 AI 技能",
+      "introMarkdown": "免费民俗工具集，按春节查生肖、按立春排年柱，交节当天时辰不详时可对照两组结果，另有七个离线 AI 技能 - [开源仓库](https://github.com/East-ES/shanyin-skills)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://x-taoism.com/",
+      "author": "山隐观团队",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/East-ES"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "c4a35469fd33",
       "board": "main",
@@ -26108,612 +26260,47 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "a02b0b724bbe",
-      "board": "main",
-      "name": "RailNet Tester",
-      "intro": "高铁移动网络质量记录仪，高速移动环境下进行 TCP 测试 + GPS 同步连续采集并形成图表",
-      "introMarkdown": "高铁移动网络质量记录仪，高速移动环境下进行 TCP 测试 + GPS 同步连续采集并形成图表",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://play.google.com/store/apps/details?id=com.xg.railnettester",
-      "author": "cobola",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/cobola"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e9db613673c1",
-      "board": "main",
-      "name": "0trace",
-      "intro": "纯 P2P 浏览器端对端聊天与文件传输，无服务器中转、无需注册、打开即用",
-      "introMarkdown": "纯 P2P 浏览器端对端聊天与文件传输，无服务器中转、无需注册、打开即用 - [GitHub](https://github.com/momo2029/0trace)",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://0trace.org",
-      "author": "cobola",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/cobola"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c5d521440131",
-      "board": "main",
-      "name": "Voor AI",
-      "intro": "浏览器端 AI 创作平台，支持视频、图片和音频生成、编辑与工作流协作，统一管理共享积分",
-      "introMarkdown": "浏览器端 AI 创作平台，支持视频、图片和音频生成、编辑与工作流协作，统一管理共享积分",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://voor.ai",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2c1bd60a4fd5",
-      "board": "main",
-      "name": "Krea 2 AI",
-      "intro": "专注 Krea 2 的 AI 图片工作台，支持多种生成规格、风格探索与快速迭代",
-      "introMarkdown": "专注 Krea 2 的 AI 图片工作台，支持多种生成规格、风格探索与快速迭代",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://krea2.org",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0b804cc87ab1",
-      "board": "main",
-      "name": "Seedance 2.5 AI",
-      "intro": "Seedance 2.5 AI 视频工作台，支持文字生视频、图片生视频和参考图生视频",
-      "introMarkdown": "Seedance 2.5 AI 视频工作台，支持文字生视频、图片生视频和参考图生视频",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://seedance2-5ai.im",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9165e2810ff3",
-      "board": "main",
-      "name": "Seedream 5.0 Pro",
-      "intro": "多模型 AI 图片工作台，支持文字生图、图片生图、复杂布局与多语言文字编辑",
-      "introMarkdown": "多模型 AI 图片工作台，支持文字生图、图片生图、复杂布局与多语言文字编辑",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://seedream5-pro.im",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d27517d8a737",
-      "board": "main",
-      "name": "FLUX 3 AI Image Generator",
-      "intro": "多模型 AI 图片生成与编辑工作台，支持文字生图、参考图编辑、宽高比与多语言文字控制，并清晰标注模型可用状态",
-      "introMarkdown": "多模型 AI 图片生成与编辑工作台，支持文字生图、参考图编辑、宽高比与多语言文字控制，并清晰标注模型可用状态",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://www-flux3.com",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "465c7bca6188",
-      "board": "main",
-      "name": "FLUX 3 Video Generator",
-      "intro": "AI 视频生成工作台，支持文字或图片生成视频、参考图及镜头、动作和声音提示，并清晰标注模型可用状态",
-      "introMarkdown": "AI 视频生成工作台，支持文字或图片生成视频、参考图及镜头、动作和声音提示，并清晰标注模型可用状态",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://flux3-video.online",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "efe14b15559c",
-      "board": "main",
-      "name": "Hotel Lobby",
-      "intro": "一句话生成酒店大堂短片场景的 AI 视频工具，输出以短视频画幅为主，省去剪辑时间",
-      "introMarkdown": "一句话生成酒店大堂短片场景的 AI 视频工具，输出以短视频画幅为主，省去剪辑时间",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://hotellobby.video",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c47ba947e1ca",
-      "board": "main",
-      "name": "Space Bunny",
-      "intro": "用一句话生成短片场景的 AI 视频工具，在多次生成之间保持同一场景的一致性",
-      "introMarkdown": "用一句话生成短片场景的 AI 视频工具，在多次生成之间保持同一场景的一致性",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://spacebunny.pro",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ea66e68b5d2e",
-      "board": "main",
-      "name": "EloLin",
-      "intro": "一个人做的产品工作室主页，一处浏览我做的全部产品，并用同一个账号登录所有产品",
-      "introMarkdown": "一个人做的产品工作室主页，一处浏览我做的全部产品，并用同一个账号登录所有产品",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://elolin.com",
-      "author": "DevEloLin",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/DevEloLin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "bb0b3b02eb9f",
-      "board": "main",
-      "name": "PhotoAI",
-      "intro": "上传一张自拍，选个风格一键生成证件照、头像、宠物照或角色立绘，全程不用写提示词，照片当天自动删除",
-      "introMarkdown": "上传一张自拍，选个风格一键生成证件照、头像、宠物照或角色立绘，全程不用写提示词，照片当天自动删除",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://photoai.elolin.com",
-      "author": "DevEloLin",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/DevEloLin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "07ee26e4a800",
-      "board": "main",
-      "name": "EloLin Domains",
-      "intro": "免费领一个属于自己的子域名，并自助管理它的 DNS 解析，几秒生效",
-      "introMarkdown": "免费领一个属于自己的子域名，并自助管理它的 DNS 解析，几秒生效",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://domains.elolin.com",
-      "author": "DevEloLin",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/DevEloLin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "15d952d01bc2",
-      "board": "main",
-      "name": "Zivoe",
-      "intro": "面向工业设计的桌面工具，用一张参考图把模糊想法变成产品概念主图和三视图，启发灵感、也方便和工厂沟通",
-      "introMarkdown": "面向工业设计的桌面工具，用一张参考图把模糊想法变成产品概念主图和三视图，启发灵感、也方便和工厂沟通",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://zivoe.elolin.com",
-      "author": "DevEloLin",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/DevEloLin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f30d8f116d53",
-      "board": "main",
-      "name": "Lumi & Friends iOS App Finder",
-      "intro": "按用途、隐私和付费方式查找已上架的 iPhone/iPad App，覆盖学习、效率、照片、旅行与健康，逐款直达 App Store；支持 Apple 官方 50 个本地化区域",
-      "introMarkdown": "按用途、隐私和付费方式查找已上架的 iPhone/iPad App，覆盖学习、效率、照片、旅行与健康，逐款直达 App Store；支持 Apple 官方 50 个本地化区域",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://alice51849.github.io/ios-app-guide/zh-Hans/tools/private-pay-once-iphone-app-finder.html",
-      "author": "alice51849",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/alice51849"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "56a76c42f804",
-      "board": "main",
-      "name": "Vibe Coding Atlas",
-      "intro": "中国独立开发者项目列表网页版，每日刷新 Markdown 清单生成可搜索筛选的静态目录，并补充公开 GitHub Stars",
-      "introMarkdown": "中国独立开发者项目列表网页版，每日刷新 Markdown 清单生成可搜索筛选的静态目录，并补充公开 GitHub Stars - [GitHub 仓库](https://github.com/xiaomingio/vibe-coding-atlas)",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://vibecoding.aicake.io",
-      "author": "小明",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xiaomingio"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f7151590f305",
-      "board": "main",
-      "name": "FocusLens-屏幕截图聚焦编辑器",
-      "intro": "给图片局部添加放大镜效果，放大展示、聚焦引起注意",
-      "introMarkdown": "给图片局部添加放大镜效果，放大展示、聚焦引起注意",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://getfocuslens.com/",
-      "author": "Mil0R",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Mil0R"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5f65039f1ed3",
-      "board": "main",
-      "name": "Pulse",
-      "intro": "macOS 原生菜单栏行情工具，一眼查看美股、港股、A 股、加密货币、指数和 ETF，支持自选与持仓盈亏，免费开源",
-      "introMarkdown": "macOS 原生菜单栏行情工具，一眼查看美股、港股、A 股、加密货币、指数和 ETF，支持自选与持仓盈亏，免费开源 - [查看仓库](https://github.com/fatwang2/Pulse)",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://www.pulseticker.app/",
-      "author": "fatwang2",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/fatwang2"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "48a1684f3cd5",
-      "board": "main",
-      "name": "一叶知秋",
-      "intro": "根据最新论文开发的中转 API 检测工具，担心中转站偷偷换成更便宜的模型？填上对方地址，我们只问它几次「随便说一个数」这类极短问题—— 每次回答大约只花 1 个输出 token，再对照已知真模型的回答习惯，判断像不像。 你的 API Key 只用于当场检测，我们不会记录、不会保存",
-      "introMarkdown": "根据[最新论文](https://arxiv.org/abs/2607.10252)开发的中转 API 检测工具，担心中转站偷偷换成更便宜的模型？填上对方地址，我们只问它几次「随便说一个数」这类极短问题—— 每次回答大约只花 1 个输出 token，再对照已知真模型的回答习惯，判断像不像。 你的 API Key 只用于当场检测，我们不会记录、不会保存",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://onetoken.phaeris.xyz",
-      "author": "Phaeris",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/PhaerisWakfu/OneTokenIsEnough"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5910656fe741",
-      "board": "main",
-      "name": "芦苇-发现好内容",
-      "intro": "探索优质信息源，连接 RSS 订阅与内容发现",
-      "introMarkdown": "探索优质信息源，连接 RSS 订阅与内容发现 - [更多介绍](https://reeddaily.com/)",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://apps.apple.com/cn/app/%E8%8A%A6%E8%8B%87-%E5%8F%91%E7%8E%B0%E5%A5%BD%E5%86%85%E5%AE%B9/id6756805406",
-      "author": "MarthaHuang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Amybiubiu"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "464233b7d49f",
-      "board": "main",
-      "name": "diffMaster",
-      "intro": "支持多格式的文档比对",
-      "introMarkdown": "支持多格式的文档比对",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://diff.boyeye.com",
-      "author": "毛小蒙",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/maoxiaomeng2021"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d91ab030e460",
-      "board": "main",
-      "name": "PlotCraft",
-      "intro": "科研人专用，用自然语言描述图表，AI 自动生成 Nature/Cell 级科研论文矢量图（SVG），支持 8 种图表模板，本地沙箱渲染",
-      "introMarkdown": "科研人专用，用自然语言描述图表，AI 自动生成 Nature/Cell 级科研论文矢量图（SVG），支持 8 种图表模板，本地沙箱渲染",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://github.com/jaychouchannel/PlotCraft",
-      "author": "jaychouchannel",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jaychouchannel"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "498b1d9fcc60",
-      "board": "main",
-      "name": "usage",
-      "intro": "把 Claude Code / Codex 的剩余额度和烧钱速度实时显示在菜单栏，全程不占用官方额度",
-      "introMarkdown": "把 Claude Code / Codex 的剩余额度和烧钱速度实时显示在菜单栏，全程不占用官方额度",
-      "status": "live",
-      "date": "2026-07-21",
-      "url": "https://github.com/aqua5230/usage",
-      "author": "aqua5230",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/aqua5230"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2d14e4b0ca4e",
-      "board": "main",
-      "name": "双屏相机",
-      "intro": "双摄画中画分屏 App",
-      "introMarkdown": "双摄画中画分屏 App",
-      "status": "live",
-      "date": "2026-07-20",
-      "url": "https://apps.apple.com/cn/app/id6763209457",
-      "author": "2456868764",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/2456868764"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9cf6ed5bb124",
-      "board": "main",
-      "name": "大姨妈来了",
-      "intro": "经期日历助手，含排卵和易孕安全期计算",
-      "introMarkdown": "经期日历助手，含排卵和易孕安全期计算",
-      "status": "live",
-      "date": "2026-07-20",
-      "url": "https://apps.apple.com/cn/app/6771209627",
-      "author": "2456868764",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/2456868764"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "31b1efc4208e",
-      "board": "main",
-      "name": "PDF 转 QR Code",
-      "intro": "将 PDF 转换为二维码的在线工具",
-      "introMarkdown": "将 PDF 转换为二维码的在线工具",
-      "status": "live",
-      "date": "2026-07-20",
-      "url": "https://pdf2url.com/pdf-to-qr-code",
-      "author": "zhugezifang",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "00d3a5643342",
-      "board": "main",
-      "name": "VioEvo",
-      "intro": "AI 创意工作室，支持图片生成、图片转视频和 AI 视频创作，集成多个领先生成模型",
-      "introMarkdown": "AI 创意工作室，支持图片生成、图片转视频和 AI 视频创作，集成多个领先生成模型",
-      "status": "live",
-      "date": "2026-07-20",
-      "url": "https://www.vioevo.com",
-      "author": "Ethan",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ethannelson2000"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c87265d45b73",
-      "board": "main",
-      "name": "NFC 卡片读写工具",
-      "intro": "NFC M1 卡密钥扫描工具，微信小程序和 Android APP 双平台支持，智能扇区优先扫描、断点续扫、多种格式导出",
-      "introMarkdown": "NFC M1 卡密钥扫描工具，微信小程序和 Android APP 双平台支持，智能扇区优先扫描、断点续扫、多种格式导出",
-      "status": "live",
-      "date": "2026-07-20",
-      "url": "https://github.com/hugh999999/nfc_tool_share_key",
-      "author": "hugh999999",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hugh999999"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a51d69228ae0",
-      "board": "main",
-      "name": "uniTerm",
-      "intro": "轻量级终端工具，支持 SSH、RDP、VNC、SFTP、数据库等 20 余种协议，内置可自主执行的 AI Agent",
-      "introMarkdown": "轻量级终端工具，支持 SSH、RDP、VNC、SFTP、数据库等 20 余种协议，内置可自主执行的 AI Agent - [软件首页](https://uniterm.net)",
-      "status": "live",
-      "date": "2026-07-20",
-      "url": "https://github.com/ys-ll/uniterm",
-      "author": "ys-ll",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ys-ll"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "22f3039aa696",
-      "board": "main",
-      "name": "Next BConvert",
-      "intro": "70+ 免费工具，支持图片、视频、音频、PDF 和文本处理，浏览器本地运行，无需上传、无需账号、无限制",
-      "introMarkdown": "70+ 免费工具，支持图片、视频、音频、PDF 和文本处理，浏览器本地运行，无需上传、无需账号、无限制",
-      "status": "live",
-      "date": "2026-07-19",
-      "url": "https://nextbconvert.com/zh",
-      "author": "xiaoshangmin",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xiaoshangmin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a0ceb2494674",
-      "board": "main",
-      "name": "wflynn 工具站",
-      "intro": "开发者在线工具集，提供 JSON 格式化、图片处理、代码转换等常用开发辅助工具",
-      "introMarkdown": "开发者在线工具集，提供 JSON 格式化、图片处理、代码转换等常用开发辅助工具",
-      "status": "live",
-      "date": "2026-07-19",
-      "url": "https://tools.wflynn.cn/",
-      "author": "wfly",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Miofly"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "732c5334653e",
-      "board": "main",
-      "name": "desktop-pet",
-      "intro": "把自己家的宠物放到桌面上 — 开源",
-      "introMarkdown": "把自己家的宠物放到桌面上 — 开源 - [更多介绍](https://duzexu.github.io/desktop-pet/#home)",
-      "status": "live",
-      "date": "2026-07-19",
-      "url": "https://github.com/duzexu/desktop-pet",
-      "author": "duzexu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/duzexu"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "5f0d35c68f95",
+      "board": "game",
+      "name": "西湖飞车 · 多人联机",
+      "intro": "浏览器 3D 卡通多人联机赛车游戏，按杭州西湖实景浓缩 4.2 公里环湖赛道（龙翔桥起步，过断桥、白堤、杨公堤六连跳、三台山发卡弯与雷峰塔），支持 2～4 人游客免登录实时联机漂移集气喷氮气，也可单人对抗 AI 冲击排行榜；基于 Three.js + Colyseus + WebAudio 程序化配乐，手机和桌面浏览器免费直玩",
+      "introMarkdown": "浏览器 3D 卡通多人联机赛车游戏，按杭州西湖实景浓缩 4.2 公里环湖赛道（龙翔桥起步，过断桥、白堤、杨公堤六连跳、三台山发卡弯与雷峰塔），支持 2～4 人游客免登录实时联机漂移集气喷氮气，也可单人对抗 AI 冲击排行榜；基于 Three.js + Colyseus + WebAudio 程序化配乐，手机和桌面浏览器免费直玩 - [单人赛与排行榜](https://www.amazingindex.com/race)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://www.amazingindex.com/race/multiplayer",
+      "author": "向上研究所",
+      "authorLinks": [
+        {
+          "label": "网站",
+          "url": "https://www.amazingindex.com/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f1e69a871963",
+      "board": "game",
+      "name": "数字归零挑战",
+      "intro": "微信单机解谜游戏，移动相邻数字取差、同数相消，100 关均可挑战最少步数，另有每日挑战（免费，无广告，点击查看微信游戏码）",
+      "introMarkdown": "微信单机解谜游戏，移动相邻数字取差、同数相消，100 关均可挑战最少步数，另有每日挑战（免费，无广告，点击查看微信游戏码）",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://bee-reg-ab.imagency.cn/mr/202611/12/6af5c091f2e4a.jpg",
+      "author": "qcwang",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/qcwang"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "7c795575618b",
       "board": "game",
@@ -26786,9 +26373,9 @@
       "comments": 0
     },
     {
-      "slug": "449c37f79909",
+      "slug": "d956e12a3e03",
       "board": "game",
-      "name": "口袋精灵·Click",
+      "name": "精灵奇想物语",
       "intro": "像素抓宠放置页游，手机和电脑均可游客试玩；支持画中画的电脑浏览器里能直接拖球抓宠，关页后有时长上限的离线巡游；免费删档内测，结束清档，正式开放重新开始，AI 辅助开发",
       "introMarkdown": "像素抓宠放置页游，手机和电脑均可游客试玩；支持画中画的电脑浏览器里能直接拖球抓宠，关页后有时长上限的离线巡游；免费删档内测，结束清档，正式开放重新开始，AI 辅助开发",
       "status": "developing",
@@ -31258,6 +30845,25 @@
   ],
   "programmer": [
     {
+      "slug": "5d61826788b7",
+      "board": "programmer",
+      "name": "随造社区版",
+      "intro": "用自然语言制作和修改轻应用。正在开发的语音账本能把一句话拆成多笔开销，核对后再保存。Android 增强版（X）提供实验功能，装好引擎和模型后，轻应用可在运行时调用手机上的语音识别和语言模型",
+      "introMarkdown": "用自然语言制作和修改轻应用。正在开发的语音账本能把一句话拆成多笔开销，核对后再保存。Android 增强版（X）提供实验功能，装好引擎和模型后，轻应用可在运行时调用手机上的语音识别和语言模型 - [版本说明](https://github.com/Sepzok/sepzok/blob/main/pocket-system/docs/DISTRIBUTION.md#android-oss-x-sideload)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://github.com/Sepzok/sepzok",
+      "author": "Sepzok",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/Sepzok"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "d25812792c39",
       "board": "programmer",
       "name": "WebShield Pro",
@@ -31266,6 +30872,25 @@
       "status": "live",
       "date": "2026-12-20",
       "url": "https://dekantechnologies.github.io/webshield-pro/",
+      "author": "Dekan Technologies",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dekantechnologies"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4f75887bd090",
+      "board": "programmer",
+      "name": "ComplyGuard Pro",
+      "intro": "面向云端大模型与 RAG 应用的数学校验位可逆 PII 脱敏金库与欧盟 AI 法案 OWASP CycloneDX v1.6 AI-BOM 离线生成器，通过 Luhn MOD-10 银行卡、MOD-11 香港身份证/新加坡 NRIC 与 ISO-7064 MOD-97 IBAN 精确同余校验，彻底消除传统正则脱敏对订单号、UUID 与毫秒时间戳高达 93.3% 的误杀损坏（600 用例基准测试 #1，0.00% 误报率），在本地将敏感字段替换为无损占位符发往云端 LLM 并在返回后本地 100% 还原（核心 MIT 开源，提供浏览器免费脱敏沙盒）",
+      "introMarkdown": "面向云端大模型与 RAG 应用的数学校验位可逆 PII 脱敏金库与欧盟 AI 法案 `OWASP CycloneDX v1.6 AI-BOM` 离线生成器，通过 `Luhn MOD-10` 银行卡、`MOD-11` 香港身份证/新加坡 NRIC 与 `ISO-7064 MOD-97` IBAN 精确同余校验，彻底消除传统正则脱敏对订单号、UUID 与毫秒时间戳高达 93.3% 的误杀损坏（600 用例基准测试 #1，`0.00%` 误报率），在本地将敏感字段替换为无损占位符发往云端 LLM 并在返回后本地 100% 还原（核心 MIT 开源，提供浏览器免费脱敏沙盒） - [开源仓库](https://github.com/dekantechnologies/complyguard-pro)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://dekantechnologies.github.io/complyguard-pro/",
       "author": "Dekan Technologies",
       "authorLinks": [
         {
