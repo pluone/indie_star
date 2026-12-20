@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-20T16:21:33.031Z",
-    "statsSyncedAt": "2026-12-20T16:21:33.031Z",
-    "upstreamSha": "af3e0f0d4c553f1252a956c07d1b45cb80d29c9b",
+    "contentSyncedAt": "2026-12-20T16:26:40.272Z",
+    "statsSyncedAt": "2026-12-20T16:26:40.272Z",
+    "upstreamSha": "04684296ffc919b41d1afe40808db7d88009dd7d",
     "counts": {
-      "main": 1397,
+      "main": 1402,
       "game": 248,
       "programmer": 579,
-      "total": 2224
+      "total": 2229
     }
   },
   "main": [
@@ -18,7 +18,7 @@
       "intro": "美国公民入籍考试双语备考网站，覆盖 2025 版 128 题与 2008 版 100 题、5 位美国邮编查当地官员和 50 句读写听写，支持中文等 17 种语言，题库免费无广告（可选 Pro 语音练习），开源 CC0 题库",
       "introMarkdown": "美国公民入籍考试双语备考网站，覆盖 2025 版 128 题与 2008 版 100 题、5 位美国邮编查当地官员和 50 句读写听写，支持中文等 17 种语言，题库免费无广告（可选 Pro 语音练习），开源 CC0 题库 - [开源数据集](https://github.com/ByKite/uscis-civics-test-dataset)",
       "status": "live",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "url": "https://civicstutor.com/zh-Hans",
       "author": "ByKite",
       "authorLinks": [
@@ -37,7 +37,7 @@
       "intro": "Chrome 与 Edge Manifest V3 扩展权限查询目录，已审查 512 款扩展的宿主访问范围与数据去向，附不适合场景说明和浏览器本地 .crx/.zip 权限检测器，免费无 Cookie 追踪",
       "introMarkdown": "Chrome 与 Edge Manifest V3 扩展权限查询目录，已审查 512 款扩展的宿主访问范围与数据去向，附不适合场景说明和浏览器本地 `.crx`/`.zip` 权限检测器，免费无 Cookie 追踪",
       "status": "live",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "url": "https://extcrate.com/zh-cn/",
       "author": "ByKite",
       "authorLinks": [
@@ -50,13 +50,103 @@
       "comments": 0
     },
     {
+      "slug": "7bc5ce6db643",
+      "board": "main",
+      "name": "镜宠 TwinPet",
+      "intro": "用自家猫狗的照片做电脑桌宠。动作和过渡都是 AI 生成的视频。比如猫蜷着的时候让它挥爪，它会先坐起来，挥完再蜷回去。官网上点一下夹子就能玩，不用注册",
+      "introMarkdown": "用自家猫狗的照片做电脑桌宠。动作和过渡都是 AI 生成的视频。比如猫蜷着的时候让它挥爪，它会先坐起来，挥完再蜷回去。官网上点一下夹子就能玩，不用注册",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://twinpet.ai/zh-hans/",
+      "author": "TwinPet",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f5804a502b1f",
+      "board": "main",
+      "name": "全景丈量",
+      "intro": "在 iPhone 或 iPad 的 360° 全景图上标尺寸、挂特写，离开现场后也能看清每个细节的位置",
+      "introMarkdown": "在 iPhone 或 iPad 的 360° 全景图上标尺寸、挂特写，离开现场后也能看清每个细节的位置",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://panoramameasure.ioncreate.com/zh-hans/",
+      "author": "Victor Ho",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vvhh2002"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7d53bdce661b",
+      "board": "main",
+      "name": "扫描归档",
+      "intro": "扫描票据和合同，在本机按正文搜索，找到后可导出带文字层的 PDF",
+      "introMarkdown": "扫描票据和合同，在本机按正文搜索，找到后可导出带文字层的 PDF",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://scanarchive.ioncreate.com/",
+      "author": "Victor Ho",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vvhh2002"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "cec2923bcb1d",
+      "board": "main",
+      "name": "图注",
+      "intro": "在 PDF 图纸上校准比例、量尺寸，把现场照片附在对应的点位上并导出报告",
+      "introMarkdown": "在 PDF 图纸上校准比例、量尺寸，把现场照片附在对应的点位上并导出报告",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://drawingmarkup.ioncreate.com/zh/",
+      "author": "Victor Ho",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/vvhh2002"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "0af5d0deeab7",
+      "board": "main",
+      "name": "微言解压屋",
+      "intro": "收集了 50 款互动解压小游戏的网站，可以给水豚洗澡、高压洗车、清洗地毯、捏史莱姆、切肥皂，也可以听雨、看海、玩物理玩具，支持中英文、立体声音效和离线游玩，手机电脑打开即玩，完全免费，无需注册，无广告",
+      "introMarkdown": "收集了 50 款互动解压小游戏的网站，可以给水豚洗澡、高压洗车、清洗地毯、捏史莱姆、切肥皂，也可以听雨、看海、玩物理玩具，支持中英文、立体声音效和离线游玩，手机电脑打开即玩，完全免费，无需注册，无广告",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://wyanhub.com/relax/",
+      "author": "微言",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lxshwyan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "62722518c55a",
       "board": "main",
       "name": "Shelfup",
       "intro": "搜索与 AI 可见度检查工具，分析网站和 iOS App 在 Google 与 ChatGPT、Perplexity、Gemini、Claude、DeepSeek、Qwen 等 AI 回答中的表现，支持与最多两个竞品对比并给出改进建议，可按全球、中国大陆、日本和韩国市场检查，提供免费单页检查",
       "introMarkdown": "搜索与 AI 可见度检查工具，分析网站和 iOS App 在 Google 与 ChatGPT、Perplexity、Gemini、Claude、DeepSeek、Qwen 等 AI 回答中的表现，支持与最多两个竞品对比并给出改进建议，可按全球、中国大陆、日本和韩国市场检查，提供免费单页检查",
       "status": "live",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "url": "https://shelfup.fyi/",
       "author": "A1ecJ",
       "authorLinks": [
@@ -31022,7 +31112,7 @@
       "intro": "商业数据实时 API 与远程 MCP 网关，免注册免 API Key，一条 URL 或 npx -y datatoll-mcp 接入查询 Google Ads 广告、四大 ATS 职位、Shopify 商品、YouTube 字幕、应用评论、Google 专利、Telegram 频道和英国公司注册记录",
       "introMarkdown": "商业数据实时 API 与远程 MCP 网关，免注册免 API Key，一条 URL 或 `npx -y datatoll-mcp` 接入查询 Google Ads 广告、四大 ATS 职位、Shopify 商品、YouTube 字幕、应用评论、Google 专利、Telegram 频道和英国公司注册记录 - [开源仓库](https://github.com/ByKite/datatoll-mcp)",
       "status": "live",
-      "date": "2026-12-20",
+      "date": "2026-12-21",
       "url": "https://datatoll.app/zh",
       "author": "ByKite",
       "authorLinks": [
