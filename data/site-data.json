@@ -1,16 +1,73 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-20T01:46:36.541Z",
-    "statsSyncedAt": "2026-12-20T01:46:36.541Z",
-    "upstreamSha": "3d6e0bd2d4f1b890c6a40a0ae35a1f696925c36e",
+    "contentSyncedAt": "2026-12-20T04:41:32.173Z",
+    "statsSyncedAt": "2026-12-20T04:41:32.173Z",
+    "upstreamSha": "97511705840bc1cfa67c8c23fc715fae27fcd66a",
     "counts": {
-      "main": 1413,
+      "main": 1416,
       "game": 244,
-      "programmer": 571,
-      "total": 2228
+      "programmer": 574,
+      "total": 2234
     }
   },
   "main": [
+    {
+      "slug": "b8f22eb5083f",
+      "board": "main",
+      "name": "DeliveryNote",
+      "intro": "浏览器纯本地的免费送货单生成器与空白模板工具，可打印或导出 PDF/Excel/Word 送货单、装箱单和收货单（GRN），免注册、无水印、数据不上传，打开即用",
+      "introMarkdown": "浏览器纯本地的免费送货单生成器与空白模板工具，可打印或导出 PDF/Excel/Word 送货单、装箱单和收货单（GRN），免注册、无水印、数据不上传，打开即用",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://deliverynote.io",
+      "author": "Jacky",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wujieli0207"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "1bf2ce966bb3",
+      "board": "main",
+      "name": "Waveform Viewer",
+      "intro": "开源离线示波器 CSV 波形查看器，流畅查看数十亿采样点，支持自动测量 / FFT / 触发搜索 / 标注",
+      "introMarkdown": "开源离线示波器 CSV 波形查看器，流畅查看数十亿采样点，支持自动测量 / FFT / 触发搜索 / 标注",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://github.com/weiwangfds/waveform-viewer",
+      "author": "weiwangfds",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/weiwangfds"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7354e524eeb5",
+      "board": "main",
+      "name": "数据芝士",
+      "intro": "CDGA、CDGP 数据治理备考 iOS 应用，案例题可对照原稿补写漏掉的要点，也能从头重答，CDGP 有 25 道免费练习，完整题库与模考一次买断",
+      "introMarkdown": "CDGA、CDGP 数据治理备考 iOS 应用，案例题可对照原稿补写漏掉的要点，也能从头重答，CDGP 有 25 道免费练习，完整题库与模考一次买断",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://apps.apple.com/cn/app/id6456798232",
+      "author": "Fann Hoo",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/hufanexplore"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "3819e787144e",
       "board": "main",
@@ -757,7 +814,7 @@
       "board": "main",
       "name": "Poppin Cue",
       "intro": "iPhone 语音笔记，每晚 9 点把当天的记录串成一封信，也能跨日期提问、回听原声；支持中文，转写和 AI 需同意云端处理；含 30 分钟免费录音，可选订阅（仅美、英、加、澳、新西兰和新加坡区）",
-      "introMarkdown": "iPhone 语音笔记，每晚 9 点把当天的记录串成一封信，也能跨日期提问、回听原声；支持中文，转写和 AI 需同意云端处理；含 30 分钟免费录音，可选订阅（仅美、英、加、澳、新西兰和新加坡区） - [App Store](https://apps.apple.com/us/app/poppin-cue-ai-voice-notes/id6845627477?ppid=c1964a31-b156-4a99-a27e-bb7b340c1188&pt=129966164&ct=CueOrganic1217&mt=8)",
+      "introMarkdown": "iPhone 语音笔记，每晚 9 点把当天的记录串成一封信，也能跨日期提问、回听原声；支持中文，转写和 AI 需同意云端处理；含 30 分钟免费录音，可选订阅（仅美、英、加、澳、新西兰和新加坡区） - [App Store](https://apps.apple.com/us/app/poppin-cue-ai-voice-notes/id6845627477?ppid=77c5aeb6-fd6e-426c-bbf5-58b7ae7b7612&pt=129966164&ct=CueOrganic1217&mt=8)",
       "status": "live",
       "date": "2026-12-19",
       "url": "https://www.igrowth.cc/cue",
@@ -31243,6 +31300,63 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "62bacd3d6a2e",
+      "board": "programmer",
+      "name": "Fruit bot",
+      "intro": "桌面客户端，把写作、查资料和分析表格交给不同的 Bot，用商城账号登录，余额和账单自动同步，支持 macOS 与 Windows",
+      "introMarkdown": "桌面客户端，把写作、查资料和分析表格交给不同的 Bot，用商城账号登录，余额和账单自动同步，支持 macOS 与 Windows",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://www.cscxigua.com/download.html",
+      "author": "Fruit",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/cscxigua"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "0596bb6019e5",
+      "board": "programmer",
+      "name": "rfrp",
+      "intro": "开源内网穿透工具，可以保留原有 frps，只在一台内网设备上换用 Rust 客户端，也可以保留 frpc 单独替换网关。内置仪表盘可按端口查看连接和流量",
+      "introMarkdown": "开源内网穿透工具，可以保留原有 frps，只在一台内网设备上换用 Rust 客户端，也可以保留 frpc 单独替换网关。内置仪表盘可按端口查看连接和流量 - [中文文档](https://github.com/HuChengSheng/rfrp/blob/main/README_zh.md)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://github.com/HuChengSheng/rfrp",
+      "author": "HuChengSheng",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/HuChengSheng"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c1f075c0654d",
+      "board": "programmer",
+      "name": "AgentGuard Pro",
+      "intro": "AI 编程 Agent 离线账单优化与密钥防漏工具，纯本地 80 ms 扫描 Claude Code、Cursor、Cline 与 MCP 会话日志定位未命中缓存税与工具重试循环，自动生成 CLAUDE.md / .cursorrules 省钱补丁并通过 PreToolUse 钩子拦截 API Key 外泄与高危命令，提供浏览器免登录本地免费测算器（核心 MIT 开源，团队 CI 包另售）",
+      "introMarkdown": "AI 编程 Agent 离线账单优化与密钥防漏工具，纯本地 80 ms 扫描 Claude Code、Cursor、Cline 与 MCP 会话日志定位未命中缓存税与工具重试循环，自动生成 `CLAUDE.md` / `.cursorrules` 省钱补丁并通过 `PreToolUse` 钩子拦截 API Key 外泄与高危命令，提供浏览器免登录本地免费测算器（核心 MIT 开源，团队 CI 包另售） - [开源仓库](https://github.com/dekantechnologies/agentguard-pro)",
+      "status": "live",
+      "date": "2026-12-20",
+      "url": "https://dekantechnologies.github.io/agentguard-pro/",
+      "author": "Dekan Technologies",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dekantechnologies"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "67c555616216",
       "board": "programmer",
