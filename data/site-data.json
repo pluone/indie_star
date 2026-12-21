@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-21T04:41:44.666Z",
-    "statsSyncedAt": "2026-12-21T04:41:44.666Z",
-    "upstreamSha": "d76f1c2083aba0a76b47556dfea8cc7310b83221",
+    "contentSyncedAt": "2026-12-21T04:46:39.692Z",
+    "statsSyncedAt": "2026-12-21T04:46:39.692Z",
+    "upstreamSha": "807cfc3b78f2e5cbebeb0b862b81eadcc4b543d1",
     "counts": {
-      "main": 1401,
+      "main": 1403,
       "game": 250,
       "programmer": 581,
-      "total": 2232
+      "total": 2234
     }
   },
   "main": [
+    {
+      "slug": "874da07e5190",
+      "board": "main",
+      "name": "BakePrice",
+      "intro": "面向家庭烘焙者和小型烘焙店的蛋糕定价计算器，输入原料、工时、包装和目标利润率，可查看建议售价、每份价和预计利润，计算器可免费使用",
+      "introMarkdown": "面向家庭烘焙者和小型烘焙店的蛋糕定价计算器，输入原料、工时、包装和目标利润率，可查看建议售价、每份价和预计利润，计算器可免费使用",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://bakeprice.top/",
+      "author": "ikunjun",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ikunjun"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4919a3555201",
+      "board": "main",
+      "name": "RadicStep",
+      "intro": "在线化简数值平方根表达式，展示提取完全平方因子、合并同类根式等步骤，适合代数练习，可直接在浏览器中使用",
+      "introMarkdown": "在线化简数值平方根表达式，展示提取完全平方因子、合并同类根式等步骤，适合代数练习，可直接在浏览器中使用",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://radicstep.com/",
+      "author": "ikunjun",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ikunjun"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "fcd74d97d4de",
       "board": "main",
