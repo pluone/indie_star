@@ -1,16 +1,154 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-21T04:46:39.692Z",
-    "statsSyncedAt": "2026-12-21T04:46:39.692Z",
-    "upstreamSha": "807cfc3b78f2e5cbebeb0b862b81eadcc4b543d1",
+    "contentSyncedAt": "2026-12-21T06:56:29.001Z",
+    "statsSyncedAt": "2026-12-21T06:56:29.001Z",
+    "upstreamSha": "0b9b501bfb2312c94194dc76cd411331fb668776",
     "counts": {
-      "main": 1403,
-      "game": 250,
-      "programmer": 581,
-      "total": 2234
+      "main": 1409,
+      "game": 252,
+      "programmer": 584,
+      "total": 2245
     }
   },
   "main": [
+    {
+      "slug": "d9291b4394ec",
+      "board": "main",
+      "name": "FixMyPaste",
+      "intro": "文本清理工具，在浏览器本地修复从 PDF 复制时多出的换行、整理 Excel 单元格或去除富文本格式",
+      "introMarkdown": "文本清理工具，在浏览器本地修复从 PDF 复制时多出的换行、整理 Excel 单元格或去除富文本格式",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://fixmypaste.com/zh-cn",
+      "author": "goo-yyh",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/goo-yyh"
+        },
+        {
+          "label": "博客",
+          "url": "https://www.aioff.dev/zh/products"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "08fb0751de5d",
+      "board": "main",
+      "name": "婚期计算 · Wedding Savior",
+      "intro": "婚期对比工具，按酒店档期、家人时间和婚俗偏好筛选日期，可并排查看两天各自符合哪些条件",
+      "introMarkdown": "婚期对比工具，按酒店档期、家人时间和婚俗偏好筛选日期，可并排查看两天各自符合哪些条件",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://www.weddingsavior.com/",
+      "author": "goo-yyh",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/goo-yyh"
+        },
+        {
+          "label": "博客",
+          "url": "https://www.aioff.dev/zh/products"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9b557e24b35d",
+      "board": "main",
+      "name": "孝心事",
+      "intro": "家庭日历微信小程序，扫码后可记录陪伴、安排家庭待办和设置家人的农历生日",
+      "introMarkdown": "家庭日历微信小程序，扫码后可记录陪伴、安排家庭待办和设置家人的农历生日",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://xiaoxinshi.com/",
+      "author": "goo-yyh",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/goo-yyh"
+        },
+        {
+          "label": "博客",
+          "url": "https://www.aioff.dev/zh/products"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5db96fe71e7f",
+      "board": "main",
+      "name": "Deputy GOAT",
+      "intro": "足球和篮球历史球员票选，排出心中的前三名，查看谁拿到的第二名选票最多",
+      "introMarkdown": "足球和篮球历史球员票选，排出心中的前三名，查看谁拿到的第二名选票最多",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://deputy-goat.com/zh",
+      "author": "goo-yyh",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/goo-yyh"
+        },
+        {
+          "label": "博客",
+          "url": "https://www.aioff.dev/zh/products"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d997d5fab1a7",
+      "board": "main",
+      "name": "Goatdor",
+      "intro": "年度足球和篮球球员评选，球迷分别选出两个项目的前三名，榜单合计球迷和评审积分",
+      "introMarkdown": "年度足球和篮球球员评选，球迷分别选出两个项目的前三名，榜单合计球迷和评审积分",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://goatdor.com/zh",
+      "author": "goo-yyh",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/goo-yyh"
+        },
+        {
+          "label": "博客",
+          "url": "https://www.aioff.dev/zh/products"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8deafcb88bac",
+      "board": "main",
+      "name": "zihAI",
+      "intro": "独立 AI 产品展示平台，可按截图和简介挑选产品，直接打开网站、代码仓库或小程序码",
+      "introMarkdown": "独立 AI 产品展示平台，可按截图和简介挑选产品，直接打开网站、代码仓库或小程序码",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://www.zihai.dev/",
+      "author": "goo-yyh",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/goo-yyh"
+        },
+        {
+          "label": "博客",
+          "url": "https://www.aioff.dev/zh/products"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "874da07e5190",
       "board": "main",
@@ -26509,6 +26647,44 @@
   ],
   "game": [
     {
+      "slug": "56ebf588de77",
+      "board": "game",
+      "name": "末日之战：水滴",
+      "intro": "免费，打开浏览器就能玩，无需注册或安装。《三体Ⅱ：黑暗森林》同人即时策略游戏，可操控水滴追击，或指挥 2,000 艘战舰突围。原著里只有两艘逃了出去，你能救下第三艘吗？",
+      "introMarkdown": "免费，打开浏览器就能玩，无需注册或安装。《三体Ⅱ：黑暗森林》同人即时策略游戏，可操控水滴追击，或指挥 2,000 艘战舰突围。原著里只有两艘逃了出去，你能救下第三艘吗？ - [源码与玩法](https://github.com/cpan42/droplet2000/blob/main/README.zh-CN.md)",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://droplet2000.com/",
+      "author": "cpan42",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/cpan42"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "270766456eb3",
+      "board": "game",
+      "name": "水果盒子 · Fruit Box",
+      "intro": "限时凑十小游戏，用鼠标或手指框选数字之和为 10 的苹果就能消除，手机和电脑免登录游玩",
+      "introMarkdown": "限时凑十小游戏，用鼠标或手指框选数字之和为 10 的苹果就能消除，手机和电脑免登录游玩",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://www.lvyouyou.dev/games/fruit-box",
+      "author": "goo-yyh",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/goo-yyh"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "030829154d7b",
       "board": "game",
       "name": "迷你数独",
@@ -31147,6 +31323,44 @@
   ],
   "programmer": [
     {
+      "slug": "2032c757ea95",
+      "board": "programmer",
+      "name": "fede.day",
+      "intro": "每天一道前端题和一道 Rust 后端题，可分文件对照源码、运行前端预览或查看 Rust 示例的实测输出",
+      "introMarkdown": "每天一道前端题和一道 Rust 后端题，可分文件对照源码、运行前端预览或查看 Rust 示例的实测输出",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://fede.day/zh/",
+      "author": "goo-yyh",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/goo-yyh"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "72fa21359d38",
+      "board": "programmer",
+      "name": "DeepSeek Harness Docs",
+      "intro": "非官方文档检索站，按任务整理 DeepSeek Harness 官方文档，支持全文搜索和同一主题的多语言对照",
+      "introMarkdown": "非官方文档检索站，按任务整理 DeepSeek Harness 官方文档，支持全文搜索和同一主题的多语言对照",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://www.deepseek-harness-docs.com/start",
+      "author": "goo-yyh",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/goo-yyh"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "ede3770242b4",
       "board": "programmer",
       "name": "RockDesk 磐石远控",
@@ -31198,6 +31412,25 @@
         {
           "label": "Github",
           "url": "https://github.com/ByKite"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "298ce411c6bf",
+      "board": "programmer",
+      "name": "MixAI",
+      "intro": "多模型 API 网关，开发者可以按分组比较同一模型的报价，再用 OpenAI 兼容客户端调用 DeepSeek、Qwen 或 Claude，按量付费",
+      "introMarkdown": "多模型 API 网关，开发者可以按分组比较同一模型的报价，再用 OpenAI 兼容客户端调用 DeepSeek、Qwen 或 Claude，按量付费",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://imixai.xyz",
+      "author": "Answer159",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Answer159"
         }
       ],
       "likes": 0,
