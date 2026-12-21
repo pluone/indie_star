@@ -1,16 +1,73 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-21T06:56:29.001Z",
-    "statsSyncedAt": "2026-12-21T06:56:29.001Z",
-    "upstreamSha": "0b9b501bfb2312c94194dc76cd411331fb668776",
+    "contentSyncedAt": "2026-12-21T07:01:28.962Z",
+    "statsSyncedAt": "2026-12-21T07:01:28.962Z",
+    "upstreamSha": "793e97c777579133eb312424f3e8cc380b7ce956",
     "counts": {
-      "main": 1409,
+      "main": 1401,
       "game": 252,
-      "programmer": 584,
-      "total": 2245
+      "programmer": 585,
+      "total": 2238
     }
   },
   "main": [
+    {
+      "slug": "171844656c1c",
+      "board": "main",
+      "name": "AI987 照尺",
+      "intro": "让你在浏览器本机核对报名照的像素、格式和实际字节数，分清“小于 50 KB”和“不超过 50 KB”，照片无需上传",
+      "introMarkdown": "让你在浏览器本机核对报名照的像素、格式和实际字节数，分清“小于 50 KB”和“不超过 50 KB”，照片无需上传",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://ai987.my/photo-check/",
+      "author": "AI987",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yiw58"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "612ce0f610c6",
+      "board": "main",
+      "name": "Duet 抖音小红书私信聚合",
+      "intro": "面向自媒体运营和客服的网页端私信工作台，注册并绑定自己的抖音、小红书账号后，可在同一收件箱查看与回复两平台多账号私信，按平台、账号和未读状态筛选，现阶段免费开放体验",
+      "introMarkdown": "面向自媒体运营和客服的网页端私信工作台，注册并绑定自己的抖音、小红书账号后，可在同一收件箱查看与回复两平台多账号私信，按平台、账号和未读状态筛选，现阶段免费开放体验 - [更多介绍及演示截图](https://github.com/yy-MAX-HUB/duet-showcase)",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://mrjuhe.cn",
+      "author": "Hazen",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yy-MAX-HUB"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e7c3e367abb0",
+      "board": "main",
+      "name": "同款 YesThis",
+      "intro": "从 1,200 多件作品里挑选海报、演示文稿或互动网页，换成自己的主题，复制创作说明给常用的 AI 助手，也可以按任务查找工具和插件",
+      "introMarkdown": "从 1,200 多件作品里挑选海报、演示文稿或互动网页，换成自己的主题，复制创作说明给常用的 AI 助手，也可以按任务查找工具和插件",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://tongkuan.app/",
+      "author": "同款团队",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yes-this-app"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "d9291b4394ec",
       "board": "main",
@@ -26430,219 +26487,6 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "38945c1cdeb8",
-      "board": "main",
-      "name": "AISeedance25",
-      "intro": "输入文字或图片生成视频，单条最长 30 秒、4K 无水印，可上传参考图控制画面；基于 Seedance 2.5 模型",
-      "introMarkdown": "输入文字或图片生成视频，单条最长 30 秒、4K 无水印，可上传参考图控制画面；基于 Seedance 2.5 模型",
-      "status": "live",
-      "date": "2026-07-27",
-      "url": "https://aiseedance25.app/",
-      "author": "JAY",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yoga666996"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ea5313c8df60",
-      "board": "main",
-      "name": "OpenFiles",
-      "intro": "AI 原生桌面文件管理器，可在一个应用中打开和编辑 350+ 种文件格式，覆盖图片、文档、代码、音视频、压缩包、Markdown、Jupyter Notebook、SQLite 数据库和 DWG/DXF CAD 图纸；文件查看与编辑默认在本地完成，支持 macOS 和 Windows",
-      "introMarkdown": "AI 原生桌面文件管理器，可在一个应用中打开和编辑 350+ 种文件格式，覆盖图片、文档、代码、音视频、压缩包、Markdown、Jupyter Notebook、SQLite 数据库和 DWG/DXF CAD 图纸；文件查看与编辑默认在本地完成，支持 macOS 和 Windows - [更多介绍](https://leungwensen.com/blog/the-desktop-evolution-of-openfiles)",
-      "status": "live",
-      "date": "2026-07-27",
-      "url": "https://openfiles.pansysoft.app/",
-      "author": "leungwensen",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/leungwensen"
-        },
-        {
-          "label": "博客",
-          "url": "https://leungwensen.com"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c80a4cb6753b",
-      "board": "main",
-      "name": "OpenTypeless",
-      "intro": "语音输入、转写与 AI 润色，任意应用内快捷键唤起；支持 BYOK、本地词典与多种语音/大模型服务商 — 跨平台，MIT 开源",
-      "introMarkdown": "语音输入、转写与 AI 润色，任意应用内快捷键唤起；支持 BYOK、本地词典与多种语音/大模型服务商 — 跨平台，MIT 开源 - [更多介绍](https://github.com/tover0314-w/opentypeless)",
-      "status": "live",
-      "date": "2026-07-27",
-      "url": "https://www.opentypeless.com",
-      "author": "tover wu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/tover0314-w"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3c6c549f412b",
-      "board": "main",
-      "name": "Scribix",
-      "intro": "上传音视频或粘贴 YouTube 链接，生成带说话人标记和时间戳的可编辑文字，并可导出字幕与文档",
-      "introMarkdown": "上传音视频或粘贴 YouTube 链接，生成带说话人标记和时间戳的可编辑文字，并可导出字幕与文档",
-      "status": "live",
-      "date": "2026-07-27",
-      "url": "https://scribix.io/",
-      "author": "suio03",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/suio03"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5450f394c9e0",
-      "board": "main",
-      "name": "FluxDown",
-      "intro": "多协议下载管理器，一个任务队列同时收 HTTP/FTP、BT 磁力、eD2K、HLS 和 DASH，IDM 式动态分段（下载途中继续切分剩余区间，慢节点不拖住收尾），装扩展后自动接管浏览器下载，Win/macOS/Linux/Android 全平台免费开源",
-      "introMarkdown": "多协议下载管理器，一个任务队列同时收 HTTP/FTP、BT 磁力、eD2K、HLS 和 DASH，IDM 式动态分段（下载途中继续切分剩余区间，慢节点不拖住收尾），装扩展后自动接管浏览器下载，Win/macOS/Linux/Android 全平台免费开源",
-      "status": "live",
-      "date": "2026-07-27",
-      "url": "https://fluxdown.zerx.dev",
-      "author": "zerx-lab",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zerx-lab"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b2f03385d1c2",
-      "board": "main",
-      "name": "算了么",
-      "intro": "八字四柱、三张牌塔罗与吠陀占星在线解读，支持保存历史记录并查看公开的方法说明",
-      "introMarkdown": "八字四柱、三张牌塔罗与吠陀占星在线解读，支持保存历史记录并查看公开的方法说明",
-      "status": "live",
-      "date": "2026-07-26",
-      "url": "https://suanlem.asia/",
-      "author": "Maynor996",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Maynor996"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "58f6acf26383",
-      "board": "main",
-      "name": "FileTags",
-      "intro": "文件标签分类检索与管理桌面软件，跨平台（Windows、Linux）",
-      "introMarkdown": "文件标签分类检索与管理桌面软件，跨平台（Windows、Linux） - [更多介绍](https://www.bilibili.com/video/BV1EMjH6NEtE/)",
-      "status": "live",
-      "date": "2026-07-26",
-      "url": "https://zhengmingpei.github.io/FileTags/",
-      "author": "zhengmingpei",
-      "authorLinks": [
-        {
-          "label": "Bilibili",
-          "url": "https://space.bilibili.com/32918983"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "27f6342881e5",
-      "board": "main",
-      "name": "CelebrateYou",
-      "intro": "AI 音乐生成器",
-      "introMarkdown": "AI 音乐生成器",
-      "status": "live",
-      "date": "2026-07-26",
-      "url": "https://celebrateyou.app/",
-      "author": "hwlvipone",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hwlvipone"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e49a4717cf3d",
-      "board": "main",
-      "name": "cocodot LLM 降智检测",
-      "intro": "LLM API「降智/偷换模型」检测（免费）：填入任意 OpenAI 兼容端点的 base_url 和临时 API Key，跑 6 项探针（模型声明、动态题、能力完整性等）生成分项报告；Key 仅用于当次检测、不落库不留存，检测方法开源；同一团队还做 OpenAI 兼容的 API 中转 cocodot（支付宝充值）",
-      "introMarkdown": "LLM API「降智/偷换模型」检测（免费）：填入任意 OpenAI 兼容端点的 base_url 和临时 API Key，跑 6 项探针（模型声明、动态题、能力完整性等）生成分项报告；Key 仅用于当次检测、不落库不留存，检测方法[开源](https://github.com/cocodot2026/cocodot-llmprobe)；同一团队还做 OpenAI 兼容的 API 中转 [cocodot](https://cocodot.co/?utm_source=github&utm_medium=readme&utm_campaign=1c7)（支付宝充值）",
-      "status": "live",
-      "date": "2026-07-24",
-      "url": "https://probe.cocodot.co/?utm_source=github&utm_medium=readme&utm_campaign=1c7",
-      "author": "cocodot2026",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/cocodot2026"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d38ad9f734cb",
-      "board": "main",
-      "name": "AI快站模型质量检测",
-      "intro": "面向 OpenAI Compatible 接口的网页检测工具，输入公开 HTTPS 地址和临时 API Key，可检查模型声明、Token、动态题、SSE 与工具调用并生成分项报告；密钥仅用于当次检测，不写入数据库、缓存或日志",
-      "introMarkdown": "面向 OpenAI Compatible 接口的网页检测工具，输入公开 HTTPS 地址和临时 API Key，可检查模型声明、Token、动态题、SSE 与工具调用并生成分项报告；密钥仅用于当次检测，不写入数据库、缓存或日志",
-      "status": "live",
-      "date": "2026-07-24",
-      "url": "https://docs.aifast.hk/model-check/",
-      "author": "KKWANG4444",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/KKWANG4444"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d21aebe21eb0",
-      "board": "main",
-      "name": "ky3 Launcher",
-      "intro": "原神第三方开源启动器，集游戏启动、抽卡记录分析、成就管理、养成规划于一体，WinUI 3 原生界面，免费无广告",
-      "introMarkdown": "原神第三方开源启动器，集游戏启动、抽卡记录分析、成就管理、养成规划于一体，WinUI 3 原生界面，免费无广告",
-      "status": "live",
-      "date": "2026-07-24",
-      "url": "https://github.com/ky3-studio/ky3-Launcher",
-      "author": "ky3",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ky3-studio"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -31322,6 +31166,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "99f6bb85a826",
+      "board": "programmer",
+      "name": "Termexo",
+      "intro": "开源 AI 编程终端工作台，让 Claude Code 查错、Codex 接手复核。配置邮件提醒和 HTTPS 工作台后，出门也能从手机回到原终端，确认“跨月订单算哪天”这样的业务规则。支持 Windows、macOS 和 Linux",
+      "introMarkdown": "开源 AI 编程终端工作台，让 Claude Code 查错、Codex 接手复核。配置邮件提醒和 HTTPS 工作台后，出门也能从手机回到原终端，确认“跨月订单算哪天”这样的业务规则。支持 Windows、macOS 和 Linux - [更多介绍](https://www.termexo.com/#orders)",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://github.com/gemron/Termexo",
+      "author": "gemron",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gemron"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "2032c757ea95",
       "board": "programmer",
