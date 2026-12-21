@@ -1,16 +1,63 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-21T16:41:50.499Z",
-    "statsSyncedAt": "2026-12-21T16:41:50.499Z",
-    "upstreamSha": "a3f33bbd357ba4a6e210df85f5472175103641b0",
+    "contentSyncedAt": "2026-12-21T22:37:16.179Z",
+    "statsSyncedAt": "2026-12-21T22:37:16.179Z",
+    "upstreamSha": "4674f4c0ceb7be9f038856c950154e0dfe32255c",
     "counts": {
-      "main": 1395,
+      "main": 1398,
       "game": 252,
       "programmer": 585,
-      "total": 2232
+      "total": 2235
     }
   },
   "main": [
+    {
+      "slug": "fbeed1ee1d46",
+      "board": "main",
+      "name": "Muse2Video",
+      "intro": "AI 视频生成网站，在浏览器里运行 Meta 的 Muse Video 2 模型，输入文字、照片、音频或自己的视频片段，一次渲染就能生成 4 到 30 秒、720p 24fps 的多镜头视频，画面、对口型对白、音效和配乐同步生成；支持文生视频、图生视频、改视频、延长视频四种模式，9:16 到 21:9 六种画幅。登录前可免费生成 1 条 5 秒视频",
+      "introMarkdown": "AI 视频生成网站，在浏览器里运行 Meta 的 Muse Video 2 模型，输入文字、照片、音频或自己的视频片段，一次渲染就能生成 4 到 30 秒、720p 24fps 的多镜头视频，画面、对口型对白、音效和配乐同步生成；支持文生视频、图生视频、改视频、延长视频四种模式，9:16 到 21:9 六种画幅。登录前可免费生成 1 条 5 秒视频",
+      "status": "live",
+      "date": "2026-12-22",
+      "url": "https://muse2video.ai/",
+      "author": "Jerry Zhang",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "aaebf7c8c08c",
+      "board": "main",
+      "name": "EtSnap",
+      "intro": "Etsy 卖家浏览器扩展，一键保存原图、完整视频和评论到 Excel，并用 AI 分析评论情感、生成 13 个标签建议和 SEO 评分",
+      "introMarkdown": "Etsy 卖家浏览器扩展，一键保存原图、完整视频和评论到 Excel，并用 AI 分析评论情感、生成 13 个标签建议和 SEO 评分",
+      "status": "live",
+      "date": "2026-12-22",
+      "url": "https://etsnap.com/",
+      "author": "Daniel Gross",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "df571b473a5c",
+      "board": "main",
+      "name": "BatteryHub",
+      "intro": "在 Windows 托盘查看蓝牙和 2.4 GHz 键鼠、耳机、无线麦克风的电量，支持分设备提醒，免费开源",
+      "introMarkdown": "在 Windows 托盘查看蓝牙和 2.4 GHz 键鼠、耳机、无线麦克风的电量，支持分设备提醒，免费开源 - [开源仓库](https://github.com/BigTiger12688/BatteryHub)",
+      "status": "live",
+      "date": "2026-12-22",
+      "url": "https://bigtiger12688.github.io/BatteryHub/zh/",
+      "author": "BigTiger",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/BigTiger12688"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "d9db15142546",
       "board": "main",
