@@ -1,16 +1,39 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-22T03:32:15.586Z",
-    "statsSyncedAt": "2026-12-22T03:32:15.586Z",
-    "upstreamSha": "9006b436e6e78f5d9a0eed731a8e21033bad816b",
+    "contentSyncedAt": "2026-12-22T04:36:49.091Z",
+    "statsSyncedAt": "2026-12-22T04:36:49.091Z",
+    "upstreamSha": "28855258dd3b0c782b0f1e1e0e7fe23d20a79805",
     "counts": {
-      "main": 1404,
+      "main": 1405,
       "game": 252,
-      "programmer": 586,
-      "total": 2242
+      "programmer": 587,
+      "total": 2244
     }
   },
   "main": [
+    {
+      "slug": "a6e616927da9",
+      "board": "main",
+      "name": "Tappy",
+      "intro": "跨端输入统计：macOS / Windows 客户端本地计数按键与鼠标，可选同步到云端；Web 仪表盘查看趋势、汇总，并支持按日期与设备筛选",
+      "introMarkdown": "跨端输入统计：macOS / Windows 客户端本地计数按键与鼠标，可选同步到云端；Web 仪表盘查看趋势、汇总，并支持按日期与设备筛选 - [更多介绍](https://github.com/terenzzzz/Tappy)",
+      "status": "live",
+      "date": "2026-12-22",
+      "url": "https://tappy.terenzzzz.cn/",
+      "author": "Terenzzzz",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/terenzzzz"
+        },
+        {
+          "label": "网站",
+          "url": "https://www.terenzzzz.cn/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "bf1678d0d7d9",
       "board": "main",
@@ -31214,6 +31237,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "15abd56d8602",
+      "board": "programmer",
+      "name": "kdev",
+      "intro": "让人重新 review 得动 Agent 写的 App 代码，Android、iOS、Flutter、React Native 用同一套架构和类名，用你最熟悉的那套架构就能看懂所有平台；接上 Claude Code、Codex 后先审方案再写代码，一条命令定位一个类在四端的位置；MCP server + 命令行，本地运行无需注册，Apache-2.0 开源（早期预览版）",
+      "introMarkdown": "让人重新 review 得动 Agent 写的 App 代码，Android、iOS、Flutter、React Native 用同一套架构和类名，用你最熟悉的那套架构就能看懂所有平台；接上 Claude Code、Codex 后先审方案再写代码，一条命令定位一个类在四端的位置；MCP server + 命令行，本地运行无需注册，Apache-2.0 开源（早期预览版） - [更多介绍](https://kongxiaoan.github.io/kdev/)",
+      "status": "live",
+      "date": "2026-12-22",
+      "url": "https://github.com/kongxiaoan/kdev",
+      "author": "kongxiaoan",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kongxiaoan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "b04c9a346bf6",
       "board": "programmer",
