@@ -1,16 +1,73 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-22T08:37:22.584Z",
-    "statsSyncedAt": "2026-12-22T08:37:22.584Z",
-    "upstreamSha": "077a1c54af1290dad32df147a9cffb43342886bd",
+    "contentSyncedAt": "2026-12-22T10:37:20.400Z",
+    "statsSyncedAt": "2026-12-22T10:37:20.400Z",
+    "upstreamSha": "3141b1958b79a9dc3c313971e661f0c24c27ec45",
     "counts": {
-      "main": 1398,
+      "main": 1401,
       "game": 252,
       "programmer": 587,
-      "total": 2237
+      "total": 2240
     }
   },
   "main": [
+    {
+      "slug": "ed4ff52c6978",
+      "board": "main",
+      "name": "Vectrail",
+      "intro": "免费开源的 Windows 视频剪辑软件，可手动剪辑多轨时间线、添加字幕及动效，也支持连接 Codex / Claude Code 自动剪辑，编辑结果仍可继续修改",
+      "introMarkdown": "免费开源的 Windows 视频剪辑软件，可手动剪辑多轨时间线、添加字幕及动效，也支持连接 Codex / Claude Code 自动剪辑，编辑结果仍可继续修改 - [源码与下载](https://github.com/makur6371/Vectrail)",
+      "status": "live",
+      "date": "2026-12-22",
+      "url": "https://makur.top/vectrail/",
+      "author": "Makur",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/makur6371"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a076a4d42ef5",
+      "board": "main",
+      "name": "EveryGen AI",
+      "intro": "浏览器 AI 视频工作室，支持图片或文字生成视频、生成前比较模型和积分报价、视频模板、多镜头创作，并提供可在本地免费裁剪和调整画幅的视频编辑器",
+      "introMarkdown": "浏览器 AI 视频工作室，支持图片或文字生成视频、生成前比较模型和积分报价、视频模板、多镜头创作，并提供可在本地免费裁剪和调整画幅的视频编辑器",
+      "status": "live",
+      "date": "2026-12-22",
+      "url": "https://everygen-ai.co/",
+      "author": "Joey",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/joey-goodjob"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ad349320f71b",
+      "board": "main",
+      "name": "取件通",
+      "intro": "不用站在驿站翻短信，复制短信或配好快捷指令，取件码自动收进大字列表；小组件点一下核销，灵动岛看待取件；iOS 开源免费（MIT），下载 IPA 自行签名安装",
+      "introMarkdown": "不用站在驿站翻短信，复制短信或配好快捷指令，取件码自动收进大字列表；小组件点一下核销，灵动岛看待取件；iOS 开源免费（MIT），下载 IPA 自行签名安装 - [夸克下载](https://pan.quark.cn/s/b902ed5881bf)",
+      "status": "live",
+      "date": "2026-12-22",
+      "url": "https://github.com/beibianyang886/pickup-codes",
+      "author": "Chris",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/beibianyang886"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "b3c5e6d03c98",
       "board": "main",
