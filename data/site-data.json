@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-22T02:31:44.142Z",
-    "statsSyncedAt": "2026-12-22T02:31:44.142Z",
-    "upstreamSha": "4674f4c0ceb7be9f038856c950154e0dfe32255c",
+    "contentSyncedAt": "2026-12-22T03:27:16.846Z",
+    "statsSyncedAt": "2026-12-22T03:27:16.846Z",
+    "upstreamSha": "4c40349880b4e3c0496e49c9aab8466b85a47368",
     "counts": {
-      "main": 1398,
+      "main": 1399,
       "game": 252,
       "programmer": 585,
-      "total": 2235
+      "total": 2236
     }
   },
   "main": [
+    {
+      "slug": "d31b0f6027fc",
+      "board": "main",
+      "name": "开口闯关 - 零基础英语口语练习",
+      "intro": "给英语零基础和初学者的免费 iPhone 口语练习 App，走进生活实景地图，听英文、开口回答，可跟读并自查发音；720 关全部免费，无广告、无内购，可离线练习",
+      "introMarkdown": "给英语零基础和初学者的免费 iPhone 口语练习 App，走进生活实景地图，听英文、开口回答，可跟读并自查发音；720 关全部免费，无广告、无内购，可离线练习 - [App Store](https://apps.apple.com/cn/app/id6831185032)",
+      "status": "live",
+      "date": "2026-12-22",
+      "url": "https://spinodehong-web.github.io/daily-speaking-showcase/",
+      "author": "洪峰",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/spinodehong-web"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "fbeed1ee1d46",
       "board": "main",
@@ -23309,8 +23328,8 @@
       "slug": "c705ac122066",
       "board": "main",
       "name": "神算阁 / Shen Suan Ge",
-      "intro": "AI 命理网页应用,塔罗/六爻/梅花/四柱/紫微 15+ 占卜方法,中英多语,纯 HTML 免构建开箱即用,支持 USDC 收款",
-      "introMarkdown": "AI 命理网页应用,塔罗/六爻/梅花/四柱/紫微 15+ 占卜方法,中英多语,纯 HTML 免构建开箱即用,支持 USDC 收款 - [更多介绍](https://github.com/breezesamuel/shenge-app)",
+      "intro": "AI 命理网页应用，塔罗/六爻/梅花/四柱/紫微 15+ 占卜方法，中英多语，纯 HTML 免构建开箱即用，支持 USDC 收款",
+      "introMarkdown": "AI 命理网页应用，塔罗/六爻/梅花/四柱/紫微 15+ 占卜方法，中英多语，纯 HTML 免构建开箱即用，支持 USDC 收款 - [更多介绍](https://github.com/breezesamuel/shenge-app)",
       "status": "live",
       "date": "2026-09-12",
       "url": "https://breezesamuel.github.io/ssg-sites/zh/",
