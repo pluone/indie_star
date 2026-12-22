@@ -1,16 +1,92 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-22T03:27:16.846Z",
-    "statsSyncedAt": "2026-12-22T03:27:16.846Z",
-    "upstreamSha": "4c40349880b4e3c0496e49c9aab8466b85a47368",
+    "contentSyncedAt": "2026-12-22T03:32:15.586Z",
+    "statsSyncedAt": "2026-12-22T03:32:15.586Z",
+    "upstreamSha": "9006b436e6e78f5d9a0eed731a8e21033bad816b",
     "counts": {
-      "main": 1399,
+      "main": 1404,
       "game": 252,
-      "programmer": 585,
-      "total": 2236
+      "programmer": 586,
+      "total": 2242
     }
   },
   "main": [
+    {
+      "slug": "bf1678d0d7d9",
+      "board": "main",
+      "name": "OniScholar",
+      "intro": "为 AI 智能体打造的文献管理软件，读、写、引、排一处完成；文献库就是一个文件夹，对 Codex、Claude Code 说一句话就能找文献、读全文、整理笔记；Zotero 一键迁移，拖入 PDF 自动识别文献信息，双栏 PDF 重排后中英对照阅读；Word / WPS 直接插入引用，支持 GB/T 7714 等一万多种样式；1000 多套期刊和学位论文模板，覆盖国内 200 多所高校，写完直接排版成 PDF；macOS / Windows 免费下载",
+      "introMarkdown": "为 AI 智能体打造的文献管理软件，读、写、引、排一处完成；文献库就是一个文件夹，对 Codex、Claude Code 说一句话就能找文献、读全文、整理笔记；Zotero 一键迁移，拖入 PDF 自动识别文献信息，双栏 PDF 重排后中英对照阅读；Word / WPS 直接插入引用，支持 GB/T 7714 等一万多种样式；1000 多套期刊和学位论文模板，覆盖国内 200 多所高校，写完直接排版成 PDF；macOS / Windows 免费下载 - [模板库](https://github.com/onischolar/templates) - [智能体 Skill](https://github.com/onischolar/skills)",
+      "status": "live",
+      "date": "2026-12-22",
+      "url": "https://onischolar.com/zh/desktop",
+      "author": "OniScholar",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/onischolar"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5aab7a2f58ec",
+      "board": "main",
+      "name": "LayerApart",
+      "intro": "适合手里只剩一张平面图、需要继续编辑素材的设计师；可通过官网案例查看拆分前后的区别，输出为 SVG，便于继续处理单独元素；成品处理为付费功能，当前界面为英语",
+      "introMarkdown": "适合手里只剩一张平面图、需要继续编辑素材的设计师；可通过官网案例查看拆分前后的区别，输出为 SVG，便于继续处理单独元素；成品处理为付费功能，当前界面为英语",
+      "status": "live",
+      "date": "2026-12-22",
+      "url": "https://layerapart.com/",
+      "author": "ikunjun",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ikunjun"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e0ca2ccbe5aa",
+      "board": "main",
+      "name": "Reel Memes",
+      "intro": "面向 TikTok/Reels/Shorts 创作者的网页端 AI 梗视频生成工具，不用写提示词，上传 1–2 张照片即可生成带声 9:16 热门竖屏 MP4（一次性付费无订阅），另附 5 个免费免登录创作者小工具",
+      "introMarkdown": "面向 TikTok/Reels/Shorts 创作者的网页端 AI 梗视频生成工具，不用写提示词，上传 1–2 张照片即可生成带声 9:16 热门竖屏 MP4（一次性付费无订阅），另附 5 个免费免登录创作者小工具",
+      "status": "live",
+      "date": "2026-12-22",
+      "url": "https://reelmemes.app",
+      "author": "ShawnPuth",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ShawnPuth"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "083dc6556fb6",
+      "board": "main",
+      "name": "PicBrisk",
+      "intro": "浏览器里的免费 AI 图片编辑器，不用登录就能裁剪、标注、模糊和打码并导出；登录后用一句话描述修改，AI 直接改图（去物、换背景、修旧照），新账号送 4 个积分，一次性积分包不过期也不用订阅",
+      "introMarkdown": "浏览器里的免费 AI 图片编辑器，不用登录就能裁剪、标注、模糊和打码并导出；登录后用一句话描述修改，AI 直接改图（去物、换背景、修旧照），新账号送 4 个积分，一次性积分包不过期也不用订阅",
+      "status": "live",
+      "date": "2026-12-22",
+      "url": "https://picbrisk.com",
+      "author": "Jacky",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wujieli0207"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "d31b0f6027fc",
       "board": "main",
@@ -1952,6 +2028,25 @@
       "status": "live",
       "date": "2026-12-19",
       "url": "https://github.com/yuzhang-zhong/banban-desktop-releases",
+      "author": "Yuzhang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/yuzhang-zhong"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c30a2b37f38f",
+      "board": "main",
+      "name": "高性价比关系指南",
+      "intro": "吵架停不下来、不好意思拒绝亲戚借钱、被催婚时，输入眼下的处境就能翻到一条有研究出处的沟通做法，每条写明要多难受、花多少时间、证据有多扎实；全书 274 条免费在线检索，也能下载离线版",
+      "introMarkdown": "吵架停不下来、不好意思拒绝亲戚借钱、被催婚时，输入眼下的处境就能翻到一条有研究出处的沟通做法，每条写明要多难受、花多少时间、证据有多扎实；全书 274 条免费在线检索，也能下载离线版 - [开源仓库](https://github.com/yuzhang-zhong/HowToGetAlong)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://yuzhang-zhong.github.io/HowToGetAlong/",
       "author": "Yuzhang",
       "authorLinks": [
         {
@@ -31119,6 +31214,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "b04c9a346bf6",
+      "board": "programmer",
+      "name": "OpsDock 运维码头",
+      "intro": "开源自托管的运维统一工作台，面向个人与小型团队，把平台入口导航、网络拓扑、17+ 常用小工具、设备命令生成、一键巡检和 AI 助手集中在一个界面；支持 URL/TCP/SSH/SNMP 巡检并导出 HTML/Excel 报告，Docker 一键部署，数据保存在自己的机器，MIT 开源",
+      "introMarkdown": "开源自托管的运维统一工作台，面向个人与小型团队，把平台入口导航、网络拓扑、17+ 常用小工具、设备命令生成、一键巡检和 AI 助手集中在一个界面；支持 URL/TCP/SSH/SNMP 巡检并导出 HTML/Excel 报告，Docker 一键部署，数据保存在自己的机器，MIT 开源",
+      "status": "live",
+      "date": "2026-12-22",
+      "url": "https://github.com/z850672062/opsdock",
+      "author": "z850672062",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/z850672062"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "99f6bb85a826",
       "board": "programmer",
