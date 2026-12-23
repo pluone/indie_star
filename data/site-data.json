@@ -1,16 +1,92 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-23T09:57:05.810Z",
-    "statsSyncedAt": "2026-12-23T09:57:05.810Z",
-    "upstreamSha": "2f2df69a9ed92f12812c50fc97e943a4276ec01c",
+    "contentSyncedAt": "2026-12-23T11:47:05.451Z",
+    "statsSyncedAt": "2026-12-23T11:47:05.451Z",
+    "upstreamSha": "2a2a9cfb7e09339ac56a0a600766abbc05c8c702",
     "counts": {
-      "main": 1400,
+      "main": 1395,
       "game": 255,
-      "programmer": 592,
-      "total": 2247
+      "programmer": 593,
+      "total": 2243
     }
   },
   "main": [
+    {
+      "slug": "226d50b96b52",
+      "board": "main",
+      "name": "帮个忙",
+      "intro": "把扫描件识别成文字、合并或拆分 PDF、压缩图片，也能在线换算单位和格式化 JSON",
+      "introMarkdown": "把扫描件识别成文字、合并或拆分 PDF、压缩图片，也能在线换算单位和格式化 JSON",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://www.19981.com/",
+      "author": "kitesky",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kitesky"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ed7ada563611",
+      "board": "main",
+      "name": "ResumeB",
+      "intro": "选好简历模板，填入教育和工作经历，在线预览分页后导出 PDF，保存的简历可以继续修改",
+      "introMarkdown": "选好简历模板，填入教育和工作经历，在线预览分页后导出 PDF，保存的简历可以继续修改",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://www.resumeb.com/",
+      "author": "kitesky",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kitesky"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "02c66dec44c3",
+      "board": "main",
+      "name": "Pixel Image",
+      "intro": "不用注册就能给照片去背景、放大和裁剪，再按发布需要压缩图片或转换格式",
+      "introMarkdown": "不用注册就能给照片去背景、放大和裁剪，再按发布需要压缩图片或转换格式",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://www.ppimage.com/",
+      "author": "kitesky",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kitesky"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3f988efbc57f",
+      "board": "main",
+      "name": "知途 · 拾价",
+      "intro": "AI 订阅怎么买更划算？聚合 ChatGPT、Claude、Gemini、Cursor 等热门 AI 服务报价，支持全站比价、历史价格查询，还能让你的 AI 助手帮你货比三家",
+      "introMarkdown": "AI 订阅怎么买更划算？聚合 ChatGPT、Claude、Gemini、Cursor 等热门 AI 服务报价，支持全站比价、历史价格查询，还能让你的 AI 助手帮你货比三家 - [更多介绍](https://github.com/hhtower/price-comparison)",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://price.yufu.pub/",
+      "author": "hhtower",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hhtower"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "a2a08d942a28",
       "board": "main",
@@ -186,6 +262,25 @@
       "status": "live",
       "date": "2026-12-23",
       "url": "https://qikezhi.yummy-tapir-5137.chatgpt.site/",
+      "author": "MarcWHY",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/MarcWHY"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "65ab019d2fd0",
+      "board": "main",
+      "name": "Q4 纯弯曲实验台",
+      "intro": "四节点有限元纯弯曲演示，换一组网格，对比三种积分的应变能，直接看见寄生剪切",
+      "introMarkdown": "四节点有限元纯弯曲演示，换一组网格，对比三种积分的应变能，直接看见寄生剪切",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://q4-bending.yummy-tapir-5137.chatgpt.site/",
       "author": "MarcWHY",
       "authorLinks": [
         {
@@ -1649,18 +1744,18 @@
       "comments": 0
     },
     {
-      "slug": "468d4702a02b",
+      "slug": "6c74c67c0805",
       "board": "main",
       "name": "分类淘",
-      "intro": "购物优惠券与返利信息 App，供用户浏览商品及优惠信息",
-      "introMarkdown": "购物优惠券与返利信息 App，供用户浏览商品及优惠信息",
+      "intro": "网购前查隐藏优惠券、返利和外卖红包的工具，支持淘宝/天猫、京东、拼多多；免注册，淘宝账号一键授权；新人免单限首单、有金额上限和指定品类，规则以活动页为准，返利比例与到账规则以 App 内页面明示为准",
+      "introMarkdown": "网购前查隐藏优惠券、返利和外卖红包的工具，支持淘宝/天猫、京东、拼多多；免注册，淘宝账号一键授权；新人免单限首单、有金额上限和指定品类，规则以活动页为准，返利比例与到账规则以 App 内页面明示为准",
       "status": "live",
       "date": "2026-12-20",
-      "url": "https://apps.apple.com/cn/app/id1441423349",
-      "author": "youxingge",
+      "url": "https://chabijia.com/app.html?from=1c7",
+      "author": "天明",
       "authorLinks": [
         {
-          "label": "GitHub",
+          "label": "Github",
           "url": "https://github.com/youxingge"
         }
       ],
@@ -26269,196 +26364,6 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "f796d693de11",
-      "board": "main",
-      "name": "Metrune",
-      "intro": "原生 macOS 专注与开发活动工具，把任务计时、Codex 状态、GitHub 活动和周报收进 Mac 顶部界面，核心记录保存在本地",
-      "introMarkdown": "原生 macOS 专注与开发活动工具，把任务计时、Codex 状态、GitHub 活动和周报收进 Mac 顶部界面，核心记录保存在本地 - [项目与下载](https://github.com/TREAFREE/Metrune)",
-      "status": "live",
-      "date": "2026-08-13",
-      "url": "https://treafree.github.io/Metrune/",
-      "author": "TREAFREE",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/TREAFREE"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5e6047db3703",
-      "board": "main",
-      "name": "File Island",
-      "intro": "原生 macOS 本地媒体转换工具，驻留在 MacBook 刘海区域，支持图片、视频、音频与混合文件夹批量转换，结果可直接拖入访达或聊天应用，文件不上传云端",
-      "introMarkdown": "原生 macOS 本地媒体转换工具，驻留在 MacBook 刘海区域，支持图片、视频、音频与混合文件夹批量转换，结果可直接拖入访达或聊天应用，文件不上传云端 - [项目与下载](https://github.com/TREAFREE/FileIsland)",
-      "status": "live",
-      "date": "2026-08-13",
-      "url": "https://treafree.top/FileIsland/",
-      "author": "TREAFREE",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/TREAFREE"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3d85a067d8ba",
-      "board": "main",
-      "name": "Pixonara",
-      "intro": "AI 图片、视频与提示词工作台，集中浏览 GPT Image、Nano Banana、Midjourney、Seedance 等模型的免费提示词，并结合文字或参考图片制作商品视觉、营销素材和短视频",
-      "introMarkdown": "AI 图片、视频与提示词工作台，集中浏览 GPT Image、Nano Banana、Midjourney、Seedance 等模型的免费提示词，并结合文字或参考图片制作商品视觉、营销素材和短视频",
-      "status": "live",
-      "date": "2026-08-13",
-      "url": "https://pixonara.com",
-      "author": "JeremyGDM",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/JeremyGDM"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "eb1517ca5006",
-      "board": "main",
-      "name": "Gamepad Tester Pro",
-      "intro": "手柄检测与故障排查工具，连接 USB 或蓝牙控制器即可测试按键、摇杆漂移、扳机、死区、轮询率、输入响应和震动",
-      "introMarkdown": "手柄检测与故障排查工具，连接 USB 或蓝牙控制器即可测试按键、摇杆漂移、扳机、死区、轮询率、输入响应和震动",
-      "status": "live",
-      "date": "2026-08-13",
-      "url": "https://gamepadtesterpro.org/",
-      "author": "YuuFish",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/YuuFish"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5e72278ee9ca",
-      "board": "main",
-      "name": "Scroll Wheel Test",
-      "intro": "鼠标滚轮测试工具，可检测上下滚动、滚动方向、响应情况和滚轮输入表现",
-      "introMarkdown": "鼠标滚轮测试工具，可检测上下滚动、滚动方向、响应情况和滚轮输入表现",
-      "status": "live",
-      "date": "2026-08-13",
-      "url": "https://scrollwheeltest.org/",
-      "author": "YuuFish",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/YuuFish"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f27b3d4162f8",
-      "board": "main",
-      "name": "Online Protractor",
-      "intro": "角度测量工具，可通过屏幕量角器、图片上传和相机辅助测量角度，适合几何学习、物体角度检查和图片角度分析",
-      "introMarkdown": "角度测量工具，可通过屏幕量角器、图片上传和相机辅助测量角度，适合几何学习、物体角度检查和图片角度分析",
-      "status": "live",
-      "date": "2026-08-13",
-      "url": "https://protractoronline.org/",
-      "author": "YuuFish",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/YuuFish"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "af14e037cead",
-      "board": "main",
-      "name": "Kindly-Web",
-      "intro": "开源 Chrome 浏览器插件，自动扫描评论区（目前已适配 Bilibili），调用大语言模型将带有攻击性、阴阳怪气或负面情绪的评论实时重写为和谐、友善且理性的表达",
-      "introMarkdown": "开源 Chrome 浏览器插件，自动扫描评论区（目前已适配 Bilibili），调用大语言模型将带有攻击性、阴阳怪气或负面情绪的评论实时重写为和谐、友善且理性的表达 - [更多介绍](https://www.bilibili.com/video/BV17ugj6qEx2)",
-      "status": "live",
-      "date": "2026-08-13",
-      "url": "https://github.com/ClauBloom/Kindly-Web",
-      "author": "ClauBloom",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ClauBloom"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ec7ac9f8dfec",
-      "board": "main",
-      "name": "Global Solo",
-      "intro": "面向非美国居民创业者的美国 LLC 服务对比站，横向比较 43+ 家注册、银行、税务与合规服务商，提供 24 个「国家 × 维度」组合攻略、风险自查、合规日历和成本计算器；界面为英文",
-      "introMarkdown": "面向非美国居民创业者的美国 LLC 服务对比站，横向比较 43+ 家注册、银行、税务与合规服务商，提供 24 个「国家 × 维度」组合攻略、风险自查、合规日历和成本计算器；界面为英文",
-      "status": "live",
-      "date": "2026-08-12",
-      "url": "https://www.globalsolo.global/?utm_source=cnindie&utm_medium=github",
-      "author": "Jett Fu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jianjettfu-oss"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d1c32bc0b83c",
-      "board": "main",
-      "name": "Fate Mirror",
-      "intro": "AI 塔罗占卜与自我探索工具，通过抽牌、AI 个性化解读、引导式问题和私人日记，探索爱情、事业、人际关系与重要选择，相比一次性出结果的传统塔罗网站更注重持续反思与记录",
-      "introMarkdown": "AI 塔罗占卜与自我探索工具，通过抽牌、AI 个性化解读、引导式问题和私人日记，探索爱情、事业、人际关系与重要选择，相比一次性出结果的传统塔罗网站更注重持续反思与记录",
-      "status": "live",
-      "date": "2026-08-11",
-      "url": "https://fate-mirror.com",
-      "author": "dayphosphor",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/dayphosphor"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "45c112243a45",
-      "board": "main",
-      "name": "EveryCityMap",
-      "intro": "风格化城市地图设计工具，覆盖全球 500+ 座城市，可切换多种主题，自定义图层、道路、水域、标签与配色，并导出多种尺寸的高清地图",
-      "introMarkdown": "风格化城市地图设计工具，覆盖全球 500+ 座城市，可切换多种主题，自定义图层、道路、水域、标签与配色，并导出多种尺寸的高清地图",
-      "status": "live",
-      "date": "2026-08-11",
-      "url": "https://everycitymap.com",
-      "author": "Albert",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/AlbertAZ1992"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -31195,6 +31100,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "acac2b127eeb",
+      "board": "programmer",
+      "name": "heroui-editor",
+      "intro": "开源 React 富文本编辑器，工具栏和菜单由 HeroUI v3 组件构成，底层基于 Lexical，支持表格、评论、修改建议和 Markdown；MIT 协议，npm install heroui-editor 安装",
+      "introMarkdown": "开源 React 富文本编辑器，工具栏和菜单由 HeroUI v3 组件构成，底层基于 Lexical，支持表格、评论、修改建议和 Markdown；MIT 协议，`npm install heroui-editor` 安装 - [源码](https://github.com/tszones/heroui-editor)",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://heroui-editor.tszones.com",
+      "author": "tszones",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tszones"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "7ca0f4104651",
       "board": "programmer",
