@@ -1,16 +1,49 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-23T02:31:54.474Z",
-    "statsSyncedAt": "2026-12-23T02:31:54.474Z",
-    "upstreamSha": "0f255b662e8c60b5e467b63d79c2005a6ce0e969",
+    "contentSyncedAt": "2026-12-23T06:27:06.166Z",
+    "statsSyncedAt": "2026-12-23T06:27:06.166Z",
+    "upstreamSha": "427958b724e561352dce9231f9c7309b552f458a",
     "counts": {
-      "main": 1398,
-      "game": 254,
-      "programmer": 589,
-      "total": 2241
+      "main": 1401,
+      "game": 255,
+      "programmer": 590,
+      "total": 2246
     }
   },
   "main": [
+    {
+      "slug": "7a15bac9fe4c",
+      "board": "main",
+      "name": "一卖 ERP（OneSell ERP）",
+      "intro": "东南亚 TikTok Shop 卖家用一个后台管多家店，绑店免费且数量不限，手动上架、处理订单、管库存和打单发货也免费，可选 AI 另计",
+      "introMarkdown": "东南亚 TikTok Shop 卖家用一个后台管多家店，绑店免费且数量不限，手动上架、处理订单、管库存和打单发货也免费，可选 AI 另计",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://onesellerp.com/?utm_source=chinese-independent-developer&utm_medium=directory&utm_campaign=tk-multishop-1223",
+      "author": "一卖 ERP 团队",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kevindeng1989"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "348aa1802f11",
+      "board": "main",
+      "name": "Muse Video 2",
+      "intro": "支持从文本描述或图片生成 4–30 秒带对话、音效与镜头控制的 AI 短视频工具",
+      "introMarkdown": "支持从文本描述或图片生成 4–30 秒带对话、音效与镜头控制的 AI 短视频工具",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://musevideo-2.net/",
+      "author": "Andy Wang",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "971f9336d153",
       "board": "main",
@@ -96,6 +129,25 @@
       "status": "live",
       "date": "2026-12-23",
       "url": "https://esim.feivora.com/tools/?ref=1c7",
+      "author": "Feivora",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/feivora"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d578115d042a",
+      "board": "main",
+      "name": "旅行地球",
+      "intro": "3D 旅行足迹地球（网页），选旅行照片、登机牌截图，或打一行行程，去过的城市就亮起来，可导出竖版视频；免费、无需注册，照片和票不上传，开发有 AI 协助",
+      "introMarkdown": "3D 旅行足迹地球（网页），选旅行照片、登机牌截图，或打一行行程，去过的城市就亮起来，可导出竖版视频；免费、无需注册，照片和票不上传，开发有 AI 协助",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://esim.feivora.com/globe/?ref=1c7-indie",
       "author": "Feivora",
       "authorLinks": [
         {
@@ -26425,6 +26477,25 @@
   ],
   "game": [
     {
+      "slug": "29912a1be54c",
+      "board": "game",
+      "name": "GPT-6.3 游戏合集",
+      "intro": "83 款 AI 浏览器游戏精选，全部站内直接玩、免费无需注册，手机电脑都能打开",
+      "introMarkdown": "83 款 AI 浏览器游戏精选，全部站内直接玩、免费无需注册，手机电脑都能打开",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://gpt63games.pages.dev/",
+      "author": "gpt63games",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gpt63games"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "36e92daa8b7e",
       "board": "game",
       "name": "刚落地",
@@ -31138,6 +31209,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "028b4afc9da8",
+      "board": "programmer",
+      "name": "每日 AI 安全教练",
+      "intro": "装进个人 Agent 的 Skill，每天提一件几分钟能做完的安全小事，比如先给主邮箱开两步验证、把银行真正的客服电话存进通讯录、写一封藏着指令的邮件试试 Agent 会不会上当；一共 100 条，记得你做到哪一条，开源 MIT",
+      "introMarkdown": "装进个人 Agent 的 Skill，每天提一件几分钟能做完的安全小事，比如先给主邮箱开两步验证、把银行真正的客服电话存进通讯录、写一封藏着指令的邮件试试 Agent 会不会上当；一共 100 条，记得你做到哪一条，开源 MIT",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://github.com/yuzhang-zhong/everyday-AIsafety-advisor",
+      "author": "yuzhang-zhong",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yuzhang-zhong"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "d5e6174716a1",
       "board": "programmer",
