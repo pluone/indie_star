@@ -1,16 +1,168 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-23T00:57:39.806Z",
-    "statsSyncedAt": "2026-12-23T00:57:39.806Z",
-    "upstreamSha": "3141b1958b79a9dc3c313971e661f0c24c27ec45",
+    "contentSyncedAt": "2026-12-23T02:31:54.474Z",
+    "statsSyncedAt": "2026-12-23T02:31:54.474Z",
+    "upstreamSha": "0f255b662e8c60b5e467b63d79c2005a6ce0e969",
     "counts": {
-      "main": 1401,
-      "game": 252,
-      "programmer": 587,
-      "total": 2240
+      "main": 1398,
+      "game": 254,
+      "programmer": 589,
+      "total": 2241
     }
   },
   "main": [
+    {
+      "slug": "971f9336d153",
+      "board": "main",
+      "name": "纸上鸭 PaperDuck",
+      "intro": "在线手写模拟器，粘贴文字或上传 Word/PDF/图片生成真实感手写稿，36 款手写字体、61 种纸张，可调潦草度和涂改，免注册、无水印、不限字数，导出 PNG/PDF/Word，浏览器本地处理",
+      "introMarkdown": "在线手写模拟器，粘贴文字或上传 Word/PDF/图片生成真实感手写稿，36 款手写字体、61 种纸张，可调潦草度和涂改，免注册、无水印、不限字数，导出 PNG/PDF/Word，浏览器本地处理",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://paperduck.net/zh",
+      "author": "bujidaoa",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bujidaoa"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9e3bc9439e97",
+      "board": "main",
+      "name": "FossNest",
+      "intro": "GitHub 开源软件下载站，592 款软件的中文介绍、各平台安装包、SHA256 校验与镜像加速下载，不用去 Releases 里翻文件",
+      "introMarkdown": "GitHub 开源软件下载站，592 款软件的中文介绍、各平台安装包、SHA256 校验与镜像加速下载，不用去 Releases 里翻文件",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://fossnest.org/zh-CN",
+      "author": "bujidaoa",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bujidaoa"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "bd56f270e37f",
+      "board": "main",
+      "name": "棋课纸",
+      "intro": "围棋复盘出题工具，选 SGF 手数，分开打印练习与讲解，棋谱留在本机",
+      "introMarkdown": "围棋复盘出题工具，选 SGF 手数，分开打印练习与讲解，棋谱留在本机",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://qikezhi.yummy-tapir-5137.chatgpt.site/",
+      "author": "MarcWHY",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/MarcWHY"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9716f255129f",
+      "board": "main",
+      "name": "《智》AI 给了答案，我怎么判断？",
+      "intro": "一分钟互动练习，从两张海报的报名人数出发，选一句追问，再翻开签到表判断 AI 的建议是否可靠，试题免费免登录，另有付费图文课",
+      "introMarkdown": "一分钟互动练习，从两张海报的报名人数出发，选一句追问，再翻开签到表判断 AI 的建议是否可靠，试题免费免登录，另有付费图文课",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://lianzi.zheng-he.top/zhi",
+      "author": "可道书院",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/batcatchina"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "267f2421cd3d",
+      "board": "main",
+      "name": "出国上网工具箱",
+      "intro": "查手机支不支持 eSIM、估算旅行要多少流量，免费免登录；本站也卖 eSIM，不买也能用",
+      "introMarkdown": "查手机支不支持 eSIM、估算旅行要多少流量，免费免登录；本站也卖 eSIM，不买也能用 - [源码](https://github.com/feivora/esim-travel-tools)",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://esim.feivora.com/tools/?ref=1c7",
+      "author": "Feivora",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/feivora"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f972a3e12ffa",
+      "board": "main",
+      "name": "AI987 数独拍照解题器",
+      "intro": "把做了一半的九宫格截图拖进浏览器，即使行列宫都没重数，也能检查撤回哪些格子后有解，只想看下一步时不会揭开整盘答案",
+      "introMarkdown": "把做了一半的九宫格截图拖进浏览器，即使行列宫都没重数，也能检查撤回哪些格子后有解，只想看下一步时不会揭开整盘答案",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://ai987.my/sudoku/",
+      "author": "AI987",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yiw58"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d8a071caef4b",
+      "board": "main",
+      "name": "OverflowBar",
+      "intro": "免费开源的 Mac 菜单栏工具，把不常点的图标拖到第二排，需要时点一下图标就能打开 App 原来的菜单",
+      "introMarkdown": "免费开源的 Mac 菜单栏工具，把不常点的图标拖到第二排，需要时点一下图标就能打开 App 原来的菜单 - [源码与下载](https://github.com/EvanProgramming/OverflowBar)",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://overflowbar.top/zh/",
+      "author": "Evan",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/EvanProgramming"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b1678ce2c442",
+      "board": "main",
+      "name": "AI Photo Retouching",
+      "intro": "在线人像修饰工具，可用文字描述想改的细节，也可直接选择祛瑕、平滑皮肤、眼镜反光去除或头像修饰",
+      "introMarkdown": "在线人像修饰工具，可用文字描述想改的细节，也可直接选择祛瑕、平滑皮肤、眼镜反光去除或头像修饰",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://aiphotoretouching.com",
+      "author": "AI Photo Retouching AI",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/danaflatley100-lang"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "ed4ff52c6978",
       "board": "main",
@@ -7890,6 +8042,52 @@
       "status": "live",
       "date": "2026-12-05",
       "url": "https://asinder.lowpower.me/",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "da9a7298c52a",
+      "board": "main",
+      "name": "兔子桃桃",
+      "intro": "Apple Watch 录音 App，抬腕录音后在配对的 iPhone 上回听、分享，免费、无订阅；另有免费 Mac 配套预览版，通过 iCloud 接收录音并在本机离线转写，再交给常用 AI 回顾一天（Mac 版需 Apple 芯片、macOS 14+）",
+      "introMarkdown": "Apple Watch 录音 App，抬腕录音后在配对的 iPhone 上回听、分享，免费、无订阅；另有免费 Mac 配套预览版，通过 iCloud 接收录音并在本机离线转写，再交给常用 AI 回顾一天（Mac 版需 Apple 芯片、macOS 14+） - [帮助与 Mac 版下载](https://lowpower.me/watch-recorder/)",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://apps.apple.com/cn/app/id6826778348",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "45a4349ab3e2",
+      "board": "main",
+      "name": "打字记录",
+      "intro": "Mac 本地输入日记，开启记录后把你在各应用里写下的话按天留在本机，只记得几个词也能跨日期找回原句，可按应用回看、挑选片段导出 Markdown（macOS 14+，Apple 芯片与 Intel 通用）",
+      "introMarkdown": "Mac 本地输入日记，开启记录后把你在各应用里写下的话按天留在本机，只记得几个词也能跨日期找回原句，可按应用回看、挑选片段导出 Markdown（macOS 14+，Apple 芯片与 Intel 通用）",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://lowpower.me/projects/input-journal/",
       "author": "蓝天 BlueSky",
       "authorLinks": [
         {
@@ -26223,268 +26421,28 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "e0cadc973665",
-      "board": "main",
-      "name": "ClassroomTimers",
-      "intro": "面向教师和课堂场景的免费在线计时工具，主打大屏投影、全屏显示、无需注册",
-      "introMarkdown": "面向教师和课堂场景的免费在线计时工具，主打大屏投影、全屏显示、无需注册",
-      "status": "live",
-      "date": "2026-08-08",
-      "url": "https://classroomtimers.app/",
-      "author": "Miracle",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zhoulianbo"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ad831c20ec62",
-      "board": "main",
-      "name": "CCNavX AI 中转站精选导航",
-      "intro": "AI 中转站导航，收录可接入的开发者向 AI API 中转服务，方便切换对比",
-      "introMarkdown": "AI 中转站导航，收录可接入的开发者向 AI API 中转服务，方便切换对比 - [更多介绍](https://github.com/silankfakentend/ai-api-providers)",
-      "status": "live",
-      "date": "2026-08-08",
-      "url": "https://ccnavx.com/zh",
-      "author": "vivililio",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/silankfakentend"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1db639f8a388",
-      "board": "main",
-      "name": "LiveFaceSwap AI",
-      "intro": "实时 AI 换脸工具，可在浏览器中体验换脸、换装和风格重绘；Windows 11 桌面版可通过虚拟摄像头接入直播、会议和视频通话软件",
-      "introMarkdown": "实时 AI 换脸工具，可在浏览器中体验换脸、换装和风格重绘；Windows 11 桌面版可通过虚拟摄像头接入直播、会议和视频通话软件",
-      "status": "live",
-      "date": "2026-08-08",
-      "url": "https://livefaceswap.ai/zh",
-      "author": "cabbagehao",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/cabbagehao"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e2929a4a7712",
-      "board": "main",
-      "name": "vPlayer HiFi App",
-      "intro": "HiFi 无损音乐播放器，支持 MP3、AIFF、WAV、FLAC、DSD（DFF/DSF）等音频格式，支持 SACD-R ISO 解析与 Track 提取、Samba 接入、内存加载播放、SRC/FIR 多种重采样算法，支持 AirPlay、蓝牙、外置 DAC 输出",
-      "introMarkdown": "HiFi 无损音乐播放器，支持 MP3、AIFF、WAV、FLAC、DSD（DFF/DSF）等音频格式，支持 SACD-R ISO 解析与 Track 提取、Samba 接入、内存加载播放、SRC/FIR 多种重采样算法，支持 AirPlay、蓝牙、外置 DAC 输出 - [源码](https://github.com/shanleiguang/vPlayer)",
-      "status": "live",
-      "date": "2026-08-08",
-      "url": "https://apps.apple.com/cn/app/vplayer-hifi/id6783141736",
-      "author": "ShanLeiGuang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/shanleiguang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "80cd9feb48c8",
-      "board": "main",
-      "name": "PublicHoliday",
-      "intro": "查询 150+ 国家法定节假日与调休，11种语言支持按年切换并一键导出日历订阅（.ics）",
-      "introMarkdown": "查询 150+ 国家法定节假日与调休，11种语言支持按年切换并一键导出日历订阅（.ics）",
-      "status": "live",
-      "date": "2026-08-07",
-      "url": "https://public-holidays.shop",
-      "author": "xiaoxiao",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/863683348"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0882e626d7e1",
-      "board": "main",
-      "name": "AI 比价",
-      "intro": "全网 AI 信息聚合比价站——国产官方套餐（GLM / Kimi / 通义 / 豆包等）的真实 Token 额度与限速、各家 API 单价、免费 Token 活动、低价 API 中转与海外账号行情一张表横向比，按「每元可用量」选出最划算方案",
-      "introMarkdown": "全网 AI 信息聚合比价站——国产官方套餐（GLM / Kimi / 通义 / 豆包等）的真实 Token 额度与限速、各家 API 单价、免费 Token 活动、低价 API 中转与海外账号行情一张表横向比，按「每元可用量」选出最划算方案",
-      "status": "live",
-      "date": "2026-08-07",
-      "url": "https://www.china-ai-arbitrage.xyz",
-      "author": "the-beating-light-of-the-nail",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/the-beating-light-of-the-nail"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e821706117df",
-      "board": "main",
-      "name": "摸鱼日历",
-      "intro": "面向打工人的每日摸鱼日历，展示距离周五、休息日和下一个假期的天数，以及本周、本月和本年进度；另有周五下班倒计时、摸鱼宾果和午饭扭蛋机",
-      "introMarkdown": "面向打工人的每日摸鱼日历，展示距离周五、休息日和下一个假期的天数，以及本周、本月和本年进度；另有周五下班倒计时、摸鱼宾果和午饭扭蛋机",
-      "status": "live",
-      "date": "2026-08-06",
-      "url": "https://calendar.ismyh.cn/",
-      "author": "AKAama",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/AKAama"
-        },
-        {
-          "label": "个人主页",
-          "url": "https://ismyh.cn/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "07b7c026b74d",
-      "board": "main",
-      "name": "Evenly",
-      "intro": "面向情侣、室友和多人旅行的共享记账 App，支持成员确认、自动分账和结算建议，减少共同消费中的手算与反复沟通",
-      "introMarkdown": "面向情侣、室友和多人旅行的共享记账 App，支持成员确认、自动分账和结算建议，减少共同消费中的手算与反复沟通 - [App Store](https://apps.apple.com/cn/app/evenly/id6784235151)",
-      "status": "live",
-      "date": "2026-08-06",
-      "url": "https://app.ismyh.cn/",
-      "author": "AKAama",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/AKAama"
-        },
-        {
-          "label": "个人主页",
-          "url": "https://ismyh.cn/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "49a5acff8024",
-      "board": "main",
-      "name": "分手冷静室",
-      "intro": "关系冲突中的 AI 情绪梳理工具，在发送冲动消息前分析情绪强度，通过三个反思问题帮助用户理清真实意图，再决定是否发送",
-      "introMarkdown": "关系冲突中的 AI 情绪梳理工具，在发送冲动消息前分析情绪强度，通过三个反思问题帮助用户理清真实意图，再决定是否发送",
-      "status": "live",
-      "date": "2026-08-06",
-      "url": "https://calm.ismyh.cn/",
-      "author": "AKAama",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/AKAama"
-        },
-        {
-          "label": "个人主页",
-          "url": "https://ismyh.cn/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "835fba71bb08",
-      "board": "main",
-      "name": "PixelListing",
-      "intro": "面向电商卖家的 AI 商品图片生成工具，帮助卖家在没有摄影棚、设计师和 Photoshop 流程的情况下，快速制作更适合上架和营销的商品图片",
-      "introMarkdown": "面向电商卖家的 AI 商品图片生成工具，帮助卖家在没有摄影棚、设计师和 Photoshop 流程的情况下，快速制作更适合上架和营销的商品图片",
-      "status": "live",
-      "date": "2026-08-06",
-      "url": "https://pixellisting.com/",
-      "author": "Miracle",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zhoulianbo"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "dad4b83c1451",
-      "board": "main",
-      "name": "Shotyard",
-      "intro": "AI 图片与视频生成/编辑平台，一站式使用主流 AI 模型，可一次输出多个图片或视频，对生成结果的二次操作友好",
-      "introMarkdown": "AI 图片与视频生成/编辑平台，一站式使用主流 AI 模型，可一次输出多个图片或视频，对生成结果的二次操作友好",
-      "status": "live",
-      "date": "2026-08-06",
-      "url": "https://shotyard.ai/",
-      "author": "MuYi",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/MuYiBo"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1d93b9b8c966",
-      "board": "main",
-      "name": "Meet妙记",
-      "intro": "可随身携带的 AI 语音助手，记会议、记灵感、记待办，记录你的每一天；专注工作/生活/学习/闲谈/灵感等场景的语音记录，支持实时语音转写、说话人区分、AI 智能摘要一键生成，历史会议可按主题回看，iOS、Android、Mac、Windows 四端覆盖，单次录音最长 4 小时，内置 19 种行业纪要模板",
-      "introMarkdown": "可随身携带的 AI 语音助手，记会议、记灵感、记待办，记录你的每一天；专注工作/生活/学习/闲谈/灵感等场景的语音记录，支持实时语音转写、说话人区分、AI 智能摘要一键生成，历史会议可按主题回看，iOS、Android、Mac、Windows 四端覆盖，单次录音最长 4 小时，内置 19 种行业纪要模板",
-      "status": "live",
-      "date": "2026-08-06",
-      "url": "https://www.mionote.com.cn/?utm_source=cnindie&utm_medium=github&utm_campaign=2026q3",
-      "author": "妙小记",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/MeetMiaoji"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "bd94c9b5d051",
-      "board": "main",
-      "name": "FlowPick",
-      "intro": "自动检测并下载网页中的视频、音频和图片等媒体资源 — 免费开源浏览器扩展",
-      "introMarkdown": "自动检测并下载网页中的视频、音频和图片等媒体资源 — 免费开源浏览器扩展",
-      "status": "live",
-      "date": "2026-08-06",
-      "url": "https://flowpick.net",
-      "author": "FlowPick",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ezwebtools/flowpick"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "36e92daa8b7e",
+      "board": "game",
+      "name": "刚落地",
+      "intro": "每日猜目的地小游戏，看插座、时差和 10GB 流量价格，六次机会猜手机落在哪；每天一题，免费免登录；由旅行 eSIM 店 Feivora 制作，AI 协助开发",
+      "introMarkdown": "每日猜目的地小游戏，看插座、时差和 10GB 流量价格，六次机会猜手机落在哪；每天一题，免费免登录；由旅行 eSIM 店 Feivora 制作，AI 协助开发",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://esim.feivora.com/play/?ref=1c7",
+      "author": "Feivora",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/feivora"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "56ebf588de77",
       "board": "game",
@@ -26551,6 +26509,25 @@
       "status": "live",
       "date": "2026-12-21",
       "url": "https://playgama.ai/play/bekt2bnfo3rbgc?ref=1c7",
+      "author": "iCodeWoods",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/iCodeWoodsGames"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7908da482a9d",
+      "board": "game",
+      "name": "迷你超市大亨 Mini Mart Rush",
+      "intro": "浏览器里玩的超市经营游戏，在 Playgama 上玩，国内可以打开；亲手上货、收银，再雇收银员、理货员、厨师等员工把活自动化，从小摊扩建到 6 个部门的大商场，再去新城市重开；冬日集市限时活动进行中（到 1 月 6 日）；手机电脑都能玩，不用注册；免费、含广告，游戏内中英等 6 种语言（Playgama 页面为英文）；画面由 AI 辅助编写的代码绘制，代码和文字也由 AI 辅助编写",
+      "introMarkdown": "浏览器里玩的超市经营游戏，在 Playgama 上玩，国内可以打开；亲手上货、收银，再雇收银员、理货员、厨师等员工把活自动化，从小摊扩建到 6 个部门的大商场，再去新城市重开；冬日集市限时活动进行中（到 1 月 6 日）；手机电脑都能玩，不用注册；免费、含广告，游戏内中英等 6 种语言（Playgama 页面为英文）；画面由 AI 辅助编写的代码绘制，代码和文字也由 AI 辅助编写",
+      "status": "live",
+      "date": "2026-12-21",
+      "url": "https://playgama.ai/play/anchsudu7kz6hz?ref=1c7",
       "author": "iCodeWoods",
       "authorLinks": [
         {
@@ -31161,6 +31138,44 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "d5e6174716a1",
+      "board": "programmer",
+      "name": "Claude 限额体检",
+      "intro": "给 Claude Code 用户的免费网页，把日志文件夹拖进去，就画出过去 30 天被 5 小时上限和每周上限拦下的每一次；日志只在浏览器里读、不上传，断网也能用，无需注册。同一作者的开源桌面应用（Windows / Mac）把 Claude、Codex、GLM、Kimi、MiniMax、DeepSeek 等套餐的剩余额度放在一个窗口里看，网页下方可以试用",
+      "introMarkdown": "给 Claude Code 用户的免费网页，把日志文件夹拖进去，就画出过去 30 天被 5 小时上限和每周上限拦下的每一次；日志只在浏览器里读、不上传，断网也能用，无需注册。同一作者的开源桌面应用（Windows / Mac）把 Claude、Codex、GLM、Kimi、MiniMax、DeepSeek 等套餐的剩余额度放在一个窗口里看，网页下方可以试用 - [源码与下载](https://github.com/junjunup/token-usage-assistant)",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://junjunup.github.io/token-usage-assistant/",
+      "author": "junjunup",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/junjunup"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d56d5232c8ee",
+      "board": "programmer",
+      "name": "d2graph-skill",
+      "intro": "可移植画图 Skill：遵循 Agent Skills 标准，内置 13 套模板，把系统或代码库变成可离线 HTML 图并支持多格式导出",
+      "introMarkdown": "可移植画图 Skill：遵循 Agent Skills 标准，内置 13 套模板，把系统或代码库变成可离线 HTML 图并支持多格式导出",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://github.com/417294448/d2graph-skill",
+      "author": "Xiao",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/417294448"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "15abd56d8602",
       "board": "programmer",
