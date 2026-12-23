@@ -1,16 +1,92 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-23T11:47:05.451Z",
-    "statsSyncedAt": "2026-12-23T11:47:05.451Z",
-    "upstreamSha": "2a2a9cfb7e09339ac56a0a600766abbc05c8c702",
+    "contentSyncedAt": "2026-12-23T13:52:01.805Z",
+    "statsSyncedAt": "2026-12-23T13:52:01.805Z",
+    "upstreamSha": "e153e14b6e9950d6cd69a1e74a274e22c28707fe",
     "counts": {
-      "main": 1395,
+      "main": 1399,
       "game": 255,
       "programmer": 593,
-      "total": 2243
+      "total": 2247
     }
   },
   "main": [
+    {
+      "slug": "e83a0b9a3544",
+      "board": "main",
+      "name": "Orikite 知鸢",
+      "intro": "自学工具，把 PDF 讲义拆成小节，读完一节就能做题看解析。内置 13 门中英双语课，免登录试学",
+      "introMarkdown": "自学工具，把 PDF 讲义拆成小节，读完一节就能做题看解析。内置 13 门中英双语课，免登录试学 - [更多介绍](https://github.com/2092372408-pixel/Orikite)",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://edupilot.online/?lang=zh",
+      "author": "2092372408-pixel",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/2092372408-pixel"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5aa7d3fb0bba",
+      "board": "main",
+      "name": "iYoo 心视界 Lab",
+      "intro": "汇总 18 项中文在线测评，涵盖人格、亲密关系、认知能力和天赋潜能等主题。付费报告支持支付宝，结果仅供自我探索参考",
+      "introMarkdown": "汇总 18 项中文在线测评，涵盖人格、亲密关系、认知能力和天赋潜能等主题。付费报告支持支付宝，结果仅供自我探索参考",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://www.iyoo.org/all",
+      "author": "hantanyany",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hantanyany"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e8ad39db957f",
+      "board": "main",
+      "name": "超级清单",
+      "intro": "Mac 和 Windows 上的 AI 待办清单，从飞书、企业微信、钉钉、邮件和会议里自动收进别人交代的事，报价、周报、回复邮件由 AI 先写好，你看过再发；数据存在自己电脑上，免费版手动新建不限条数",
+      "introMarkdown": "Mac 和 Windows 上的 AI 待办清单，从飞书、企业微信、钉钉、邮件和会议里自动收进别人交代的事，报价、周报、回复邮件由 AI 先写好，你看过再发；数据存在自己电脑上，免费版手动新建不限条数 - [使用指南](https://hyperlist.top/zh/guides/)",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://hyperlist.top/zh/",
+      "author": "超级清单团队",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/MILESMAKMAK/hyperlist-releases"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "fb124e569551",
+      "board": "main",
+      "name": "囤囤鼠",
+      "intro": "个人数据中心，边用边把看过的帖子和评论、群聊、视频转写稿、邮件收进自己电脑里的资料库，随时能搜；内置 Bot 或 Claude Code 据此写出周报和文章，每条结论都能点回原话。支持 macOS 和 Windows，桌面端功能不用登录，开源",
+      "introMarkdown": "个人数据中心，边用边把看过的帖子和评论、群聊、视频转写稿、邮件收进自己电脑里的资料库，随时能搜；内置 Bot 或 Claude Code 据此写出周报和文章，每条结论都能点回原话。支持 macOS 和 Windows，桌面端功能不用登录，开源 - [海外版 Nuttle](https://nuttle.dev/en/)",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://tuntunshu.cn/",
+      "author": "shiyue1250",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shiyue1250"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "226d50b96b52",
       "board": "main",
