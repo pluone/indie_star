@@ -1,16 +1,73 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-23T06:27:06.166Z",
-    "statsSyncedAt": "2026-12-23T06:27:06.166Z",
-    "upstreamSha": "427958b724e561352dce9231f9c7309b552f458a",
+    "contentSyncedAt": "2026-12-23T08:46:39.885Z",
+    "statsSyncedAt": "2026-12-23T08:46:39.885Z",
+    "upstreamSha": "3f269265d1a205a1a866639f28ba0bc44b37abb0",
     "counts": {
-      "main": 1401,
+      "main": 1398,
       "game": 255,
-      "programmer": 590,
-      "total": 2246
+      "programmer": 592,
+      "total": 2245
     }
   },
   "main": [
+    {
+      "slug": "f6cbf310b3a5",
+      "board": "main",
+      "name": "轻画 AI（LightCanvas AI）",
+      "intro": "免费 AI 生图网站，免注册，15 个样例可改中文提示词、画风和比例，支持透明背景和无水印 PNG 下载",
+      "introMarkdown": "免费 AI 生图网站，免注册，15 个样例可改中文提示词、画风和比例，支持透明背景和无水印 PNG 下载",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://lightcanvasai.com/zh-hans/?utm_source=indiecn",
+      "author": "轻画 AI 团队",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wanggeorge978-web"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8fae5f9358e9",
+      "board": "main",
+      "name": "AQ 时间岛",
+      "intro": "iPhone 手绘专注计时器，在咖啡小屋累计专注 5 分钟就能收集寻星罗盘，每满 1 分钟得到 1 颗星，提前结束也保留记录。免注册、无广告，支持离线使用",
+      "introMarkdown": "iPhone 手绘专注计时器，在咖啡小屋累计专注 5 分钟就能收集寻星罗盘，每满 1 分钟得到 1 颗星，提前结束也保留记录。免注册、无广告，支持离线使用 - [App Store](https://apps.apple.com/cn/app/aq-%E6%97%B6%E9%97%B4%E5%B2%9B/id6785180336)",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://time.aqualiz.art/",
+      "author": "Guolin Wan",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wanguolin"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d16a8c12dd10",
+      "board": "main",
+      "name": "喔喔漫画（Wovum）",
+      "intro": "跨 iOS 与 Android 的本地与 NAS/网盘漫画阅读器，原生直解 CBZ/RAR5/7Z/PDF/EPUB/MOBI/AZW3，支持 3D 实景书脊墙、五大网盘直连、100% 本机离线三档 AI 全彩上色与去中心化跨端进度同步；本地阅读与 1 个云存储源永久免费免登录，一次开通 iOS 与 Android 双平台权益通用（最多 3 台）",
+      "introMarkdown": "跨 iOS 与 Android 的本地与 NAS/网盘漫画阅读器，原生直解 CBZ/RAR5/7Z/PDF/EPUB/MOBI/AZW3，支持 3D 实景书脊墙、五大网盘直连、100% 本机离线三档 AI 全彩上色与去中心化跨端进度同步；本地阅读与 1 个云存储源永久免费免登录，一次开通 iOS 与 Android 双平台权益通用（最多 3 台） - [更多介绍](https://zhuanlan.zhihu.com/p/2119079349878002526) · [公开手册](https://github.com/shunFSKi/wovum-handbook)",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://www.superwao.cn/apps/wowomanga",
+      "author": "YoLens",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shunFSKi"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "7a15bac9fe4c",
       "board": "main",
@@ -26364,115 +26421,6 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "5a82fff25f8b",
-      "board": "main",
-      "name": "隐私中转站 Android",
-      "intro": "本地离线的 Android 隐私分享中转工具，关闭购物和内容 App 的剪贴板读取权限后，仍可通过通知栏或系统分享保存、识别并打开链接与口令 — 无网络权限、无广告、无统计 SDK",
-      "introMarkdown": "本地离线的 Android 隐私分享中转工具，关闭购物和内容 App 的剪贴板读取权限后，仍可通过通知栏或系统分享保存、识别并打开链接与口令 — 无网络权限、无广告、无统计 SDK",
-      "status": "live",
-      "date": "2026-08-10",
-      "url": "https://github.com/hzy7003-bit/PrivacyHub-Android-Preview",
-      "author": "花间魂梦",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hzy7003-bit"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c2ca06bee8fe",
-      "board": "main",
-      "name": "豆包超级助手",
-      "intro": "对话文件夹、长对话导航、标记注释、提示词模板与多步队列、100+ 模板与划词快捷进入、本机读写文件 — 豆包对话增强 Chrome 插件",
-      "introMarkdown": "对话文件夹、长对话导航、标记注释、提示词模板与多步队列、100+ 模板与划词快捷进入、本机读写文件 — 豆包对话增强 Chrome 插件 - [更多介绍](https://chromewebstore.google.com/detail/%E8%B1%86%E5%8C%85%E8%B6%85%E7%BA%A7%E5%8A%A9%E6%89%8B/ehjaeofaphienmmldokgaagbdmcjpaag/)",
-      "status": "live",
-      "date": "2026-08-10",
-      "url": "https://chromewebstore.google.com/detail/%E8%B1%86%E5%8C%85%E8%B6%85%E7%BA%A7%E5%8A%A9%E6%89%8B/ehjaeofaphienmmldokgaagbdmcjpaag",
-      "author": "想法开工",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1aea6744f3e5",
-      "board": "main",
-      "name": "摸鱼助手",
-      "intro": "把你想看的视频或小说嵌入工作软件摸鱼的小程序，可快速调整浏览器和桌面窗口的位置、尺寸、置顶与透明度，并自动识别浏览器画中画窗口停靠到屏幕指定位置",
-      "introMarkdown": "把你想看的视频或小说嵌入工作软件摸鱼的小程序，可快速调整浏览器和桌面窗口的位置、尺寸、置顶与透明度，并自动识别浏览器画中画窗口停靠到屏幕指定位置",
-      "status": "live",
-      "date": "2026-08-10",
-      "url": "https://github.com/ylv01/WindowDockTool-Windows-Window-Docking-Picture-in-Picture-Helper",
-      "author": "ylv01",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ylv01"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a7bfb4e22ed0",
-      "board": "main",
-      "name": "SeqLog",
-      "intro": "macOS 原生大纲笔记，每条笔记就是磁盘上的一个 Markdown 文件，没有数据库也没有专有格式，ripgrep 和 git 读到的和你看到的是同一份字节；内置 Git 可展开逐行 diff、按单个文件回滚，也能直接打开已有的 Logseq 仓库。界面为英文",
-      "introMarkdown": "macOS 原生大纲笔记，每条笔记就是磁盘上的一个 Markdown 文件，没有数据库也没有专有格式，ripgrep 和 git 读到的和你看到的是同一份字节；内置 Git 可展开逐行 diff、按单个文件回滚，也能直接打开已有的 Logseq 仓库。界面为英文",
-      "status": "live",
-      "date": "2026-08-09",
-      "url": "https://seqlog.com",
-      "author": "nekocode",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/nekocode"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f4c4980cdfd9",
-      "board": "main",
-      "name": "FeedbackHi",
-      "intro": "可嵌入任意网站的用户反馈工具，两行代码即可收集功能建议、Bug 报告和投票，并提供公开反馈看板、状态管理与官方回复",
-      "introMarkdown": "可嵌入任意网站的用户反馈工具，两行代码即可收集功能建议、Bug 报告和投票，并提供公开反馈看板、状态管理与官方回复",
-      "status": "live",
-      "date": "2026-08-09",
-      "url": "https://feedbackhi.com",
-      "author": "jankarong",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jankarong"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9d60f99f6bf3",
-      "board": "main",
-      "name": "LeePanel",
-      "intro": "开源桌面端 Linux 服务器管理面板，所有操作通过本地 SSH 完成，服务器端零安装零残留，从根本上消除传统网页面板的安全风险",
-      "introMarkdown": "开源桌面端 Linux 服务器管理面板，所有操作通过本地 SSH 完成，服务器端零安装零残留，从根本上消除传统网页面板的安全风险 - [源码](https://github.com/gna1280072/LeePanel)",
-      "status": "live",
-      "date": "2026-08-09",
-      "url": "http://www.leepanel.com",
-      "author": "gna1280072",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/gna1280072"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -31209,6 +31157,48 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "7ca0f4104651",
+      "board": "programmer",
+      "name": "orchplay",
+      "intro": "编程 agent 的总管，让一个 Claude Code 替你管其他 Claude Code、Codex 和 omp，派活、收结果，要你决定的事在 Slack 上用编号问你，手机上一行字就能回；开源免费，需要 Linux 和 Herdr TUI",
+      "introMarkdown": "编程 agent 的总管，让一个 Claude Code 替你管其他 Claude Code、Codex 和 omp，派活、收结果，要你决定的事在 Slack 上用编号问你，手机上一行字就能回；开源免费，需要 Linux 和 Herdr TUI - [更多介绍](https://stillcuriouscat.com/orchplay/)",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://github.com/stillcuriouscat/orchplay",
+      "author": "stillcuriouscat",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/stillcuriouscat"
+        },
+        {
+          "label": "博客",
+          "url": "https://stillcuriouscat.com"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ec59f9ab2e50",
+      "board": "programmer",
+      "name": "水果 AI 中转站",
+      "intro": "大模型 API 中转站，OpenAI 兼容，一个 Key 调 Claude、GPT、Gemini、DeepSeek；预付按量计费、余额不过期，充值 ¥6.8 / ¥34 / ¥68 / ¥136 / ¥340 五档（¥6.8 = $1），新注册不赠送额度",
+      "introMarkdown": "大模型 API 中转站，OpenAI 兼容，一个 Key 调 Claude、GPT、Gemini、DeepSeek；预付按量计费、余额不过期，充值 ¥6.8 / ¥34 / ¥68 / ¥136 / ¥340 五档（¥6.8 = $1），新注册不赠送额度",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://www.cscxigua.com/pricing.html",
+      "author": "Fruit",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/cscxigua"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "028b4afc9da8",
       "board": "programmer",
