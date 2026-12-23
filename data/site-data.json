@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-23T08:46:39.885Z",
-    "statsSyncedAt": "2026-12-23T08:46:39.885Z",
-    "upstreamSha": "3f269265d1a205a1a866639f28ba0bc44b37abb0",
+    "contentSyncedAt": "2026-12-23T09:57:05.810Z",
+    "statsSyncedAt": "2026-12-23T09:57:05.810Z",
+    "upstreamSha": "2f2df69a9ed92f12812c50fc97e943a4276ec01c",
     "counts": {
-      "main": 1398,
+      "main": 1400,
       "game": 255,
       "programmer": 592,
-      "total": 2245
+      "total": 2247
     }
   },
   "main": [
+    {
+      "slug": "a2a08d942a28",
+      "board": "main",
+      "name": "SingBar",
+      "intro": "开源 Mac 菜单栏代理客户端，按应用看实时网速，拖回下载峰值查连接，换线后核对新连接的实际出口",
+      "introMarkdown": "开源 Mac 菜单栏代理客户端，按应用看实时网速，拖回下载峰值查连接，换线后核对新连接的实际出口 - [源码与安装说明](https://github.com/Mereithhh/SingBar)",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://mereithhh.github.io/SingBar/",
+      "author": "Mereithhh",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/Mereithhh"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f49b28be8865",
+      "board": "main",
+      "name": "ThreadToPDF",
+      "intro": "粘贴公开的 X 长文、Thread 链接或一段 Markdown，自动排成好读的 PDF、图片或 Markdown，文字可选中、链接可点击；免登录，A4 基础主题免费导出，Pro 版另有更多主题、适合在微信里读的整页手机版和中英对照",
+      "introMarkdown": "粘贴公开的 X 长文、Thread 链接或一段 Markdown，自动排成好读的 PDF、图片或 Markdown，文字可选中、链接可点击；免登录，A4 基础主题免费导出，Pro 版另有更多主题、适合在微信里读的整页手机版和中英对照 - [Chrome 插件](https://chromewebstore.google.com/detail/piamkmchcelneijpmpjmolpoggnemdeo)",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://threadtopdf.app/zh",
+      "author": "clzttt",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/clzttt"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "f6cbf310b3a5",
       "board": "main",
