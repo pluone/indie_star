@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-23T13:52:01.805Z",
-    "statsSyncedAt": "2026-12-23T13:52:01.805Z",
-    "upstreamSha": "e153e14b6e9950d6cd69a1e74a274e22c28707fe",
+    "contentSyncedAt": "2026-12-23T13:57:04.507Z",
+    "statsSyncedAt": "2026-12-23T13:57:04.507Z",
+    "upstreamSha": "798db2e9857178841a27d836ec3c1e693fb5158c",
     "counts": {
-      "main": 1399,
+      "main": 1400,
       "game": 255,
       "programmer": 593,
-      "total": 2247
+      "total": 2248
     }
   },
   "main": [
+    {
+      "slug": "83fc9f1184b9",
+      "board": "main",
+      "name": "AI多多网",
+      "intro": "ChatGPT、Claude、Gemini、Grok 订阅比价与费用测算网站，支持多地区官方价对照、年付回本与加购临界点计算、AI 使用教程与 IP 连通性检测，免登录直接使用；核心测算逻辑与本机 API/SSE 延迟检测 CLI 已开源",
+      "introMarkdown": "ChatGPT、Claude、Gemini、Grok 订阅比价与费用测算网站，支持多地区官方价对照、年付回本与加购临界点计算、AI 使用教程与 IP 连通性检测，免登录直接使用；核心测算逻辑与本机 API/SSE 延迟检测 CLI 已开源 - [开源仓库](https://github.com/RogueAI2077/aiduoduo)",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://aiduoduo.cc",
+      "author": "RogueAI2077",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RogueAI2077"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "e83a0b9a3544",
       "board": "main",
