@@ -1,16 +1,134 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-24T01:03:51.396Z",
-    "statsSyncedAt": "2026-12-24T01:03:51.396Z",
-    "upstreamSha": "798db2e9857178841a27d836ec3c1e693fb5158c",
+    "contentSyncedAt": "2026-12-24T02:17:15.425Z",
+    "statsSyncedAt": "2026-12-24T02:17:15.425Z",
+    "upstreamSha": "5d656837b68d3ca3977dae27591339dc48dac65f",
     "counts": {
-      "main": 1400,
+      "main": 1407,
       "game": 255,
       "programmer": 593,
-      "total": 2248
+      "total": 2255
     }
   },
   "main": [
+    {
+      "slug": "37f889a96373",
+      "board": "main",
+      "name": "LynxFlow",
+      "intro": "人工精选 410 款中英双语 AI 工具导航与模型价格索引（20 个分类、每日链接巡检、开放 JSON 数据接口、免登录零付费墙），配套双语技术与深度研究博客。",
+      "introMarkdown": "人工精选 410 款中英双语 AI 工具导航与模型价格索引（20 个分类、每日链接巡检、开放 JSON 数据接口、免登录零付费墙），配套双语技术与深度研究博客。",
+      "status": "live",
+      "date": null,
+      "url": "https://www.lynxflow.co",
+      "author": "Lynx",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Lxcardoza993"
+        },
+        {
+          "label": "博客",
+          "url": "https://blog.lynxflow.co"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "df4aaa086ab6",
+      "board": "main",
+      "name": "号码通查",
+      "intro": "输入手机号免费查是否被标记为骚扰、推销或诈骗电话，误标了有清除入口指引",
+      "introMarkdown": "输入手机号免费查是否被标记为骚扰、推销或诈骗电话，误标了有清除入口指引",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://zangxixitech.cn",
+      "author": "langgoo5249-a11y",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/langgoo5249-a11y"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f4f83c66e24f",
+      "board": "main",
+      "name": "练学宝",
+      "intro": "小学语文数学在线练习与出题组卷工具，老师家长打开就能给孩子布置练习，月卡 2.9 元起",
+      "introMarkdown": "小学语文数学在线练习与出题组卷工具，老师家长打开就能给孩子布置练习，月卡 2.9 元起",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://skillxm.cn",
+      "author": "langgoo5249-a11y",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/langgoo5249-a11y"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6de9c8d03fd7",
+      "board": "main",
+      "name": "号通查",
+      "intro": "号码二要素与法人号码核验的提交前预检工具，检查姓名、手机号及法人核验资料格式并提供核验指引（不做姓名与号码一致性核验结论）",
+      "introMarkdown": "号码二要素与法人号码核验的提交前预检工具，检查姓名、手机号及法人核验资料格式并提供核验指引（不做姓名与号码一致性核验结论）",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://524900.xyz",
+      "author": "langgoo5249-a11y",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/langgoo5249-a11y"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c6fcf042107a",
+      "board": "main",
+      "name": "DooTask",
+      "intro": "开源可私有化部署的团队协作与 AI 员工工作台（5.6k+ Stars，Docker Compose 5 容器），集成看板、甘特图、加密聊天、协同文档与脑图，支持权限隔离 AI 员工与 MCP 应用调用",
+      "introMarkdown": "开源可私有化部署的团队协作与 AI 员工工作台（5.6k+ Stars，Docker Compose 5 容器），集成看板、甘特图、加密聊天、协同文档与脑图，支持权限隔离 AI 员工与 MCP 应用调用 - [开源仓库](https://github.com/kuaifan/dootask)",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://www.dootask.com/",
+      "author": "kuaifan",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kuaifan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d350ac5b6357",
+      "board": "main",
+      "name": "PrintColoringSheets",
+      "intro": "可打印涂色页图库与在线填色工具，提供 166 张零广告免登录的 300 DPI 纯白底分龄涂色 PDF（幼儿粗线、儿童与成人解压曼陀罗）、适配 iPad 与 Chromebook 的双层防吃线在线填色画布、免费英文名字泡泡字涂色页与餐垫生成器及酒精马克笔色卡模板，另支持 AI 照片转涂色线稿",
+      "introMarkdown": "可打印涂色页图库与在线填色工具，提供 166 张零广告免登录的 300 DPI 纯白底分龄涂色 PDF（幼儿粗线、儿童与成人解压曼陀罗）、适配 iPad 与 Chromebook 的双层防吃线在线填色画布、免费英文名字泡泡字涂色页与餐垫生成器及酒精马克笔色卡模板，另支持 AI 照片转涂色线稿",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://printcoloringsheets.com/",
+      "author": "ivyduan",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ivyduan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "83fc9f1184b9",
       "board": "main",
@@ -495,6 +613,25 @@
         {
           "label": "GitHub",
           "url": "https://github.com/danaflatley100-lang"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "27fc5fb40729",
+      "board": "main",
+      "name": "Map Poster Generator",
+      "intro": "免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸，10 款配色、4 种版式，可加标题和坐标，免注册、无水印，直接下载高清 PNG 或印刷用 PDF",
+      "introMarkdown": "免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸，10 款配色、4 种版式，可加标题和坐标，免注册、无水印，直接下载高清 PNG 或印刷用 PDF",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://mappostergenerator.com",
+      "author": "Jacky",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wujieli0207"
         }
       ],
       "likes": 0,
