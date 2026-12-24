@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-24T12:22:13.327Z",
-    "statsSyncedAt": "2026-12-24T12:22:13.327Z",
-    "upstreamSha": "98a615afccdd920a2a298852a6f0a3d456b695f1",
+    "contentSyncedAt": "2026-12-24T12:27:19.661Z",
+    "statsSyncedAt": "2026-12-24T12:27:19.661Z",
+    "upstreamSha": "e2ef22f63d8ad1147146d47dc4804c79f14b045a",
     "counts": {
-      "main": 1394,
+      "main": 1393,
       "game": 259,
       "programmer": 604,
-      "total": 2257
+      "total": 2256
     }
   },
   "main": [
@@ -12999,25 +12999,6 @@
       "status": "live",
       "date": "2026-11-21",
       "url": "https://actnow.dev/zh/voxtmini",
-      "author": "hehehai",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hehehai"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d36bf7f0f2b4",
-      "board": "main",
-      "name": "Auralink",
-      "intro": "Mac 语音输入，按 fn 说话，用你自己的豆包、阿里云、阶跃星辰等密钥，整理好的文字直接出现在光标处，免费开源",
-      "introMarkdown": "Mac 语音输入，按 fn 说话，用你自己的豆包、阿里云、阶跃星辰等密钥，整理好的文字直接出现在光标处，免费开源 - [开源代码](https://github.com/hehehai/Auralink)",
-      "status": "live",
-      "date": "2026-11-21",
-      "url": "https://actnow.dev/zh/auralink",
       "author": "hehehai",
       "authorLinks": [
         {
