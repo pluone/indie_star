@@ -1,16 +1,263 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-24T17:07:05.730Z",
-    "statsSyncedAt": "2026-12-24T17:07:05.730Z",
-    "upstreamSha": "11d60da97db3e879e3c17291bf62a951c2d80ac9",
+    "contentSyncedAt": "2026-12-24T23:11:47.573Z",
+    "statsSyncedAt": "2026-12-24T23:11:47.573Z",
+    "upstreamSha": "2e38663e7cd8ba18855f9231b29232b26e3f7ae6",
     "counts": {
-      "main": 1395,
-      "game": 262,
+      "main": 1389,
+      "game": 263,
       "programmer": 606,
-      "total": 2263
+      "total": 2258
     }
   },
   "main": [
+    {
+      "slug": "057fbf58e82e",
+      "board": "main",
+      "name": "ExportFerry Desk",
+      "intro": "Zoho Desk 备份阅读器，在本机按工单 ID 合并分散在多份 CSV 里的公开回复，标出行数对不上的工单，免费试读，完整版买断 39 美元（适用税另计）",
+      "introMarkdown": "Zoho Desk 备份阅读器，在本机按工单 ID 合并分散在多份 CSV 里的公开回复，标出行数对不上的工单，免费试读，完整版买断 39 美元（适用税另计）",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://exportferry.com/",
+      "author": "mic-david",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/mic-david"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2fe3e9fc7069",
+      "board": "main",
+      "name": "ExportFerry Bills",
+      "intro": "Odoo 采购账单附件导出工具，用同一份备份里的 dump.sql 和 filestore 找到已过账账单直接关联的 PDF，按公司、供应商和账单分开保存同名文件，免费试查，批量导出买断 19 美元（适用税另计）",
+      "introMarkdown": "Odoo 采购账单附件导出工具，用同一份备份里的 dump.sql 和 filestore 找到已过账账单直接关联的 PDF，按公司、供应商和账单分开保存同名文件，免费试查，批量导出买断 19 美元（适用税另计）",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://exportferry.com/odoo-vendor-bill-pdfs/#zh",
+      "author": "mic-david",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/mic-david"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7e384746ca19",
+      "board": "main",
+      "name": "HiHD",
+      "intro": "在线 AI 视觉创作工具，可根据上传的商品参考图生成商品摄影图、服装模特图和短视频，并保持商品外形与标签一致；同时支持图生视频、PNG 背景移除和文生图；适合电商卖家、品牌方与营销人员快速制作风格统一的商品视觉素材；英文界面，订阅制，Starter 每月 8.90 美元起（含 400 积分）",
+      "introMarkdown": "在线 AI 视觉创作工具，可根据上传的商品参考图生成商品摄影图、服装模特图和短视频，并保持商品外形与标签一致；同时支持图生视频、PNG 背景移除和文生图；适合电商卖家、品牌方与营销人员快速制作风格统一的商品视觉素材；英文界面，订阅制，Starter 每月 8.90 美元起（含 400 积分）",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://hihd.io/",
+      "author": "weiyuan zhou",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zhouweiyuan51-spec"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "98346775efa2",
+      "board": "main",
+      "name": "My Money（每日预算记账）",
+      "intro": "把月预算拆成首页唯一数字「今天还能花多少」的纯本地 iPhone 记账 App，免注册、不连银行卡，支持敲两下手机背面、账单截图或语音 3 秒记一笔，基础记账免费",
+      "introMarkdown": "把月预算拆成首页唯一数字「今天还能花多少」的纯本地 iPhone 记账 App，免注册、不连银行卡，支持敲两下手机背面、账单截图或语音 3 秒记一笔，基础记账免费 - [App Store](https://apps.apple.com/cn/app/id6792258828)",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://aitinyapps.com/mymoney/",
+      "author": "Shaolong",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/SnapTidyAPP"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8e35a08c318e",
+      "board": "main",
+      "name": "旅清相册 SnapTidy",
+      "intro": "100% 端侧本地处理的 iPhone/iPad 相册整理工具，每天滑动清理一小批并配 6 种解压特效与端侧 AI 挑片建议，滑动仅标记、复查确认后才真正删除，防误删不传云端",
+      "introMarkdown": "100% 端侧本地处理的 iPhone/iPad 相册整理工具，每天滑动清理一小批并配 6 种解压特效与端侧 AI 挑片建议，滑动仅标记、复查确认后才真正删除，防误删不传云端 - [App Store](https://apps.apple.com/cn/app/id6780214942)",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://aitinyapps.com/snaptidy/",
+      "author": "Shaolong",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/SnapTidyAPP"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8b8cb2a6a3f2",
+      "board": "main",
+      "name": "PixelFocus 像素专注",
+      "intro": "免注册免费在线像素风番茄钟，另有买断制无订阅的 iOS 横屏桌搭时钟（16 个随专注从 Lv.1 进化到 Lv.5 的像素世界、64 件窗台摆件、31 种白噪音，100% 离线；注：iOS 版仅海外区 App Store 上架，网页版国内可直接打开体验）",
+      "introMarkdown": "免注册免费在线像素风番茄钟，另有买断制无订阅的 iOS 横屏桌搭时钟（16 个随专注从 Lv.1 进化到 Lv.5 的像素世界、64 件窗台摆件、31 种白噪音，100% 离线；注：iOS 版仅海外区 App Store 上架，网页版国内可直接打开体验） - [产品介绍](https://aitinyapps.com/pixelfocus/)",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://aitinyapps.com/pixelfocus/timer/",
+      "author": "Shaolong",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/SnapTidyAPP"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "18ae588c36e7",
+      "board": "main",
+      "name": "Kopit",
+      "intro": "Mac 剪贴板历史工具，复制过的文字、图片、文件都能搜到，还带截图标注和录屏，有 iPhone / iPad 版",
+      "introMarkdown": "Mac 剪贴板历史工具，复制过的文字、图片、文件都能搜到，还带截图标注和录屏，有 iPhone / iPad 版",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://kopit.app/zh-cn",
+      "author": "zhengsk",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/zhengsk"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e5656b9a1b80",
+      "board": "main",
+      "name": "Overlay",
+      "intro": "Mac 悬浮网页工作台，按一个快捷键就能把 AI 聊天、文档等网页浮在当前 App 上面，全屏时也能用",
+      "introMarkdown": "Mac 悬浮网页工作台，按一个快捷键就能把 AI 聊天、文档等网页浮在当前 App 上面，全屏时也能用",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://overlay.top/zh-CN",
+      "author": "zhengsk",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/zhengsk"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3075a68fc73b",
+      "board": "main",
+      "name": "Markit",
+      "intro": "Markdown 编辑和阅读器，边写边渲染，划线批注不改动原文件，支持 Mac、iPhone 和 iPad",
+      "introMarkdown": "Markdown 编辑和阅读器，边写边渲染，划线批注不改动原文件，支持 Mac、iPhone 和 iPad",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://markit.kopit.app/zh-cn",
+      "author": "zhengsk",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/zhengsk"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c2d94b0af7d5",
+      "board": "main",
+      "name": "Framit",
+      "intro": "Mac 截图录屏工具，支持滚动长截图、标注和导出 GIF（免费）",
+      "introMarkdown": "Mac 截图录屏工具，支持滚动长截图、标注和导出 GIF（免费）",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://framit.kopit.app/zh-cn/mac",
+      "author": "zhengsk",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/zhengsk"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "73ead343e8be",
+      "board": "main",
+      "name": "Pinit",
+      "intro": "Mac 贴图工具，把图片、便签、PDF 和网页钉在所有窗口上面，重启后还在（免费）",
+      "introMarkdown": "Mac 贴图工具，把图片、便签、PDF 和网页钉在所有窗口上面，重启后还在（免费）",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://pinit.kopit.app/zh-cn",
+      "author": "zhengsk",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/zhengsk"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7872ba69cae7",
+      "board": "main",
+      "name": "Eyeit",
+      "intro": "Mac 看图工具，打开一张就能翻完整个文件夹，一万张图也不卡（免费）",
+      "introMarkdown": "Mac 看图工具，打开一张就能翻完整个文件夹，一万张图也不卡（免费）",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://eyeit.kopit.app/zh-cn",
+      "author": "zhengsk",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/zhengsk"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "679b0751d6dc",
+      "board": "main",
+      "name": "历历",
+      "intro": "Mac 菜单栏日历，农历、节气、调休、日程、提醒和倒数日都在一个面板里，有 iPhone / iPad 版",
+      "introMarkdown": "Mac 菜单栏日历，农历、节气、调休、日程、提醒和倒数日都在一个面板里，有 iPhone / iPad 版",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://cal.kopit.app/zh-cn/mac",
+      "author": "zhengsk",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/zhengsk"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "caad286cb5d5",
       "board": "main",
@@ -26008,365 +26255,28 @@
       "authorLinks": [],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "3a74a1cd9bde",
-      "board": "main",
-      "name": "Vibe Coding 首切片",
-      "intro": "把小程序、网站、APP 或 AI/API 的模糊需求先拆成一条可运行、可验收的核心流程；公开合成演示与隐私门控受理表可直接查看，需求范围图 ¥99 起",
-      "introMarkdown": "把小程序、网站、APP 或 AI/API 的模糊需求先拆成一条可运行、可验收的核心流程；公开合成演示与隐私门控受理表可直接查看，需求范围图 ¥99 起",
-      "status": "live",
-      "date": "2026-09-01",
-      "url": "https://dify-feishu-qa-first10.heyhui.chatgpt.site/domestic-dev-first-slice",
-      "author": "heyu17625-glitch",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/heyu17625-glitch"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8400bc811b42",
-      "board": "main",
-      "name": "MoveToZero",
-      "intro": "iPhone 久坐提醒 App，定时提醒起身走动，通过步数目标和完成记录帮助安排工作、学习间隙的休息；配套网站 Stand Up Reminder 提供网页休息计时器和办公提醒指南",
-      "introMarkdown": "iPhone 久坐提醒 App，定时提醒起身走动，通过步数目标和完成记录帮助安排工作、学习间隙的休息；配套网站 [Stand Up Reminder](https://standupreminder.com/) 提供网页休息计时器和办公提醒指南",
-      "status": "live",
-      "date": "2026-09-01",
-      "url": "https://movetozero.site/",
-      "author": "LuKaka",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Masker99"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "152ccb5197fd",
-      "board": "main",
-      "name": "Chat2Mind",
-      "intro": "将 ChatGPT 对话或粘贴的文本转成可编辑思维导图，帮助梳理笔记、复习知识和组织内容，支持图片、PDF 和 Markdown 导出",
-      "introMarkdown": "将 ChatGPT 对话或粘贴的文本转成可编辑思维导图，帮助梳理笔记、复习知识和组织内容，支持图片、PDF 和 Markdown 导出",
-      "status": "live",
-      "date": "2026-09-01",
-      "url": "https://chat2mind.site/",
-      "author": "LuKaka",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Masker99"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9e295541cc43",
-      "board": "main",
-      "name": "BookmarkHell",
-      "intro": "浏览器书签整理工具，导入 Chrome 或 Edge 导出的书签文件，去重、分类，检查和调整后导回浏览器",
-      "introMarkdown": "浏览器书签整理工具，导入 Chrome 或 Edge 导出的书签文件，去重、分类，检查和调整后导回浏览器",
-      "status": "live",
-      "date": "2026-09-01",
-      "url": "https://bookmarkhell.com/",
-      "author": "LuKaka",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Masker99"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8345ca4e8c87",
-      "board": "main",
-      "name": "BigWalkTools",
-      "intro": "Big Walk 非官方解谜辅助站，根据颜色、物体、声音等线索查找谜题，分层查看提示，并与队友共享探索进度",
-      "introMarkdown": "Big Walk 非官方解谜辅助站，根据颜色、物体、声音等线索查找谜题，分层查看提示，并与队友共享探索进度",
-      "status": "live",
-      "date": "2026-09-01",
-      "url": "https://bigwalktools.com/",
-      "author": "LuKaka",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Masker99"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3e83e3fa5769",
-      "board": "main",
-      "name": "WARDOGS Companion",
-      "intro": "WARDOGS 非官方攻略与玩家工具站，汇总游戏资料、PC 配置要求和常见问题，帮助玩家准备游戏和查找攻略",
-      "introMarkdown": "WARDOGS 非官方攻略与玩家工具站，汇总游戏资料、PC 配置要求和常见问题，帮助玩家准备游戏和查找攻略",
-      "status": "live",
-      "date": "2026-09-01",
-      "url": "https://wardogs-game.com/",
-      "author": "LuKaka",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Masker99"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d645d56cc380",
-      "board": "main",
-      "name": "EchoWord",
-      "intro": "查词划词翻译，通过 TTS 朗读单词和例句，在语境中理解发音，帮助程序员、独立开发者和出海从业者告别哑巴英语 — Chrome / Edge 插件",
-      "introMarkdown": "查词划词翻译，通过 TTS 朗读单词和例句，在语境中理解发音，帮助程序员、独立开发者和出海从业者告别哑巴英语 — Chrome / Edge 插件",
-      "status": "live",
-      "date": "2026-09-01",
-      "url": "https://chromewebstore.google.com/detail/echoword/ifjpabfblikdkfgchnhdcplgbpjhoila?hl=zh-CN",
-      "author": "pluone",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/pluone/EchoWord"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9a9e5c5eb84a",
-      "board": "main",
-      "name": "HelloGen",
-      "intro": "AI 图片和视频生成工作台，图片免费不限量、无水印、可商用，视频按次计费；助手根据需求自动选模型（Seedream、Nano Banana、GPT Image 2、Veo、Kling、Seedance），生成前先报价，失败不扣费",
-      "introMarkdown": "AI 图片和视频生成工作台，图片免费不限量、无水印、可商用，视频按次计费；助手根据需求自动选模型（Seedream、Nano Banana、GPT Image 2、Veo、Kling、Seedance），生成前先报价，失败不扣费",
-      "status": "live",
-      "date": "2026-08-31",
-      "url": "https://hellogen.ai/",
-      "author": "chenchiwei",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/chenchiwei"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2251d43dd6e9",
-      "board": "main",
-      "name": "AniMot",
-      "intro": "一键让照片跳舞，让宠物跳舞",
-      "introMarkdown": "一键让照片跳舞，让宠物跳舞",
-      "status": "live",
-      "date": "2026-08-31",
-      "url": "https://animot.app/",
-      "author": "hwlvipone",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hwlvipone"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5db134849da8",
-      "board": "main",
-      "name": "CardShopDir",
-      "intro": "美国实体卡牌店目录，收录 7700+ 家店铺、覆盖 51 个州，支持按州、城市和游戏筛选，帮玩家找到宝可梦、万智牌、游戏王等卡牌的线下店，每家店附地址、营业时间、支持游戏和评分",
-      "introMarkdown": "美国实体卡牌店目录，收录 7700+ 家店铺、覆盖 51 个州，支持按州、城市和游戏筛选，帮玩家找到宝可梦、万智牌、游戏王等卡牌的线下店，每家店附地址、营业时间、支持游戏和评分",
-      "status": "live",
-      "date": "2026-08-31",
-      "url": "https://cardshopdir.com/",
-      "author": "leo",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/TangSirOnGit"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7144b67b1947",
-      "board": "main",
-      "name": "Ikat",
-      "intro": "多模型 AI 视频生成工作台，在同一界面使用 Wan 3.0、Kling 3.0、Seedance 2.5、MiniMax H3，支持文生视频和图生视频",
-      "introMarkdown": "多模型 AI 视频生成工作台，在同一界面使用 Wan 3.0、Kling 3.0、Seedance 2.5、MiniMax H3，支持文生视频和图生视频",
-      "status": "live",
-      "date": "2026-08-30",
-      "url": "https://ikat.app",
-      "author": "Hongshiqiang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Hongshiqiang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4b2c46fbc9bf",
-      "board": "main",
-      "name": "EasyMap Desktop",
-      "intro": "面向测绘、规划、应急与数据治理的桌面 GIS 平台工具集，地图制图、数据目录、58 个地理处理工具、模型构建器与在线地图下载器一站齐备，解压即用、数据不出内网",
-      "introMarkdown": "面向测绘、规划、应急与数据治理的桌面 GIS 平台工具集，地图制图、数据目录、58 个地理处理工具、模型构建器与在线地图下载器一站齐备，解压即用、数据不出内网",
-      "status": "live",
-      "date": "2026-08-30",
-      "url": "http://www.easymap.online/",
-      "author": "easymap-gis",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/easymap-gis"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b0808ca062d3",
-      "board": "main",
-      "name": "FishCare AI",
-      "intro": "观赏鱼饲养指南与免费工具站，买鱼前先查混养兼容性（4000+ 鱼种组合对照页）、鱼缸最小尺寸、水质参数和投喂量，覆盖斗鱼、孔雀鱼、七彩神仙等常见品种，免费无需注册",
-      "introMarkdown": "观赏鱼饲养指南与免费工具站，买鱼前先查混养兼容性（4000+ 鱼种组合对照页）、鱼缸最小尺寸、水质参数和投喂量，覆盖斗鱼、孔雀鱼、七彩神仙等常见品种，免费无需注册",
-      "status": "live",
-      "date": "2026-08-30",
-      "url": "https://www.fishcareai.com/",
-      "author": "Viki Wu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/wxixuan118-ship-it"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "837797603c49",
-      "board": "main",
-      "name": "bibla",
-      "intro": "私密 AI 多方调解，加上全员授权后才公开的脱敏纠纷故事，未登录可读全文",
-      "introMarkdown": "私密 AI 多方调解，加上全员授权后才公开的脱敏纠纷故事，未登录可读全文",
-      "status": "live",
-      "date": "2026-08-28",
-      "url": "https://bibla.top",
-      "author": "Lisa W",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "804d663d86dd",
-      "board": "main",
-      "name": "BaziCalculator.ai",
-      "intro": "免费在线八字排盘与解读工具，输入出生日期、时间和城市即可生成四柱、日主、五行与十年大运；按出生地真太阳时校正，时辰不详也可生成三柱命盘，无需注册",
-      "introMarkdown": "免费在线八字排盘与解读工具，输入出生日期、时间和城市即可生成四柱、日主、五行与十年大运；按出生地真太阳时校正，时辰不详也可生成三柱命盘，无需注册",
-      "status": "live",
-      "date": "2026-08-28",
-      "url": "https://www.bazicalculator.ai/",
-      "author": "mikewaynecn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mikewaynecn-cell"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8a6b4a69225e",
-      "board": "main",
-      "name": "Nail Shapes",
-      "intro": "美甲甲型选择指南，对比杏仁形、椭圆形、棺材形等 8 种甲型的长度、维护难度与视觉效果；回答 3 个问题即可获得适合手型与日常习惯的推荐，无需注册",
-      "introMarkdown": "美甲甲型选择指南，对比杏仁形、椭圆形、棺材形等 8 种甲型的长度、维护难度与视觉效果；回答 3 个问题即可获得适合手型与日常习惯的推荐，无需注册",
-      "status": "live",
-      "date": "2026-08-28",
-      "url": "https://www.nailshapes.art/",
-      "author": "mikewaynecn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mikewaynecn-cell"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8f30ce58dc97",
-      "board": "main",
-      "name": "DeepSeek酱语录",
-      "intro": "DeepSeek 娘化梗图库，鲸鱼娘/AI娘化表情包瀑布流浏览，台词级搜索，一键生成带二维码分享图，持续更新中 - 无需注册，点图即存",
-      "introMarkdown": "DeepSeek 娘化梗图库，鲸鱼娘/AI娘化表情包瀑布流浏览，台词级搜索，一键生成带二维码分享图，持续更新中 - 无需注册，点图即存",
-      "status": "live",
-      "date": "2026-08-28",
-      "url": "https://ai-meme.cdqyfdbymn.me/",
-      "author": "the-beating-light-of-the-nail",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/the-beating-light-of-the-nail"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "de86b71bcc9a",
-      "board": "main",
-      "name": "Agentero",
-      "intro": "Agent 友好的文献管理与阅读器，Agent 时代的 Zotero",
-      "introMarkdown": "Agent 友好的文献管理与阅读器，Agent 时代的 Zotero",
-      "status": "live",
-      "date": "2026-08-27",
-      "url": "https://agentero.app/",
-      "author": "PhilFan",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/Phil-Fan"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ff264a2b7ab4",
-      "board": "main",
-      "name": "Vault Keeper",
-      "intro": "Obsidian vault 自动运维插件：定时检测断链、孤儿笔记、空笔记并生成健康报告，只读不改库",
-      "introMarkdown": "Obsidian vault 自动运维插件：定时检测断链、孤儿笔记、空笔记并生成健康报告，只读不改库",
-      "status": "live",
-      "date": "2026-08-27",
-      "url": "https://github.com/mingdasen/vault-keeper",
-      "author": "明大森",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mingdasen"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "cd51d6e0bbdb",
+      "board": "game",
+      "name": "小游戏厅",
+      "intro": "免费网页小游戏站，益智、街机、棋类都有，点开就玩，不用下载、不用注册，手机电脑都能玩；有排行榜，支持中英日韩等 5 种语言；做网页游戏的人也可以免费投稿上架，游戏页会写明作者并放上作者的链接",
+      "introMarkdown": "免费网页小游戏站，益智、街机、棋类都有，点开就玩，不用下载、不用注册，手机电脑都能玩；有排行榜，支持中英日韩等 5 种语言；做网页游戏的人也可以免费投稿上架，游戏页会写明作者并放上作者的链接",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://littlegamehall.com/zh/",
+      "author": "本山德彪",
+      "authorLinks": [
+        {
+          "label": "X",
+          "url": "https://x.com/benshandebiao"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "a0d96affb870",
       "board": "game",
