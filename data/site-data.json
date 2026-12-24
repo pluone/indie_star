@@ -1,24 +1,347 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-24T02:17:15.425Z",
-    "statsSyncedAt": "2026-12-24T02:17:15.425Z",
-    "upstreamSha": "5d656837b68d3ca3977dae27591339dc48dac65f",
+    "contentSyncedAt": "2026-12-24T02:21:50.338Z",
+    "statsSyncedAt": "2026-12-24T02:21:50.338Z",
+    "upstreamSha": "21750ab7b302832760ec29371503e3d241e8cf73",
     "counts": {
-      "main": 1407,
-      "game": 255,
-      "programmer": 593,
-      "total": 2255
+      "main": 1391,
+      "game": 256,
+      "programmer": 599,
+      "total": 2246
     }
   },
   "main": [
     {
+      "slug": "d77a58dae38f",
+      "board": "main",
+      "name": "Partial Quote Approval",
+      "intro": "客户只同意部分报价时，逐项标记已同意、已拒绝和待确认的工作，自动算出可以开工的金额并生成英文确认邮件，免费免注册",
+      "introMarkdown": "客户只同意部分报价时，逐项标记已同意、已拒绝和待确认的工作，自动算出可以开工的金额并生成英文确认邮件，免费免注册",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://scope-change-decision-builder.pages.dev/partial-approval/?utm_source=cn_indie&utm_medium=referral&utm_campaign=freelance_tools&utm_content=cn_indie_approval",
+      "author": "Xin",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/xinest"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "04fbcd4cb74b",
+      "board": "main",
+      "name": "AiMinecraftSkinGenerator",
+      "intro": "在线 Minecraft 皮肤生成与编辑工具，提供文字或照片 AI 生成、Classic/Slim 模型、3D 预览及 64×64 像素编辑；手绘编辑器免费免登录，AI 生成需 Google 登录。非官方工具，与 Mojang 或 Microsoft 无关联",
+      "introMarkdown": "在线 Minecraft 皮肤生成与编辑工具，提供文字或照片 AI 生成、Classic/Slim 模型、3D 预览及 64×64 像素编辑；手绘编辑器免费免登录，AI 生成需 Google 登录。非官方工具，与 Mojang 或 Microsoft 无关联",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://aiminecraftskingenerator.app/",
+      "author": "天正",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aitianzheng"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "77c047b58996",
+      "board": "main",
+      "name": "FunVideo",
+      "intro": "AI 视频人物替换和照片动作演绎工具，可使用一至两张照片体验内置短视频场景，生成前确认积分报价，按预付积分消耗",
+      "introMarkdown": "AI 视频人物替换和照片动作演绎工具，可使用一至两张照片体验内置短视频场景，生成前确认积分报价，按预付积分消耗",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://video.funsites.app/",
+      "author": "leontloveless",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/leontloveless"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "eca61a6a9263",
+      "board": "main",
+      "name": "We Used This",
+      "intro": "AI 产品停服档案，按产品和时间浏览关闭或已公告停服的记录，保留公告来源和使用者的回忆",
+      "introMarkdown": "AI 产品停服档案，按产品和时间浏览关闭或已公告停服的记录，保留公告来源和使用者的回忆",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://weusedthis.com/zh/",
+      "author": "leontloveless",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/leontloveless"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6e70f384d434",
+      "board": "main",
+      "name": "算力灯塔",
+      "intro": "粘贴一段提示词，在浏览器里估算用量，按公开价比较一次请求和一个月的开支，无需注册或配置 API Key",
+      "introMarkdown": "粘贴一段提示词，在浏览器里估算用量，按公开价比较一次请求和一个月的开支，无需注册或配置 API Key",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://tokenbeacon.mapletrailnotes.com/calculator?utm_source=indiecn",
+      "author": "liukaixuan1163523145-web",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/liukaixuan1163523145-web"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "cbbd1daecd39",
+      "board": "main",
+      "name": "席间桌签",
+      "intro": "免费会议桌牌制作工具，一张 A4 纸单面打印两张双面可读的桌牌，可保存为 PDF。无需登录，姓名和部门仅在浏览器本地处理",
+      "introMarkdown": "免费会议桌牌制作工具，一张 A4 纸单面打印两张双面可读的桌牌，可保存为 PDF。无需登录，姓名和部门仅在浏览器本地处理 - [更多介绍](https://xijian-desk.energeticfacet16.chatgpt.site/guide/)",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://xijian-desk.energeticfacet16.chatgpt.site/",
+      "author": "席间",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/qiudingqiuye"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ff1bfa6a7de6",
+      "board": "main",
+      "name": "早市报单簿",
+      "intro": "多店文字报单汇总工具，在本地浏览器区分“再加两袋”和“改成两袋”，把疑似重复的消息单列复核，导出 Excel 采购表。AI 辅助开发，1.0 离线版一次买断 9.90 元，本轮试售最迟于 2026 年 12 月 31 日结束",
+      "introMarkdown": "多店文字报单汇总工具，在本地浏览器区分“再加两袋”和“改成两袋”，把疑似重复的消息单列复核，导出 Excel 采购表。AI 辅助开发，1.0 离线版一次买断 9.90 元，本轮试售最迟于 2026 年 12 月 31 日结束",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://zhuankuai.com/o/bread/uRgdyXvoB",
+      "author": "页序工具",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/MicHrrrD"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "386f64c9b22e",
+      "board": "main",
+      "name": "字幕快照",
+      "intro": "在线视频字幕拼图工具，支持导入 B 站和抖音视频，按大意找台词，勾选几句对话，保留首帧画面并拼接后续字幕。公开播客可免登录试拼，导出需登录并使用积分",
+      "introMarkdown": "在线视频字幕拼图工具，支持导入 B 站和抖音视频，按大意找台词，勾选几句对话，保留首帧画面并拼接后续字幕。公开播客可免登录试拼，导出需登录并使用积分",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://shot.o9k.cn/",
+      "author": "CoderAha",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/CoderAha"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "174c50fd3dcd",
+      "board": "main",
+      "name": "KKB.ai",
+      "intro": "中英日三语 AI 工具导航，按用途和价格筛选工具，登录后可收藏或免费提交作品供编辑审核，目前仅前端开源",
+      "introMarkdown": "中英日三语 AI 工具导航，按用途和价格筛选工具，登录后可收藏或免费提交作品供编辑审核，目前仅前端开源 - [更多介绍](https://github.com/CoderAha/kkb-ai)",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://kkb.ai/zh",
+      "author": "CoderAha",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/CoderAha"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "312ff5124606",
+      "board": "main",
+      "name": "MixByPic 混搭",
+      "intro": "AI 写真提示词工具，能保留一张图里的动作，换上另一张图的衣服和场景，免登录复制中文提示词",
+      "introMarkdown": "AI 写真提示词工具，能保留一张图里的动作，换上另一张图的衣服和场景，免登录复制中文提示词 - [更多介绍](https://mixbypic.com/examples/)",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://mixbypic.com/",
+      "author": "ryan129-dev",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ryan129-dev"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8fe47f031ead",
+      "board": "main",
+      "name": "Nano Banana 3",
+      "intro": "浏览器端 AI 图像生成与照片编辑工具，基于 Google Nano Banana 3 模型；只修改指定对象而保留面部、光线和背景，可将平面图拆成 3–6 个可编辑图层或透明贴纸，支持带命名字体与精确 HEX 颜色的文字渲染与翻译，最多可上传 14 张参考图保持风格一致，导出最高 8K、14 种画幅比例且无水印；Google 登录即送 15 个免费额度",
+      "introMarkdown": "浏览器端 AI 图像生成与照片编辑工具，基于 Google Nano Banana 3 模型；只修改指定对象而保留面部、光线和背景，可将平面图拆成 3–6 个可编辑图层或透明贴纸，支持带命名字体与精确 HEX 颜色的文字渲染与翻译，最多可上传 14 张参考图保持风格一致，导出最高 8K、14 种画幅比例且无水印；Google 登录即送 15 个免费额度",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://nanobanana-3.io/",
+      "author": "Isabelle Chevalier",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bghdhdjf-max"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3834941463b9",
+      "board": "main",
+      "name": "Photo Time Check",
+      "intro": "Google 相册搬家检查工具，在浏览器本地配对照片与 JSON，标出同名冲突，对照 19 个城市的日期变化",
+      "introMarkdown": "Google 相册搬家检查工具，在浏览器本地配对照片与 JSON，标出同名冲突，对照 19 个城市的日期变化",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://photo-time-check.reassuringpineapple64.chatgpt.site/google-takeout-json-zh",
+      "author": "EFANCY LLC",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/efancyllc"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b119943a5cf5",
+      "board": "main",
+      "name": "美国礼卡折扣计算器",
+      "intro": "买礼卡前算算实际几折，把没用完的余额、手续费和过期赠额算进去，还能看信用卡返现没到账时要多付多少",
+      "introMarkdown": "买礼卡前算算实际几折，把没用完的余额、手续费和过期赠额算进去，还能看信用卡返现没到账时要多付多少",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://bonus-card-calendar.reassuringpineapple64.chatgpt.site/gift-card-discount-zh",
+      "author": "EFANCY LLC",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/efancyllc"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5f50223a487e",
+      "board": "main",
+      "name": "肺境 PulmoStudio",
+      "intro": "Windows 肺部 CT 三维可视化工具，点选肺段候选区即可同步查看三个方向的 CT 切片，内置公开示例可免费体验，导入自备 DICOM 需付费授权，仅供个人研究，不用于诊断或手术规划",
+      "introMarkdown": "Windows 肺部 CT 三维可视化工具，点选肺段候选区即可同步查看三个方向的 CT 切片，内置公开示例可免费体验，导入自备 DICOM 需付费授权，仅供个人研究，不用于诊断或手术规划 - [图解教程](https://github.com/Morrowind-Free/PulmoStudio/blob/main/lung-ct-guide.md)",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://morrowind-free.github.io/PulmoStudio/",
+      "author": "Morrowind-Free",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Morrowind-Free"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "972e3fd2116e",
+      "board": "main",
+      "name": "PasteShield",
+      "intro": "把代码、日志或 .env 发给 ChatGPT、Claude、DeepSeek、Cursor 之前，在本机把 API Key、令牌、数据库连接串换成 <OPENAI_KEY_1> 这样的占位符，AI 回复里再还原真实值；VS Code / Cursor 扩展、浏览器插件、CLI 和 MCP，开源（MIT）、纯本地处理、无遥测；核心功能免费，Pro 一次买断 $9",
+      "introMarkdown": "把代码、日志或 .env 发给 ChatGPT、Claude、DeepSeek、Cursor 之前，在本机把 API Key、令牌、数据库连接串换成 `<OPENAI_KEY_1>` 这样的占位符，AI 回复里再还原真实值；VS Code / Cursor 扩展、浏览器插件、CLI 和 MCP，开源（MIT）、纯本地处理、无遥测；核心功能免费，Pro 一次买断 $9 - [VS Code 市场](https://marketplace.visualstudio.com/items?itemName=craftleaf-studio.pasteshield-ai-secret-sanitizer&utm_source=1c7&utm_medium=social&utm_campaign=launch) - [Edge 扩展商店](https://microsoftedge.microsoft.com/addons/detail/ffeejigoapcghpmgmenjmkgomhljignc?utm_source=1c7&utm_medium=social&utm_campaign=launch) - [Chrome 应用商店](https://chromewebstore.google.com/detail/ijnbemfmajeojenchanlfcjkgoaidnde?utm_source=1c7&utm_medium=social&utm_campaign=launch)",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://963239327.github.io/craftleaf-studio/extensions/pasteshield/?ref=1c7",
+      "author": "CraftLeaf & Stardust Studio",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/963239327"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d350ac5b6357",
+      "board": "main",
+      "name": "PrintColoringSheets",
+      "intro": "可打印涂色页图库与在线填色工具，提供 166 张零广告免登录的 300 DPI 纯白底分龄涂色 PDF（幼儿粗线、儿童与成人解压曼陀罗）、适配 iPad 与 Chromebook 的双层防吃线在线填色画布、免费英文名字泡泡字涂色页与餐垫生成器及酒精马克笔色卡模板，另支持 AI 照片转涂色线稿",
+      "introMarkdown": "可打印涂色页图库与在线填色工具，提供 166 张零广告免登录的 300 DPI 纯白底分龄涂色 PDF（幼儿粗线、儿童与成人解压曼陀罗）、适配 iPad 与 Chromebook 的双层防吃线在线填色画布、免费英文名字泡泡字涂色页与餐垫生成器及酒精马克笔色卡模板，另支持 AI 照片转涂色线稿",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://printcoloringsheets.com/",
+      "author": "ivyduan",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ivyduan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "27fc5fb40729",
+      "board": "main",
+      "name": "Map Poster Generator",
+      "intro": "免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸，10 款配色、4 种版式，可加标题和坐标，免注册、无水印，直接下载高清 PNG 或印刷用 PDF",
+      "introMarkdown": "免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸，10 款配色、4 种版式，可加标题和坐标，免注册、无水印，直接下载高清 PNG 或印刷用 PDF",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://mappostergenerator.com",
+      "author": "Jacky",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wujieli0207"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "37f889a96373",
       "board": "main",
       "name": "LynxFlow",
-      "intro": "人工精选 410 款中英双语 AI 工具导航与模型价格索引（20 个分类、每日链接巡检、开放 JSON 数据接口、免登录零付费墙），配套双语技术与深度研究博客。",
-      "introMarkdown": "人工精选 410 款中英双语 AI 工具导航与模型价格索引（20 个分类、每日链接巡检、开放 JSON 数据接口、免登录零付费墙），配套双语技术与深度研究博客。",
+      "intro": "人工精选 410 款中英双语 AI 工具导航与模型价格索引（20 个分类、每日链接巡检、开放 JSON 数据接口、免登录零付费墙），配套双语技术与深度研究博客",
+      "introMarkdown": "人工精选 410 款中英双语 AI 工具导航与模型价格索引（20 个分类、每日链接巡检、开放 JSON 数据接口、免登录零付费墙），配套双语技术与深度研究博客",
       "status": "live",
-      "date": null,
+      "date": "2026-12-24",
       "url": "https://www.lynxflow.co",
       "author": "Lynx",
       "authorLinks": [
@@ -86,44 +409,6 @@
         {
           "label": "GitHub",
           "url": "https://github.com/langgoo5249-a11y"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c6fcf042107a",
-      "board": "main",
-      "name": "DooTask",
-      "intro": "开源可私有化部署的团队协作与 AI 员工工作台（5.6k+ Stars，Docker Compose 5 容器），集成看板、甘特图、加密聊天、协同文档与脑图，支持权限隔离 AI 员工与 MCP 应用调用",
-      "introMarkdown": "开源可私有化部署的团队协作与 AI 员工工作台（5.6k+ Stars，Docker Compose 5 容器），集成看板、甘特图、加密聊天、协同文档与脑图，支持权限隔离 AI 员工与 MCP 应用调用 - [开源仓库](https://github.com/kuaifan/dootask)",
-      "status": "live",
-      "date": "2026-12-23",
-      "url": "https://www.dootask.com/",
-      "author": "kuaifan",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/kuaifan"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d350ac5b6357",
-      "board": "main",
-      "name": "PrintColoringSheets",
-      "intro": "可打印涂色页图库与在线填色工具，提供 166 张零广告免登录的 300 DPI 纯白底分龄涂色 PDF（幼儿粗线、儿童与成人解压曼陀罗）、适配 iPad 与 Chromebook 的双层防吃线在线填色画布、免费英文名字泡泡字涂色页与餐垫生成器及酒精马克笔色卡模板，另支持 AI 照片转涂色线稿",
-      "introMarkdown": "可打印涂色页图库与在线填色工具，提供 166 张零广告免登录的 300 DPI 纯白底分龄涂色 PDF（幼儿粗线、儿童与成人解压曼陀罗）、适配 iPad 与 Chromebook 的双层防吃线在线填色画布、免费英文名字泡泡字涂色页与餐垫生成器及酒精马克笔色卡模板，另支持 AI 照片转涂色线稿",
-      "status": "live",
-      "date": "2026-12-23",
-      "url": "https://printcoloringsheets.com/",
-      "author": "ivyduan",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/ivyduan"
         }
       ],
       "likes": 0,
@@ -613,25 +898,6 @@
         {
           "label": "GitHub",
           "url": "https://github.com/danaflatley100-lang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "27fc5fb40729",
-      "board": "main",
-      "name": "Map Poster Generator",
-      "intro": "免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸，10 款配色、4 种版式，可加标题和坐标，免注册、无水印，直接下载高清 PNG 或印刷用 PDF",
-      "introMarkdown": "免费浏览器在线制作真实 OpenStreetMap 街道的城市地图海报和手机壁纸，10 款配色、4 种版式，可加标题和坐标，免注册、无水印，直接下载高清 PNG 或印刷用 PDF",
-      "status": "live",
-      "date": "2026-12-23",
-      "url": "https://mappostergenerator.com",
-      "author": "Jacky",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/wujieli0207"
         }
       ],
       "likes": 0,
@@ -26026,579 +26292,28 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "1d6c721e456b",
-      "board": "main",
-      "name": "SocialEcho",
-      "intro": "面向出海企业和跨境卖家的全社媒 AI 工作台，在一个工作区统一管理 11 个海外社交平台的内容创作与发布、评论私信、社交监听、数据分析和自动化",
-      "introMarkdown": "面向出海企业和跨境卖家的全社媒 AI 工作台，在一个工作区统一管理 11 个海外社交平台的内容创作与发布、评论私信、社交监听、数据分析和自动化",
-      "status": "live",
-      "date": "2026-08-22",
-      "url": "https://www.socialecho.cn/",
-      "author": "Samuel-Kuang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Samuel-Kuang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "264bfd9bfdec",
-      "board": "main",
-      "name": "SubtitleGenerator",
-      "intro": "AI 字幕生成与校对工具，自动标出不确定的词并显示剩余检查数，在同一浏览器工作流里完成生成、校对、整轨翻译、字幕样式和视频导出；无需注册可免费处理最长 10 分钟视频",
-      "introMarkdown": "AI 字幕生成与校对工具，自动标出不确定的词并显示剩余检查数，在同一浏览器工作流里完成生成、校对、整轨翻译、字幕样式和视频导出；无需注册可免费处理最长 10 分钟视频",
-      "status": "live",
-      "date": "2026-08-22",
-      "url": "https://subtitlegenerator.app/",
-      "author": "woshiliyana",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/woshiliyana"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9b223d889aaf",
-      "board": "main",
-      "name": "MaxUsage",
-      "intro": "帮助同时订阅多个 AI 编程套餐的用户充分利用每个套餐的额度；根据剩余额度和重置时间推荐当前该用哪个，并在 macOS 菜单栏集中展示所有套餐的用量与重置日期",
-      "introMarkdown": "帮助同时订阅多个 AI 编程套餐的用户充分利用每个套餐的额度；根据剩余额度和重置时间推荐当前该用哪个，并在 macOS 菜单栏集中展示所有套餐的用量与重置日期",
-      "status": "live",
-      "date": "2026-08-22",
-      "url": "https://github.com/1c7/max-usage/blob/main/README-zh-CN.md",
-      "author": "郑诚",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/1c7"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8675855369c3",
-      "board": "main",
-      "name": "贴纸喵MewSticker",
-      "intro": "AI 贴纸生成器，输入文字或上传参考图即可生成单张贴纸、角色三视图及统一风格贴纸合集，支持智能抠图、按主体自动切分、添加白边与涂鸦文字，自由排版并批量导出透明 PNG",
-      "introMarkdown": "AI 贴纸生成器，输入文字或上传参考图即可生成单张贴纸、角色三视图及统一风格贴纸合集，支持智能抠图、按主体自动切分、添加白边与涂鸦文字，自由排版并批量导出透明 PNG",
-      "status": "live",
-      "date": "2026-08-22",
-      "url": "http://sticker.guantou.site",
-      "author": "Leochens",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/leochens"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3557e6dbf99c",
-      "board": "main",
-      "name": "Hermes Startup",
-      "intro": "用 Hermes Agent 赚取第一笔真实美元收入的免费实操路径——回答 10 个私人问题，免费获得全部 10 个与你匹配的商业想法（不承诺收入），可选一次性 US$10 由 Hermes Startup 帮你构建并运行；开源、无订阅、无需注册",
-      "introMarkdown": "用 Hermes Agent 赚取第一笔真实美元收入的免费实操路径——回答 10 个私人问题，免费获得全部 10 个与你匹配的商业想法（不承诺收入），可选一次性 US$10 由 Hermes Startup 帮你构建并运行；开源、无订阅、无需注册",
-      "status": "live",
-      "date": "2026-08-22",
-      "url": "https://hermesstartup.com",
-      "author": "33hodl",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/33hodl"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "cddb5e4cee17",
-      "board": "main",
-      "name": "AIXiamo",
-      "intro": "ChatGPT Plus / Pro 国内充值与订阅代付服务，面向没有海外银行卡的用户，支持支付宝、USDT、订单查询与 7×24 小时客服入口；独立第三方，非 OpenAI 官方",
-      "introMarkdown": "ChatGPT Plus / Pro 国内充值与订阅代付服务，面向没有海外银行卡的用户，支持支付宝、USDT、订单查询与 7×24 小时客服入口；独立第三方，非 OpenAI 官方 - [公开教程与服务说明](https://github.com/momochoog/gpt-daichong)",
-      "status": "live",
-      "date": "2026-08-22",
-      "url": "https://www.aixiamo.com/?utm_source=cnindie&utm_medium=github",
-      "author": "momochoog",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/momochoog"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "fe8acf21b24e",
-      "board": "main",
-      "name": "DSH Quality",
-      "intro": "DeepSeek Harness 插件的质量评分与安全检查平台——独立打分（维护/文档/npm/生态健康）、实时安全警告、A-D 等级，帮你找出值得装的插件，避开踩坑货",
-      "introMarkdown": "DeepSeek Harness 插件的质量评分与安全检查平台——独立打分（维护/文档/npm/生态健康）、实时安全警告、A-D 等级，帮你找出值得装的插件，避开踩坑货",
-      "status": "live",
-      "date": "2026-08-21",
-      "url": "https://dshquality.com",
-      "author": "863683348",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/863683348"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c824cd0e345f",
-      "board": "main",
-      "name": "HǎoWèi 好味",
-      "intro": "家常中国菜英文食谱（面向英文世界）——从麻婆豆腐到番茄炒蛋，每道菜提供食材替代方案、中英双语术语与分步状态照片，让你在家也能做出地道中餐",
-      "introMarkdown": "家常中国菜英文食谱（面向英文世界）——从麻婆豆腐到番茄炒蛋，每道菜提供食材替代方案、中英双语术语与分步状态照片，让你在家也能做出地道中餐",
-      "status": "live",
-      "date": "2026-08-21",
-      "url": "https://haoweirecipes.com",
-      "author": "863683348",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/863683348"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e525c07da456",
-      "board": "main",
-      "name": "Codex Pet Generator",
-      "intro": "上传一张照片，AI 生成专属动画像素宠物（spritesheet.webp + pet.json），一行命令装进 OpenAI Codex 终端，陪你写代码的像素伙伴",
-      "introMarkdown": "上传一张照片，AI 生成专属动画像素宠物（spritesheet.webp + pet.json），一行命令装进 OpenAI Codex 终端，陪你写代码的像素伙伴",
-      "status": "live",
-      "date": "2026-08-21",
-      "url": "https://codexpetgenerator.com/?utm_source=cnindie&utm_medium=github",
-      "author": "863683348",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/863683348"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "03deac271f7e",
-      "board": "main",
-      "name": "Awesome Codex Skin",
-      "intro": "汇集全网 OpenAI Codex 桌面端与 CLI 皮肤、主题引擎与画廊的中立索引站，按风格（暗夜/霓虹/动漫/复古等）、配色与平台筛选，复制一条命令即可安装，另收录宠物与工作区美化插件，支持 12 种语言",
-      "introMarkdown": "汇集全网 OpenAI Codex 桌面端与 CLI 皮肤、主题引擎与画廊的中立索引站，按风格（暗夜/霓虹/动漫/复古等）、配色与平台筛选，复制一条命令即可安装，另收录宠物与工作区美化插件，支持 12 种语言",
-      "status": "live",
-      "date": "2026-08-21",
-      "url": "https://awesomecodexskin.com/?utm_source=cnindie&utm_medium=github",
-      "author": "863683348",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/863683348"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "aae8222d6194",
-      "board": "main",
-      "name": "Dopastep",
-      "intro": "把你一直不想动的那件事拆成小到不用下决心就能开始的第一步，然后进实时专注房和别人按同一节奏做事（body doubling）；不用开摄像头、没有聊天、不用预约配对，专注段与休息段全房同步——Deep Work 房每天有固定场次（页面按你所在时区显示下一场几点），其余房间的 25/5 循环全天在跑，进去就能接上；不注册也能直接拆任务、直接进房坐下；支持 12 种语言（中文含简繁），任务拆解跟随任务本身的语言而非界面语言；免费每月 3 次拆解 + 公共专注房，Pro ¥25/月、¥198/年（中国大陆价，其他地区按当地货币结算）",
-      "introMarkdown": "把你一直不想动的那件事拆成小到不用下决心就能开始的第一步，然后进实时专注房和别人按同一节奏做事（body doubling）；不用开摄像头、没有聊天、不用预约配对，专注段与休息段全房同步——Deep Work 房每天有固定场次（页面按你所在时区显示下一场几点），其余房间的 25/5 循环全天在跑，进去就能接上；不注册也能直接拆任务、直接进房坐下；支持 12 种语言（中文含简繁），任务拆解跟随任务本身的语言而非界面语言；免费每月 3 次拆解 + 公共专注房，Pro ¥25/月、¥198/年（中国大陆价，其他地区按当地货币结算）",
-      "status": "live",
-      "date": "2026-08-21",
-      "url": "https://dopastep.com/zh/?utm_source=cnindie&utm_medium=github",
-      "author": "王冲",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/androidwangchong"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "512bb8cc6af0",
-      "board": "main",
-      "name": "DouYin",
-      "intro": "抖音 AI 获客助手，VLM 视觉大模型自动分析视频画面，按关键词条件自动点赞收藏，支持散步模式和评论区意向客户筛选，Android 无障碍服务免 Root 运行",
-      "introMarkdown": "抖音 AI 获客助手，VLM 视觉大模型自动分析视频画面，按关键词条件自动点赞收藏，支持散步模式和评论区意向客户筛选，Android 无障碍服务免 Root 运行",
-      "status": "live",
-      "date": "2026-08-21",
-      "url": "https://gitee.com/jeffcat/douyin",
-      "author": "Sword",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/330132662/douyin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "08771364c13b",
-      "board": "main",
-      "name": "GetCreditWorth",
-      "intro": "帮你算清一张 Audible 积分到底值多少钱（$14.95），并按\"每小时听书成本\"给 300+ 有声书排名，告诉你换哪本最划算、哪本直接买更值；工具型（SaaS + 内容）",
-      "introMarkdown": "帮你算清一张 Audible 积分到底值多少钱（$14.95），并按\"每小时听书成本\"给 300+ 有声书排名，告诉你换哪本最划算、哪本直接买更值；工具型（SaaS + 内容）",
-      "status": "live",
-      "date": "2026-08-21",
-      "url": "https://getcreditworth.com",
-      "author": "863683348",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/863683348"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "594d25b554e3",
-      "board": "main",
-      "name": "MailMergeOnline",
-      "intro": "PDF 批量生成工具，内置证书、合同、工资单、发票等现成模板，导入 Excel/CSV 并映射字段即可批量生成个性化 PDF，数据不出浏览器 — 无需安装",
-      "introMarkdown": "PDF 批量生成工具，内置证书、合同、工资单、发票等现成模板，导入 Excel/CSV 并映射字段即可批量生成个性化 PDF，数据不出浏览器 — 无需安装",
-      "status": "live",
-      "date": "2026-08-20",
-      "url": "https://mailmergeonline.com/",
-      "author": "Linky-AIinlink",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Linky-AIinlink"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ccef97ad42ca",
-      "board": "main",
-      "name": "TempCanvas",
-      "intro": "免费、无需注册的临时在线白板，打开即可快速画图、手写记录和导出 PNG，内容仅保存在浏览器本地",
-      "introMarkdown": "免费、无需注册的临时在线白板，打开即可快速画图、手写记录和导出 PNG，内容仅保存在浏览器本地",
-      "status": "live",
-      "date": "2026-08-19",
-      "url": "https://tempcanvas.com/",
-      "author": "超能刚哥",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/margox"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5444d4575e0e",
-      "board": "main",
-      "name": "沉淀记 Loamery",
-      "intro": "一键保存或提炼 ChatGPT、Claude、Gemini、DeepSeek、豆包、Kimi 中有价值的回答，通过搜索、收藏和项目整理，把零散的 AI 对话沉淀成可长期查找的个人知识库，数据本地优先保存 — 浏览器插件",
-      "introMarkdown": "一键保存或提炼 ChatGPT、Claude、Gemini、DeepSeek、豆包、Kimi 中有价值的回答，通过搜索、收藏和项目整理，把零散的 AI 对话沉淀成可长期查找的个人知识库，数据本地优先保存 — 浏览器插件",
-      "status": "live",
-      "date": "2026-08-17",
-      "url": "https://loamery.com/",
-      "author": "ChihooZeng",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ChihooZeng"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "88e474bee1fb",
-      "board": "main",
-      "name": "命理手札",
-      "intro": "AI 免费算命，问名、问时、问色、问运，知你想知，想你所想",
-      "introMarkdown": "AI 免费算命，问名、问时、问色、问运，知你想知，想你所想",
-      "status": "live",
-      "date": "2026-08-17",
-      "url": "https://destiny-ai.pages.dev/",
-      "author": "zhoujungis",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zhoujungis"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2130992ef6fe",
-      "board": "main",
-      "name": "AIMO",
-      "intro": "AI First 卡片笔记，随手记下想法，语义搜索、关联和复习由系统完成，Docker 一键自托管，支持 Web / macOS / Windows / Android",
-      "introMarkdown": "AI First 卡片笔记，随手记下想法，语义搜索、关联和复习由系统完成，Docker 一键自托管，支持 Web / macOS / Windows / Android - [源码](https://github.com/ximing/aimo)",
-      "status": "live",
-      "date": "2026-08-17",
-      "url": "https://aimo.plus/?utm_source=cnindie&utm_medium=github",
-      "author": "ximing",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ximing"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d654f3470be8",
-      "board": "main",
-      "name": "democue",
-      "intro": "DemoCue 是一款录屏悬浮提纲引导工具，可AI生成讲解提纲，生成悬浮提纲帮你稳定完成教程、Demo 和 技术等偏知识类的分享。",
-      "introMarkdown": "DemoCue 是一款录屏悬浮提纲引导工具，可AI生成讲解提纲，生成悬浮提纲帮你稳定完成教程、Demo 和 技术等偏知识类的分享。",
-      "status": "live",
-      "date": "2026-08-17",
-      "url": "https://democue.aizeten.me",
-      "author": "my19940202",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/my19940202"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "89c435277d4c",
-      "board": "main",
-      "name": "CareerAce",
-      "intro": "AI 模拟视频面试与求职辅导工具，根据简历与实时回答进行对话提问，并在面试后提供评估报告 — 支持 Web、iOS、Android",
-      "introMarkdown": "AI 模拟视频面试与求职辅导工具，根据简历与实时回答进行对话提问，并在面试后提供评估报告 — 支持 Web、iOS、Android",
-      "status": "live",
-      "date": "2026-08-17",
-      "url": "https://careerace.app",
-      "author": "iam-tin",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/iam-tin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1294df8564ef",
-      "board": "main",
-      "name": "Imaginify",
-      "intro": "AI 图像生成与编辑工具，支持文字生图、参考图重绘、局部修改、背景处理和画质增强，提供多种图像模型与最高 4K 输出",
-      "introMarkdown": "AI 图像生成与编辑工具，支持文字生图、参考图重绘、局部修改、背景处理和画质增强，提供多种图像模型与最高 4K 输出",
-      "status": "live",
-      "date": "2026-08-17",
-      "url": "https://imaginify.app/",
-      "author": "Imaginify",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Imaginify-ai"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0978b0d1483e",
-      "board": "main",
-      "name": "HomeDesign",
-      "intro": "AI 空间与家装设计工具，上传房间实拍、建筑外观或户型图，即可预览室内外装修改造效果，并生成 2D 布局、3D 效果图与 360° 全景",
-      "introMarkdown": "AI 空间与家装设计工具，上传房间实拍、建筑外观或户型图，即可预览室内外装修改造效果，并生成 2D 布局、3D 效果图与 360° 全景",
-      "status": "live",
-      "date": "2026-08-17",
-      "url": "https://homedesigns.app/",
-      "author": "Imaginify",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Imaginify-ai"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "fea609e4cf93",
-      "board": "main",
-      "name": "MetaClean",
-      "intro": "跨平台本地文件元数据清理工具，支持图片、PDF、Office 和文本文件批量处理，文件不上传云端",
-      "introMarkdown": "跨平台本地文件元数据清理工具，支持图片、PDF、Office 和文本文件批量处理，文件不上传云端 - [项目与下载](https://github.com/Moresyl/metaclean/releases/latest)",
-      "status": "live",
-      "date": "2026-08-16",
-      "url": "https://github.com/Moresyl/metaclean",
-      "author": "Moresyl",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Moresyl"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "aa69cdc6fd5b",
-      "board": "main",
-      "name": "AiMovieFinder",
-      "intro": "通过剧情、场景、台词、截图、片段帧、演员或导演线索识别电影，并给出匹配结果",
-      "introMarkdown": "通过剧情、场景、台词、截图、片段帧、演员或导演线索识别电影，并给出匹配结果",
-      "status": "live",
-      "date": "2026-08-15",
-      "url": "https://www.aimoviefinder.net",
-      "author": "kugua233",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/kugua233"
-        }
-      ],
-      "likes": 0,
-      "comments": 2
-    },
-    {
-      "slug": "fb7e73ed254a",
-      "board": "main",
-      "name": "SeatingChartGenerator",
-      "intro": "免费在线座位表生成器，支持拖拽安排婚礼、派对、教室和活动宾客，完成后可导出 PNG 或 PDF",
-      "introMarkdown": "免费在线座位表生成器，支持拖拽安排婚礼、派对、教室和活动宾客，完成后可导出 PNG 或 PDF",
-      "status": "live",
-      "date": "2026-08-15",
-      "url": "https://www.seatingchartgenerator.app",
-      "author": "kugua233",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/kugua233"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3883ba1d9c62",
-      "board": "main",
-      "name": "Duo Translator",
-      "intro": "AI翻译和写作助手（浏览器插件），支持网页双语翻译、划词翻译、写作增强、YouTube双语字幕等功能",
-      "introMarkdown": "AI翻译和写作助手（浏览器插件），支持网页双语翻译、划词翻译、写作增强、YouTube双语字幕等功能 - [项目与下载](https://github.com/linuxscreen/duo-translator)",
-      "status": "live",
-      "date": "2026-08-15",
-      "url": "https://duotranslator.com/",
-      "author": "linuxscreen",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/linuxscreen"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f409ef58b933",
-      "board": "main",
-      "name": "DSH Meme Hub",
-      "intro": "DeepSeek Harness 社区插件导航站，收录 87 个插件、13 个分类，每日更新 star 排行榜，整活插件单独放进 Meme Zone，中英双语，开放投稿",
-      "introMarkdown": "DeepSeek Harness 社区插件导航站，收录 87 个插件、13 个分类，每日更新 star 排行榜，整活插件单独放进 Meme Zone，中英双语，开放投稿 - [GitHub 项目](https://github.com/the-beating-light-of-the-nail/dsh-meme-hub)",
-      "status": "live",
-      "date": "2026-08-15",
-      "url": "https://dsh-meme-hub.cdqyfdbymn.me/",
-      "author": "the-beating-light-of-the-nail",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/the-beating-light-of-the-nail"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a3c91dc985f8",
-      "board": "main",
-      "name": "Background Remover Video",
-      "intro": "AI 视频背景移除工具，无需绿幕即可自动分离主体，导出透明 WebM 或纯色背景 MP4，并保留原始音频",
-      "introMarkdown": "AI 视频背景移除工具，无需绿幕即可自动分离主体，导出透明 WebM 或纯色背景 MP4，并保留原始音频",
-      "status": "live",
-      "date": "2026-08-14",
-      "url": "https://backgroundremover.video/",
-      "author": "ggb",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jiangyifeng96"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "80139e4b5d20",
-      "board": "main",
-      "name": "Morse Code Translator",
-      "intro": "文本与摩尔斯电码双向转换工具，支持实时高亮、速度调节、手机振动和一键导出音频",
-      "introMarkdown": "文本与摩尔斯电码双向转换工具，支持实时高亮、速度调节、手机振动和一键导出音频",
-      "status": "live",
-      "date": "2026-08-14",
-      "url": "https://morsecodeinterpreters.com",
-      "author": "Eason-87",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Eason-87"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "05a5b1e488d0",
-      "board": "main",
-      "name": "RSSH",
-      "intro": "新一代的SSH客户端，命令块(定义命令输入输出)、AI分析(零服务器cli)、多平台数据同步(零服务器)、Cli-First(提供cli工具，在任意终端使用rssh数据)、动态发现(docker/k8s发现)",
-      "introMarkdown": "新一代的SSH客户端，命令块(定义命令输入输出)、AI分析(零服务器cli)、多平台数据同步(零服务器)、Cli-First(提供cli工具，在任意终端使用rssh数据)、动态发现(docker/k8s发现) - [项目与下载](https://github.com/shihuili1218/rssh/releases)",
-      "status": "live",
-      "date": "2026-08-14",
-      "url": "https://rssh.ofcoder.com",
-      "author": "RSSH",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/shihuili1218/rssh"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "def3e238a76b",
+      "board": "game",
+      "name": "Battle Cats Data",
+      "intro": "免费非官方猫咪大战争敌人数据库，支持查敌人的血量、攻击力、射程、属性、出现关卡及倍率换算，当前日版 v16.0 数据",
+      "introMarkdown": "免费非官方猫咪大战争敌人数据库，支持查敌人的血量、攻击力、射程、属性、出现关卡及倍率换算，当前日版 v16.0 数据",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://www.battlecatsdata.com/",
+      "author": "leontloveless",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/leontloveless"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "29912a1be54c",
       "board": "game",
@@ -31332,6 +31047,120 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "55c28e58570d",
+      "board": "programmer",
+      "name": "Vooqi（伍六七API）",
+      "intro": "面向开发者的多模型 API 服务，兼容 OpenAI 接口格式，提供 GPT、Claude、Gemini、Grok 等文本与图像模型访问；预付按量计费，最低充值 1 元",
+      "introMarkdown": "面向开发者的多模型 API 服务，兼容 OpenAI 接口格式，提供 GPT、Claude、Gemini、Grok 等文本与图像模型访问；预付按量计费，最低充值 1 元",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://vooqi.xyz/",
+      "author": "Vooqi API Team",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/feng2026-3"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "735e21b2bed1",
+      "board": "programmer",
+      "name": "Roblox Style Video Skill",
+      "intro": "给 Claude Code、Codex、Cursor 用的 Skill，写一段剧本，它排角色、镜头和表演，在本地导出带声音和字幕的 9:16 MP4，不花钱；内置天空跑酷、恐怖走廊、咖啡店经营等 12 套题材，也能把可灵、Seedance 生成的片段剪成成片，开源 MIT",
+      "introMarkdown": "给 Claude Code、Codex、Cursor 用的 Skill，写一段剧本，它排角色、镜头和表演，在本地导出带声音和字幕的 9:16 MP4，不花钱；内置天空跑酷、恐怖走廊、咖啡店经营等 12 套题材，也能把可灵、Seedance 生成的片段剪成成片，开源 MIT - [45 秒成片](https://yuzhang-zhong.github.io/roblox-style-video/)",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://github.com/yuzhang-zhong/roblox-style-video",
+      "author": "yuzhang-zhong",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yuzhang-zhong"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "da1618a5b883",
+      "board": "programmer",
+      "name": "Codex Cockpit",
+      "intro": "Windows 版 Codex 用量状态条，收起侧栏也能在输入框上方看到当前会话的上下文占用和账户已用额度，点开可查重置时间。需要 .NET 10 桌面运行时",
+      "introMarkdown": "Windows 版 Codex 用量状态条，收起侧栏也能在输入框上方看到当前会话的上下文占用和账户已用额度，点开可查重置时间。需要 .NET 10 桌面运行时 - [源码与演示](https://github.com/Yindfeng/codex-cockpit)",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://github.com/Yindfeng/codex-cockpit/releases/latest",
+      "author": "Yindfeng",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Yindfeng"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "078e8feb054f",
+      "board": "programmer",
+      "name": "riglint",
+      "intro": "零依赖、本地只读的 AI 编程 Agent 配置与运行时轨迹审计工具，18 条静态规则 + 6 条运行时规则，支持 CLI / MCP / Agent Skill，MIT 开源",
+      "introMarkdown": "零依赖、本地只读的 AI 编程 Agent 配置与运行时轨迹审计工具，18 条静态规则 + 6 条运行时规则，支持 CLI / MCP / Agent Skill，MIT 开源 - [在线 Playground](https://tony-sha.github.io/riglint/)",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://github.com/tony-sha/riglint",
+      "author": "tony-sha",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tony-sha"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4c2c41813045",
+      "board": "programmer",
+      "name": "CoreMan",
+      "intro": "自托管的 AI 员工平台，把 Claude Code、Codex、OpenCode 接进飞书和企业微信，同事在群里 @ 一下就能让 AI 查数据、写文档、改代码开 PR；每次按提问人自己的权限办事，写操作先发卡片确认；扫码建机器人，不需要公网 IP，Docker Compose 部署，MIT 开源",
+      "introMarkdown": "自托管的 AI 员工平台，把 Claude Code、Codex、OpenCode 接进飞书和企业微信，同事在群里 @ 一下就能让 AI 查数据、写文档、改代码开 PR；每次按提问人自己的权限办事，写操作先发卡片确认；扫码建机器人，不需要公网 IP，Docker Compose 部署，MIT 开源 - [更新记录](https://github.com/wxkingstar/CoreMan/releases)",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://github.com/wxkingstar/CoreMan",
+      "author": "wxkingstar",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wxkingstar"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c9170bdc1fb5",
+      "board": "programmer",
+      "name": "DooTask",
+      "intro": "开源可私有化部署的团队协作与 AI 员工工作台（5.6k+ Stars，Docker Compose 5 容器），集成看板、甘特图、加密聊天、协同文档与脑图，支持权限隔离 AI 员工与 MCP 应用调用",
+      "introMarkdown": "开源可私有化部署的团队协作与 AI 员工工作台（5.6k+ Stars，Docker Compose 5 容器），集成看板、甘特图、加密聊天、协同文档与脑图，支持权限隔离 AI 员工与 MCP 应用调用 - [开源仓库](https://github.com/kuaifan/dootask)",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://www.dootask.com/",
+      "author": "kuaifan",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kuaifan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "acac2b127eeb",
       "board": "programmer",
