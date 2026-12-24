@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-24T12:27:19.661Z",
-    "statsSyncedAt": "2026-12-24T12:27:19.661Z",
-    "upstreamSha": "e2ef22f63d8ad1147146d47dc4804c79f14b045a",
+    "contentSyncedAt": "2026-12-24T17:07:05.730Z",
+    "statsSyncedAt": "2026-12-24T17:07:05.730Z",
+    "upstreamSha": "11d60da97db3e879e3c17291bf62a951c2d80ac9",
     "counts": {
-      "main": 1393,
-      "game": 259,
-      "programmer": 604,
-      "total": 2256
+      "main": 1395,
+      "game": 262,
+      "programmer": 606,
+      "total": 2263
     }
   },
   "main": [
+    {
+      "slug": "caad286cb5d5",
+      "board": "main",
+      "name": "AI Price Memory",
+      "intro": "AI 订阅公开比价与 API 中转站实测雷达，聚合 1,055+ 店铺的 4.3 万+ 条 ChatGPT / Claude / Gemini / Cursor 实时报价并区分直充与成品号，每小时探活 35+ 中转站可用率、Prompt Cache 命中率与「鹈鹕测智」SVG，免登录可查",
+      "introMarkdown": "AI 订阅公开比价与 API 中转站实测雷达，聚合 1,055+ 店铺的 4.3 万+ 条 ChatGPT / Claude / Gemini / Cursor 实时报价并区分直充与成品号，每小时探活 35+ 中转站可用率、Prompt Cache 命中率与「鹈鹕测智」SVG，免登录可查 - [开源代码](https://github.com/BeterXie/ai_price_radar)",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://ai.pricememo.cn/?utm_source=cn_indie",
+      "author": "BeterXie",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/BeterXie"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "48c61e895278",
+      "board": "main",
+      "name": "仙人指路",
+      "intro": "山水画风格的网址导航，天色随当地时间变化；收录 700 多个实用网站，每天自动检查失效链接，免费、无需注册",
+      "introMarkdown": "山水画风格的网址导航，天色随当地时间变化；收录 700 多个实用网站，每天自动检查失效链接，免费、无需注册",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://nav.imbingo.top/?ref=1c7",
+      "author": "bingoYB",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bingoYB"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "4b4683d1ac1a",
       "board": "main",
@@ -26330,6 +26368,63 @@
   ],
   "game": [
     {
+      "slug": "a0d96affb870",
+      "board": "game",
+      "name": "进化卡包 Card Evolution Game",
+      "intro": "免费在线宇宙进化题材挂机撕卡包卡牌游戏（支持简体中文），共 122 种原创物种、94 条合成配方、488 项变体图鉴与 6→18 格生态羁绊，含服务端校验每日挑战与纯文字无图模式；无氪金卡包、无需下载，攻略免登录公开查阅，实际游玩需联网并登录免费账号",
+      "introMarkdown": "免费在线宇宙进化题材挂机撕卡包卡牌游戏（支持[简体中文](https://cardevolutiongame.com/zh)），共 122 种原创物种、94 条合成配方、488 项变体图鉴与 6→18 格生态羁绊，含服务端校验每日挑战与纯文字无图模式；无氪金卡包、无需下载，攻略免登录公开查阅，实际游玩需联网并登录免费账号",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://cardevolutiongame.com/",
+      "author": "Avrinkong",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Avrinkong"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e9e6e9b7bf38",
+      "board": "game",
+      "name": "怪物商店 Monster Mart",
+      "intro": "怪物守店策略手游，开局用 20 枚金币招店员、买遗物，开战后点按指挥全队集火，双击让店员各自选敌。开发中，链接为 TapTap 国际站资料页",
+      "introMarkdown": "怪物守店策略手游，开局用 20 枚金币招店员、买遗物，开战后点按指挥全队集火，双击让店员各自选敌。开发中，链接为 TapTap 国际站资料页 - [开发记与开局实机图](https://www.bilibili.com/opus/1285438021841190937)",
+      "status": "developing",
+      "date": "2026-12-25",
+      "url": "https://www.taptap.io/tw/app/34358141",
+      "author": "FrameSprite",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/famattalundeen-netizen"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "cb3ec5a27a63",
+      "board": "game",
+      "name": "魔王城 Dark Lord’s Castle",
+      "intro": "像素守城手游，开战前给六个哨岗挑守卫，开战后不能换人，但可以按住拖动魔焰，在半空拦下飞箭。开发中，链接为 B 站开发记",
+      "introMarkdown": "像素守城手游，开战前给六个哨岗挑守卫，开战后不能换人，但可以按住拖动魔焰，在半空拦下飞箭。开发中，链接为 B 站开发记 - [双游实机，下半屏为魔王城](https://www.bilibili.com/video/BV1HdS4zWEqd/)",
+      "status": "developing",
+      "date": "2026-12-25",
+      "url": "https://www.bilibili.com/opus/1285438021841190937",
+      "author": "FrameSprite",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/famattalundeen-netizen"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "20650da58da0",
       "board": "game",
       "name": "VibeHub",
@@ -31138,6 +31233,44 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "4dda286a9065",
+      "board": "programmer",
+      "name": "洞见 · Insight",
+      "intro": "Codex / Claude Code 的开源只读项目复盘 Skill，结合设计记录、日志、数据和反馈，寻找被沿用的旧前提、被忽略的证据及值得深挖的新问题；提供 CI 排队和 SQL 学习两套可复算模拟示例，MIT 开源",
+      "introMarkdown": "Codex / Claude Code 的开源只读项目复盘 Skill，结合设计记录、日志、数据和反馈，寻找被沿用的旧前提、被忽略的证据及值得深挖的新问题；提供 CI 排队和 SQL 学习两套可复算模拟示例，MIT 开源 - [使用说明](https://github.com/ZEVIN17/Insight-skill/blob/main/README.md)",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://github.com/ZEVIN17/Insight-skill",
+      "author": "ZEVIN17",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ZEVIN17"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "087d5543e577",
+      "board": "programmer",
+      "name": "单号校对台",
+      "intro": "本地核对两版发货表的 Skill，按明细 ID 找出运单号变化（如 000082 变成 82），导出带原行号的 Excel 复核单。需 Python 3.9+，AI 开发，9.90 元买断",
+      "introMarkdown": "本地核对两版发货表的 Skill，按明细 ID 找出运单号变化（如 000082 变成 82），导出带原行号的 Excel 复核单。需 Python 3.9+，AI 开发，9.90 元买断",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000219805404&merchantCode=sheet-check",
+      "author": "ayoporridge",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ayoporridge"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "37bfcdf4d241",
       "board": "programmer",
