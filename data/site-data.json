@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-25T07:42:09.165Z",
-    "statsSyncedAt": "2026-12-25T07:42:09.165Z",
-    "upstreamSha": "df27092fb9f96545422a2f6579f9907a85cea225",
+    "contentSyncedAt": "2026-12-25T08:37:14.712Z",
+    "statsSyncedAt": "2026-12-25T08:37:14.712Z",
+    "upstreamSha": "946b3326ca5ed54ddb3549b89fa6ac4d8ad3c636",
     "counts": {
-      "main": 1392,
+      "main": 1393,
       "game": 265,
       "programmer": 606,
-      "total": 2263
+      "total": 2264
     }
   },
   "main": [
+    {
+      "slug": "a22e9c612a0c",
+      "board": "main",
+      "name": "挺靠谱",
+      "intro": "按任务挑 AI 工具的推荐站，收录 689 个工具（181 个国内可直连），28 个常见任务各给首选和备选，标明收费与国内能否直接打开，免登录免费浏览",
+      "introMarkdown": "按任务挑 AI 工具的推荐站，收录 689 个工具（181 个国内可直连），28 个常见任务各给首选和备选，标明收费与国内能否直接打开，免登录免费浏览",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://tingkaopu.com",
+      "author": "Mirai",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mikuairai"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "528b54c60efb",
       "board": "main",
