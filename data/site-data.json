@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-25T12:41:51.645Z",
-    "statsSyncedAt": "2026-12-25T12:41:51.645Z",
-    "upstreamSha": "3c27f9d92cd3a8aeb17128a9d4f8f739783bcc43",
+    "contentSyncedAt": "2026-12-25T13:27:08.691Z",
+    "statsSyncedAt": "2026-12-25T13:27:08.691Z",
+    "upstreamSha": "46b91dde0cb3d0d23145128f7cfeafa053f5e9e4",
     "counts": {
-      "main": 1398,
+      "main": 1396,
       "game": 265,
       "programmer": 606,
-      "total": 2269
+      "total": 2267
     }
   },
   "main": [
@@ -7461,44 +7461,6 @@
         {
           "label": "GitHub",
           "url": "https://github.com/sheldonix"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8b5911709409",
-      "board": "main",
-      "name": "Kismets AI · 紫微",
-      "intro": "紫微斗数排盘工具，选出生城市后可看真太阳时校准前后是否跨时辰；登录后可免费排盘和查看性格速览，深入解读需积分，仅供成年人娱乐参考",
-      "introMarkdown": "紫微斗数排盘工具，选出生城市后可看真太阳时校准前后是否跨时辰；登录后可免费排盘和查看性格速览，深入解读需积分，仅供成年人娱乐参考",
-      "status": "live",
-      "date": "2026-12-13",
-      "url": "https://ziwei.fatehash.com/zh?utm_source=github&utm_medium=referral&utm_campaign=ziwei_entry&utm_content=indiecn",
-      "author": "setro1403",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/setro1403"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1351cf8a784c",
-      "board": "main",
-      "name": "坐一会儿",
-      "intro": "免注册的在线打坐房间，听雨坐三分钟，也可以建一间小院发给朋友，各自决定何时开始、坐多久，不用开摄像头或聊天",
-      "introMarkdown": "免注册的在线打坐房间，听雨坐三分钟，也可以建一间小院发给朋友，各自决定何时开始、坐多久，不用开摄像头或聊天",
-      "status": "live",
-      "date": "2026-12-13",
-      "url": "https://kismets.ai/zuo/?room=rain&from=indiecn",
-      "author": "setro1403",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/setro1403"
         }
       ],
       "likes": 0,
