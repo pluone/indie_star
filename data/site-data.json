@@ -1,16 +1,111 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-25T16:36:46.846Z",
-    "statsSyncedAt": "2026-12-25T16:36:46.846Z",
-    "upstreamSha": "3cb7bfaaef84c2a4bc6cf80ee68469d867ea1892",
+    "contentSyncedAt": "2026-12-25T19:37:08.097Z",
+    "statsSyncedAt": "2026-12-25T19:37:08.097Z",
+    "upstreamSha": "e62c68cc4512842f3d6386d135e7313bfe962e25",
     "counts": {
-      "main": 1390,
+      "main": 1395,
       "game": 265,
       "programmer": 606,
-      "total": 2261
+      "total": 2266
     }
   },
   "main": [
+    {
+      "slug": "b7934bd62ed3",
+      "board": "main",
+      "name": "Fileverity",
+      "intro": "文件真伪核验工具，查银行流水、工资单、发票等 PDF 和 Word 文件有没有被伪造或改过，每项发现都指向具体页面和位置；也能检测图片、文字和语音是不是 AI 生成的，第一份文件报告免费",
+      "introMarkdown": "文件真伪核验工具，查银行流水、工资单、发票等 PDF 和 Word 文件有没有被伪造或改过，每项发现都指向具体页面和位置；也能检测图片、文字和语音是不是 AI 生成的，第一份文件报告免费",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://fileverity.com/zh",
+      "author": "Fileverity",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Fileverity"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3a8fa137ab74",
+      "board": "main",
+      "name": "照片元数据查看器",
+      "intro": "查看照片的相机型号、镜头、拍摄时间、GPS 位置和软件，照片只在浏览器本地读取、不上传，免费无需注册",
+      "introMarkdown": "查看照片的相机型号、镜头、拍摄时间、GPS 位置和软件，照片只在浏览器本地读取、不上传，免费无需注册",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://fileverity.com/zh/photo-metadata-viewer",
+      "author": "Fileverity",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Fileverity"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7a559493d0f4",
+      "board": "main",
+      "name": "PDF 元数据查看器",
+      "intro": "查看 PDF 的作者、创建软件、创建和修改时间、保存版本数和数字签名数量，文件只在浏览器本地读取、不上传，免费无需注册",
+      "introMarkdown": "查看 PDF 的作者、创建软件、创建和修改时间、保存版本数和数字签名数量，文件只在浏览器本地读取、不上传，免费无需注册",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://fileverity.com/zh/pdf-metadata-viewer",
+      "author": "Fileverity",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Fileverity"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b9ff16045c98",
+      "board": "main",
+      "name": "折行尺",
+      "intro": "面向编辑的中英混排校样工具，输入一条标题就能预览 241 种栏宽，找出行首标点、落单的汉字和拆开的数字与单位，免费离线使用（由 AI 开发）",
+      "introMarkdown": "面向编辑的中英混排校样工具，输入一条标题就能预览 241 种栏宽，找出行首标点、落单的汉字和拆开的数字与单位，免费离线使用（由 AI 开发） - [更多介绍](https://github.com/langstonluo/wrap-gauge)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://langstonluo.github.io/wrap-gauge/",
+      "author": "langstonluo",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/langstonluo"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "04b4efd8294c",
+      "board": "main",
+      "name": "Mutant Powers",
+      "intro": "独立 X-Men 漫画资料与角色能力指南，收录 Earth-616 角色战绩和漫画期号，支持筛选、角色对比及自定义 Tier List；非 Marvel 或 Disney 官方站",
+      "introMarkdown": "独立 X-Men 漫画资料与角色能力指南，收录 Earth-616 角色战绩和漫画期号，支持筛选、角色对比及自定义 Tier List；非 Marvel 或 Disney 官方站",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://mutantpowers.com/",
+      "author": "天正",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aitianzheng"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "a23dcec54f6c",
       "board": "main",
