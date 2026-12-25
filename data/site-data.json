@@ -1,16 +1,73 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-25T13:36:43.742Z",
-    "statsSyncedAt": "2026-12-25T13:36:43.742Z",
-    "upstreamSha": "fbc1858aafbc16712a6d99998f3f1e83840f823b",
+    "contentSyncedAt": "2026-12-25T14:42:10.369Z",
+    "statsSyncedAt": "2026-12-25T14:42:10.369Z",
+    "upstreamSha": "3da6adacbc948b57ebd288c51f07fd103c1cc557",
     "counts": {
-      "main": 1397,
+      "main": 1389,
       "game": 265,
       "programmer": 606,
-      "total": 2268
+      "total": 2260
     }
   },
   "main": [
+    {
+      "slug": "4c15bc3f7786",
+      "board": "main",
+      "name": "寻獭",
+      "intro": "文件搜索工具，移动硬盘拔下后也能搜到里面的文件，并告诉你该接哪块盘，支持 Mac 和 Windows，离线搜索免费",
+      "introMarkdown": "文件搜索工具，移动硬盘拔下后也能搜到里面的文件，并告诉你该接哪块盘，支持 Mac 和 Windows，离线搜索免费",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://www.otterpier.com/otterseek/",
+      "author": "OtterPier",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/relaxcloud-cn/otterpier"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "cff75b228612",
+      "board": "main",
+      "name": "归港",
+      "intro": "照片和文件备份工具，把安卓手机和电脑里的内容备份到自己的 NAS，误删或改过的旧版本都能取回，备份和取回免费",
+      "introMarkdown": "照片和文件备份工具，把安卓手机和电脑里的内容备份到自己的 NAS，误删或改过的旧版本都能取回，备份和取回免费",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://www.otterpier.com/armoredvehicle/",
+      "author": "OtterPier",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/relaxcloud-cn/otterpier"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "bf34bf90d108",
+      "board": "main",
+      "name": "splitclip",
+      "intro": "长视频剪短片工具，选片段、改字幕、选画面、导出共四步，自动听写字幕，支持双语排版，一次导出抖音、小红书、B 站的尺寸；Windows 解压双击即用，免费开源，无需注册，视频不上传",
+      "introMarkdown": "长视频剪短片工具，选片段、改字幕、选画面、导出共四步，自动听写字幕，支持双语排版，一次导出抖音、小红书、B 站的尺寸；Windows 解压双击即用，免费开源，无需注册，视频不上传 - [演示视频](https://www.bilibili.com/video/BV18MSYzSEx2/)",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://github.com/hgcsama-ctrl/splitclip",
+      "author": "hgcsama",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hgcsama-ctrl"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "48d1899a3503",
       "board": "main",
@@ -26199,215 +26256,6 @@
         {
           "label": "Github",
           "url": "https://github.com/fengmao"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9549f7b51e86",
-      "board": "main",
-      "name": "ScribeFlash",
-      "intro": "面向产品、市场与用户研究团队的 AI 研究工作台，帮助你把客户访谈快速转化为有证据支撑的洞察与专业研究报告。你可以上传访谈、查看和编辑转录内容、按研究问题整理答案、对比不同参与者、沉淀关键证据，并跨多场访谈发现主题、趋势和共识。每条 Finding 都可追溯到原始引用，让团队更快分析、更放心验证，也更容易输出可分享、可执行的研究结论",
-      "introMarkdown": "面向产品、市场与用户研究团队的 AI 研究工作台，帮助你把客户访谈快速转化为有证据支撑的洞察与专业研究报告。你可以上传访谈、查看和编辑转录内容、按研究问题整理答案、对比不同参与者、沉淀关键证据，并跨多场访谈发现主题、趋势和共识。每条 Finding 都可追溯到原始引用，让团队更快分析、更放心验证，也更容易输出可分享、可执行的研究结论",
-      "status": "live",
-      "date": "2026-09-07",
-      "url": "https://scribeflash.com/?utm_source=github",
-      "author": "aiScribeFlash",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/overseax"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "88952d8fa10a",
-      "board": "main",
-      "name": "SeichiGo 圣地巡礼",
-      "intro": "动漫圣地巡礼行程规划工具，选作品和天数，AI Agent 生成含交通衔接的逐日路线；全球巡礼地图 5 万+ 点位、1,500+ 作品，简中/繁中/日/英四语",
-      "introMarkdown": "动漫圣地巡礼行程规划工具，选作品和天数，AI Agent 生成含交通衔接的逐日路线；全球巡礼地图 5 万+ 点位、1,500+ 作品，简中/繁中/日/英四语",
-      "status": "live",
-      "date": "2026-09-07",
-      "url": "https://seichigo.com",
-      "author": "emptylower",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/emptylower"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "777c9fdfc999",
-      "board": "main",
-      "name": "CubistAI",
-      "intro": "AI 图片生成工具，输入文字秒出高清图，集成 Nano Banana 2、Seedream、FLUX.2 等模型，每天有免费额度，另附 AI 头像、卡通化、涂色页、抠图、水印去除等专项工具",
-      "introMarkdown": "AI 图片生成工具，输入文字秒出高清图，集成 Nano Banana 2、Seedream、FLUX.2 等模型，每天有免费额度，另附 AI 头像、卡通化、涂色页、抠图、水印去除等专项工具",
-      "status": "live",
-      "date": "2026-09-07",
-      "url": "https://cubistai.org/",
-      "author": "小范",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/schwenkmurmel17-dotcom"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "87b2a5200c2e",
-      "board": "main",
-      "name": "法脉 LawPulse",
-      "intro": "给中国执业律师的本地离线法律研究工具（macOS）：412 部现行法律逐条检索，笔记直接挂在法条下自动成链，AI 合同审查用自己的模型密钥且引用逐条回本地法库核实。公测期免费。配套开源了 chinese-law-corpus（412 部法律逐条 JSON + 723 件案例，CC0）",
-      "introMarkdown": "给中国执业律师的本地离线法律研究工具（macOS）：412 部现行法律逐条检索，笔记直接挂在法条下自动成链，AI 合同审查用自己的模型密钥且引用逐条回本地法库核实。公测期免费。配套开源了 [chinese-law-corpus](https://github.com/lttxzmj/chinese-law-corpus)（412 部法律逐条 JSON + 723 件案例，CC0）",
-      "status": "live",
-      "date": "2026-09-07",
-      "url": "https://lttxzmj.github.io/lawpulse-site/",
-      "author": "lttxzmj",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/lttxzmj"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "14478e20e622",
-      "board": "main",
-      "name": "SiteHunter",
-      "intro": "为独立开发者、创业者打造的市场调研平台。找 saas 创业点子不再靠直觉，SiteHunter 监控了一批真实的流量增长数据，用数据看清哪个赛道正在增长，从一个被验证的市场开始",
-      "introMarkdown": "为独立开发者、创业者打造的市场调研平台。找 saas 创业点子不再靠直觉，SiteHunter 监控了一批真实的流量增长数据，用数据看清哪个赛道正在增长，从一个被验证的市场开始",
-      "status": "live",
-      "date": "2026-09-07",
-      "url": "https://sitehunter.org",
-      "author": "SiteHunter",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/SiteHunter"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "91bb1c4dbf1a",
-      "board": "main",
-      "name": "Seadanse",
-      "intro": "多模型 AI 视频生成平台，支持通过 Composer 工作台生成带声多镜头视频，并提供一句话自动拆解广告分镜与故事板的 AI Video Agent 功能",
-      "introMarkdown": "多模型 AI 视频生成平台，支持通过 Composer 工作台生成带声多镜头视频，并提供一句话自动拆解广告分镜与故事板的 AI Video Agent 功能 - [更多介绍](https://seadanse.com/ai-video-agent)",
-      "status": "live",
-      "date": "2026-09-06",
-      "url": "https://seadanse.com",
-      "author": "codeugar",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/codeugar"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "86660f90f559",
-      "board": "main",
-      "name": "SubnetDesk",
-      "intro": "跨平台远程桌面应用，在局域网或 VPN 内通过 mDNS 自动发现设备并用 IP 或主机名直连，无需公网设备 ID、信令或中继；支持 Windows、macOS、Linux 和 Android，AGPL-3.0 开源",
-      "introMarkdown": "跨平台远程桌面应用，在局域网或 VPN 内通过 mDNS 自动发现设备并用 IP 或主机名直连，无需公网设备 ID、信令或中继；支持 Windows、macOS、Linux 和 Android，AGPL-3.0 开源",
-      "status": "live",
-      "date": "2026-09-05",
-      "url": "https://github.com/zibo-chen/SubnetDesk",
-      "author": "zibo-chen",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zibo-chen"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "91c23045487f",
-      "board": "main",
-      "name": "DTCwise",
-      "intro": "DTC/跨境电商独立站卖家的运营工具目录与评测站，数据驱动收录 104 个工具（Sellvia、Mangools、Spocket 等），含对比评分与佣金返利链接，免费无需注册",
-      "introMarkdown": "DTC/跨境电商独立站卖家的运营工具目录与评测站，数据驱动收录 104 个工具（Sellvia、Mangools、Spocket 等），含对比评分与佣金返利链接，免费无需注册",
-      "status": "live",
-      "date": "2026-09-05",
-      "url": "https://dtcwise.com/?utm_source=cnindie&utm_medium=github",
-      "author": "863683348",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/863683348"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "85f30ae6b720",
-      "board": "main",
-      "name": "CrossTool",
-      "intro": "跨境卖家本地隐私工具箱，52 个工具 100% 在浏览器内运行（视频压缩、图片转 PDF、成本计算等），零上传零服务器，面向 Amazon/TikTok Shop/Shopify 卖家，免费无需注册",
-      "introMarkdown": "跨境卖家本地隐私工具箱，52 个工具 100% 在浏览器内运行（视频压缩、图片转 PDF、成本计算等），零上传零服务器，面向 Amazon/TikTok Shop/Shopify 卖家，免费无需注册",
-      "status": "live",
-      "date": "2026-09-05",
-      "url": "https://crosstool.online/?utm_source=cnindie&utm_medium=github",
-      "author": "863683348",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/863683348"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a200b4ecc2eb",
-      "board": "main",
-      "name": "Gemini Omni",
-      "intro": "免费生成和编辑视频，保持角色一致性，音频同步",
-      "introMarkdown": "免费生成和编辑视频，保持角色一致性，音频同步",
-      "status": "live",
-      "date": "2026-09-05",
-      "url": "https://geminiomni.video/",
-      "author": "Wen",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/coderWenzi"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7ab719813660",
-      "board": "main",
-      "name": "HTMLShare",
-      "intro": "将静态 HTML 发布为可分享的预览链接，方便快速分享和评审原型页面，无需 Git、生产部署和注册账号",
-      "introMarkdown": "将静态 HTML 发布为可分享的预览链接，方便快速分享和评审原型页面，无需 Git、生产部署和注册账号",
-      "status": "live",
-      "date": "2026-09-04",
-      "url": "https://hosthtmlfile.com/",
-      "author": "zeroXu1",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zeroXu1"
         }
       ],
       "likes": 0,
