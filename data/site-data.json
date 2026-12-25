@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-25T03:02:13.047Z",
-    "statsSyncedAt": "2026-12-25T03:02:13.047Z",
-    "upstreamSha": "2cdda697c4b9ec164c799ddd22d4cd88fd2c14be",
+    "contentSyncedAt": "2026-12-25T03:37:12.254Z",
+    "statsSyncedAt": "2026-12-25T03:37:12.254Z",
+    "upstreamSha": "986304444a927b771a5cfef77812da236fe7ca59",
     "counts": {
       "main": 1391,
-      "game": 264,
+      "game": 265,
       "programmer": 606,
-      "total": 2261
+      "total": 2262
     }
   },
   "main": [
@@ -26316,6 +26316,25 @@
       "comments": 0
     },
     {
+      "slug": "b4c1ba8e05a6",
+      "board": "game",
+      "name": "同桌默契大考验 One or Two? 婚宴打印版",
+      "intro": "婚宴同桌用的可打印题卡，一页纸三道题、3–10 位宾客围桌玩，一人默选其他人猜，倒数后一起伸一根或两根手指；英文配简体或繁体中文，提供 A4 与美式信纸 PDF 下载，也可直接在浏览器按屏幕玩（免费打印，另有 US$29 的婚宴定制题卡）",
+      "introMarkdown": "婚宴同桌用的可打印题卡，一页纸三道题、3–10 位宾客围桌玩，一人默选其他人猜，倒数后一起伸一根或两根手指；英文配简体或繁体中文，提供 A4 与美式信纸 PDF 下载，也可直接在浏览器按屏幕玩（免费打印，另有 US$29 的婚宴定制题卡）",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://betterthanhtml.com/workshop/x31ndln5",
+      "author": "EFANCY Studio",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/efancyllc"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "cd51d6e0bbdb",
       "board": "game",
       "name": "小游戏厅",
@@ -31223,8 +31242,8 @@
       "slug": "087d5543e577",
       "board": "programmer",
       "name": "单号校对台",
-      "intro": "本地核对两版发货表的 Skill，按明细 ID 找出运单号变化（如 000082 变成 82），导出带原行号的 Excel 复核单。需 Python 3.9+，AI 开发，9.90 元买断",
-      "introMarkdown": "本地核对两版发货表的 Skill，按明细 ID 找出运单号变化（如 000082 变成 82），导出带原行号的 Excel 复核单。需 Python 3.9+，AI 开发，9.90 元买断",
+      "intro": "按明细 ID 核对两版发货表，导出带原行号的 Excel 复核单。电脑浏览器版无需安装 Python，脚本版需 Python 3.9+。本地处理，AI 开发，9.90 元买断",
+      "introMarkdown": "按明细 ID 核对两版发货表，导出带原行号的 Excel 复核单。电脑浏览器版无需安装 Python，脚本版需 Python 3.9+。本地处理，AI 开发，9.90 元买断 - [免费试用](https://shipment-id-check.mighty-dill-8092.chatgpt.site/#keys)",
       "status": "live",
       "date": "2026-12-25",
       "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000219805404&merchantCode=sheet-check",
