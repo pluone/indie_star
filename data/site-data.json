@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-25T19:37:08.097Z",
-    "statsSyncedAt": "2026-12-25T19:37:08.097Z",
-    "upstreamSha": "e62c68cc4512842f3d6386d135e7313bfe962e25",
+    "contentSyncedAt": "2026-12-25T20:42:09.064Z",
+    "statsSyncedAt": "2026-12-25T20:42:09.064Z",
+    "upstreamSha": "40655111f3713dc02032d664f3095a5690744a89",
     "counts": {
-      "main": 1395,
+      "main": 1396,
       "game": 265,
       "programmer": 606,
-      "total": 2266
+      "total": 2267
     }
   },
   "main": [
+    {
+      "slug": "ccfd590b53a1",
+      "board": "main",
+      "name": "StorySongGift",
+      "intro": "把个人故事与回忆做成定制礼物歌与可扫码数字黑胶礼卡；先免费生成并编辑歌词、标注人名发音，确认满意后再一次性买断（$14.99 起，无订阅），支持生日、婚礼、纪念日等场景（AI 辅助生成，仅供个人礼赠）",
+      "introMarkdown": "把个人故事与回忆做成定制礼物歌与可扫码数字黑胶礼卡；先免费生成并编辑歌词、标注人名发音，确认满意后再一次性买断（$14.99 起，无订阅），支持生日、婚礼、纪念日等场景（AI 辅助生成，仅供个人礼赠）",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://storysonggift.com/",
+      "author": "Titanicccc",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Titanicccc"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "b7934bd62ed3",
       "board": "main",
