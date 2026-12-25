@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-25T08:37:14.712Z",
-    "statsSyncedAt": "2026-12-25T08:37:14.712Z",
-    "upstreamSha": "946b3326ca5ed54ddb3549b89fa6ac4d8ad3c636",
+    "contentSyncedAt": "2026-12-25T09:42:13.528Z",
+    "statsSyncedAt": "2026-12-25T09:42:13.528Z",
+    "upstreamSha": "8772027b20dd1d610546dea49756c369f7a05d20",
     "counts": {
-      "main": 1393,
+      "main": 1395,
       "game": 265,
       "programmer": 606,
-      "total": 2264
+      "total": 2266
     }
   },
   "main": [
+    {
+      "slug": "4ced11f5ffd4",
+      "board": "main",
+      "name": "搜盘岛考勤表",
+      "intro": "选好月份就能免费打印 15 人考勤空表，上午和下午分开记，无需登录。2027 年全年 Excel 通过夸克网盘领取，可能需要登录，站方可能获得推广收益",
+      "introMarkdown": "选好月份就能免费打印 15 人考勤空表，上午和下午分开记，无需登录。2027 年全年 Excel 通过夸克网盘领取，可能需要登录，站方可能获得推广收益",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://soupandao.top/r/attendance-2027",
+      "author": "qiaoke203",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/qiaoke203"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b4e67aa52af4",
+      "board": "main",
+      "name": "Keelquota 账单核对试用",
+      "intro": "免费对账练习，用两轮各 12 笔模拟账单对比手动核对和工具提示下的用时、漏查与误报，无需登录或上传公司资料",
+      "introMarkdown": "免费对账练习，用两轮各 12 笔模拟账单对比手动核对和工具提示下的用时、漏查与误报，无需登录或上传公司资料",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://keelquota-pilot.thanhthiet51.chatgpt.site/?lang=zh",
+      "author": "zdfgu113",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zdfgu113"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "a22e9c612a0c",
       "board": "main",
