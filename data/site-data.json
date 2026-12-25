@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-25T21:36:57.439Z",
-    "statsSyncedAt": "2026-12-25T21:36:57.439Z",
-    "upstreamSha": "1879342efaece345f0c9ffaa54c247cda2cfb52b",
+    "contentSyncedAt": "2026-12-25T22:37:08.900Z",
+    "statsSyncedAt": "2026-12-25T22:37:08.900Z",
+    "upstreamSha": "421595954a9c64802e1297a212315e10130c102a",
     "counts": {
-      "main": 1396,
+      "main": 1397,
       "game": 266,
       "programmer": 606,
-      "total": 2268
+      "total": 2269
     }
   },
   "main": [
+    {
+      "slug": "42cf429d19c5",
+      "board": "main",
+      "name": "悠米X",
+      "intro": "视频批量下载工具，贴一个博主主页链接就能把全部作品存到电脑，支持抖音、小红书、B 站等 13 个平台，可以订阅博主自动采集新作品、把视频里的话提取成文字；单个作品解析免费，批量解析需要会员，支持 Windows 和 Mac",
+      "introMarkdown": "视频批量下载工具，贴一个博主主页链接就能把全部作品存到电脑，支持抖音、小红书、B 站等 13 个平台，可以订阅博主自动采集新作品、把视频里的话提取成文字；单个作品解析免费，批量解析需要会员，支持 Windows 和 Mac",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://umix.xiaofany.com/?from=github-1c7",
+      "author": "seansongx",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/seansongx"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "ccfd590b53a1",
       "board": "main",
