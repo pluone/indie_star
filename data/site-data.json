@@ -1,16 +1,92 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-25T03:37:12.254Z",
-    "statsSyncedAt": "2026-12-25T03:37:12.254Z",
-    "upstreamSha": "986304444a927b771a5cfef77812da236fe7ca59",
+    "contentSyncedAt": "2026-12-25T04:36:53.569Z",
+    "statsSyncedAt": "2026-12-25T04:36:53.569Z",
+    "upstreamSha": "1bc05cd29dc0333eb63f81451c1b6bddc52f1827",
     "counts": {
-      "main": 1391,
+      "main": 1395,
       "game": 265,
       "programmer": 606,
-      "total": 2262
+      "total": 2266
     }
   },
   "main": [
+    {
+      "slug": "c53e768991ea",
+      "board": "main",
+      "name": "ProfitSearcher",
+      "intro": "网站和 App 调研工具，对照同类产品的公开标价和套餐限制，从案例里找出一个值得先问潜在客户的问题",
+      "introMarkdown": "网站和 App 调研工具，对照同类产品的公开标价和套餐限制，从案例里找出一个值得先问潜在客户的问题",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://www.profitsearcher.com/zh",
+      "author": "Fann Hoo",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/hufanexplore"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "026dfed347c4",
+      "board": "main",
+      "name": "Trusty Calculator",
+      "intro": "日常计算器合集，比如一件商品打八折再加税，折扣、税额和实付金额分开列，还能核对公式",
+      "introMarkdown": "日常计算器合集，比如一件商品打八折再加税，折扣、税额和实付金额分开列，还能核对公式",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://trustycalculator.com/zh-cn",
+      "author": "Fann Hoo",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/hufanexplore"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7e4401141b61",
+      "board": "main",
+      "name": "AQI 转香烟计算器",
+      "intro": "空气质量科普工具，输入实测 PM2.5 浓度，比较通勤 1 小时和户外 8 小时的暴露差异，只作群体层面的粗略比较，不预测个人健康风险",
+      "introMarkdown": "空气质量科普工具，输入实测 PM2.5 浓度，比较通勤 1 小时和户外 8 小时的暴露差异，只作群体层面的粗略比较，不预测个人健康风险",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://www.aqitocigarettescalculator.org/zh",
+      "author": "Fann Hoo",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/hufanexplore"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9106ce5556a1",
+      "board": "main",
+      "name": "MakeVTuber",
+      "intro": "面向个人主播与创作者的 2D VTuber 在线工作台，支持生成纯白底角色立绘、制作 4 态透明 PNGTuber 动图包，以及把平面立绘拆成 20+ 规范命名图层的 Live2D Cubism PSD",
+      "introMarkdown": "面向个人主播与创作者的 2D VTuber 在线工作台，支持生成纯白底角色立绘、制作 4 态透明 PNGTuber 动图包，以及把平面立绘拆成 20+ 规范命名图层的 Live2D Cubism PSD",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://makevtuber.com",
+      "author": "sora",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Peternil91"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "6589153dc825",
       "board": "main",
