@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-25T14:42:10.369Z",
-    "statsSyncedAt": "2026-12-25T14:42:10.369Z",
-    "upstreamSha": "3da6adacbc948b57ebd288c51f07fd103c1cc557",
+    "contentSyncedAt": "2026-12-25T16:36:46.846Z",
+    "statsSyncedAt": "2026-12-25T16:36:46.846Z",
+    "upstreamSha": "3cb7bfaaef84c2a4bc6cf80ee68469d867ea1892",
     "counts": {
-      "main": 1389,
+      "main": 1390,
       "game": 265,
       "programmer": 606,
-      "total": 2260
+      "total": 2261
     }
   },
   "main": [
+    {
+      "slug": "a23dcec54f6c",
+      "board": "main",
+      "name": "Tabry",
+      "intro": "在 iPhone、iPad 与 Mac 的 Safari 里拦截广告、运行油猴脚本、保存网页视频并生成端侧离线双语字幕，全本机运行零追踪",
+      "introMarkdown": "在 iPhone、iPad 与 Mac 的 Safari 里拦截广告、运行油猴脚本、保存网页视频并生成端侧离线双语字幕，全本机运行零追踪",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://tabry.maxoneai.com",
+      "author": "sunly93",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sunly93"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "4c15bc3f7786",
       "board": "main",
