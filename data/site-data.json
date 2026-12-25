@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-25T13:27:08.691Z",
-    "statsSyncedAt": "2026-12-25T13:27:08.691Z",
-    "upstreamSha": "46b91dde0cb3d0d23145128f7cfeafa053f5e9e4",
+    "contentSyncedAt": "2026-12-25T13:36:43.742Z",
+    "statsSyncedAt": "2026-12-25T13:36:43.742Z",
+    "upstreamSha": "fbc1858aafbc16712a6d99998f3f1e83840f823b",
     "counts": {
-      "main": 1396,
+      "main": 1397,
       "game": 265,
       "programmer": 606,
-      "total": 2267
+      "total": 2268
     }
   },
   "main": [
+    {
+      "slug": "48d1899a3503",
+      "board": "main",
+      "name": "有回响 Echo",
+      "intro": "为小宇宙播客创作者提供数据归档、播放与订阅趋势分析的浏览器插件，支持单集数据导出、订阅统计归档和每日数据对比，另有单日/区间/总览与月度报告、运营记事和 JSON 备份恢复",
+      "introMarkdown": "为小宇宙播客创作者提供数据归档、播放与订阅趋势分析的浏览器插件，支持单集数据导出、订阅统计归档和每日数据对比，另有单日/区间/总览与月度报告、运营记事和 JSON 备份恢复",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://chromewebstore.google.com/detail/%E6%9C%89%E5%9B%9E%E5%93%8D-echo/lkidlbamflbofgpdhblnmbbnkiagihjp",
+      "author": "CallMeMing",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/CallMeMing"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "d099d3fdbc70",
       "board": "main",
