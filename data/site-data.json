@@ -1,16 +1,92 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-25T06:47:12.698Z",
-    "statsSyncedAt": "2026-12-25T06:47:12.698Z",
-    "upstreamSha": "cc7ec8f8440338a41871ea3f8a9722ff88dc2ab2",
+    "contentSyncedAt": "2026-12-25T07:42:09.165Z",
+    "statsSyncedAt": "2026-12-25T07:42:09.165Z",
+    "upstreamSha": "df27092fb9f96545422a2f6579f9907a85cea225",
     "counts": {
-      "main": 1400,
+      "main": 1392,
       "game": 265,
       "programmer": 606,
-      "total": 2271
+      "total": 2263
     }
   },
   "main": [
+    {
+      "slug": "528b54c60efb",
+      "board": "main",
+      "name": "黑客松日历",
+      "intro": "中文黑客松赛事目录，可筛选国内和全球线上比赛，查看报名截止日、作品提交时间及官方入口，免费浏览无需注册",
+      "introMarkdown": "中文黑客松赛事目录，可筛选国内和全球线上比赛，查看报名截止日、作品提交时间及官方入口，免费浏览无需注册 - [GitHub 源码](https://github.com/jordanxjason08-ironman/Hackathon)",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://hackathon.51winwin.com/",
+      "author": "jordanxjason08-ironman",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jordanxjason08-ironman"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "54538c86a449",
+      "board": "main",
+      "name": "窗渡 PaneFerry",
+      "intro": "局域网远程应用工具，在 Mac、Windows 和 Ubuntu 之间单独操作另一台电脑上已打开的应用窗口，断开后程序仍在原机运行",
+      "introMarkdown": "局域网远程应用工具，在 Mac、Windows 和 Ubuntu 之间单独操作另一台电脑上已打开的应用窗口，断开后程序仍在原机运行 - [更多介绍](https://github.com/rgsix/pane-ferry)",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://rgsix.github.io/pane-ferry/",
+      "author": "rgsix",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/rgsix"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "44bd5d7164f8",
+      "board": "main",
+      "name": "Miracle Tools",
+      "intro": "自由职业者与跨境卖家的免费在线工具站，定金比例、逾期滞纳金、1688 采购到岸成本等 9 个计算器与催款话术打开即用、免注册，另有可选的付费模板包",
+      "introMarkdown": "自由职业者与跨境卖家的免费在线工具站，定金比例、逾期滞纳金、1688 采购到岸成本等 9 个计算器与催款话术打开即用、免注册，另有可选的付费模板包",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://miracletools.studio/free/",
+      "author": "Volta",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/VOLTASerena"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a0ba3101240e",
+      "board": "main",
+      "name": "标检通 BidCheck",
+      "intro": "政采与工程标书交标前防废标自查工具，核对报价大小写与分项算术、旧模板残留、暗标作者与修订痕迹，免费版在浏览器本机直接跑无需注册也不上传文件，完整六项深度体检按次 ¥49 起",
+      "introMarkdown": "政采与工程标书交标前防废标自查工具，核对报价大小写与分项算术、旧模板残留、暗标作者与修订痕迹，免费版在浏览器本机直接跑无需注册也不上传文件，完整六项深度体检按次 ¥49 起 - [开源清单与离线脚本](https://github.com/ijuaner/bid-rejection-checklist-kit)",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://bid.newidea.top",
+      "author": "ijuaner",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ijuaner"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "36923d705336",
       "board": "main",
@@ -26239,229 +26315,6 @@
           "url": "https://github.com/zeroXu1"
         }
       ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7d579d681528",
-      "board": "main",
-      "name": "RGB TO CMYK",
-      "intro": "基于印刷行业专业色彩转换引擎设计的 RGB 转 CMYK 在线工具，支持内置及自定义 ICC 配置文件，实现无与伦比的色彩保真度",
-      "introMarkdown": "基于印刷行业专业色彩转换引擎设计的 RGB 转 CMYK 在线工具，支持内置及自定义 ICC 配置文件，实现无与伦比的色彩保真度",
-      "status": "live",
-      "date": "2026-09-03",
-      "url": "https://rgbtocmyk.net/",
-      "author": "Seagnson",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/seagnson"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7de05799899d",
-      "board": "main",
-      "name": "Video Text Remover",
-      "intro": "AI 视频文字擦除工具，去除视频中的文字、字幕和说明文字",
-      "introMarkdown": "AI 视频文字擦除工具，去除视频中的文字、字幕和说明文字",
-      "status": "live",
-      "date": "2026-09-03",
-      "url": "https://videotextremover.org/",
-      "author": "CoderLim",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/CoderLim"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "614b9a4f0838",
-      "board": "main",
-      "name": "PicEditor",
-      "intro": "AI 图片编辑和生成工具，用自然语言换背景、移除物体、修改图片文字或生成新图，首次使用无需注册",
-      "introMarkdown": "AI 图片编辑和生成工具，用自然语言换背景、移除物体、修改图片文字或生成新图，首次使用无需注册",
-      "status": "live",
-      "date": "2026-09-03",
-      "url": "https://piceditor.org/",
-      "author": "dong13",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/dong13yu"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4e0b32f1acd2",
-      "board": "main",
-      "name": "YourArt",
-      "intro": "AI 设计 Agent 工作台，在同一空间调用主流图片和视频模型，生成、编辑素材并在无限画布编排工作流；按量付费，无需订阅",
-      "introMarkdown": "AI 设计 Agent 工作台，在同一空间调用主流图片和视频模型，生成、编辑素材并在无限画布编排工作流；按量付费，无需订阅",
-      "status": "live",
-      "date": "2026-09-03",
-      "url": "https://yourart.app",
-      "author": "CH0918",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/CH0918"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6d330d8d154c",
-      "board": "main",
-      "name": "cc8.cc",
-      "intro": "面向独立开发者、网站和 App 的公开 C 位竞价曝光榜：¥1 起，金额决定名次，每日北京时间 0 点在榜金额重置为 ¥1，条目不撤下，追平即可占位",
-      "introMarkdown": "面向独立开发者、网站和 App 的公开 C 位竞价曝光榜：¥1 起，金额决定名次，每日北京时间 0 点在榜金额重置为 ¥1，条目不撤下，追平即可占位",
-      "status": "live",
-      "date": "2026-09-03",
-      "url": "https://www.cc8.cc/zh",
-      "author": "蝉息",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/wh000wh000"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b38c46c0174d",
-      "board": "main",
-      "name": "unblurry",
-      "intro": "AI 照片去模糊工具，处理失焦、抖动与低分辨率造成的画质损失，另有锐化、降噪和老照片修复；免注册免费试 2 次，按次购买 credit，不订阅",
-      "introMarkdown": "AI 照片去模糊工具，处理失焦、抖动与低分辨率造成的画质损失，另有锐化、降噪和老照片修复；免注册免费试 2 次，按次购买 credit，不订阅",
-      "status": "live",
-      "date": "2026-09-02",
-      "url": "https://unblurry.tools",
-      "author": "edenSu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/edenSu-git"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "61f46633bbf3",
-      "board": "main",
-      "name": "Lunalisa",
-      "intro": "面向产品团队的 AI 视觉工作台，用提示词和获许可的参考图生成、迭代产品视觉素材",
-      "introMarkdown": "面向产品团队的 AI 视觉工作台，用提示词和获许可的参考图生成、迭代产品视觉素材",
-      "status": "live",
-      "date": "2026-09-02",
-      "url": "https://luna-lisa.art",
-      "author": "JeremyGDM",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/JeremyGDM"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3e7a1c9ecfcc",
-      "board": "main",
-      "name": "BulkCerts",
-      "intro": "批量证书生成器，上传 Excel 或 CSV 列表、选择模板，即可为每位收件人生成个性化的 PDF 或 PNG 证书",
-      "introMarkdown": "批量证书生成器，上传 Excel 或 CSV 列表、选择模板，即可为每位收件人生成个性化的 PDF 或 PNG 证书",
-      "status": "live",
-      "date": "2026-09-02",
-      "url": "https://bulkcerts.com/",
-      "author": "Linky-AIinlink",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Linky-AIinlink"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a59526225a2e",
-      "board": "main",
-      "name": "StitchCraft",
-      "intro": "十字绣图纸生成器（免费），照片拖进浏览器几秒变成可绣的 DMC 图纸，454 色自动匹配色号、算好每种线买几绞，导出 PDF 直接打印；无需注册、照片不上传服务器，可选 AI 重绘，支持中文界面",
-      "introMarkdown": "十字绣图纸生成器（免费），照片拖进浏览器几秒变成可绣的 DMC 图纸，454 色自动匹配色号、算好每种线买几绞，导出 PDF 直接打印；无需注册、照片不上传服务器，可选 AI 重绘，支持中文界面 - [更多介绍](https://github.com/ooklwq/cross-stitch-pattern-maker)",
-      "status": "live",
-      "date": "2026-09-02",
-      "url": "https://crossstitchpatternmaker.app/",
-      "author": "ooklwq",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ooklwq"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d33cfd662330",
-      "board": "main",
-      "name": "Image3D AI",
-      "intro": "AI 图片转 3D 模型平台，集成 Tripo、Meshy、Hunyuan、Pixal3D 等多个 3D 生成模型，并提供 AI 贴图、Retopology、UV 展开和模型组件分离工具，从图片生成到 3D 后处理可在一个平台完成",
-      "introMarkdown": "AI 图片转 3D 模型平台，集成 Tripo、Meshy、Hunyuan、Pixal3D 等多个 3D 生成模型，并提供 AI 贴图、Retopology、UV 展开和模型组件分离工具，从图片生成到 3D 后处理可在一个平台完成",
-      "status": "live",
-      "date": "2026-09-02",
-      "url": "https://www.aiimageto3d.com/",
-      "author": "Cairne",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/cairne"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0ee4d54830f9",
-      "board": "main",
-      "name": "PdfCompare",
-      "intro": "免费免登录的在线 PDF 对比与文本转换工具，基于浏览器 WebAssembly 纯本地运行，毫秒级词级红绿高亮差异与图纸图层叠图对比，文档数据 100% 零上传云端，零泄露风险",
-      "introMarkdown": "免费免登录的在线 PDF 对比与文本转换工具，基于浏览器 WebAssembly 纯本地运行，毫秒级词级红绿高亮差异与图纸图层叠图对比，文档数据 100% 零上传云端，零泄露风险 - [开源仓库](https://github.com/haihiaen/pdf-compare)",
-      "status": "live",
-      "date": "2026-09-02",
-      "url": "https://pdfcompare.app/",
-      "author": "haihiaen",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/haihiaen"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e4fa4faad0bf",
-      "board": "main",
-      "name": "XiuStore",
-      "intro": "AI 订阅和数字服务商城，商品页公开价格、交付方式、有效期、质保和售后，付款后可在订单中找到对应交付入口",
-      "introMarkdown": "AI 订阅和数字服务商城，商品页公开价格、交付方式、有效期、质保和售后，付款后可在订单中找到对应交付入口",
-      "status": "live",
-      "date": "2026-09-02",
-      "url": "https://store.xiu.ai/zh/",
-      "author": "Dashu",
-      "authorLinks": [],
       "likes": 0,
       "comments": 0
     }
