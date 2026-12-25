@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-25T09:42:13.528Z",
-    "statsSyncedAt": "2026-12-25T09:42:13.528Z",
-    "upstreamSha": "8772027b20dd1d610546dea49756c369f7a05d20",
+    "contentSyncedAt": "2026-12-25T10:42:14.081Z",
+    "statsSyncedAt": "2026-12-25T10:42:14.081Z",
+    "upstreamSha": "c573ed01f037eff9de49ba69c6748ea2ef53290b",
     "counts": {
-      "main": 1395,
+      "main": 1396,
       "game": 265,
       "programmer": 606,
-      "total": 2266
+      "total": 2267
     }
   },
   "main": [
+    {
+      "slug": "8708de33e59e",
+      "board": "main",
+      "name": "Tingo 听过",
+      "intro": "AI 会议纪要桌面应用，纪要里的时间戳点一下就能回听原话；录音和转写都在本机完成，不上传录音，支持 Windows x64 和 Apple 芯片 Mac，免费开源",
+      "introMarkdown": "AI 会议纪要桌面应用，纪要里的时间戳点一下就能回听原话；录音和转写都在本机完成，不上传录音，支持 Windows x64 和 Apple 芯片 Mac，免费开源 - [GitHub 源码](https://github.com/tancheng33/tingo)",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://tancheng33.github.io/tingo/",
+      "author": "tancheng33",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tancheng33"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "4ced11f5ffd4",
       "board": "main",
