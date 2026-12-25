@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-25T05:42:01.250Z",
-    "statsSyncedAt": "2026-12-25T05:42:01.250Z",
-    "upstreamSha": "6cb7b526ad2316775b996dd8922a8cb6585f17d5",
+    "contentSyncedAt": "2026-12-25T06:47:12.698Z",
+    "statsSyncedAt": "2026-12-25T06:47:12.698Z",
+    "upstreamSha": "cc7ec8f8440338a41871ea3f8a9722ff88dc2ab2",
     "counts": {
-      "main": 1399,
+      "main": 1400,
       "game": 265,
       "programmer": 606,
-      "total": 2270
+      "total": 2271
     }
   },
   "main": [
@@ -9877,6 +9877,25 @@
       "status": "live",
       "date": "2026-12-05",
       "url": "https://hbgsc.com/guides/kickstarter-first-batch-check/#reconcile-first-batch",
+      "author": "海拔供应链团队",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/KJAI123"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "45057613d94a",
+      "board": "main",
+      "name": "美国退货翻新成本计算器",
+      "intro": "给跨境卖家和众筹硬件团队用，填入同一批退件的预计回款、工时费、配件费和运费，比较直接分级与翻新后的净回收，附 20 台设备试修算例，无需注册或上传订单",
+      "introMarkdown": "给跨境卖家和众筹硬件团队用，填入同一批退件的预计回款、工时费、配件费和运费，比较直接分级与翻新后的净回收，附 20 台设备试修算例，无需注册或上传订单",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://hbgsc.com/guides/returns-refurbishment-costs/#returns-comparison",
       "author": "海拔供应链团队",
       "authorLinks": [
         {
