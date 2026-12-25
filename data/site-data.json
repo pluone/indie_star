@@ -1,16 +1,92 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-25T04:36:53.569Z",
-    "statsSyncedAt": "2026-12-25T04:36:53.569Z",
-    "upstreamSha": "1bc05cd29dc0333eb63f81451c1b6bddc52f1827",
+    "contentSyncedAt": "2026-12-25T05:42:01.250Z",
+    "statsSyncedAt": "2026-12-25T05:42:01.250Z",
+    "upstreamSha": "6cb7b526ad2316775b996dd8922a8cb6585f17d5",
     "counts": {
-      "main": 1395,
+      "main": 1399,
       "game": 265,
       "programmer": 606,
-      "total": 2266
+      "total": 2270
     }
   },
   "main": [
+    {
+      "slug": "36923d705336",
+      "board": "main",
+      "name": "NeverUpload",
+      "intro": "免费 AI 工具，文件从不上传。在浏览器里转换、剪切音视频，把录音转成文字和字幕，给 PDF 和图片打码，去掉照片里的位置等信息；处理完一个文件后断网也能接着用，单个文件不用注册",
+      "introMarkdown": "免费 AI 工具，文件从不上传。在浏览器里转换、剪切音视频，把录音转成文字和字幕，给 PDF 和图片打码，去掉照片里的位置等信息；处理完一个文件后断网也能接着用，单个文件不用注册",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://neverupload.ai/zh",
+      "author": "Funovate",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Funovate"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c2a1f69401b5",
+      "board": "main",
+      "name": "Looksmax Scale",
+      "intro": "面向普通用户的面部几何比例测量网站，通过 478 个面部关键点与固定公式计算协调度、对称性、眼部区域和下颌比例，同一张照片每次得分一致并给出原始比值，免费扫描直接在浏览器本地完成",
+      "introMarkdown": "面向普通用户的面部几何比例测量网站，通过 478 个面部关键点与固定公式计算协调度、对称性、眼部区域和下颌比例，同一张照片每次得分一致并给出原始比值，免费扫描直接在浏览器本地完成",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://looksmaxscale.com",
+      "author": "witte",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/witttpeter"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "583e10494f31",
+      "board": "main",
+      "name": "SciPlot Pro",
+      "intro": "科研作图网站，上传 Excel/CSV 即可画多组统计图、酶动力学曲线、火山图和聚类热图，浏览器本地处理，无需注册",
+      "introMarkdown": "科研作图网站，上传 Excel/CSV 即可画多组统计图、酶动力学曲线、火山图和聚类热图，浏览器本地处理，无需注册",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://lz1115-sciplot-pro.static.hf.space",
+      "author": "溯元见理",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xiaoli1115"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e31b297f88eb",
+      "board": "main",
+      "name": "点练 ClickDrill",
+      "intro": "软件操作练习工具，框选截图就能做成离线练习，收回学员自愿分享的记录，找出常点错的步骤单独补练，免费免登录",
+      "introMarkdown": "软件操作练习工具，框选截图就能做成离线练习，收回学员自愿分享的记录，找出常点错的步骤单独补练，免费免登录 - [更多介绍](https://github.com/wang-builds/clickdrill)",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://wang-builds.github.io/clickdrill/#zh",
+      "author": "贺洋",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/a3152557994-ship-it"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "c53e768991ea",
       "board": "main",
