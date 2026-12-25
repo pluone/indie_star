@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-25T10:42:14.081Z",
-    "statsSyncedAt": "2026-12-25T10:42:14.081Z",
-    "upstreamSha": "c573ed01f037eff9de49ba69c6748ea2ef53290b",
+    "contentSyncedAt": "2026-12-25T12:41:51.645Z",
+    "statsSyncedAt": "2026-12-25T12:41:51.645Z",
+    "upstreamSha": "3c27f9d92cd3a8aeb17128a9d4f8f739783bcc43",
     "counts": {
-      "main": 1396,
+      "main": 1398,
       "game": 265,
       "programmer": 606,
-      "total": 2267
+      "total": 2269
     }
   },
   "main": [
+    {
+      "slug": "d099d3fdbc70",
+      "board": "main",
+      "name": "AI汇客-公司制度文档问答助手（RAG）",
+      "intro": "支持离线部署的高精度本地 RAG 知识库与智能检索工具。支持 PDF、Word、Markdown 等多格式文档秒级切片与向量化，无需上传云端即可实现高准确率语义搜索与私有大模型问答，保障核心数据绝对安全",
+      "introMarkdown": "支持离线部署的高精度本地 RAG 知识库与智能检索工具。支持 PDF、Word、Markdown 等多格式文档秒级切片与向量化，无需上传云端即可实现高准确率语义搜索与私有大模型问答，保障核心数据绝对安全",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://www.aihkjz.com/products/raglib",
+      "author": "AIHuiKe",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/laoxiaolin"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "53854e4d0e56",
+      "board": "main",
+      "name": "CrawlRoute",
+      "intro": "爬虫与数据采集工具导航，按「写代码自建爬虫 / 不写代码采集 / 给 AI 接网页数据」三类场景整理开源框架、浏览器自动化、无代码采集、抓取 API 与代理等 98 个工具与资源，可搜索、分类筛选和本地收藏，中英双语，免费无需注册",
+      "introMarkdown": "爬虫与数据采集工具导航，按「写代码自建爬虫 / 不写代码采集 / 给 AI 接网页数据」三类场景整理开源框架、浏览器自动化、无代码采集、抓取 API 与代理等 98 个工具与资源，可搜索、分类筛选和本地收藏，中英双语，免费无需注册",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://crawlroute.com/zh/",
+      "author": "Ethan Wood",
+      "authorLinks": [
+        {
+          "label": "Northleaf Studio",
+          "url": "https://northleafstudio.com/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "8708de33e59e",
       "board": "main",
