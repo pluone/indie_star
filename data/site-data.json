@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-25T02:37:00.387Z",
-    "statsSyncedAt": "2026-12-25T02:37:00.387Z",
-    "upstreamSha": "793f710c1253383cafca6804fcc660df008976d6",
+    "contentSyncedAt": "2026-12-25T02:42:05.428Z",
+    "statsSyncedAt": "2026-12-25T02:42:05.428Z",
+    "upstreamSha": "23e381457808b1fb295aac225158d8113098f8ba",
     "counts": {
-      "main": 1389,
-      "game": 263,
+      "main": 1393,
+      "game": 264,
       "programmer": 606,
-      "total": 2258
+      "total": 2263
     }
   },
   "main": [
@@ -25,6 +25,82 @@
         {
           "label": "Github",
           "url": "https://github.com/MrZone"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "221fd038e225",
+      "board": "main",
+      "name": "选导师对照表",
+      "intro": "考研、保研和申博的导师比较工具，对照个人研究问题与各组近期论文，跟进联系进度，免费免登录，记录保存在本机，可导出 CSV 或打印",
+      "introMarkdown": "考研、保研和申博的导师比较工具，对照个人研究问题与各组近期论文，跟进联系进度，免费免登录，记录保存在本机，可导出 CSV 或打印",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://hldqiuye123.github.io/mentor-shortlist/",
+      "author": "hldqiuye123",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/hldqiuye123"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2e229828fe16",
+      "board": "main",
+      "name": "拼豆工作室三单备料",
+      "intro": "拼豆手作订单备料工具，免费演示用三个原创示意图与四种示意色计算多单共享库存、逐单分袋和缺料，下载 HTML 用浏览器离线打开，无需注册；付费完整版支持自定义矩阵、更多订单、分板和制作进度",
+      "introMarkdown": "拼豆手作订单备料工具，免费演示用三个原创示意图与四种示意色计算多单共享库存、逐单分袋和缺料，下载 HTML 用浏览器离线打开，无需注册；付费完整版支持自定义矩阵、更多订单、分板和制作进度 - [免费在线体验（0元领取，可能需平台登录）](https://zhuankuai.com/o/bread/uUgf1ZUs) · [付费完整版（6.9 元）](https://zhuankuai.com/o/bread/uAf5qhc23)",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://github.com/zhengfeng7777777/xinsheng-tools-demos",
+      "author": "馨升软件工作室",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zhengfeng7777777"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5e110e4183b1",
+      "board": "main",
+      "name": "知根",
+      "intro": "小学初中数学错题自查网页，做 5 道同类题看错在哪一步，不用注册；题目由程序生成并自动校验，没有老师审核；另有收费会员",
+      "introMarkdown": "小学初中数学错题自查网页，做 5 道同类题看错在哪一步，不用注册；题目由程序生成并自动校验，没有老师审核；另有收费会员",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://zhigen.qingqingai.cn/cuoti",
+      "author": "袁淘",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/gityuantao"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6578548d4d18",
+      "board": "main",
+      "name": "Nib & Rule",
+      "intro": "手写纸生成器，选行距后把两张 A5 排进一张 A4，也能打印试墨卡和随身墨水清单；浏览器本地生成 PDF，免登录，AI 辅助开发（免费）",
+      "introMarkdown": "手写纸生成器，选行距后把两张 A5 排进一张 A4，也能打印试墨卡和随身墨水清单；浏览器本地生成 PDF，免登录，AI 辅助开发（免费）",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://nib-and-rule.mighty-dill-8092.chatgpt.site/zh/",
+      "author": "ayoporridge",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ayoporridge"
         }
       ],
       "likes": 0,
@@ -26258,6 +26334,25 @@
     }
   ],
   "game": [
+    {
+      "slug": "5cf20d47dc0a",
+      "board": "game",
+      "name": "同桌默契大考验 One or Two?",
+      "intro": "3–10 人围着一部手机猜家人的偏好，主角默选、其他人猜，倒数后一起伸一根或两根手指；英文配简体或繁体中文，有团圆饭和节日聚会两组题，免费免注册，游戏内另有可选的收费定制题卡（EFANCY Studio 制作，使用 Codex 开发和 Claude 辅助审阅）",
+      "introMarkdown": "3–10 人围着一部手机猜家人的偏好，主角默选、其他人猜，倒数后一起伸一根或两根手指；英文配简体或繁体中文，有团圆饭和节日聚会两组题，免费免注册，游戏内另有可选的收费定制题卡（EFANCY Studio 制作，使用 Codex 开发和 Claude 辅助审阅）",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://betterthanhtml.com/workshop/a6o19428",
+      "author": "EFANCY Studio",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/efancyllc"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "cd51d6e0bbdb",
       "board": "game",
