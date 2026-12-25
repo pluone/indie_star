@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-25T20:42:09.064Z",
-    "statsSyncedAt": "2026-12-25T20:42:09.064Z",
-    "upstreamSha": "40655111f3713dc02032d664f3095a5690744a89",
+    "contentSyncedAt": "2026-12-25T21:36:57.439Z",
+    "statsSyncedAt": "2026-12-25T21:36:57.439Z",
+    "upstreamSha": "1879342efaece345f0c9ffaa54c247cda2cfb52b",
     "counts": {
       "main": 1396,
-      "game": 265,
+      "game": 266,
       "programmer": 606,
-      "total": 2267
+      "total": 2268
     }
   },
   "main": [
@@ -26396,6 +26396,25 @@
     }
   ],
   "game": [
+    {
+      "slug": "2dec9873f8d7",
+      "board": "game",
+      "name": "听牌对照室 Wait Shift",
+      "intro": "日麻听牌练习，先猜两种打法哪边剩的和牌张数多，再看场上亮出的牌会不会让答案反转。内置四题，也能自填牌例、打印题目和答案。支持中英日三语，免费免注册",
+      "introMarkdown": "日麻听牌练习，先猜两种打法哪边剩的和牌张数多，再看场上亮出的牌会不会让答案反转。内置四题，也能自填牌例、打印题目和答案。支持中英日三语，免费免注册",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://betterthanhtml.com/workshop/y4prnn2r",
+      "author": "EFANCY Studio",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/efancyllc"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "5cf20d47dc0a",
       "board": "game",
