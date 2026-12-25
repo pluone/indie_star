@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-25T02:47:15.760Z",
-    "statsSyncedAt": "2026-12-25T02:47:15.760Z",
-    "upstreamSha": "1d8ec7a72c3ae0511eba2a6a35e625fbbe150819",
+    "contentSyncedAt": "2026-12-25T03:02:13.047Z",
+    "statsSyncedAt": "2026-12-25T03:02:13.047Z",
+    "upstreamSha": "2cdda697c4b9ec164c799ddd22d4cd88fd2c14be",
     "counts": {
-      "main": 1390,
+      "main": 1391,
       "game": 264,
       "programmer": 606,
-      "total": 2260
+      "total": 2261
     }
   },
   "main": [
+    {
+      "slug": "6589153dc825",
+      "board": "main",
+      "name": "智途 Tour AI",
+      "intro": "面向旅行社（地接、组团门店、专线批发）的 AI 旅游业务系统，支持文档拆行程报价、导游拍票报账与单团毛利核算",
+      "introMarkdown": "面向旅行社（地接、组团门店、专线批发）的 AI 旅游业务系统，支持文档拆行程报价、导游拍票报账与单团毛利核算",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://travai.cn",
+      "author": "violetlmy",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/violetlmy"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "0f6b8ff21f35",
       "board": "main",
