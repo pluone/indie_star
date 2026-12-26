@@ -1,16 +1,111 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-26T05:37:00.650Z",
-    "statsSyncedAt": "2026-12-26T05:37:00.650Z",
-    "upstreamSha": "b34e5836ea27292994fc54e55f13989913963c2b",
+    "contentSyncedAt": "2026-12-26T06:46:55.259Z",
+    "statsSyncedAt": "2026-12-26T06:46:55.259Z",
+    "upstreamSha": "bab3359a6638e03a76b5e3272562d9a696b4c823",
     "counts": {
-      "main": 1392,
-      "game": 270,
+      "main": 1387,
+      "game": 271,
       "programmer": 608,
-      "total": 2270
+      "total": 2266
     }
   },
   "main": [
+    {
+      "slug": "a869a8114001",
+      "board": "main",
+      "name": "AIGC Ultra Prompt",
+      "intro": "AI 视频提示词工具，收录 167 条图生视频样片，支持用相同起始图和提示词对比 56 组多模型结果，免登录即可复制和改写提示词",
+      "introMarkdown": "AI 视频提示词工具，收录 167 条图生视频样片，支持用相同起始图和提示词对比 56 组多模型结果，免登录即可复制和改写提示词",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://prompts.aigcultra.com/",
+      "author": "yygmind",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yygmind"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8ffad98e68c3",
+      "board": "main",
+      "name": "VoloReel",
+      "intro": "在一个工作区内使用多款 AI 模型创作图片与首帧视频，提交前实时显示积分报价，结果私密保存并支持直接下载",
+      "introMarkdown": "在一个工作区内使用多款 AI 模型创作图片与首帧视频，提交前实时显示积分报价，结果私密保存并支持直接下载",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://voloreel.com/zh",
+      "author": "SongXing920",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/SongXing920"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a5399d156e83",
+      "board": "main",
+      "name": "山羊胡导航 58q8.com",
+      "intro": "AI 工具选型站，价格、免费额度、国内直连、商用、水印逐字段核验并标注官网出处与核验日期（深核验 30 个工具、10 个确认国内直连），按 24 个场景工作流一步步选齐工具，16 维对比不打分、不卖排名，免费无需注册浏览",
+      "introMarkdown": "AI 工具选型站，价格、免费额度、国内直连、商用、水印逐字段核验并标注官网出处与核验日期（深核验 30 个工具、10 个确认国内直连），按 24 个场景工作流一步步选齐工具，16 维对比不打分、不卖排名，免费无需注册浏览 - [国内直连已核验清单](https://www.58q8.com/cn-direct?utm_source=chinese-indie-list&utm_medium=referral&utm_campaign=batch1)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://www.58q8.com/?utm_source=chinese-indie-list&utm_medium=referral&utm_campaign=batch1",
+      "author": "xujinlong76-star",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/xujinlong76-star"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "da2b4ed2f318",
+      "board": "main",
+      "name": "逐单核对",
+      "intro": "门店订单对账工具，从 Excel 粘贴两张表，按门店和单号核对退款、手续费和到账金额，能把重复收款单独标出，支持离线使用",
+      "introMarkdown": "门店订单对账工具，从 Excel 粘贴两张表，按门店和单号核对退款、手续费和到账金额，能把重复收款单独标出，支持离线使用 - [源码与模拟样例](https://github.com/large-su/order-diff-local)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://large-su.github.io/order-diff-local/",
+      "author": "large-su",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/large-su"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ee30ad50b882",
+      "board": "main",
+      "name": "半格自测",
+      "intro": "离线刷题工具，粘贴题目后先作答再看解析，支持标记、错题重练和打印。进度可存成一个网页，下次打开接着练。免登录试做 3 道自拟题，另附 12 道表格基础题。完整版 2.90 元，每份最多 400 题",
+      "introMarkdown": "离线刷题工具，粘贴题目后先作答再看解析，支持标记、错题重练和打印。进度可存成一个网页，下次打开接着练。免登录试做 3 道自拟题，另附 12 道表格基础题。完整版 2.90 元，每份最多 400 题",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://distant-salmon-7w78.here.now/",
+      "author": "半格",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Dreamt-Deer-Waking-Fish"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "f2f2e4c451b0",
       "board": "main",
@@ -26127,199 +26222,28 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "dc7efad4b1f6",
-      "board": "main",
-      "name": "Art Grid Maker",
-      "intro": "面向绘画爱好者和艺术创作者的工具箱，提供网格绘画、透视辅助、参考图处理等实用工具",
-      "introMarkdown": "面向绘画爱好者和艺术创作者的工具箱，提供网格绘画、透视辅助、参考图处理等实用工具 - [更多介绍](https://artgridmaker.com/tools)",
-      "status": "live",
-      "date": "2026-09-10",
-      "url": "https://artgridmaker.com/",
-      "author": "ShawnHacks",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ShawnHacks"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d2d72d521e0e",
-      "board": "main",
-      "name": "TwiFlux",
-      "intro": "Twitter 工具站（免费），下载视频，下载图片，下载推文和线程等等超过 40 个小工具",
-      "introMarkdown": "Twitter 工具站（免费），下载视频，下载图片，下载推文和线程等等超过 40 个小工具 - [更多介绍](https://twiflux.com/all-tools)",
-      "status": "live",
-      "date": "2026-09-10",
-      "url": "https://twiflux.com/",
-      "author": "ShawnHacks",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ShawnHacks"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0ab50e9b7f0e",
-      "board": "main",
-      "name": "PicLocation",
-      "intro": "AI 照片地理定位工具（免费），上传照片即返回 GPS 坐标、城市和国家，不依赖 EXIF 纯视觉识别，截图和被抹掉元数据的照片也能定位，无需注册",
-      "introMarkdown": "AI 照片地理定位工具（免费），上传照片即返回 GPS 坐标、城市和国家，不依赖 EXIF 纯视觉识别，截图和被抹掉元数据的照片也能定位，无需注册",
-      "status": "live",
-      "date": "2026-09-10",
-      "url": "https://piclocation.com/?utm_source=zh_github",
-      "author": "RickyLee",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/LeedwA"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a53a19aba63e",
-      "board": "main",
-      "name": "Find Key & BPM",
-      "intro": "浏览器本地估算 MP3/WAV 的调性、Camelot 和 BPM，音频不上传、无需注册",
-      "introMarkdown": "浏览器本地估算 MP3/WAV 的调性、Camelot 和 BPM，音频不上传、无需注册",
-      "status": "live",
-      "date": "2026-09-10",
-      "url": "https://findkeybpm.com/",
-      "author": "Muke",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/muke1838-cloud"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "61b2f5cab78e",
-      "board": "main",
-      "name": "AIradar · AI 订阅价格雷达",
-      "intro": "AI 订阅比价工具，按产品、交付方式、期限和币种筛选公开报价，支持地区价格参考、目标价与到期提醒",
-      "introMarkdown": "AI 订阅比价工具，按产品、交付方式、期限和币种筛选公开报价，支持地区价格参考、目标价与到期提醒 - [使用说明](https://airadar.vip/help/compare-prices)",
-      "status": "live",
-      "date": "2026-09-10",
-      "url": "https://airadar.vip/",
-      "author": "superwang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/lincwang123-bot"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "90a8e6548e49",
-      "board": "main",
-      "name": "素刀",
-      "intro": "创作者的生产力工具，素材界的瑞士军刀；用一句话，找回你散落在硬盘里的每一帧灵感",
-      "introMarkdown": "创作者的生产力工具，素材界的瑞士军刀；用一句话，找回你散落在硬盘里的每一帧灵感",
-      "status": "live",
-      "date": "2026-09-10",
-      "url": "https://clipknife.cn/",
-      "author": "浅浅海鸥",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/qianqianhaiou"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "140b1b00bdfd",
-      "board": "main",
-      "name": "AI 智能快照",
-      "intro": "AI 智能快照：截屏、录屏、录音、OCR 识字和标注，一个 App 完成",
-      "introMarkdown": "AI 智能快照：截屏、录屏、录音、OCR 识字和标注，一个 App 完成",
-      "status": "live",
-      "date": "2026-09-10",
-      "url": "https://apps.apple.com/cn/app/ai-smart-snapshot/id6796251282?mt=12",
-      "author": "张赛东",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/adong666666"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c9d9fe2726aa",
-      "board": "main",
-      "name": "OPC 情报站",
-      "intro": "一人公司（OPC）资讯聚合站，收录 82 条政策动向、创业案例与生态工具情报，支持 9 大分类筛选、全文搜索与热度排行，纯静态打开即用，无需注册",
-      "introMarkdown": "一人公司（OPC）资讯聚合站，收录 82 条政策动向、创业案例与生态工具情报，支持 9 大分类筛选、全文搜索与热度排行，纯静态打开即用，无需注册 - [GitHub 仓库](https://github.com/WXzhongwang/opc-radar)",
-      "status": "live",
-      "date": "2026-09-10",
-      "url": "https://opc-radar.pages.dev/",
-      "author": "WXzhongwang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/WXzhongwang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3a033f643469",
-      "board": "main",
-      "name": "慧报价",
-      "intro": "AI 外贸报价工具，产品库一次建好，选品自动按 EXW/FOB/CFR/CIF/DDP 计价（成本加价率、保险 110% 加成的实务口径），30 秒生成中英双语报价单 PDF，附免费无需注册的报价计算器（完整报价与存档需登录）",
-      "introMarkdown": "AI 外贸报价工具，产品库一次建好，选品自动按 EXW/FOB/CFR/CIF/DDP 计价（成本加价率、保险 110% 加成的实务口径），30 秒生成中英双语报价单 PDF，附免费无需注册的报价计算器（完整报价与存档需登录）",
-      "status": "live",
-      "date": "2026-09-10",
-      "url": "https://www.swqifu.com/",
-      "author": "宋永昌",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yajufurniture-debug"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "54f2bef313b2",
-      "board": "main",
-      "name": "ScribeToAny",
-      "intro": "AI 音视频转录与字幕生成工具，支持说话人识别（区分发言人）、多语言翻译与字级高精度时间戳，长音频高速转文字，一键导出 SRT/VTT/TXT 格式 — 免费试用",
-      "introMarkdown": "AI 音视频转录与字幕生成工具，支持说话人识别（区分发言人）、多语言翻译与字级高精度时间戳，长音频高速转文字，一键导出 SRT/VTT/TXT 格式 — 免费试用",
-      "status": "live",
-      "date": "2026-09-10",
-      "url": "https://scribetoany.com",
-      "author": "hypercube67",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hypercube67-formal"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "f01bb4679c4c",
+      "board": "game",
+      "name": "Fire Talk with Me",
+      "intro": "灵感来自 David Lynch《Twin Peaks》（《双峰》）中的 Red Room。用一部手机轮流录音、模仿倒放，再听还原音猜原句。支持中英文，也能发链接挑战好友",
+      "introMarkdown": "灵感来自 David Lynch《Twin Peaks》（《双峰》）中的 Red Room。用一部手机轮流录音、模仿倒放，再听还原音猜原句。支持中英文，也能发链接挑战好友",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://firetalk.utopia-ft.com/",
+      "author": "Utopia",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yiqin-CodeWizard"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "3f6e358c9dc3",
       "board": "game",
@@ -26590,8 +26514,8 @@
       "slug": "29912a1be54c",
       "board": "game",
       "name": "GPT-6.3 游戏合集",
-      "intro": "83 款 AI 浏览器游戏精选，全部站内直接玩、免费无需注册，手机电脑都能打开",
-      "introMarkdown": "83 款 AI 浏览器游戏精选，全部站内直接玩、免费无需注册，手机电脑都能打开",
+      "intro": "精选 90 款用 GPT-6.3 做的浏览器游戏，全部站内自托管点开直接玩、免费无需注册，手机刷流 27 款",
+      "introMarkdown": "精选 90 款用 GPT-6.3 做的浏览器游戏，全部站内自托管点开直接玩、免费无需注册，手机刷流 27 款",
       "status": "live",
       "date": "2026-12-23",
       "url": "https://gpt63games.pages.dev/",
