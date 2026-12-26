@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-26T14:42:13.835Z",
-    "statsSyncedAt": "2026-12-26T14:42:13.835Z",
-    "upstreamSha": "361ac7e327944a8922ac55c73b4d2aad01484c2c",
+    "contentSyncedAt": "2026-12-26T15:37:17.076Z",
+    "statsSyncedAt": "2026-12-26T15:37:17.076Z",
+    "upstreamSha": "a3d24c51b677d909abc7e297bea75d280ad8ebd2",
     "counts": {
       "main": 1389,
-      "game": 273,
-      "programmer": 611,
-      "total": 2273
+      "game": 274,
+      "programmer": 613,
+      "total": 2276
     }
   },
   "main": [
@@ -26264,6 +26264,25 @@
   ],
   "game": [
     {
+      "slug": "5bd5029e0116",
+      "board": "game",
+      "name": "夜市换班",
+      "intro": "在十二个摊位里找出熄灯后换掉的货品、猜卷帘后的物件、按顺序记住亮牌路线。三道单人挑战免费，手机浏览器可直接玩，无需注册。另有独立的付费团队活动版。用 OpenAI Codex 开发并投稿",
+      "introMarkdown": "在十二个摊位里找出熄灯后换掉的货品、猜卷帘后的物件、按顺序记住亮牌路线。三道单人挑战免费，手机浏览器可直接玩，无需注册。另有独立的付费团队活动版。用 OpenAI Codex 开发并投稿 - [更多介绍](https://github.com/sen2450yang/night-market-memory)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://sen2450yang.github.io/night-market-memory/",
+      "author": "LedgerLensLab",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sen2450yang"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "f41134375098",
       "board": "game",
       "name": "PlayRetroHub",
@@ -31338,6 +31357,44 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "a7a28ea4067c",
+      "board": "programmer",
+      "name": "Usage Receipt",
+      "intro": "API 用量核算工具，粘贴脱敏的 OpenAI 或 Claude 用量回执，在本地比较两份报价，试算缓存少命中多少会抵消价差",
+      "introMarkdown": "API 用量核算工具，粘贴脱敏的 OpenAI 或 Claude 用量回执，在本地比较两份报价，试算缓存少命中多少会抵消价差 - [中文说明](https://github.com/wlgljh/usage-receipt/blob/main/README.zh.md)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://wlgljh.github.io/usage-receipt/#zh",
+      "author": "wlgljh",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wlgljh"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "09b30ce77a44",
+      "board": "programmer",
+      "name": "Route Canvas",
+      "intro": "Windows 上的 SQLite 查询工作台，把请求参数连到表里的列，预览返回的 JSON，还能导出只用 Python 标准库的单文件接口",
+      "introMarkdown": "Windows 上的 SQLite 查询工作台，把请求参数连到表里的列，预览返回的 JSON，还能导出只用 Python 标准库的单文件接口 - [双仓库存示例](https://github.com/wlgljh/route-canvas/blob/main/GUIDE.md)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://github.com/wlgljh/route-canvas",
+      "author": "wlgljh",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wlgljh"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "814b3c300c2d",
       "board": "programmer",
