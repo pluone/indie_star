@@ -1,16 +1,92 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-26T07:42:17.410Z",
-    "statsSyncedAt": "2026-12-26T07:42:17.410Z",
-    "upstreamSha": "9b2d8e8c841f5b64b3655ad4c92e4f66b9baa542",
+    "contentSyncedAt": "2026-12-26T08:42:14.728Z",
+    "statsSyncedAt": "2026-12-26T08:42:14.728Z",
+    "upstreamSha": "5b7556e7cc6d52f9d676bab2f807b213aec4f94a",
     "counts": {
-      "main": 1387,
+      "main": 1391,
       "game": 271,
       "programmer": 608,
-      "total": 2266
+      "total": 2270
     }
   },
   "main": [
+    {
+      "slug": "1830fff8ceae",
+      "board": "main",
+      "name": "榫卯",
+      "intro": "在浏览器里亲手拆开一把明式圈椅和 22 种中国榫卯，可以剖开看里面，也能下载 3D 打印文件，中英双语，不用注册",
+      "introMarkdown": "在浏览器里亲手拆开一把明式圈椅和 22 种中国榫卯，可以剖开看里面，也能下载 3D 打印文件，中英双语，不用注册 - [更多介绍](https://github.com/junjunup/sunmao)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://junjunup.github.io/sunmao/",
+      "author": "junjunup",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/junjunup"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "80f72e8f1c61",
+      "board": "main",
+      "name": "谈话吧",
+      "intro": "AI 陪你聊天的倾听陪伴网站，也叫 AI 树洞。有 18 位 AI 陪聊员，可一对一聊天，也可进入聊天室；还能按聊天心情写原创歌曲，或把对话整理成小品。全站付费，聊天按分钟计费，也可选月卡、半年或包年",
+      "introMarkdown": "AI 陪你聊天的倾听陪伴网站，也叫 AI 树洞。有 18 位 AI 陪聊员，可一对一聊天，也可进入聊天室；还能按聊天心情写原创歌曲，或把对话整理成小品。全站付费，聊天按分钟计费，也可选月卡、半年或包年",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://www.tanhuaba.com",
+      "author": "Farrahli88",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Farrahli88"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ef0315b20427",
+      "board": "main",
+      "name": "映潮AI",
+      "intro": "面向运营的推广文案工具，输入产品网址或产品介绍，或上传产品图片、视频，按抖音、小红书、微信视频号、快手、哔哩哔哩分别生成推广文案和短视频脚本草稿，并附合规自检",
+      "introMarkdown": "面向运营的推广文案工具，输入产品网址或产品介绍，或上传产品图片、视频，按抖音、小红书、微信视频号、快手、哔哩哔哩分别生成推广文案和短视频脚本草稿，并附合规自检",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://aizaizheli.com",
+      "author": "Farrahli88",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Farrahli88"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b112f4e30050",
+      "board": "main",
+      "name": "NanoBananaGen",
+      "intro": "把 Nano Banana 3、Pro 和 2.1 放在同一个浏览器工作区的 AI 图片工作室，支持只替换或调整画面中的单个对象而保留其余部分、把图片拆成对齐的透明 PNG 图层导出到 Figma / Photoshop、生成原生 RGBA 透明抠图、编辑 SVG 模板并最高导出 8K；Google 登录送 6 个免费体验积分，$19/月起含商用授权，生成失败自动退积分",
+      "introMarkdown": "把 Nano Banana 3、Pro 和 2.1 放在同一个浏览器工作区的 AI 图片工作室，支持只替换或调整画面中的单个对象而保留其余部分、把图片拆成对齐的透明 PNG 图层导出到 Figma / Photoshop、生成原生 RGBA 透明抠图、编辑 SVG 模板并最高导出 8K；Google 登录送 6 个免费体验积分，$19/月起含商用授权，生成失败自动退积分",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://nanobananagen.com",
+      "author": "aiSearchHQ",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aiSearchHQ"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "d547aa5b6321",
       "board": "main",
