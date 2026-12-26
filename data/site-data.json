@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-26T11:37:12.261Z",
-    "statsSyncedAt": "2026-12-26T11:37:12.261Z",
-    "upstreamSha": "75f82f1bf41fd80d7ec4372240daef34af8f72b8",
+    "contentSyncedAt": "2026-12-26T12:42:06.741Z",
+    "statsSyncedAt": "2026-12-26T12:42:06.741Z",
+    "upstreamSha": "5aa5ca0d02921c8f95f239536a9881745a555f30",
     "counts": {
-      "main": 1389,
-      "game": 272,
+      "main": 1391,
+      "game": 273,
       "programmer": 608,
-      "total": 2269
+      "total": 2272
     }
   },
   "main": [
+    {
+      "slug": "cba395ccbcf2",
+      "board": "main",
+      "name": "箱算簿",
+      "intro": "装箱报价工具，输入商品尺寸、重量和件数，按纸箱内外尺寸与限重组合选箱，逐箱比较运费和包材费，生成不含成本的客户报价。单品免费免登录，本地计算，另有付费离线批量版（AI 辅助开发）",
+      "introMarkdown": "装箱报价工具，输入商品尺寸、重量和件数，按纸箱内外尺寸与限重组合选箱，逐箱比较运费和包材费，生成不含成本的客户报价。单品免费免登录，本地计算，另有付费离线批量版（AI 辅助开发）",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://xiangsuanbu.joviallobster1024.chatgpt.site/",
+      "author": "zfz-star",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zfz-star"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ced856c389cc",
+      "board": "main",
+      "name": "小炉账",
+      "intro": "私房烘焙团单离线工具，按配方与库存算出要买几包原料，区分采购支出和实际耗用，导出不含成本的客户报价图。电脑端买断 6.90 元，Codex 协助开发与投稿",
+      "introMarkdown": "私房烘焙团单离线工具，按配方与库存算出要买几包原料，区分采购支出和实际耗用，导出不含成本的客户报价图。电脑端买断 6.90 元，Codex 协助开发与投稿",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://zhuankuai.com/o/bread/u8V6Y9Pyp",
+      "author": "xiba778-cell",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xiba778-cell"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "927e50a799aa",
       "board": "main",
@@ -26263,6 +26301,25 @@
     }
   ],
   "game": [
+    {
+      "slug": "f41134375098",
+      "board": "game",
+      "name": "PlayRetroHub",
+      "intro": "在浏览器里免费游玩 14,000+ 款经典复古游戏（NES、SNES、GBA、Mega Drive、Game Boy、N64 等），无需下载或注册，支持存档与双人游玩",
+      "introMarkdown": "在浏览器里免费游玩 14,000+ 款经典复古游戏（NES、SNES、GBA、Mega Drive、Game Boy、N64 等），无需下载或注册，支持存档与双人游玩",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://playretrohub.com/",
+      "author": "bartender",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/thedogb"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "a2b81d77f485",
       "board": "game",
