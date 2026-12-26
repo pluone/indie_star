@@ -1,16 +1,111 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-26T10:37:14.302Z",
-    "statsSyncedAt": "2026-12-26T10:37:14.302Z",
-    "upstreamSha": "2b27db34306e231403b671d19e63929a2f3929c0",
+    "contentSyncedAt": "2026-12-26T11:37:12.261Z",
+    "statsSyncedAt": "2026-12-26T11:37:12.261Z",
+    "upstreamSha": "75f82f1bf41fd80d7ec4372240daef34af8f72b8",
     "counts": {
-      "main": 1384,
+      "main": 1389,
       "game": 272,
       "programmer": 608,
-      "total": 2264
+      "total": 2269
     }
   },
   "main": [
+    {
+      "slug": "927e50a799aa",
+      "board": "main",
+      "name": "Superstorm 字幕",
+      "intro": "在浏览器本地将起点对齐的中英文 LRC 和 SRT 合成双语字幕，去重、修剪重叠并导出 SRT",
+      "introMarkdown": "在浏览器本地将起点对齐的中英文 LRC 和 SRT 合成双语字幕，去重、修剪重叠并导出 SRT - [更多介绍](https://github.com/huanghe0932-rgb/superstorm-subtitle)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://huanghe0932-rgb.github.io/superstorm-subtitle/",
+      "author": "huanghe0932-rgb",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/huanghe0932-rgb"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f1a24c2eaa28",
+      "board": "main",
+      "name": "Superstorm PSD",
+      "intro": "下载分层海报模板直接改字，或用 Windows 免安装版替换文案并导出 PSD 和 PNG",
+      "introMarkdown": "下载分层海报模板直接改字，或用 Windows 免安装版替换文案并导出 PSD 和 PNG - [更多介绍](https://github.com/huanghe0932-rgb/superstorm-psd)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://huanghe0932-rgb.github.io/superstorm-psd/",
+      "author": "huanghe0932-rgb",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/huanghe0932-rgb"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "03a819f01656",
+      "board": "main",
+      "name": "库存贴纸助手",
+      "intro": "库存标签排版工具，按表格里的件数生成条码和二维码，保留货号前导零。网页可免费试印 6 张样标，离线版支持导入自己的表格和检查重复货号，支付宝 SkillPay 一次买断 9.90 元（AI 辅助开发）",
+      "introMarkdown": "库存标签排版工具，按表格里的件数生成条码和二维码，保留货号前导零。网页可免费试印 6 张样标，离线版支持导入自己的表格和检查重复货号，支付宝 SkillPay 一次买断 9.90 元（AI 辅助开发）",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://sku-label-print.grey-bud-2177.chatgpt.site/",
+      "author": "dmx12138",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dmx12138"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7f218285f061",
+      "board": "main",
+      "name": "竞赛助手",
+      "intro": "按选题查挑战杯、国创赛和数学建模获奖作品，对照同一团队的答辩 PPT 和技术文档，核对奖项出处",
+      "introMarkdown": "按选题查挑战杯、国创赛和数学建模获奖作品，对照同一团队的答辩 PPT 和技术文档，核对奖项出处 - [更多介绍](https://github.com/2011185725jk-ctrl/write-competition-application)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://2011185725jk-ctrl.github.io/write-competition-application/",
+      "author": "2011185725jk-ctrl",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/2011185725jk-ctrl"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5b0e8cdeb0c4",
+      "board": "main",
+      "name": "Decorate My Birthday Cake",
+      "intro": "异地好友可以用同一个链接接力装饰生日蛋糕，把祝福藏进礼物，等寿星生日当天吹灭蜡烛、逐个拆开",
+      "introMarkdown": "异地好友可以用同一个链接接力装饰生日蛋糕，把祝福藏进礼物，等寿星生日当天吹灭蜡烛、逐个拆开",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://decoratemybirthdaycake.com/",
+      "author": "aurthur",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aurthur"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "45e86f043276",
       "board": "main",
@@ -57,7 +152,7 @@
       "introMarkdown": "能听你改主意的 AI 桌面助手，操作指定窗口时可以开口纠正，任务交到后台后还能接着聊。支持 Windows、Mac 和 Linux，桌面语音需另配本地模型 - [更多介绍](https://github.com/JiuYue0820/Aelunae/blob/main/README.zh-CN.md)",
       "status": "live",
       "date": "2026-12-26",
-      "url": "https://jiuyue0820.github.io/Aelunae/",
+      "url": "https://aelunae.com/",
       "author": "JiuYue0820",
       "authorLinks": [
         {
