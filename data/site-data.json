@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-26T02:41:59.608Z",
-    "statsSyncedAt": "2026-12-26T02:41:59.608Z",
-    "upstreamSha": "988042b608dcc6ab15b86c8f3384d1e7e33ff28c",
+    "contentSyncedAt": "2026-12-26T03:41:47.322Z",
+    "statsSyncedAt": "2026-12-26T03:41:47.322Z",
+    "upstreamSha": "8c0d4345aca2c8cd6b133a6fbc90b056e33c5c81",
     "counts": {
-      "main": 1393,
-      "game": 267,
+      "main": 1388,
+      "game": 268,
       "programmer": 607,
-      "total": 2267
+      "total": 2263
     }
   },
   "main": [
+    {
+      "slug": "fa40abf30814",
+      "board": "main",
+      "name": "NeuLume OCR",
+      "intro": "上传视频即可识别画面硬字幕并导出 SRT / WebVTT，支持按时间戳搜索画面文字；也可批量识别截图和图片（最多 1,000 个文件）导出 Excel / JSONL；免登录免费试用，按量积分包无订阅，另提供 MCP 服务和 Agent Skills，不解析 PDF、不做音频转写",
+      "introMarkdown": "上传视频即可识别画面硬字幕并导出 SRT / WebVTT，支持按时间戳搜索画面文字；也可批量识别截图和图片（最多 1,000 个文件）导出 Excel / JSONL；免登录免费试用，按量积分包无订阅，另提供 MCP 服务和 Agent Skills，不解析 PDF、不做音频转写 - [MCP 服务](https://github.com/neulume/neulume-ocr-mcp)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://ocr.neulume.ai/",
+      "author": "neulume",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/neulume"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "156e3c237be3",
+      "board": "main",
+      "name": "uvim",
+      "intro": "Mac 菜单栏工具，为文本输入框提供系统级 Vim 模式，在备忘录、浏览器网页等处按 Esc 就能用 ciw、dd、. 等命令编辑文字，不用逐个应用装插件；免费开源，只需辅助功能权限，支持 macOS 14 及以上",
+      "introMarkdown": "Mac 菜单栏工具，为文本输入框提供系统级 Vim 模式，在备忘录、浏览器网页等处按 Esc 就能用 `ciw`、`dd`、`.` 等命令编辑文字，不用逐个应用装插件；免费开源，只需辅助功能权限，支持 macOS 14 及以上 - [源码](https://github.com/celve/uvim)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://www.uvim.app/",
+      "author": "Celve",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/celve"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "e2beae3a9fdd",
       "board": "main",
@@ -4520,6 +4558,44 @@
       "status": "live",
       "date": "2026-12-19",
       "url": "https://yuzhang-zhong.github.io/HowToGetAlong/",
+      "author": "Yuzhang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/yuzhang-zhong"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "affb7e34fa96",
+      "board": "main",
+      "name": "红楼梦大观园情绪地图",
+      "intro": "把 120 回放到大观园的地图上，拖动回目条，看潇湘馆、怡红院这些院落每一回亮起来、暗下去，人物在哪儿出现；情绪强度按回目人工标注，不是自动情感分析，有完整剧透，开源 MIT",
+      "introMarkdown": "把 120 回放到大观园的地图上，拖动回目条，看潇湘馆、怡红院这些院落每一回亮起来、暗下去，人物在哪儿出现；情绪强度按回目人工标注，不是自动情感分析，有完整剧透，开源 MIT - [开源仓库](https://github.com/yuzhang-zhong/Dream-of-the-Red-Chamber-Emotional-Map)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://yuzhang-zhong.github.io/Dream-of-the-Red-Chamber-Emotional-Map/",
+      "author": "Yuzhang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/yuzhang-zhong"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5859427f2117",
+      "board": "main",
+      "name": "词渡 Passage of Meaning",
+      "intro": "挑一个词，比如「平台」「同志」「粉丝」，按年份看它在报纸、书信、课本里的例句，每句都能回到出处看上下文；界面和语料检索用了 AI 辅助，词义归类和年份核对是人工做的，开源 MIT",
+      "introMarkdown": "挑一个词，比如「平台」「同志」「粉丝」，按年份看它在报纸、书信、课本里的例句，每句都能回到出处看上下文；界面和语料检索用了 AI 辅助，词义归类和年份核对是人工做的，开源 MIT - [开源仓库](https://github.com/yuzhang-zhong/passage-of-meaning)",
+      "status": "live",
+      "date": "2026-12-19",
+      "url": "https://yuzhang-zhong.github.io/passage-of-meaning/",
       "author": "Yuzhang",
       "authorLinks": [
         {
@@ -26165,180 +26241,28 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "0f700bc7618c",
-      "board": "main",
-      "name": "Gpt Image 2.5 图片生成器",
-      "intro": "基于 Gpt Image 2.5 模型的图片工作台，生成与编辑同界面操作，支持一次生成多张图片快速比对挑选 — 免费试用",
-      "introMarkdown": "基于 Gpt Image 2.5 模型的图片工作台，生成与编辑同界面操作，支持一次生成多张图片快速比对挑选 — 免费试用",
-      "status": "live",
-      "date": "2026-09-09",
-      "url": "https://gptimage25.biz/",
-      "author": "MuYiBo",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/MuYiBo"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a191fa0798f8",
-      "board": "main",
-      "name": "PicPermit",
-      "intro": "证件照与护照/签证制作工具（免费），支持全球 500+ 官方规格、ICAO 生物线辅助与人脸对齐，抠图，换背景，照片完全本地处理，可导出 300 DPI 电子照与 4×6 寸排版冲印版",
-      "introMarkdown": "证件照与护照/签证制作工具（免费），支持全球 500+ 官方规格、ICAO 生物线辅助与人脸对齐，抠图，换背景，照片完全本地处理，可导出 300 DPI 电子照与 4×6 寸排版冲印版",
-      "status": "live",
-      "date": "2026-09-09",
-      "url": "https://picpermit.com/",
-      "author": "DustarCode",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/DustarCode"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ab0c2fa786e7",
-      "board": "main",
-      "name": "Thumbrix",
-      "intro": "面向 YouTube 创作者的 AI 缩略图生成工具，输入文字或上传照片即可生成封面，方便尝试不同设计、优化封面点击率，支持免费试用",
-      "introMarkdown": "面向 YouTube 创作者的 AI 缩略图生成工具，输入文字或上传照片即可生成封面，方便尝试不同设计、优化封面点击率，支持免费试用",
-      "status": "live",
-      "date": "2026-09-09",
-      "url": "https://thumbrix.com",
-      "author": "chaojieY26",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/chaojieY26"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b53ef7b42204",
-      "board": "main",
-      "name": "Interval Timers",
-      "intro": "间歇计时器（免费），可设置工作时间、休息时间、准备倒计时和循环轮数，并提供声音提示，适合 HIIT、Tabata、健身训练以及其他需要工作/休息循环计时的场景",
-      "introMarkdown": "间歇计时器（免费），可设置工作时间、休息时间、准备倒计时和循环轮数，并提供声音提示，适合 HIIT、Tabata、健身训练以及其他需要工作/休息循环计时的场景",
-      "status": "live",
-      "date": "2026-09-09",
-      "url": "https://intervaltimers.org/",
-      "author": "pandaupup",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/pandaupup"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ac05f580df5a",
-      "board": "main",
-      "name": "Dead Pixel Test",
-      "intro": "屏幕坏点测试工具（免费），通过全屏纯色测试帮助检查显示器、笔记本电脑和其他屏幕的坏点、亮点、暗点及显示异常",
-      "introMarkdown": "屏幕坏点测试工具（免费），通过全屏纯色测试帮助检查显示器、笔记本电脑和其他屏幕的坏点、亮点、暗点及显示异常",
-      "status": "live",
-      "date": "2026-09-09",
-      "url": "https://deadpixeltestpro.org/",
-      "author": "pandaupup",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/pandaupup"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6787a94880e3",
-      "board": "main",
-      "name": "Ropond Proxy Cloud",
-      "intro": "全球高纯净动态住宅代理网络，专为出海企业、跨境电商独立站与 AI 深度搜索提供防封穿透基础设施，提供 1GB 免费开发者测试配额",
-      "introMarkdown": "全球高纯净动态住宅代理网络，专为出海企业、跨境电商独立站与 AI 深度搜索提供防封穿透基础设施，提供 1GB 免费开发者测试配额 - [反爬与社媒过盾基准看板](https://antonli-pm.github.io/anti-bot-bypass-benchmark/)",
-      "status": "live",
-      "date": "2026-09-09",
-      "url": "https://ropond.com/",
-      "author": "Anton Li",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/AntonLi-PM"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "80eecac47b35",
-      "board": "main",
-      "name": "Hevzo",
-      "intro": "AI 视频和图片生成平台，集中了主流的视频和图片模型",
-      "introMarkdown": "AI 视频和图片生成平台，集中了主流的视频和图片模型",
-      "status": "live",
-      "date": "2026-09-09",
-      "url": "https://hevzo.com",
-      "author": "Ryan Yu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Ryan10Yu"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0f9c9924f100",
-      "board": "main",
-      "name": "Pixel Art Base",
-      "intro": "图片转像素画工具，支持裁剪与尺寸调整、调色板和抖动设置、颜色查看及清晰 PNG 导出；图片在浏览器本地处理，并提供 Minecraft 像素画生成器，可生成方块网格、精确材料清单、编号建造指南和 Java 蓝图",
-      "introMarkdown": "图片转像素画工具，支持裁剪与尺寸调整、调色板和抖动设置、颜色查看及清晰 PNG 导出；图片在浏览器本地处理，并提供 Minecraft 像素画生成器，可生成方块网格、精确材料清单、编号建造指南和 Java 蓝图",
-      "status": "live",
-      "date": "2026-09-09",
-      "url": "https://www.pixelartbase.com",
-      "author": "Felicia",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/littlePig-zzf"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5d69bf192d89",
-      "board": "main",
-      "name": "ReadGZH",
-      "intro": "微信公众号文章 AI 阅读工具，粘贴链接生成便于 AI 读取的页面，另提供 API 与 MCP 接入",
-      "introMarkdown": "微信公众号文章 AI 阅读工具，粘贴链接生成便于 AI 读取的页面，另提供 API 与 MCP 接入",
-      "status": "live",
-      "date": "2026-09-09",
-      "url": "https://readgzh.site/",
-      "author": "sweesama",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/sweesama"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "91c18637ef63",
+      "board": "game",
+      "name": "鹿途桌游",
+      "intro": "中文在线桌游平台，可以约好友开房联机，也可以一个人和电脑玩",
+      "introMarkdown": "中文在线桌游平台，可以约好友开房联机，也可以一个人和电脑玩",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://climbing.dusts.me/party/",
+      "author": "dustss",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dustss"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "767789f93514",
       "board": "game",
