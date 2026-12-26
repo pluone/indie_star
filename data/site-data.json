@@ -1,8 +1,8 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-26T06:46:55.259Z",
-    "statsSyncedAt": "2026-12-26T06:46:55.259Z",
-    "upstreamSha": "bab3359a6638e03a76b5e3272562d9a696b4c823",
+    "contentSyncedAt": "2026-12-26T07:42:17.410Z",
+    "statsSyncedAt": "2026-12-26T07:42:17.410Z",
+    "upstreamSha": "9b2d8e8c841f5b64b3655ad4c92e4f66b9baa542",
     "counts": {
       "main": 1387,
       "game": 271,
@@ -11,6 +11,25 @@
     }
   },
   "main": [
+    {
+      "slug": "d547aa5b6321",
+      "board": "main",
+      "name": "词境 LexVerse",
+      "intro": "听音看中文逐词敲英文，零基础到雅思G类的免费闯关练习",
+      "introMarkdown": "听音看中文逐词敲英文，零基础到雅思G类的免费闯关练习",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://www.hsyserp.com/",
+      "author": "q1402345770-design",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/q1402345770-design"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "a869a8114001",
       "board": "main",
@@ -25,25 +44,6 @@
         {
           "label": "GitHub",
           "url": "https://github.com/yygmind"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8ffad98e68c3",
-      "board": "main",
-      "name": "VoloReel",
-      "intro": "在一个工作区内使用多款 AI 模型创作图片与首帧视频，提交前实时显示积分报价，结果私密保存并支持直接下载",
-      "introMarkdown": "在一个工作区内使用多款 AI 模型创作图片与首帧视频，提交前实时显示积分报价，结果私密保存并支持直接下载",
-      "status": "live",
-      "date": "2026-12-26",
-      "url": "https://voloreel.com/zh",
-      "author": "SongXing920",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/SongXing920"
         }
       ],
       "likes": 0,
