@@ -1,16 +1,73 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-26T13:36:53.515Z",
-    "statsSyncedAt": "2026-12-26T13:36:53.515Z",
-    "upstreamSha": "dafbe25e2cfec210b4907f5417a8ceb17178dd4e",
+    "contentSyncedAt": "2026-12-26T14:42:13.835Z",
+    "statsSyncedAt": "2026-12-26T14:42:13.835Z",
+    "upstreamSha": "361ac7e327944a8922ac55c73b4d2aad01484c2c",
     "counts": {
-      "main": 1384,
+      "main": 1389,
       "game": 273,
-      "programmer": 609,
-      "total": 2266
+      "programmer": 611,
+      "total": 2273
     }
   },
   "main": [
+    {
+      "slug": "d8cd273c4ae2",
+      "board": "main",
+      "name": "MatchSheet",
+      "intro": "在浏览器里按编号核对两份 CSV，点开差异就能查回原表行号。自带两边合计都是 388.50 元却有 4 个编号对不上的样例。免注册、免费，可下载单文件离线用，另有付费批量版。用 OpenAI Codex 开发并投稿",
+      "introMarkdown": "在浏览器里按编号核对两份 CSV，点开差异就能查回原表行号。自带两边合计都是 388.50 元却有 4 个编号对不上的样例。免注册、免费，可下载单文件离线用，另有付费批量版。用 OpenAI Codex 开发并投稿 - [更多介绍](https://github.com/sen2450yang/matchsheet-local)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://sen2450yang.github.io/matchsheet-local/",
+      "author": "LedgerLensLab",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sen2450yang"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8de805efa321",
+      "board": "main",
+      "name": "小聚AA账本",
+      "intro": "免登录聚餐出游 AA 记账微信小程序，支持按金额分摊、拼单满减按比例折算、AI 小票识图、多账本跨局互抵与锯齿票据对账长图，永久免费无需注册",
+      "introMarkdown": "免登录聚餐出游 AA 记账微信小程序，支持按金额分摊、拼单满减按比例折算、AI 小票识图、多账本跨局互抵与锯齿票据对账长图，永久免费无需注册 - [产品主页与截图](https://github.com/ringer520/xiaoju-aa-ledger)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://ringer520.github.io/xiaoju-aa-ledger/",
+      "author": "ringer520",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ringer520"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2cb2ebd19e62",
+      "board": "main",
+      "name": "Star Bot",
+      "intro": "把几个 AI 拉进一个群开圆桌讨论，有人查资料、有人写代码、有人挑毛病，最后自动汇总成报告；支持宠物外观与人设长期记忆、定时任务自动把结果推到手机。Flutter + FastAPI 开发，安卓开源（MIT），填入自己的模型 API Key 即可用",
+      "introMarkdown": "把几个 AI 拉进一个群开圆桌讨论，有人查资料、有人写代码、有人挑毛病，最后自动汇总成报告；支持宠物外观与人设长期记忆、定时任务自动把结果推到手机。Flutter + FastAPI 开发，安卓开源（MIT），填入自己的模型 API Key 即可用",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://github.com/xpanagix/harness-bot",
+      "author": "xpanagix",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xpanagix"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "b392f62c9b7c",
       "board": "main",
@@ -1274,6 +1331,44 @@
       "status": "live",
       "date": "2026-12-25",
       "url": "https://exportferry.com/odoo-vendor-bill-pdfs/#zh",
+      "author": "mic-david",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/mic-david"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c42fb0878803",
+      "board": "main",
+      "name": "ExportFerry Conversations",
+      "intro": "osTicket 工单对话导出工具，在本机从 SQL 备份提取来信和回复，按消息导出 CSV 或按工单导出 JSONL，不含附件。免费导出最早两张符合条件的工单，批量版一次性 12 美元（适用税另计）",
+      "introMarkdown": "osTicket 工单对话导出工具，在本机从 SQL 备份提取来信和回复，按消息导出 CSV 或按工单导出 JSONL，不含附件。免费导出最早两张符合条件的工单，批量版一次性 12 美元（适用税另计）",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://exportferry.com/osticket-export-replies/#zh",
+      "author": "mic-david",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/mic-david"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "88d4d026f917",
+      "board": "main",
+      "name": "ExportFerry Vendor",
+      "intro": "采购发票原件核对工具，用账单 CSV 和 PDF 目录，或用 ERPNext 15 或 16 的同批备份，在本机按路径区分不同供应商的同名 PDF。免费预览清单前三条，批量版一次性 29 美元（适用税另计）",
+      "introMarkdown": "采购发票原件核对工具，用账单 CSV 和 PDF 目录，或用 ERPNext 15 或 16 的同批备份，在本机按路径区分不同供应商的同名 PDF。免费预览清单前三条，批量版一次性 29 美元（适用税另计）",
+      "status": "live",
+      "date": "2026-12-25",
+      "url": "https://exportferry.com/vendor-bill-file-matching/#zh",
       "author": "mic-david",
       "authorLinks": [
         {
@@ -31243,6 +31338,44 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "814b3c300c2d",
+      "board": "programmer",
+      "name": "Worktree Workbench",
+      "intro": "IntelliJ 平台的 git worktree 管理插件，在一个工具窗口列出每个 worktree 的分支、路径、未提交改动数和领先/落后提交数，可在新窗口打开；本地运行，无遥测，核心功能免费下载，Pro 一次性 $29",
+      "introMarkdown": "IntelliJ 平台的 git worktree 管理插件，在一个工具窗口列出每个 worktree 的分支、路径、未提交改动数和领先/落后提交数，可在新窗口打开；本地运行，无遥测，核心功能免费下载，Pro 一次性 $29 - [下载 v0.2.0](https://github.com/hakuitachi/worktree-workbench/releases/tag/v0.2.0)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://jetbrains-workbench.vercel.app/worktree-workbench/",
+      "author": "hakuitachi",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hakuitachi"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7d0d109804b5",
+      "board": "programmer",
+      "name": "Sheet Bench",
+      "intro": "在 IntelliJ 平台 IDE 里打开 Excel .xlsx/.xlsm 工作簿的插件，每个工作表一个标签页，支持分页表格、合并单元格、日期与数字格式和搜索；本地运行，无遥测，核心功能免费下载，Pro 一次性 $39",
+      "introMarkdown": "在 IntelliJ 平台 IDE 里打开 Excel .xlsx/.xlsm 工作簿的插件，每个工作表一个标签页，支持分页表格、合并单元格、日期与数字格式和搜索；本地运行，无遥测，核心功能免费下载，Pro 一次性 $39 - [下载 v0.2.0](https://github.com/hakuitachi/sheet-bench/releases/tag/v0.2.0)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://jetbrains-workbench.vercel.app/sheet-bench/",
+      "author": "hakuitachi",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hakuitachi"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "d27a3ff74fab",
       "board": "programmer",
