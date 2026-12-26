@@ -1,16 +1,73 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-26T08:42:14.728Z",
-    "statsSyncedAt": "2026-12-26T08:42:14.728Z",
-    "upstreamSha": "5b7556e7cc6d52f9d676bab2f807b213aec4f94a",
+    "contentSyncedAt": "2026-12-26T10:37:14.302Z",
+    "statsSyncedAt": "2026-12-26T10:37:14.302Z",
+    "upstreamSha": "2b27db34306e231403b671d19e63929a2f3929c0",
     "counts": {
-      "main": 1391,
-      "game": 271,
+      "main": 1384,
+      "game": 272,
       "programmer": 608,
-      "total": 2270
+      "total": 2264
     }
   },
   "main": [
+    {
+      "slug": "45e86f043276",
+      "board": "main",
+      "name": "小猫地图",
+      "intro": "微信小程序，在地图上记录街头遇见的小猫，给自家猫建档，在猫圈分享日常。微信搜「小猫地图」即可使用",
+      "introMarkdown": "微信小程序，在地图上记录街头遇见的小猫，给自家猫建档，在猫圈分享日常。微信搜「小猫地图」即可使用",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://xiaomaoditu.tora2-9536.chatgpt.site/",
+      "author": "GuoxiangZu",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/GuoxiangZu"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "59d97f39e9f5",
+      "board": "main",
+      "name": "拾光年会抽奖工具",
+      "intro": "年会离线大屏抽奖工具，从 Excel 导入名单，缺席可补抽，换电脑可用备份接着抽，结束导出领奖表。网页可用虚构名单免费试抽，电脑基础版 39 元（AI 辅助开发）",
+      "introMarkdown": "年会离线大屏抽奖工具，从 Excel 导入名单，缺席可补抽，换电脑可用备份接着抽，结束导出领奖表。网页可用虚构名单免费试抽，电脑基础版 39 元（AI 辅助开发）",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://shiguang-events.tora2-9536.chatgpt.site/",
+      "author": "GuoxiangZu",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/GuoxiangZu"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e7c9381c5d71",
+      "board": "main",
+      "name": "Aelunae",
+      "intro": "能听你改主意的 AI 桌面助手，操作指定窗口时可以开口纠正，任务交到后台后还能接着聊。支持 Windows、Mac 和 Linux，桌面语音需另配本地模型",
+      "introMarkdown": "能听你改主意的 AI 桌面助手，操作指定窗口时可以开口纠正，任务交到后台后还能接着聊。支持 Windows、Mac 和 Linux，桌面语音需另配本地模型 - [更多介绍](https://github.com/JiuYue0820/Aelunae/blob/main/README.zh-CN.md)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://jiuyue0820.github.io/Aelunae/",
+      "author": "JiuYue0820",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/JiuYue0820"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "1830fff8ceae",
       "board": "main",
@@ -26108,199 +26165,28 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "e8d2688be420",
-      "board": "main",
-      "name": "1980s AI Photo",
-      "intro": "上传一张个人照片，保留面部特征，一键生成逼真的 1980 年代复古肖像；首张可免费生成",
-      "introMarkdown": "上传一张个人照片，保留面部特征，一键生成逼真的 1980 年代复古肖像；首张可免费生成",
-      "status": "live",
-      "date": "2026-09-12",
-      "url": "https://1980saiphoto.com",
-      "author": "littlePig-zzf",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/littlePig-zzf"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "713e859f1005",
-      "board": "main",
-      "name": "IELTS Writing Practice",
-      "intro": "雅思写作练习平台，提供 Task 1 / Task 2 题库、模拟写作、AI 评分与逐句批改反馈",
-      "introMarkdown": "雅思写作练习平台，提供 Task 1 / Task 2 题库、模拟写作、AI 评分与逐句批改反馈",
-      "status": "live",
-      "date": "2026-09-12",
-      "url": "https://ieltswritingpractice.app/",
-      "author": "Ian",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/iaminyu"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "53a2457c5a99",
-      "board": "main",
-      "name": "NanoAvatar",
-      "intro": "Android 数字人应用，用自己的录音在手机上驱动逼真、流畅的数字人，响应快，老款手机也可运行，录音体验可离线使用，无需 API key",
-      "introMarkdown": "Android 数字人应用，用自己的录音在手机上驱动逼真、流畅的数字人，响应快，老款手机也可运行，录音体验可离线使用，无需 API key - [更多介绍](https://github.com/wpydcr/NanoAvatar)",
-      "status": "live",
-      "date": "2026-09-12",
-      "url": "https://github.com/wpydcr/NanoAvatar/releases/latest",
-      "author": "wpydcr",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/wpydcr"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c705ac122066",
-      "board": "main",
-      "name": "神算阁 / Shen Suan Ge",
-      "intro": "AI 命理网页应用，塔罗/六爻/梅花/四柱/紫微 15+ 占卜方法，中英多语，纯 HTML 免构建开箱即用，支持 USDC 收款",
-      "introMarkdown": "AI 命理网页应用，塔罗/六爻/梅花/四柱/紫微 15+ 占卜方法，中英多语，纯 HTML 免构建开箱即用，支持 USDC 收款 - [更多介绍](https://github.com/breezesamuel/shenge-app)",
-      "status": "live",
-      "date": "2026-09-12",
-      "url": "https://breezesamuel.github.io/ssg-sites/zh/",
-      "author": "breezesamuel",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/breezesamuel"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8b3fa5cdd21b",
-      "board": "main",
-      "name": "UI Design Agent Kit 作品展厅",
-      "intro": "AI 设计工作流产出的界面作品展厅，收录 11 个带验收记录的案例，「地铁疾行」3D 跑酷与「积木小工坊」3D 拼搭可以直接上手玩",
-      "introMarkdown": "AI 设计工作流产出的界面作品展厅，收录 11 个带验收记录的案例，「地铁疾行」3D 跑酷与「积木小工坊」3D 拼搭可以直接上手玩 - [更多介绍](https://github.com/muzimu217/ui-design-agent-kit)",
-      "status": "live",
-      "date": "2026-09-12",
-      "url": "https://agent.kcos.club/",
-      "author": "muzimu217",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/muzimu217"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1a4a95463c80",
-      "board": "main",
-      "name": "TokenTracker / 纸账",
-      "intro": "Mac 菜单栏 Agent 状态工具与本地用量账本，查看 Claude Code、Codex 等工具的活动，接收受支持 Hook 的完成或待处理提醒，按工具、模型、项目筛选 Token 记录并导出 CSV",
-      "introMarkdown": "Mac 菜单栏 Agent 状态工具与本地用量账本，查看 Claude Code、Codex 等工具的活动，接收受支持 Hook 的完成或待处理提醒，按工具、模型、项目筛选 Token 记录并导出 CSV",
-      "status": "live",
-      "date": "2026-09-12",
-      "url": "https://www.yoquai.com/",
-      "author": "yoqu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yoqu"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "89320bdecfec",
-      "board": "main",
-      "name": "Trim 订阅扫雷器",
-      "intro": "订阅账单分析工具，导入支付宝/微信账单自动识别自动续费、算出年度订阅支出与可省金额；账单不上传，识别全在浏览器本地完成，免费无需注册",
-      "introMarkdown": "订阅账单分析工具，导入支付宝/微信账单自动识别自动续费、算出年度订阅支出与可省金额；账单不上传，识别全在浏览器本地完成，免费无需注册",
-      "status": "live",
-      "date": "2026-09-12",
-      "url": "https://leilosss.github.io/",
-      "author": "leilosss",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/leilosss"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7f02f660c0d3",
-      "board": "main",
-      "name": "工程数据驾驶舱",
-      "intro": "工程项目数据驾驶舱，把 SQL、HTTP、JSON 和 WebSocket 数据拖拽编排为可发布、可回滚的大屏，支持实时刷新和只读分享",
-      "introMarkdown": "工程项目数据驾驶舱，把 SQL、HTTP、JSON 和 WebSocket 数据拖拽编排为可发布、可回滚的大屏，支持实时刷新和只读分享 - [个人作品集](http://43.156.229.191:8080/portfolio/)",
-      "status": "live",
-      "date": "2026-09-12",
-      "url": "http://43.156.229.191:8080/",
-      "author": "wuzhaohui",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/WuZhaohui1993"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "760f108810c2",
-      "board": "main",
-      "name": "VoiceCloner",
-      "intro": "使用自己的声音，将文字转成语音；每天免费额度，不注册也可使用",
-      "introMarkdown": "使用自己的声音，将文字转成语音；每天免费额度，不注册也可使用",
-      "status": "live",
-      "date": "2026-09-11",
-      "url": "https://voicecloner.org/",
-      "author": "LongAotian",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/chenchuxin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2d72ef7b7b6b",
-      "board": "main",
-      "name": "C2Anime",
-      "intro": "AI 动画创作助手（AI Anime Agent），把故事和小说片段变成有对白、有声音的动画短片，无需动画制作经验",
-      "introMarkdown": "AI 动画创作助手（AI Anime Agent），把故事和小说片段变成有对白、有声音的动画短片，无需动画制作经验",
-      "status": "live",
-      "date": "2026-09-11",
-      "url": "https://c2anime.com/",
-      "author": "C2Anime Team",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/codaaiteam"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "a2b81d77f485",
+      "board": "game",
+      "name": "Bookillion",
+      "intro": "英文文学问答游戏，每天 7 道题，每题 25 秒，按提示填写书名或角色名，答案越少见，火箭飞得越远，支持无限练习（免费）",
+      "introMarkdown": "英文文学问答游戏，每天 7 道题，每题 25 秒，按提示填写书名或角色名，答案越少见，火箭飞得越远，支持无限练习（免费）",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://bookillion.app/",
+      "author": "犀利豆",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/diaozxin007"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "f01bb4679c4c",
       "board": "game",
