@@ -1,16 +1,148 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-26T16:42:15.760Z",
-    "statsSyncedAt": "2026-12-26T16:42:15.760Z",
-    "upstreamSha": "ab368bb4c047dac3cb2194537fa96aca37a3f729",
+    "contentSyncedAt": "2026-12-26T23:11:49.347Z",
+    "statsSyncedAt": "2026-12-26T23:11:49.347Z",
+    "upstreamSha": "76ba6f41458b8dc3f7653ce5c9be7aa9b39a5ec9",
     "counts": {
-      "main": 1381,
+      "main": 1375,
       "game": 275,
-      "programmer": 613,
-      "total": 2269
+      "programmer": 614,
+      "total": 2264
     }
   },
   "main": [
+    {
+      "slug": "a6e610dc2c5d",
+      "board": "main",
+      "name": "2027 年终奖盲区·电商ROAS·春招Offer 精算台",
+      "intro": "免登录纯本地浏览器精算工具，一次涵盖 2027 年终奖 6 档计税盲区最优拆分、7 大电商平台含退货率悬崖的真实保本 ROAS 曲线，以及北上广深杭等 9 城多 Offer 五险一金税后总包对比；核心网页版与 Node.js CLI 按 MIT 开源永久免费，数据不出浏览器，另有可选离线 Excel 增强套件",
+      "introMarkdown": "免登录纯本地浏览器精算工具，一次涵盖 2027 年终奖 6 档计税盲区最优拆分、7 大电商平台含退货率悬崖的真实保本 ROAS 曲线，以及北上广深杭等 9 城多 Offer 五险一金税后总包对比；核心网页版与 Node.js CLI 按 MIT 开源永久免费，数据不出浏览器，另有可选离线 Excel 增强套件 - [开源仓库](https://github.com/Maffiay/cn-2027-finance-career-toolkit)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://maffiay.github.io/cn-2027-finance-career-toolkit/",
+      "author": "Maffiay",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Maffiay"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d462c915fb42",
+      "board": "main",
+      "name": "Map of Dishes 世界美食地图",
+      "intro": "出发前按城市找特色菜，点开看当地写法、主要食材和来历，到了餐馆可以对着菜单认菜。已整理 183 个国家和地区的 3,218 道菜，网页版免登录、免费浏览。由项目方授权，使用 Codex 辅助整理和投稿",
+      "introMarkdown": "出发前按城市找特色菜，点开看当地写法、主要食材和来历，到了餐馆可以对着菜单认菜。已整理 183 个国家和地区的 3,218 道菜，网页版免登录、免费浏览。由项目方授权，使用 Codex 辅助整理和投稿",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://mapofdishes.com/zh/",
+      "author": "Map of Dishes 团队",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d98c0b6a10e8",
+      "board": "main",
+      "name": "LiveGen VTuber Maker",
+      "intro": "主播在浏览器里选好内置 Live2D 角色，打开摄像头就能用表情驱动角色，再用 OBS 窗口采集开播。内置角色免费，画面带水印，定制角色按积分收费",
+      "introMarkdown": "主播在浏览器里选好内置 Live2D 角色，打开摄像头就能用表情驱动角色，再用 OBS 窗口采集开播。内置角色免费，画面带水印，定制角色按积分收费",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://livegen.ai/tools/live-vtuber-maker",
+      "author": "LiveGen 团队",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "741d0f283fb8",
+      "board": "main",
+      "name": "X破茧（xdeCocoon）",
+      "intro": "X 长文阅读导航，免登录按行业找文章，查看中英文摘要，比较累计收藏与每日净增。由开发者使用 Codex 辅助开发并投稿",
+      "introMarkdown": "X 长文阅读导航，免登录按行业找文章，查看中英文摘要，比较累计收藏与每日净增。由开发者使用 Codex 辅助开发并投稿",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://xdecocoon.com/",
+      "author": "AprogrammingEnthusiast",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/AprogrammingEnthusiast"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "894dc4ef7beb",
+      "board": "main",
+      "name": "点齐",
+      "intro": "文件编号查漏工具，输入应有范围和收到的编号，即使文件总数没少，也能列出缺号和重号。网页免费免登录，每次最多试算 30 个编号，可复制结果。Windows 离线版可按文件名批量清点，1.0 版计划售价 9.90 元，暂未开售。由 OpenAI Codex 协助开发并投稿",
+      "introMarkdown": "文件编号查漏工具，输入应有范围和收到的编号，即使文件总数没少，也能列出缺号和重号。网页免费免登录，每次最多试算 30 个编号，可复制结果。Windows 离线版可按文件名批量清点，1.0 版计划售价 9.90 元，暂未开售。由 OpenAI Codex 协助开发并投稿",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://dianqitools.snappy-grape-3368.chatgpt.site/",
+      "author": "点齐工具",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "dff7c39c911e",
+      "board": "main",
+      "name": "大千羊毛",
+      "intro": "午饭选餐微信小程序，把附近愿意吃的几道菜填进菜单，投一镖或转动滚轮选一道，无需下单，另有餐饮、出行等优惠推广入口。开发者授权 OpenAI Codex 协助投稿",
+      "introMarkdown": "午饭选餐微信小程序，把附近愿意吃的几道菜填进菜单，投一镖或转动滚轮选一道，无需下单，另有餐饮、出行等优惠推广入口。开发者授权 OpenAI Codex 协助投稿",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://kamisama.si/",
+      "author": "Nuff5a1d",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Nuff5a1d"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "07e40fc8a684",
+      "board": "main",
+      "name": "合单",
+      "intro": "门店交班 CSV 离线核对工具。比如两张表把同一单记成 18.90 元和 19.90 元，工具会同时标出两条记录的文件名和行号，这两条都暂不计入合计。支持 20 份文件，区分跨店同号、重复和退款。下载单个 HTML 即可免费使用，可另行委托适配收银系统导出格式。由 OpenAI Codex 辅助开发并投稿",
+      "introMarkdown": "门店交班 CSV 离线核对工具。比如两张表把同一单记成 18.90 元和 19.90 元，工具会同时标出两条记录的文件名和行号，这两条都暂不计入合计。支持 20 份文件，区分跨店同号、重复和退款。下载单个 HTML 即可免费使用，可另行委托适配收银系统导出格式。由 OpenAI Codex 辅助开发并投稿",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://github.com/ymh3077158041-bot/shop-order-check",
+      "author": "ymh3077158041-bot",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "849719037bb0",
+      "board": "main",
+      "name": "Genjutsu AI",
+      "intro": "AI 视频人物与物体替换工具，上传原视频和参考图即可替换人物、服装或产品，同时保留原有动作与镜头；按次购买积分包、无订阅，积分不过期，生成失败自动退回积分",
+      "introMarkdown": "AI 视频人物与物体替换工具，上传原视频和参考图即可替换人物、服装或产品，同时保留原有动作与镜头；按次购买积分包、无订阅，积分不过期，生成失败自动退回积分",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://genjutsu.video",
+      "author": "Wen",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/coderWenzi"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "be25431c5d6b",
       "board": "main",
@@ -25,6 +157,25 @@
         {
           "label": "GitHub",
           "url": "https://github.com/2548203147-debug"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "38ea4b8918a9",
+      "board": "main",
+      "name": "核价台",
+      "intro": "离线报价单核对工具，从 Excel 或 WPS 粘贴两版明细，按固定编号查增删、改价和换规格，逐行复算小计并标出错额，导出三页 Excel 报表。每版最多 3000 行，6.90 元买断",
+      "introMarkdown": "离线报价单核对工具，从 Excel 或 WPS 粘贴两版明细，按固定编号查增删、改价和换规格，逐行复算小计并标出错额，导出三页 Excel 报表。每版最多 3000 行，6.90 元买断",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://zhuankuai.com/o/bread/u9u9GOEuE",
+      "author": "知数 AI",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/clj53214-sketch"
         }
       ],
       "likes": 0,
@@ -25819,295 +25970,6 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "b689b7ec8b09",
-      "board": "main",
-      "name": "精选副业",
-      "intro": "免费中文副业案例库，可按平台、项目和技能筛选，查看成绩口径、适配条件与原帖入口；附无需登录的副业方向测评",
-      "introMarkdown": "免费中文副业案例库，可按平台、项目和技能筛选，查看成绩口径、适配条件与原帖入口；附无需登录的副业方向测评 - [方向测评](https://jingxuan-fuye.pages.dev/tools/sidehustle-check/)",
-      "status": "live",
-      "date": "2026-09-22",
-      "url": "https://jingxuan-fuye.pages.dev/",
-      "author": "xiaoyaohou19910610-bit",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xiaoyaohou19910610-bit"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "964f2f54c7d1",
-      "board": "main",
-      "name": "Jev Guide",
-      "intro": "发现 Jev 的真实应用。从官方发布到真实演示，在一个地方探索 TypeSafe Jev。按行业寻找用例，查看 X 原帖截图，并直接在站内播放原视频",
-      "introMarkdown": "发现 Jev 的真实应用。从官方发布到真实演示，在一个地方探索 TypeSafe Jev。按行业寻找用例，查看 X 原帖截图，并直接在站内播放原视频",
-      "status": "live",
-      "date": "2026-09-22",
-      "url": "https://jev.guide/",
-      "author": "Jun",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/2456868764"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6ea5078979ee",
-      "board": "main",
-      "name": "NiubiGeo",
-      "intro": "NiubiGEO 帮助 AI、SaaS、DevTools 和开源项目检测并提升在 ChatGPT、Perplexity、Google AI 等 AI 搜索与问答场景中的品牌可见度",
-      "introMarkdown": "NiubiGEO 帮助 AI、SaaS、DevTools 和开源项目检测并提升在 ChatGPT、Perplexity、Google AI 等 AI 搜索与问答场景中的品牌可见度 - [更多介绍](https://niubigeo.ai/)",
-      "status": "live",
-      "date": "2026-09-22",
-      "url": "https://niubigeo.ai/",
-      "author": "Albert",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Albert-Weasker/niubigeo"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d8302d3e230e",
-      "board": "main",
-      "name": "ReelMuse",
-      "intro": "无需编写提示词，选好舞蹈模板、上传照片即可生成舞蹈视频",
-      "introMarkdown": "无需编写提示词，选好舞蹈模板、上传照片即可生成舞蹈视频",
-      "status": "live",
-      "date": "2026-09-22",
-      "url": "https://reelmuse.app/ai-dance-generator/",
-      "author": "jimmy0256",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jimmy0256"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5239c9f51e16",
-      "board": "main",
-      "name": "简历通 ResumeForge",
-      "intro": "本地运行的 AI 求职工作台，简历生成、岗位采集、投递追踪、面试复盘全流程，数据只存本机不上传，Windows 一键启动，开源免费",
-      "introMarkdown": "本地运行的 AI 求职工作台，简历生成、岗位采集、投递追踪、面试复盘全流程，数据只存本机不上传，Windows 一键启动，开源免费 - [查看仓库](https://github.com/magicapple123/ResumeForge)",
-      "status": "live",
-      "date": "2026-09-22",
-      "url": "https://magicapple123.github.io/ResumeForge-official/",
-      "author": "magicapple123",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/magicapple123"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "673863df50b6",
-      "board": "main",
-      "name": "Tancky AI",
-      "intro": "AI 图片合成与照片融合工具（免费），把多张图片拼合、混合成一张，浏览器打开即用",
-      "introMarkdown": "AI 图片合成与照片融合工具（免费），把多张图片拼合、混合成一张，浏览器打开即用",
-      "status": "live",
-      "date": "2026-09-22",
-      "url": "https://tancky.io/",
-      "author": "tancky777",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/tancky777"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "db89d873124a",
-      "board": "main",
-      "name": "What Can Jev Do",
-      "intro": "Jev 模型的用法与项目收集站，汇总大家用 Jev 做出的实际案例、思路和代码示例",
-      "introMarkdown": "Jev 模型的用法与项目收集站，汇总大家用 Jev 做出的实际案例、思路和代码示例",
-      "status": "live",
-      "date": "2026-09-22",
-      "url": "https://whatcanjevdo.com/",
-      "author": "Jammy",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/chenminjie24"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "07746decae0b",
-      "board": "main",
-      "name": "听成文 AI",
-      "intro": "本地运行的音视频转写与摘要工具，粘贴 B 站 / 抖音链接或拖入本地文件，生成带时间轴的文稿、SRT / VTT 字幕和 AI 摘要，支持批量处理与说话人区分，文件和结果都不上传云端 — Windows 桌面软件",
-      "introMarkdown": "本地运行的音视频转写与摘要工具，粘贴 B 站 / 抖音链接或拖入本地文件，生成带时间轴的文稿、SRT / VTT 字幕和 AI 摘要，支持批量处理与说话人区分，文件和结果都不上传云端 — Windows 桌面软件",
-      "status": "live",
-      "date": "2026-09-22",
-      "url": "https://tingchengwen.com",
-      "author": "jian950718",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jian950718"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "909cc0b49176",
-      "board": "main",
-      "name": "GKMix",
-      "intro": "海外 VPS、AI 工具订阅与海外支付的实测指南站，每篇都跑真实数据并公开账单，不适合谁会直接写明",
-      "introMarkdown": "海外 VPS、AI 工具订阅与海外支付的实测指南站，每篇都跑真实数据并公开账单，不适合谁会直接写明",
-      "status": "live",
-      "date": "2026-09-22",
-      "url": "https://gkmix.com",
-      "author": "GK",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Charlielyo"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2c9ef64b47da",
-      "board": "main",
-      "name": "MLUE",
-      "intro": "面向多平台创作者的个人主页与工作台，把链接、作品和联系方式整理成一个可分享页面",
-      "introMarkdown": "面向多平台创作者的个人主页与工作台，把链接、作品和联系方式整理成一个可分享页面 - [更多介绍](https://mlue.cn/link-in-bio)",
-      "status": "live",
-      "date": "2026-09-21",
-      "url": "https://mlue.cn/",
-      "author": "NPH",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/BNHP-creater"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9ae286ff8db3",
-      "board": "main",
-      "name": "SummarizeVideoToText",
-      "intro": "视频转文字工具，粘贴 YouTube、TikTok、Instagram、X 的链接就能拿到带时间戳的章节摘要和完整字幕稿，每句都能点回原视频对应的那一秒，免注册试用",
-      "introMarkdown": "视频转文字工具，粘贴 YouTube、TikTok、Instagram、X 的链接就能拿到带时间戳的章节摘要和完整字幕稿，每句都能点回原视频对应的那一秒，免注册试用 - [Chrome 扩展](https://summarizevideototext.com/zh/chrome-extension) - [Obsidian 插件](https://summarizevideototext.com/zh/obsidian-plugin)",
-      "status": "live",
-      "date": "2026-09-21",
-      "url": "https://summarizevideototext.com/zh",
-      "author": "犀利豆",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/diaozxin007"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9822fe359ae2",
-      "board": "main",
-      "name": "MelodyTrace",
-      "intro": "MP3 转 MIDI 工具（免费）：把声音，写成可编辑的音符",
-      "introMarkdown": "MP3 转 MIDI 工具（免费）：把声音，写成可编辑的音符 - [更多介绍](https://melodytrace.com/zh#features)",
-      "status": "live",
-      "date": "2026-09-21",
-      "url": "https://melodytrace.com/",
-      "author": "FlickerMi",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/FlickerMi"
-        },
-        {
-          "label": "博客",
-          "url": "https://notemi.cn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6eb8df00dd6f",
-      "board": "main",
-      "name": "拼豆猫师傅-拼豆图纸工坊",
-      "intro": "把照片变成拼豆图纸的微信小程序，自动降色并标出每个格子该用哪个色号，转图在手机本地完成、原图不出设备",
-      "introMarkdown": "把照片变成拼豆图纸的微信小程序，自动降色并标出每个格子该用哪个色号，转图在手机本地完成、原图不出设备",
-      "status": "live",
-      "date": "2026-09-21",
-      "url": "https://github.com/user-attachments/assets/bbd960f3-3431-4123-a715-12fb1f29957a",
-      "author": "stormbuf",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/stormbuf"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "01c1324e95f5",
-      "board": "main",
-      "name": "阅古文",
-      "intro": "古籍阅读网站，把注释和译文对照原文逐句排布，并补充必要的历史背景；选中原文或注释可免费调用 AI 翻译与讲解，浏览器打开即用，手机上也能阅读",
-      "introMarkdown": "古籍阅读网站，把注释和译文对照原文逐句排布，并补充必要的历史背景；选中原文或注释可免费调用 AI 翻译与讲解，浏览器打开即用，手机上也能阅读",
-      "status": "live",
-      "date": "2026-09-20",
-      "url": "https://yueguwen.com",
-      "author": "monsoonw",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/monsoonw"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "36992aec2156",
-      "board": "main",
-      "name": "NeatCompress",
-      "intro": "音视频、PDF 和图片的批量压缩工具，用 WebCodecs 硬件加速与 WASM 双引擎在本地处理，文件不上传服务器；支持指定目标大小（微信 25MB/100MB、Discord 10MB/50MB 等）、无损合并、裁剪与转 GIF",
-      "introMarkdown": "音视频、PDF 和图片的批量压缩工具，用 WebCodecs 硬件加速与 WASM 双引擎在本地处理，文件不上传服务器；支持指定目标大小（微信 25MB/100MB、Discord 10MB/50MB 等）、无损合并、裁剪与转 GIF - [国际站](https://neatcompress.com)",
-      "status": "live",
-      "date": "2026-09-20",
-      "url": "https://yasuo.app",
-      "author": "DDTer",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/DDTer"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -31224,6 +31086,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "fa48b799741c",
+      "board": "programmer",
+      "name": "Blind Fate",
+      "intro": "给用 AI 写软件、自己看不懂代码的人做的 Python 内核。换个 AI 接手，可以把新功能单独写成插件，再拿以前跑过的例子，看看老功能还对不对",
+      "introMarkdown": "给用 AI 写软件、自己看不懂代码的人做的 Python 内核。换个 AI 接手，可以把新功能单独写成插件，再拿以前跑过的例子，看看老功能还对不对 - [为什么做这个项目](https://github.com/Evilpeach1/Blind-Fate/blob/main/README.zh-CN.md)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://github.com/Evilpeach1/Blind-Fate",
+      "author": "Evilpeach1",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Evilpeach1"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "a7a28ea4067c",
       "board": "programmer",
