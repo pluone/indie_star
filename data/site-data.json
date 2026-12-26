@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-26T15:37:17.076Z",
-    "statsSyncedAt": "2026-12-26T15:37:17.076Z",
-    "upstreamSha": "a3d24c51b677d909abc7e297bea75d280ad8ebd2",
+    "contentSyncedAt": "2026-12-26T16:42:15.760Z",
+    "statsSyncedAt": "2026-12-26T16:42:15.760Z",
+    "upstreamSha": "ab368bb4c047dac3cb2194537fa96aca37a3f729",
     "counts": {
-      "main": 1389,
-      "game": 274,
+      "main": 1381,
+      "game": 275,
       "programmer": 613,
-      "total": 2276
+      "total": 2269
     }
   },
   "main": [
+    {
+      "slug": "be25431c5d6b",
+      "board": "main",
+      "name": "运费核对台",
+      "intro": "电商快递运费核对工具，按协议价算首重、续重和账单差额，能看出 1.50 kg 和 1.51 kg 为什么可能差一档续重费，可复制明细与快递公司复核。单票网页免费免登录，数据在浏览器本地计算。电脑批量对账版 29.90 元买断。由 OpenAI Codex 辅助开发并投稿",
+      "introMarkdown": "电商快递运费核对工具，按协议价算首重、续重和账单差额，能看出 1.50 kg 和 1.51 kg 为什么可能差一档续重费，可复制明细与快递公司复核。单票网页免费免登录，数据在浏览器本地计算。电脑批量对账版 29.90 元买断。由 OpenAI Codex 辅助开发并投稿",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://waybill-audit.cappedwalrus128.chatgpt.site/",
+      "author": "2548203147-debug",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/2548203147-debug"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "bfccf8fdfa86",
+      "board": "main",
+      "name": "回棚单",
+      "intro": "配音台本核对工具，按固定编号对比两版台词，标出改词、换角和标点变化。即使行数不变也能找出一删一增，逐句确认后分角色导出补录清单。电脑浏览器离线使用，内置示例免费体验，自带台本版 9.90 元买断。使用 OpenAI Codex 开发并投稿",
+      "introMarkdown": "配音台本核对工具，按固定编号对比两版台词，标出改词、换角和标点变化。即使行数不变也能找出一删一增，逐句确认后分角色导出补录清单。电脑浏览器离线使用，内置示例免费体验，自带台本版 9.90 元买断。使用 OpenAI Codex 开发并投稿",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://zhuankuai.com/o/bread/u25OR4wDQ",
+      "author": "知数 AI",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/clj53214-sketch"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "d8cd273c4ae2",
       "board": "main",
@@ -26070,199 +26108,28 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "a0f38c1cab49",
-      "board": "main",
-      "name": "ImageToImageAI",
-      "intro": "AI 图生图工具，上传图片并用一句话描述修改需求，即可生成产品图、室内设计、人像、贴纸等新图片；支持 GPT Image 2、Nano Banana 2、Nano Banana Pro 模型，中英双语，可免费试用",
-      "introMarkdown": "AI 图生图工具，上传图片并用一句话描述修改需求，即可生成产品图、室内设计、人像、贴纸等新图片；支持 GPT Image 2、Nano Banana 2、Nano Banana Pro 模型，中英双语，可免费试用",
-      "status": "live",
-      "date": "2026-09-19",
-      "url": "https://image-to-image-ai.app",
-      "author": "littlePig-zzf",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/littlePig-zzf"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "43e4d21268d3",
-      "board": "main",
-      "name": "Musuw",
-      "intro": "AI 知识库，把文档、网页和笔记整理成带引用的问答、Wiki 与知识图谱，方便回到原文核对",
-      "introMarkdown": "AI 知识库，把文档、网页和笔记整理成带引用的问答、Wiki 与知识图谱，方便回到原文核对 - [实际演示](https://musuw.com/zh/guides/citation-checks)",
-      "status": "live",
-      "date": "2026-09-19",
-      "url": "https://musuw.com/zh",
-      "author": "Jonie",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/estromeglovettgen-coder"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "845519eba158",
-      "board": "main",
-      "name": "Unit Converter for Science",
-      "intro": "面向科研、工程与教育的免费多语言单位换算工具，提供公式、换算因子和逐步推导，覆盖 11 类单位",
-      "introMarkdown": "面向科研、工程与教育的免费多语言单位换算工具，提供公式、换算因子和逐步推导，覆盖 11 类单位",
-      "status": "live",
-      "date": "2026-09-19",
-      "url": "https://www.unitconv.top",
-      "author": "Merrick",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/shi891018"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "abd4f1ef2a2c",
-      "board": "main",
-      "name": "Color Season AI",
-      "intro": "AI 个人色彩季型分析工具，上传一张自拍即得 12 季型判定与专属色板，附带发型、发色、妆容试戴和脸型识别，免费无需注册",
-      "introMarkdown": "AI 个人色彩季型分析工具，上传一张自拍即得 12 季型判定与专属色板，附带发型、发色、妆容试戴和脸型识别，免费无需注册 - [方法说明](https://colorseasonai.com/dashboard) - [Chrome 插件](https://colorseasonai.com/color-season-chrome-extension)",
-      "status": "live",
-      "date": "2026-09-19",
-      "url": "https://colorseasonai.com",
-      "author": "Aiyi",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/XQ0820"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "46456e45c243",
-      "board": "main",
-      "name": "Random Animal Generator",
-      "intro": "随机动物混搭生成器，把真实动物的 11 个身体部位随机拼成虚构生物，可锁定喜欢的部位只换其余、按可爱/恐怖/神话等主题预设生成，自动起名并给出 AI 绘画提示词，每天免费 AI 出图，无需注册",
-      "introMarkdown": "随机动物混搭生成器，把真实动物的 11 个身体部位随机拼成虚构生物，可锁定喜欢的部位只换其余、按可爱/恐怖/神话等主题预设生成，自动起名并给出 AI 绘画提示词，每天免费 AI 出图，无需注册",
-      "status": "live",
-      "date": "2026-09-19",
-      "url": "https://randomanimalgen.com/",
-      "author": "Aiyi",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/XQ0820"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "bc968686b094",
-      "board": "main",
-      "name": "Jev AI",
-      "intro": "TypeSafe System One 模型的在线体验，对任意文本提是非题、选择题和评分题，直接返回校准过的概率与置信度，同一模型也可用 API key 调用",
-      "introMarkdown": "TypeSafe System One 模型的在线体验，对任意文本提是非题、选择题和评分题，直接返回校准过的概率与置信度，同一模型也可用 API key 调用",
-      "status": "live",
-      "date": "2026-09-19",
-      "url": "https://jev-ai.pro",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5e2410e6b21b",
-      "board": "main",
-      "name": "SoulCut",
-      "intro": "为每一帧画面注入灵魂的非线性视频编辑系统，免费使用，内置 15 种滤镜、78 种视觉特效、26 种转场，支持多机位渲染与音视频同轨编辑",
-      "introMarkdown": "为每一帧画面注入灵魂的非线性视频编辑系统，免费使用，内置 15 种滤镜、78 种视觉特效、26 种转场，支持多机位渲染与音视频同轨编辑 - [GitHub 仓库](https://github.com/0xhappyboy/SoulCut) - [下载（Windows/macOS/Linux）](https://github.com/0xhappyboy/SoulCut/releases/latest)",
-      "status": "live",
-      "date": "2026-09-18",
-      "url": "https://soulcut-art.vercel.app/",
-      "author": "0xhappyboy",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/0xhappyboy"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "292985353cb2",
-      "board": "main",
-      "name": "人人都是OPC",
-      "intro": "一人公司（OPC）中文知识库，聚合创业案例、变现教程、工具推荐、政策解读与开源项目",
-      "introMarkdown": "一人公司（OPC）中文知识库，聚合创业案例、变现教程、工具推荐、政策解读与开源项目",
-      "status": "live",
-      "date": "2026-09-17",
-      "url": "https://opcwiki.net/",
-      "author": "chyf",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/chyf"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "beab2a70a99c",
-      "board": "main",
-      "name": "PlayIQ",
-      "intro": "用 AI 帮橄榄球教练自动分析比赛录像，识别阵型与跑位，战术板与录像同步播放，自动生成球探报告",
-      "introMarkdown": "用 AI 帮橄榄球教练自动分析比赛录像，识别阵型与跑位，战术板与录像同步播放，自动生成球探报告",
-      "status": "live",
-      "date": "2026-09-17",
-      "url": "https://theplayiq.com",
-      "author": "Wesley",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/westlinkin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6ef48867594d",
-      "board": "main",
-      "name": "iloveepub",
-      "intro": "浏览器 EPUB 工具（免费），支持压缩、合并、拆分与转换，文件全部在设备本地处理，绝不上传",
-      "introMarkdown": "浏览器 EPUB 工具（免费），支持压缩、合并、拆分与转换，文件全部在设备本地处理，绝不上传",
-      "status": "live",
-      "date": "2026-09-17",
-      "url": "https://iloveepub.com",
-      "author": "Selenium39",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Selenium39"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "cf7ac81d1d81",
+      "board": "game",
+      "name": "叙场 Inkstage",
+      "intro": "三篇可以自己选路的中文短故事，共十二个结局，读到一半也能换配色、调字号或回到上一个选择",
+      "introMarkdown": "三篇可以自己选路的中文短故事，共十二个结局，读到一半也能换配色、调字号或回到上一个选择 - [更多介绍](https://github.com/limengfanqq/inkstage-demo#readme)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://limengfanqq.github.io/inkstage-demo/",
+      "author": "limengfanqq",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/limengfanqq"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "5bd5029e0116",
       "board": "game",
