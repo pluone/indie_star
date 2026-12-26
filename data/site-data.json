@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-26T04:37:15.830Z",
-    "statsSyncedAt": "2026-12-26T04:37:15.830Z",
-    "upstreamSha": "d132a11ade585d7c1221c8633cfc8756dba8a47d",
+    "contentSyncedAt": "2026-12-26T05:37:00.650Z",
+    "statsSyncedAt": "2026-12-26T05:37:00.650Z",
+    "upstreamSha": "b34e5836ea27292994fc54e55f13989913963c2b",
     "counts": {
-      "main": 1390,
-      "game": 268,
-      "programmer": 607,
-      "total": 2265
+      "main": 1392,
+      "game": 270,
+      "programmer": 608,
+      "total": 2270
     }
   },
   "main": [
+    {
+      "slug": "f2f2e4c451b0",
+      "board": "main",
+      "name": "AI Room Design",
+      "intro": "上传真实房间照片，一键生成室内设计概念图（支持有家具房间重新装修与空房虚拟软装），提供 Modern / Minimalist / Scandinavian / Japandi / Mid-century / Coastal 六种风格与前后对比滑块；采用无订阅一次性积分制（$9.99 / 60 次，$19.99 / 200 次，购买积分永不过期）",
+      "introMarkdown": "上传真实房间照片，一键生成室内设计概念图（支持有家具房间重新装修与空房虚拟软装），提供 Modern / Minimalist / Scandinavian / Japandi / Mid-century / Coastal 六种风格与前后对比滑块；采用无订阅一次性积分制（$9.99 / 60 次，$19.99 / 200 次，购买积分永不过期）",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://roomdesign-ai.online/",
+      "author": "zaen1024code-dotcom",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zaen1024code-dotcom"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5c5b0f74613d",
+      "board": "main",
+      "name": "瞎搜",
+      "intro": "免费中文 Telegram 搜索机器人，搜公开群组、频道、视频、音乐、新闻，支持内联搜索 @xiasousouBot",
+      "introMarkdown": "免费中文 Telegram 搜索机器人，搜公开群组、频道、视频、音乐、新闻，支持内联搜索 @xiasousouBot",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://xiasousou.pages.dev/",
+      "author": "langgoo5249-a11y",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/langgoo5249-a11y"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "29d79e616984",
       "board": "main",
@@ -26283,6 +26321,44 @@
   ],
   "game": [
     {
+      "slug": "3f6e358c9dc3",
+      "board": "game",
+      "name": "万物工坊",
+      "intro": "在像素世界里用 86 种材料做实验，挖开山坡让湖水改道，观察水、热和电如何传播",
+      "introMarkdown": "在像素世界里用 86 种材料做实验，挖开山坡让湖水改道，观察水、热和电如何传播 - [演示](https://shengtenghou4-star.github.io/stories/sandbox-zh.html)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://shengtenghou4-star.github.io/matter-workshop/",
+      "author": "Shengteng Hou",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shengtenghou4-star"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "1b8047f30177",
+      "board": "game",
+      "name": "云岬飞行",
+      "intro": "用键盘飞过海湾的五个光环并降落，也可以切换自动驾驶练习进场",
+      "introMarkdown": "用键盘飞过海湾的五个光环并降落，也可以切换自动驾驶练习进场 - [源码和离线版](https://github.com/shengtenghou4-star/cape-flight)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://shengtenghou4-cape-flight.static.hf.space/",
+      "author": "Shengteng Hou",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shengtenghou4-star"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "91c18637ef63",
       "board": "game",
       "name": "鹿途桌游",
@@ -31262,6 +31338,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "dbae03459f6f",
+      "board": "programmer",
+      "name": "Token Island",
+      "intro": "开源的 Mac 灵动岛用量统计工具，在本地汇总 Claude Code、Codex 等编程助手的 Token 用量，点选近 14 天中的任意一天，就能按项目和模型查看用量与预估费用",
+      "introMarkdown": "开源的 Mac 灵动岛用量统计工具，在本地汇总 Claude Code、Codex 等编程助手的 Token 用量，点选近 14 天中的任意一天，就能按项目和模型查看用量与预估费用 - [源码与下载](https://github.com/Leonezz/token-island)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://tokens.zhuwenq.cc/zh/",
+      "author": "zhuwenq",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Leonezz"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "6f49097a1944",
       "board": "programmer",
