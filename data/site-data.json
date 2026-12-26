@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-26T03:41:47.322Z",
-    "statsSyncedAt": "2026-12-26T03:41:47.322Z",
-    "upstreamSha": "8c0d4345aca2c8cd6b133a6fbc90b056e33c5c81",
+    "contentSyncedAt": "2026-12-26T04:37:15.830Z",
+    "statsSyncedAt": "2026-12-26T04:37:15.830Z",
+    "upstreamSha": "d132a11ade585d7c1221c8633cfc8756dba8a47d",
     "counts": {
-      "main": 1388,
+      "main": 1390,
       "game": 268,
       "programmer": 607,
-      "total": 2263
+      "total": 2265
     }
   },
   "main": [
+    {
+      "slug": "29d79e616984",
+      "board": "main",
+      "name": "改片对照",
+      "intro": "做了个给剪辑师用的离线小工具。比如旧稿第18秒的镜头挪到了新稿第12秒，不用再反复拖进度条找，可以把两版对应的时间点、截图和修改结果记在一起，下次打开保存的项目接着复验，也能导出图文回执、CSV 和 JSON。视频不上传，免费试玩，完整版 6.9 元买断（AI 辅助开发）",
+      "introMarkdown": "做了个给剪辑师用的离线小工具。比如旧稿第18秒的镜头挪到了新稿第12秒，不用再反复拖进度条找，可以把两版对应的时间点、截图和修改结果记在一起，下次打开保存的项目接着复验，也能导出图文回执、CSV 和 JSON。视频不上传，免费试玩，完整版 6.9 元买断（AI 辅助开发）",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://zhuankuai.com/o/bread/uz3GlRglg",
+      "author": "dingzhengyuan5-design",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dingzhengyuan5-design"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "50baa2a6ec4c",
+      "board": "main",
+      "name": "IsIPOK",
+      "intro": "多源交叉排查真假住宅 IP 与服务器信誉的在线工具，把多家 IP 归属库、BGP 上游机房占比、跨区广播声明、PTR 反向解析与 15 源公开黑名单摊在一页，支持一次对比 20 个 IP、全球测速与截图前一键隐藏 IP，不保存查询记录；零依赖 Node.js 命令行版已开源",
+      "introMarkdown": "多源交叉排查真假住宅 IP 与服务器信誉的在线工具，把多家 IP 归属库、BGP 上游机房占比、跨区广播声明、PTR 反向解析与 15 源公开黑名单摊在一页，支持一次对比 20 个 IP、全球测速与截图前一键隐藏 IP，不保存查询记录；零依赖 Node.js 命令行版已开源 - [开源 CLI](https://github.com/RogueAI2077/isipok)",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://isipok.com",
+      "author": "RogueAI2077",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/RogueAI2077"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "fa40abf30814",
       "board": "main",
