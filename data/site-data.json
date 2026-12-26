@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-26T23:11:49.347Z",
-    "statsSyncedAt": "2026-12-26T23:11:49.347Z",
-    "upstreamSha": "76ba6f41458b8dc3f7653ce5c9be7aa9b39a5ec9",
+    "contentSyncedAt": "2026-12-26T23:36:47.130Z",
+    "statsSyncedAt": "2026-12-26T23:36:47.130Z",
+    "upstreamSha": "787240eaf14fad0c7073dde153689bd38ae219df",
     "counts": {
       "main": 1375,
       "game": 275,
-      "programmer": 614,
-      "total": 2264
+      "programmer": 618,
+      "total": 2268
     }
   },
   "main": [
@@ -31086,6 +31086,82 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "bbf1634e9cf5",
+      "board": "programmer",
+      "name": "AgentTraceLab",
+      "intro": "零依赖 Node.js 24 AI Agent 可观测性基准与故障复现工具，复现死循环重复扣款、提示注入等 5 类静默生产故障，内置 Sentry gen_ai.* / OpenTelemetry OTLP 追踪导出与 5 套确定性运行时护栏，MIT 开源免费",
+      "introMarkdown": "零依赖 Node.js 24 AI Agent 可观测性基准与故障复现工具，复现死循环重复扣款、提示注入等 5 类静默生产故障，内置 Sentry `gen_ai.*` / OpenTelemetry OTLP 追踪导出与 5 套确定性运行时护栏，MIT 开源免费 - [开源仓库](https://github.com/Maffiay/agent-tracelab)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://maffiay.github.io/agent-tracelab/",
+      "author": "Maffiay",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Maffiay"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "bf3cb77b2767",
+      "board": "programmer",
+      "name": "MetricGuard",
+      "intro": "零依赖离线可观测性 FinOps 静态检查 CLI（v1.1.0），在 PR 合入前扫描 OpenTelemetry、Prometheus、Datadog、CloudWatch 与 Sentry 的 16 类高基数标签爆炸隐患并估算月度账单冲击，支持 SARIF 输出，MIT 开源",
+      "introMarkdown": "零依赖离线可观测性 FinOps 静态检查 CLI（v1.1.0），在 PR 合入前扫描 OpenTelemetry、Prometheus、Datadog、CloudWatch 与 Sentry 的 16 类高基数标签爆炸隐患并估算月度账单冲击，支持 SARIF 输出，MIT 开源",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://github.com/Maffiay/metricguard",
+      "author": "Maffiay",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Maffiay"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "38e45113e131",
+      "board": "programmer",
+      "name": "BackupGrid",
+      "intro": "零外部依赖、单容器自托管多厂商备份审计看板（Node 24 + 原生 SQLite），内置 SMTP 端口解析 Veeam、Proxmox、群晖、TrueNAS、Restic、Borg 与 pg_dump 备份邮件，专抓退出码为 0 却体积骤降的静默坏备份，MIT 开源",
+      "introMarkdown": "零外部依赖、单容器自托管多厂商备份审计看板（Node 24 + 原生 SQLite），内置 SMTP 端口解析 Veeam、Proxmox、群晖、TrueNAS、Restic、Borg 与 `pg_dump` 备份邮件，专抓退出码为 0 却体积骤降的静默坏备份，MIT 开源",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://github.com/Maffiay/backupgrid",
+      "author": "Maffiay",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Maffiay"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2610cabf4b3d",
+      "board": "programmer",
+      "name": "ChronoLedger",
+      "intro": "100% 本地离线、零后台守护进程的 VS Code / Cursor / Windsurf 编码工时与 Git 分支可计费工时单插件，按 MIT 开源免费提供 .vsix 安装包",
+      "introMarkdown": "100% 本地离线、零后台守护进程的 VS Code / Cursor / Windsurf 编码工时与 Git 分支可计费工时单插件，按 MIT 开源免费提供 `.vsix` 安装包",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://github.com/Maffiay/chronoledger-vscode",
+      "author": "Maffiay",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Maffiay"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "fa48b799741c",
       "board": "programmer",
