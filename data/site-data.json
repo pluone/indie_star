@@ -1,16 +1,73 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-27T00:56:58.624Z",
-    "statsSyncedAt": "2026-12-27T00:56:58.624Z",
-    "upstreamSha": "f6b94863c11c470991ef9c17108f8e623dcf2c22",
+    "contentSyncedAt": "2026-12-27T02:16:51.774Z",
+    "statsSyncedAt": "2026-12-27T02:16:51.774Z",
+    "upstreamSha": "2bc47f6ed9563df216882044b6c098185fa24a6f",
     "counts": {
-      "main": 1379,
+      "main": 1383,
       "game": 275,
       "programmer": 618,
-      "total": 2272
+      "total": 2276
     }
   },
   "main": [
+    {
+      "slug": "12b27f173df4",
+      "board": "main",
+      "name": "漫译 Manyi",
+      "intro": "日文漫画翻译工具，上传图片就能翻成简体或繁体中文，自动去字、嵌字，翻得不顺的地方可以直接在网页上改。试一页免注册，注册后每周免费 20 页，专业版每月 US$8",
+      "introMarkdown": "日文漫画翻译工具，上传图片就能翻成简体或繁体中文，自动去字、嵌字，翻得不顺的地方可以直接在网页上改。试一页免注册，注册后每周免费 20 页，专业版每月 US$8",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://manyi.ai",
+      "author": "Yen-Chieh Chen",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yenchieh"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "eda440e9b683",
+      "board": "main",
+      "name": "Easy Seal 电子印章与 PDF 盖章工坊",
+      "intro": "浏览器本地离线电子印章制作与 PDF 骑缝章工具，支持 7 语种模板、实拍红章抠图、1:1 毫米 DXF 矢量导出与 MCP 接入，免登录、文件绝不上传服务器，核心代码 MIT 开源",
+      "introMarkdown": "浏览器本地离线电子印章制作与 PDF 骑缝章工具，支持 7 语种模板、实拍红章抠图、1:1 毫米 DXF 矢量导出与 MCP 接入，免登录、文件绝不上传服务器，核心代码 MIT 开源 - [开源仓库](https://github.com/youyinian288/easy-seal-opensource)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://seal.oncebench.com/",
+      "author": "youyinian288",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/youyinian288"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6e245ae84968",
+      "board": "main",
+      "name": "EasySeal（电子公章大师 iOS / iPad / Mac）",
+      "intro": "纯本地离线运行的原生电子印章与 PDF 签章 App，支持拍照抠取实体印章、多页骑缝章与 Apple Pencil 手写签名，核心代码 GPL-3.0 开源可审计",
+      "introMarkdown": "纯本地离线运行的原生电子印章与 PDF 签章 App，支持拍照抠取实体印章、多页骑缝章与 Apple Pencil 手写签名，核心代码 GPL-3.0 开源可审计 - [开源仓库](https://github.com/youyinian288/EasySeal-ios-opensource)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://apps.apple.com/cn/app/id1539241240",
+      "author": "youyinian288",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/youyinian288"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "d9e9511535df",
       "board": "main",
@@ -195,6 +252,20 @@
       "status": "live",
       "date": "2026-12-27",
       "url": "https://github.com/ymh3077158041-bot/shop-order-check",
+      "author": "ymh3077158041-bot",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d002c279647f",
+      "board": "main",
+      "name": "山海会场",
+      "intro": "可离线使用的免费活动大屏。单屏全屏时，迎宾、倒计时、随机点名和谢幕用数字键切换。投影只显示舞台，操作台可标记缺席、补选并导出记录。自带 12 人彩排，正式名单单独管理",
+      "introMarkdown": "可离线使用的免费活动大屏。单屏全屏时，迎宾、倒计时、随机点名和谢幕用数字键切换。投影只显示舞台，操作台可标记缺席、补选并导出记录。自带 12 人彩排，正式名单单独管理 - [更多介绍](https://github.com/ymh3077158041-bot/stage-desk)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://ymh3077158041-bot.github.io/stage-desk/",
       "author": "ymh3077158041-bot",
       "authorLinks": [],
       "likes": 0,
