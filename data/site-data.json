@@ -1,16 +1,125 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-27T18:07:00.652Z",
-    "statsSyncedAt": "2026-12-27T18:07:00.652Z",
-    "upstreamSha": "684867b9dac059716fce98ba953365bc7a5723a6",
+    "contentSyncedAt": "2026-12-27T20:07:09.137Z",
+    "statsSyncedAt": "2026-12-27T20:07:09.137Z",
+    "upstreamSha": "940bc6a836136029a768ee2264f797980a627601",
     "counts": {
-      "main": 1371,
+      "main": 1377,
       "game": 282,
       "programmer": 630,
-      "total": 2283
+      "total": 2289
     }
   },
   "main": [
+    {
+      "slug": "67c0cb392f8c",
+      "board": "main",
+      "name": "小店每日收支与月结",
+      "intro": "在无宏 Excel 中区分顾客退款和进货退款，按日期、项目和渠道汇总，空白版和模拟版共 4.90 元",
+      "introMarkdown": "在无宏 Excel 中区分顾客退款和进货退款，按日期、项目和渠道汇总，空白版和模拟版共 4.90 元 - [免费试算](https://grid-and-dial-studio.quartzember1024.chatgpt.site/#cashbook)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://zhuankuai.com/o/bread/uiPVjCHA",
+      "author": "方格与刻度",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ZoeWang1024"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ac997fa0f0b9",
+      "board": "main",
+      "name": "离线对账台",
+      "intro": "按单号定位漏单、重单和互相抵消的差额，网页免费核对，可导出 Excel 的离线版 9.90 元",
+      "introMarkdown": "按单号定位漏单、重单和互相抵消的差额，网页免费核对，可导出 Excel 的离线版 9.90 元 - [试试两笔相抵的 24 元](https://grid-and-dial-studio.quartzember1024.chatgpt.site/530)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://zhuankuai.com/o/bread/ulqTpDfls",
+      "author": "方格与刻度",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ZoeWang1024"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7e031b49c366",
+      "board": "main",
+      "name": "PactLock",
+      "intro": "免费开源的应用锁。你在电脑上锁住游戏，朋友用手机就能同意或拒绝解锁。支持 Windows、macOS 和 Android，可以先试配对，不用真锁程序",
+      "introMarkdown": "免费开源的应用锁。你在电脑上锁住游戏，朋友用手机就能同意或拒绝解锁。支持 Windows、macOS 和 Android，可以先试配对，不用真锁程序 - [开源仓库](https://github.com/Sloan-Yang/PactLock)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://sloan-yang.com/application/PactLock",
+      "author": "Sloan Yang",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Sloan-Yang"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e561a3cd400e",
+      "board": "main",
+      "name": "小事存根",
+      "intro": "插画小票生成器，给朋友、家人、搭档或自己写一句话，按下打印机的红按钮就能免费保存成图片",
+      "introMarkdown": "插画小票生成器，给朋友、家人、搭档或自己写一句话，按下打印机的红按钮就能免费保存成图片",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://vanilla99.github.io/little-receipt/",
+      "author": "Vanilla99",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Vanilla99"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "fa108ac84fbd",
+      "board": "main",
+      "name": "上场",
+      "intro": "年会颁奖视频制作工具，导入 Excel 名单和照片，在电脑浏览器里生成横屏视频，姓名相同也能按照片文件名配对",
+      "introMarkdown": "年会颁奖视频制作工具，导入 Excel 名单和照片，在电脑浏览器里生成横屏视频，姓名相同也能按照片文件名配对",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://vanilla99.github.io/cut/awards/",
+      "author": "Vanilla99",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Vanilla99"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5407194b52af",
+      "board": "main",
+      "name": "青图",
+      "intro": "Mac 本地 CAD 看图工具，隐藏不需要的图层，捕捉端点量尺寸，把选区和测量标记一起导出 PDF，图纸不用上传。仅支持 Apple 芯片、macOS 15 及以上，单机激活 19.90 元。应用暂未公证，请先确认能启动至激活窗口再购买",
+      "introMarkdown": "Mac 本地 CAD 看图工具，隐藏不需要的图层，捕捉端点量尺寸，把选区和测量标记一起导出 PDF，图纸不用上传。仅支持 Apple 芯片、macOS 15 及以上，单机激活 19.90 元。应用暂未公证，请先确认能启动至激活窗口再购买 - [下载与使用说明](https://github.com/clj53214-sketch/QingTu-Mac-Releases/releases/tag/v0.1.2)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://zhuankuai.com/o/bread/u1OJYVqpL",
+      "author": "clj53214-sketch",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "7c7d4ed4ed2f",
       "board": "main",
