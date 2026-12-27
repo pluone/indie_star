@@ -1,16 +1,30 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-27T07:07:19.220Z",
-    "statsSyncedAt": "2026-12-27T07:07:19.220Z",
-    "upstreamSha": "3f41c484cc99e28742dac63466853c685c726156",
+    "contentSyncedAt": "2026-12-27T07:47:06.448Z",
+    "statsSyncedAt": "2026-12-27T07:47:06.448Z",
+    "upstreamSha": "a8be8d72f13bc6aab2c679f76026566b182b3bd8",
     "counts": {
-      "main": 1367,
-      "game": 278,
+      "main": 1368,
+      "game": 280,
       "programmer": 619,
-      "total": 2264
+      "total": 2267
     }
   },
   "main": [
+    {
+      "slug": "27f33bf5ed49",
+      "board": "main",
+      "name": "Aisle Hours",
+      "intro": "澳洲超市假期营业时间查询，输入邮编或城区可查五个州共 20 家 Woolworths 的跨年安排，来源有冲突时标出待确认的门店",
+      "introMarkdown": "澳洲超市假期营业时间查询，输入邮编或城区可查五个州共 20 家 Woolworths 的跨年安排，来源有冲突时标出待确认的门店",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://aislehours.jimyu925.com/",
+      "author": "WalkeYu",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "4eb167dd37ce",
       "board": "main",
@@ -25758,6 +25772,34 @@
     }
   ],
   "game": [
+    {
+      "slug": "e2e9b5e4c945",
+      "board": "game",
+      "name": "Channel 90",
+      "intro": "英文美剧问答游戏，根据职业线索猜 90 年代情景喜剧，两轮共 20 题，可只重做错题，另有三道看剧名猜职业的独立小测",
+      "introMarkdown": "英文美剧问答游戏，根据职业线索猜 90 年代情景喜剧，两轮共 20 题，可只重做错题，另有三道看剧名猜职业的独立小测",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://sitcomjobs.jimyu925.com/",
+      "author": "WalkeYu",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "eb01fb24548c",
+      "board": "game",
+      "name": "Tes Reaksi",
+      "intro": "印尼语反应小游戏，看到箭头才按，遇到叉号别按，计满五次后看中位用时，抢按和按错分开统计",
+      "introMarkdown": "印尼语反应小游戏，看到箭头才按，遇到叉号别按，计满五次后看中位用时，抢按和按错分开统计",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://lajurkota.jimyu925.com/tes-reaksi",
+      "author": "WalkeYu",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "596a6b18e3a2",
       "board": "game",
