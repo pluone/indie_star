@@ -1,16 +1,115 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-27T07:47:06.448Z",
-    "statsSyncedAt": "2026-12-27T07:47:06.448Z",
-    "upstreamSha": "a8be8d72f13bc6aab2c679f76026566b182b3bd8",
+    "contentSyncedAt": "2026-12-27T10:07:15.572Z",
+    "statsSyncedAt": "2026-12-27T10:07:15.572Z",
+    "upstreamSha": "607efd3c8262b532f618785b58e47190d9f5f3e1",
     "counts": {
-      "main": 1368,
+      "main": 1375,
       "game": 280,
       "programmer": 619,
-      "total": 2267
+      "total": 2274
     }
   },
   "main": [
+    {
+      "slug": "20e75249e9b9",
+      "board": "main",
+      "name": "懒得记账 Landeji",
+      "intro": "免费 AI 记账工具，语音或文字说一句话可生成多笔待确认账目，支持账单截图、家庭账本、项目开支、垫付报销及周期记账，确认后才入账，网页可免登录体验文字记账，支持安卓 APK 和微信小程序",
+      "introMarkdown": "免费 AI 记账工具，语音或文字说一句话可生成多笔待确认账目，支持账单截图、家庭账本、项目开支、垫付报销及周期记账，确认后才入账，网页可免登录体验文字记账，支持安卓 APK 和微信小程序",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://www.landeji.com.cn/",
+      "author": "bsou911",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e726972b6bbb",
+      "board": "main",
+      "name": "Mochi Hoppe Maker",
+      "intro": "照片动图制作工具，涂选局部后拖动、松手即可录制回弹 GIF，浏览器本地处理，免费免注册",
+      "introMarkdown": "照片动图制作工具，涂选局部后拖动、松手即可录制回弹 GIF，浏览器本地处理，免费免注册 - [画笔与循环录制指南](https://mochihoppemaker.xyz/guide)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://mochihoppemaker.xyz/",
+      "author": "Sherrytang-AI",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "64aab0fb4aaa",
+      "board": "main",
+      "name": "华州驾考 · Washington Permit Prep",
+      "intro": "在美国华盛顿州考驾照笔试的人，用手机就能做中英双语练习题，简体、繁體、English 和中英对照随时切换；每道题答完显示答案、每个错项为什么错和华州驾驶手册页码，另有「和国内开车习惯不同」专项和 40 题模拟考；免注册，200 道题免费，完整 831 道 $3.99 一次买断",
+      "introMarkdown": "在美国华盛顿州考驾照笔试的人，用手机就能做中英双语练习题，简体、繁體、English 和中英对照随时切换；每道题答完显示答案、每个错项为什么错和华州驾驶手册页码，另有「和国内开车习惯不同」专项和 40 题模拟考；免注册，200 道题免费，完整 831 道 $3.99 一次买断",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://963239327.github.io/wa-permit-prep/?ref=1c7",
+      "author": "CraftLeaf & Stardust Studio",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/963239327"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5d8c125869ab",
+      "board": "main",
+      "name": "图序 · 图纸交付核对台",
+      "intro": "发图前从 Excel 粘贴清单，按文件名核对漏图、重号和修订版次，导出改名副本 ZIP 与交付清册，免登录，图纸留在本机，每批 10 份免费",
+      "introMarkdown": "发图前从 Excel 粘贴清单，按文件名核对漏图、重号和修订版次，导出改名副本 ZIP 与交付清册，免登录，图纸留在本机，每批 10 份免费",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://cosmic-memoir-zh65.here.now/?via=indie",
+      "author": "图序工坊",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "214efe9dd031",
+      "board": "main",
+      "name": "复核排班台 PaymentIntegrity",
+      "intro": "给定工时和复核名额，对比按风险排序与按预估净值选单的两份清单，可用内置合成样例或导入 ClaimForge 评分表，在浏览器本地计算并导出 CSV",
+      "introMarkdown": "给定工时和复核名额，对比按风险排序与按预估净值选单的两份清单，可用内置合成样例或导入 ClaimForge 评分表，在浏览器本地计算并导出 CSV - [更多介绍](https://github.com/shengtenghou4-star/payment-integrity/blob/main/CLAIMFORGE.md)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://shengtenghou4-star.github.io/payment-integrity/",
+      "author": "Shengteng Hou",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shengtenghou4-star"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2e754cb373c7",
+      "board": "main",
+      "name": "DirDeck",
+      "intro": "新一代 Mac 文件管理器，四栏挑文件、搜外接盘、改压缩包、合并 PDF 等 24 项能力开箱即用，无需另装插件，官网版 2.5 预览还支持自定义插件",
+      "introMarkdown": "新一代 Mac 文件管理器，四栏挑文件、搜外接盘、改压缩包、合并 PDF 等 24 项能力开箱即用，无需另装插件，官网版 2.5 预览还支持自定义插件 - [更多介绍](https://github.com/fuxiaoai/dirdeck-community)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://dirdeck.com/",
+      "author": "fuxiaoai",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/fuxiaoai"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "27f33bf5ed49",
       "board": "main",
@@ -11351,6 +11450,29 @@
       "status": "live",
       "date": "2026-12-05",
       "url": "https://lowpower.me/projects/input-journal/",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a77d9d7c1200",
+      "board": "main",
+      "name": "蓝天工具箱",
+      "intro": "Mac 工具与服务页，集中介绍小米许愿棒、浩宇和内测中的印记，并附上松鼠截图 F6、气球待办",
+      "introMarkdown": "Mac 工具与服务页，集中介绍小米许愿棒、浩宇和内测中的印记，并附上松鼠截图 F6、气球待办",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://lowpower.me/tools/",
       "author": "蓝天 BlueSky",
       "authorLinks": [
         {
