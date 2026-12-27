@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-27T22:06:48.750Z",
-    "statsSyncedAt": "2026-12-27T22:06:48.750Z",
-    "upstreamSha": "c142c006321ea8206a967c639cd40515a8609a75",
+    "contentSyncedAt": "2026-12-27T23:51:19.184Z",
+    "statsSyncedAt": "2026-12-27T23:51:19.184Z",
+    "upstreamSha": "11e3e230595780618460069bded2f8a607d4cf55",
     "counts": {
       "main": 1378,
       "game": 282,
-      "programmer": 630,
-      "total": 2290
+      "programmer": 631,
+      "total": 2291
     }
   },
   "main": [
@@ -31161,6 +31161,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "c7ca4fe929f9",
+      "board": "programmer",
+      "name": "TranscriptFeed",
+      "intro": "YouTube 字幕与视频数据 API，支持 REST 与 9 个只读工具的 Streamable HTTP MCP，返回 JSON、Markdown、SRT、纯文本与章节感知 RAG 分块；提供 90 天 100 积分免卡试用，正式包为永不过期按量积分（$10/5K 至 $450/500K，实时 $0.90–$2.00/1K、缓存 0.5 积分、确认错误与直连 RSS 为 0 积分）",
+      "introMarkdown": "YouTube 字幕与视频数据 API，支持 REST 与 9 个只读工具的 Streamable HTTP MCP，返回 JSON、Markdown、SRT、纯文本与章节感知 RAG 分块；提供 90 天 100 积分免卡试用，正式包为永不过期按量积分（`$10/5K` 至 `$450/500K`，实时 `$0.90–$2.00/1K`、缓存 `0.5` 积分、确认错误与直连 RSS 为 `0` 积分） - [接口文档](https://transcriptfeed.com/docs)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://transcriptfeed.com",
+      "author": "TranscriptFeed",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/transcriptfeed"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "f27c40f425a6",
       "board": "programmer",
