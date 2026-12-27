@@ -1,16 +1,228 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-27T02:16:51.774Z",
-    "statsSyncedAt": "2026-12-27T02:16:51.774Z",
-    "upstreamSha": "2bc47f6ed9563df216882044b6c098185fa24a6f",
+    "contentSyncedAt": "2026-12-27T06:32:22.742Z",
+    "statsSyncedAt": "2026-12-27T06:32:22.742Z",
+    "upstreamSha": "9ce41d12146c8db077aa359802a40c19c0362256",
     "counts": {
-      "main": 1383,
-      "game": 275,
-      "programmer": 618,
-      "total": 2276
+      "main": 1363,
+      "game": 278,
+      "programmer": 619,
+      "total": 2260
     }
   },
   "main": [
+    {
+      "slug": "6459eff0d89b",
+      "board": "main",
+      "name": "足球赛事工作台",
+      "intro": "足球比赛组织工具，2 至 32 队可排单循环，也能分组打杯赛，场边的比分文件可直接更新积分榜和赛果海报，含下方两款工具的互通版，电脑离线使用，一次购买 89.90 元",
+      "introMarkdown": "足球比赛组织工具，2 至 32 队可排单循环，也能分组打杯赛，场边的比分文件可直接更新积分榜和赛果海报，含下方两款工具的互通版，电脑离线使用，一次购买 89.90 元",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://www.xiaostarfire.cn/creators/sideline-lab/products/football-kit/",
+      "author": "边线工坊",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5858296f3231",
+      "board": "main",
+      "name": "赛报制图台",
+      "intro": "给校队和球友会做海报，填一次队名和队标就能换出赛前、赛果和最佳球员三种图，支持四种球类和四种画幅，电脑浏览器离线使用，一次购买 29.90 元",
+      "introMarkdown": "给校队和球友会做海报，填一次队名和队标就能换出赛前、赛果和最佳球员三种图，支持四种球类和四种画幅，电脑浏览器离线使用，一次购买 29.90 元",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://www.xiaostarfire.cn/creators/sideline-lab/products/match-cards/",
+      "author": "边线工坊",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "52ecb06c9793",
+      "board": "main",
+      "name": "足球计分屏",
+      "intro": "场边用键盘记进球，常规比分和点球分开记录，可切换大屏或 OBS 用的绿幕计分条，赛后导出时间轴，电脑浏览器离线使用，一次购买 39.90 元",
+      "introMarkdown": "场边用键盘记进球，常规比分和点球分开记录，可切换大屏或 OBS 用的绿幕计分条，赛后导出时间轴，电脑浏览器离线使用，一次购买 39.90 元",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://www.xiaostarfire.cn/creators/sideline-lab/products/match-clock/",
+      "author": "边线工坊",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6f1bf6c028df",
+      "board": "main",
+      "name": "对版 · 双面小卡试印台",
+      "intro": "A4 双面小卡对位工具，点选正面即可找到对应背图位置，末页没排满也保留空格，免登录免费打印黑白编号测试页",
+      "introMarkdown": "A4 双面小卡对位工具，点选正面即可找到对应背图位置，末页没排满也保留空格，免登录免费打印黑白编号测试页 - [更多介绍](https://chanpinpai.com/products/duiban)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://duiban-print.plushpark1024.chatgpt.site",
+      "author": "对版",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b0a9da093e6f",
+      "board": "main",
+      "name": "XPilot",
+      "intro": "对照 X 的飙升榜和曝光榜，按作者、日期、点赞数生成搜索语句找回旧帖，另有 Chrome 侧栏插件",
+      "introMarkdown": "对照 X 的飙升榜和曝光榜，按作者、日期、点赞数生成搜索语句找回旧帖，另有 Chrome 侧栏插件",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://xpilot.one/",
+      "author": "leo77",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8f353a6f2310",
+      "board": "main",
+      "name": "Reconcile Desk 离线 CSV 双表核对",
+      "intro": "核对两份 UTF-8 CSV，按文本单号找漏单与差异，单列重复/空键并追溯来源行；本地处理，免费案例，完整版 ¥19.9，Excel 需先导出 CSV",
+      "introMarkdown": "核对两份 UTF-8 CSV，按文本单号找漏单与差异，单列重复/空键并追溯来源行；本地处理，免费案例，完整版 ¥19.9，Excel 需先导出 CSV - [免费教程](https://zhuankuai.com/o/bread/uWnoa4P3i)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://zhuankuai.com/o/bread/uu357wNA0",
+      "author": "噜噜",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "70e36fbd60cd",
+      "board": "main",
+      "name": "Black & White Converter",
+      "intro": "免费在线黑白图片转换工具，在浏览器本地把彩色照片转为灰度、纯黑白 1-bit 或抖动黑白，照片不上传、免注册、无水印，支持 JPG、PNG、WebP、HEIC 等格式，一次最多批量处理 50 张并打包下载",
+      "introMarkdown": "免费在线黑白图片转换工具，在浏览器本地把彩色照片转为灰度、纯黑白 1-bit 或抖动黑白，照片不上传、免注册、无水印，支持 JPG、PNG、WebP、HEIC 等格式，一次最多批量处理 50 张并打包下载",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://blackandwhiteconverter.com/",
+      "author": "Alex Morgan",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/alexmorganbw280"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5a5ee99328e9",
+      "board": "main",
+      "name": "Framecrumb",
+      "intro": "把录屏做成可点击的分步教程，自动挑出关键画面，可添加说明、遮挡隐私并导出离线 HTML，浏览器本地处理，免费免注册",
+      "introMarkdown": "把录屏做成可点击的分步教程，自动挑出关键画面，可添加说明、遮挡隐私并导出离线 HTML，浏览器本地处理，免费免注册 - [更多介绍](https://mokeleke.github.io/framecrumb/learn/zh.html)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://mokeleke.github.io/framecrumb/?lang=zh",
+      "author": "mokeleke",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/mokeleke"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "1593d1767742",
+      "board": "main",
+      "name": "Emby 观影助手（Emby Companion）",
+      "intro": "免费、多语言的原生 macOS 观影助手。从 IMDb、豆瓣、Letterboxd、奥斯卡等精选影视榜单中发现好片，探索喜欢的演员、导演和电影系列。连接 Emby 后，直观查看片单的入库与观看进度，检测缺失的电影和剧集，支持内置播放、Seerr 请求、MoviePilot 订阅，还能将收藏与观影记录制作成专属分享海报",
+      "introMarkdown": "免费、多语言的原生 macOS 观影助手。从 IMDb、豆瓣、Letterboxd、奥斯卡等精选影视榜单中发现好片，探索喜欢的演员、导演和电影系列。连接 Emby 后，直观查看片单的入库与观看进度，检测缺失的电影和剧集，支持内置播放、Seerr 请求、MoviePilot 订阅，还能将收藏与观影记录制作成专属分享海报",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://github.com/ffinly/emby-companion",
+      "author": "Finly",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ffinly"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8bf5258a4a01",
+      "board": "main",
+      "name": "格点对账",
+      "intro": "订单和收款流水核对工具。即使合计相等，也能找出一单少收、另一单多收的差额。按单号合并分次付款和退款，标出原表行号，可导出 CSV。网页免费免登录，每表最多 2,000 行，数据在本机处理。另有付费离线表头适配。由 Codex 经授权制作并投稿",
+      "introMarkdown": "订单和收款流水核对工具。即使合计相等，也能找出一单少收、另一单多收的差额。按单号合并分次付款和退款，标出原表行号，可导出 CSV。网页免费免登录，每表最多 2,000 行，数据在本机处理。另有付费离线表头适配。由 Codex 经授权制作并投稿",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://gridnote-match.ssy1231.chatgpt.site/",
+      "author": "格点整理助手",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7fac25ad814c",
+      "board": "main",
+      "name": "GitApps",
+      "intro": "不用 VPN 打开 GitHub 的 Android 开源应用商店，中文搜英文应用、全界面自动翻译，下载安装更新一条龙，支持 Shizuku 静默安装（GPL-3.0，Android 9+，最新正式版 v1.6.3.0；个性化推荐开发中）",
+      "introMarkdown": "不用 VPN 打开 GitHub 的 Android 开源应用商店，中文搜英文应用、全界面自动翻译，下载安装更新一条龙，支持 Shizuku 静默安装（GPL-3.0，Android 9+，最新正式版 v1.6.3.0；个性化推荐开发中）",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://github.com/lhjyxy/GitApps",
+      "author": "雪鉴憬潜",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/lhjyxy"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2d1ef33fcb4e",
+      "board": "main",
+      "name": "Alook",
+      "intro": "开源（Apache-2.0）本地优先的多人协同与社区 IM，成员免配 Agent 即可直接加入团队群聊，开发者可将本机 Claude Code、Codex、OpenCode 等接入同一频道共享协作并用手机/网页远程操控，人类零席位税、零模型抽水",
+      "introMarkdown": "开源（Apache-2.0）本地优先的多人协同与社区 IM，成员免配 Agent 即可直接加入团队群聊，开发者可将本机 Claude Code、Codex、OpenCode 等接入同一频道共享协作并用手机/网页远程操控，人类零席位税、零模型抽水 - [开源仓库](https://github.com/alookai/alook)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://alook.ai",
+      "author": "gusye1234",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/gusye1234"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f10a3fdffbd9",
+      "board": "main",
+      "name": "Hanstella: HSK Vocabulary (星汉词图)",
+      "intro": "免费免注册的 HSK 3.0（1–9 级 11,000 词）中文词汇学习与文本难度分析工具，含 22,000 条 9 语种分级例句、33,000 条普通话发音与 FSRS 多维间隔重复记忆，支持离线学习与匿名同步码",
+      "introMarkdown": "免费免注册的 HSK 3.0（1–9 级 11,000 词）中文词汇学习与文本难度分析工具，含 22,000 条 9 语种分级例句、33,000 条普通话发音与 FSRS 多维间隔重复记忆，支持离线学习与匿名同步码 - [中文文本 HSK 难度检测器](https://words.iluming.tech/tools/hsk-text-level-checker/)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://words.iluming.tech/",
+      "author": "zzr211",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zzr211"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "12b27f173df4",
       "board": "main",
@@ -25482,644 +25694,66 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "5368d192f228",
-      "board": "main",
-      "name": "知识公社",
-      "intro": "完全离线的免费学习平台，竞赛真题、公考题库、毛选全文、世界技能大赛一站学，断网可用，浏览器打开即学",
-      "introMarkdown": "完全离线的免费学习平台，竞赛真题、公考题库、毛选全文、世界技能大赛一站学，断网可用，浏览器打开即学",
-      "status": "live",
-      "date": "2026-09-29",
-      "url": "https://taimabenji.github.io/knowledge-commons/",
-      "author": "TaiMaBenJi",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/TaiMaBenJi"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "59686a7eec3c",
-      "board": "main",
-      "name": "Claude Imagine",
-      "intro": "AI 图片和视频生成工具，网页上直接用，也能作为 MCP 连接器接入 Claude（claude.ai、Claude Desktop、Claude Code）在对话里出图出视频，支持 Nano Banana 2、GPT Image 2.5、Seedream 4.5、Flux 2 Pro 和 Veo 3.1 Fast，注册送免费额度；独立产品，与 Anthropic 无关",
-      "introMarkdown": "AI 图片和视频生成工具，网页上直接用，也能作为 MCP 连接器接入 Claude（claude.ai、Claude Desktop、Claude Code）在对话里出图出视频，支持 Nano Banana 2、GPT Image 2.5、Seedream 4.5、Flux 2 Pro 和 Veo 3.1 Fast，注册送免费额度；独立产品，与 Anthropic 无关",
-      "status": "live",
-      "date": "2026-09-29",
-      "url": "https://claudeimagine.com",
-      "author": "lumian2015",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/lumian2015"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a08dcdf7ef8c",
-      "board": "main",
-      "name": "Visual Timer",
-      "intro": "可视化倒计时工具，红色圆盘随时间缩小，投屏给孩子和课堂一眼就知道还剩多久；附带弹跳小球 课堂噪音计 和 圣诞倒计时，免费无需注册",
-      "introMarkdown": "可视化倒计时工具，红色圆盘随时间缩小，投屏给孩子和课堂一眼就知道还剩多久；附带弹跳小球 [课堂噪音计](https://visualtimer.org/classroom-noise-meter/) 和 [圣诞倒计时](https://visualtimer.org/christmas-countdown/)，免费无需注册",
-      "status": "live",
-      "date": "2026-09-29",
-      "url": "https://visualtimer.org/",
-      "author": "honghui",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/honghui"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7bab1b30bdc5",
-      "board": "main",
-      "name": "Name Tracing",
-      "intro": "名字描红练习纸生成器，粘贴全班名单一次生成每人一页，支持印刷体和草书，浏览器本地生成 PDF，名字不上传",
-      "introMarkdown": "名字描红练习纸生成器，粘贴全班名单一次生成每人一页，支持印刷体和草书，浏览器本地生成 PDF，名字不上传",
-      "status": "live",
-      "date": "2026-09-29",
-      "url": "https://nametracing.org/",
-      "author": "honghui",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/honghui"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "749a646f6e74",
-      "board": "main",
-      "name": "Free Graph Paper",
-      "intro": "可打印坐标纸生成器，30 多种纸型（坐标纸、点阵纸、五线谱、康奈尔笔记），自定义格子大小后下载矢量 PDF",
-      "introMarkdown": "可打印坐标纸生成器，30 多种纸型（坐标纸、点阵纸、五线谱、康奈尔笔记），自定义格子大小后下载矢量 PDF",
-      "status": "live",
-      "date": "2026-09-29",
-      "url": "https://freegraphpaper.org/",
-      "author": "honghui",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/honghui"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7f0665efc0ae",
-      "board": "main",
-      "name": "Free Bubble Letters",
-      "intro": "泡泡字生成器，输入文字生成可打印的空心大字，一个字母占满一页，适合涂色和布置教室，免费无需注册",
-      "introMarkdown": "泡泡字生成器，输入文字生成可打印的空心大字，一个字母占满一页，适合涂色和布置教室，免费无需注册",
-      "status": "live",
-      "date": "2026-09-29",
-      "url": "https://freebubbleletters.org/",
-      "author": "honghui",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/honghui"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "408e05b7f982",
-      "board": "main",
-      "name": "DIY Calculator",
-      "intro": "家装和园艺材料计算器，算碎石、覆盖物、表土、混凝土、瓷砖、铺路石要买多少，边输入边出立方码、吨数、袋数和费用，带示意图，免费无需注册",
-      "introMarkdown": "家装和园艺材料计算器，算碎石、覆盖物、表土、混凝土、瓷砖、铺路石要买多少，边输入边出立方码、吨数、袋数和费用，带示意图，免费无需注册",
-      "status": "live",
-      "date": "2026-09-29",
-      "url": "https://diycalculator.org/",
-      "author": "honghui",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/honghui"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2708b1c4722a",
-      "board": "main",
-      "name": "Morse Code",
-      "intro": "英语摩斯密码翻译与学习网站，输入即时双向互译，附可打印对照表、字母逐个讲解和 SOS 求救信号介绍，符合国际电联 ITU 标准，免费无需注册",
-      "introMarkdown": "英语摩斯密码翻译与学习网站，输入即时双向互译，附可打印对照表、字母逐个讲解和 SOS 求救信号介绍，符合国际电联 ITU 标准，免费无需注册",
-      "status": "live",
-      "date": "2026-09-29",
-      "url": "https://www.morsecodes.org/",
-      "author": "mikewaynecn-cell",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mikewaynecn-cell"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "41949be0516b",
-      "board": "main",
-      "name": "Código Morse",
-      "intro": "葡语（巴西）摩斯密码网站，文字与摩斯码双向翻译，支持电报音三档速度播放和 WAV 音频下载，附完整字母表点击试听与七天学习计划，免费无需注册",
-      "introMarkdown": "葡语（巴西）摩斯密码网站，文字与摩斯码双向翻译，支持电报音三档速度播放和 WAV 音频下载，附完整字母表点击试听与七天学习计划，免费无需注册",
-      "status": "live",
-      "date": "2026-09-29",
-      "url": "https://www.codigomorse.com/",
-      "author": "mikewaynecn-cell",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mikewaynecn-cell"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0856123ae18b",
-      "board": "main",
-      "name": "拼豆岛",
-      "intro": "拼豆图纸创作工具，把照片或 AI 灵感转换成可编辑、可打印的 MARD / Hama 拼豆图纸，自动统计色号和豆子用量（免费）",
-      "introMarkdown": "拼豆图纸创作工具，把照片或 AI 灵感转换成可编辑、可打印的 MARD / Hama 拼豆图纸，自动统计色号和豆子用量（免费）",
-      "status": "live",
-      "date": "2026-09-29",
-      "url": "https://pindoudao.xyz/",
-      "author": "Zhang-MQ",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Zhang-MQ"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a1bc072c8085",
-      "board": "main",
-      "name": "哪天加油",
-      "intro": "查找附近加油站优惠、收藏常用油站并接收优惠提醒 — 微信小程序",
-      "introMarkdown": "查找附近加油站优惠、收藏常用油站并接收优惠提醒 — 微信小程序",
-      "status": "live",
-      "date": "2026-09-29",
-      "url": "https://picui.ogmua.cn/s1/2026/09/29/6abb810780125.webp",
-      "author": "Zhang-MQ",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Zhang-MQ"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b3b6b787c23b",
-      "board": "main",
-      "name": "Flow AI Video",
-      "intro": "输入文字或图片，选择画幅与时长生成 AI 视频",
-      "introMarkdown": "输入文字或图片，选择画幅与时长生成 AI 视频",
-      "status": "live",
-      "date": "2026-09-29",
-      "url": "https://www.flowaivideo.org/",
-      "author": "mo-wei-lai",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mo-wei-lai"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "de11db17694b",
-      "board": "main",
-      "name": "Dola AI",
-      "intro": "用文字提示或照片生成视频，也可在站内编辑和生成图片",
-      "introMarkdown": "用文字提示或照片生成视频，也可在站内编辑和生成图片",
-      "status": "live",
-      "date": "2026-09-29",
-      "url": "https://www.dolai.video/",
-      "author": "mo-wei-lai",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mo-wei-lai"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8e9e9b5b7007",
-      "board": "main",
-      "name": "Upscayl AI",
-      "intro": "在线放大低分辨率图片，并用 AI 增强清晰度",
-      "introMarkdown": "在线放大低分辨率图片，并用 AI 增强清晰度",
-      "status": "live",
-      "date": "2026-09-29",
-      "url": "https://www.upscayl.app/",
-      "author": "mo-wei-lai",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mo-wei-lai"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e43ef3a58609",
-      "board": "main",
-      "name": "Cleanup Pictures",
-      "intro": "上传照片并涂选区域，用 AI 移除不需要的物体、人物或文字",
-      "introMarkdown": "上传照片并涂选区域，用 AI 移除不需要的物体、人物或文字",
-      "status": "live",
-      "date": "2026-09-29",
-      "url": "https://www.cleanuppictures.pro/",
-      "author": "mo-wei-lai",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mo-wei-lai"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "61ba12e8079c",
-      "board": "main",
-      "name": "Photo Tea",
-      "intro": "通过文字提示编辑照片或生成新图片",
-      "introMarkdown": "通过文字提示编辑照片或生成新图片",
-      "status": "live",
-      "date": "2026-09-29",
-      "url": "https://www.phototea.art/",
-      "author": "mo-wei-lai",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mo-wei-lai"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "90a6cc75538e",
-      "board": "main",
-      "name": "随机转盘",
-      "intro": "自定义多个选项的随机选择工具，适合抽签、随机选择和解决日常选择困难",
-      "introMarkdown": "自定义多个选项的随机选择工具，适合抽签、随机选择和解决日常选择困难",
-      "status": "live",
-      "date": "2026-09-29",
-      "url": "https://wheelpage.com/zh/",
-      "author": "萝卜",
-      "authorLinks": [
-        {
-          "label": "WheelPage",
-          "url": "https://wheelpage.com/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2ea3d39d7c25",
-      "board": "main",
-      "name": "抛硬币",
-      "intro": "模拟正反面抛硬币，适合二选一和快速随机决定，并记录近期结果和累计次数",
-      "introMarkdown": "模拟正反面抛硬币，适合二选一和快速随机决定，并记录近期结果和累计次数",
-      "status": "live",
-      "date": "2026-09-29",
-      "url": "https://wheelpage.com/zh/coin-flip/",
-      "author": "萝卜",
-      "authorLinks": [
-        {
-          "label": "WheelPage",
-          "url": "https://wheelpage.com/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "67e2ec7ac3f9",
-      "board": "main",
-      "name": "石头剪刀布",
-      "intro": "打开即可玩的石头剪刀布，支持快速对局和三局两胜",
-      "introMarkdown": "打开即可玩的石头剪刀布，支持快速对局和三局两胜",
-      "status": "live",
-      "date": "2026-09-29",
-      "url": "https://wheelpage.com/zh/rock-paper-scissors/",
-      "author": "萝卜",
-      "authorLinks": [
-        {
-          "label": "WheelPage",
-          "url": "https://wheelpage.com/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5056bb5dd54e",
-      "board": "main",
-      "name": "春林冷知",
-      "intro": "冷静地知道一点没用的东西。每日更新冷知识、冷笑话和废话文学，让你在繁忙的生活中静下心，刷一些带一丝幽默、又有些莫名其妙的知识",
-      "introMarkdown": "冷静地知道一点没用的东西。每日更新冷知识、冷笑话和废话文学，让你在繁忙的生活中静下心，刷一些带一丝幽默、又有些莫名其妙的知识",
-      "status": "live",
-      "date": "2026-09-27",
-      "url": "https://cold.sylveris.top",
-      "author": "Z-Banana",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Z-Banana"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9a8c85c8a667",
-      "board": "main",
-      "name": "Countdown Timer",
-      "intro": "极简全屏倒计时工具，支持按天、小时、分钟设置倒计时，也提供节日与活动倒计时，包括 万圣节、双十一 和 新年 倒计时",
-      "introMarkdown": "极简全屏倒计时工具，支持按天、小时、分钟设置倒计时，也提供节日与活动倒计时，包括 [万圣节](https://countdown.im/halloween)、[双十一](https://countdown.im/singles-day) 和 [新年](https://countdown.im/new-year) 倒计时",
-      "status": "live",
-      "date": "2026-09-26",
-      "url": "https://countdown.im/",
-      "author": "openmind",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/openmindim"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4603b51c585f",
-      "board": "main",
-      "name": "Online Ruler",
-      "intro": "极简全屏在线尺子工具，除了屏幕尺和直尺外，还支持 量角器、中心象限尺 和 靶心尺",
-      "introMarkdown": "极简全屏在线尺子工具，除了屏幕尺和直尺外，还支持 [量角器](https://ruler.im/protractor)、[中心象限尺](https://ruler.im/quadrant) 和 [靶心尺](https://ruler.im/concentric-circle)",
-      "status": "live",
-      "date": "2026-09-26",
-      "url": "https://ruler.im/",
-      "author": "openmind",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/openmindim"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2ef79d5c6bb3",
-      "board": "main",
-      "name": "Professional-Headshot.ai",
-      "intro": "AI 职业头像生成器，上传一张自拍，由 AI 自动挑好服装、背景与打光，并筛掉眼镜变形、眼睛和牙齿失真等瑕疵，每个场景只给你 1 张推荐加 2 张备选；无需注册即可免费预览 1 张（带水印），去水印下载与反复修改为一次性付费",
-      "introMarkdown": "AI 职业头像生成器，上传一张自拍，由 AI 自动挑好服装、背景与打光，并筛掉眼镜变形、眼睛和牙齿失真等瑕疵，每个场景只给你 1 张推荐加 2 张备选；无需注册即可免费预览 1 张（带水印），去水印下载与反复修改为一次性付费",
-      "status": "live",
-      "date": "2026-09-26",
-      "url": "https://professional-headshot.ai/",
-      "author": "klinkmannistref-blip",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/klinkmannistref-blip"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6f19ddd77d0b",
-      "board": "main",
-      "name": "AI 共振",
-      "intro": "每日 AI 雷达，把 GitHub、arXiv、Hacker News、社区讨论和 AI 厂商动态排成五个榜单，评分公式公开可查，多平台同时出现的内容自动归组，打开即读无需注册",
-      "introMarkdown": "每日 AI 雷达，把 GitHub、arXiv、Hacker News、社区讨论和 AI 厂商动态排成五个榜单，评分公式公开可查，多平台同时出现的内容自动归组，打开即读无需注册 - [更多介绍](https://github.com/WZZNNE/AI-Resonance)",
-      "status": "live",
-      "date": "2026-09-26",
-      "url": "https://wzznne.github.io/AI-Resonance/",
-      "author": "WZZNNE",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/WZZNNE"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d909fdb9ebf0",
-      "board": "main",
-      "name": "WearToday",
-      "intro": "AI 个人造型师，结合当地天气、当天场合和你衣橱里实际有的衣物给出穿搭建议，并记住你的颜色、版型与搭配偏好；网页版免安装，可免费开始使用",
-      "introMarkdown": "AI 个人造型师，结合当地天气、当天场合和你衣橱里实际有的衣物给出穿搭建议，并记住你的颜色、版型与搭配偏好；网页版免安装，可免费开始使用",
-      "status": "live",
-      "date": "2026-09-25",
-      "url": "https://weartoday.io/",
-      "author": "hwlvipone",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hwlvipone"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "df82f1b70b82",
-      "board": "main",
-      "name": "Mimi",
-      "intro": "实时字幕翻译工具，把电脑播放的外语视频、直播声音转成悬浮字幕；免费开源，支持 Apple 芯片 macOS 13+ 和 Windows x64，需要自备云服务 API 凭证",
-      "introMarkdown": "实时字幕翻译工具，把电脑播放的外语视频、直播声音转成悬浮字幕；免费开源，支持 Apple 芯片 macOS 13+ 和 Windows x64，需要自备云服务 API 凭证 - [源码与下载](https://github.com/yuxino/mimi)",
-      "status": "live",
-      "date": "2026-09-24",
-      "url": "https://mimi.yuxino.cn/",
-      "author": "Yuxino",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yuxino"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d14324ffec82",
-      "board": "main",
-      "name": "OpenShorts 开片",
-      "intro": "给一个话题就写脚本、找画面、配音、烧字幕、出成片和发布文案，默认零成本跑通第一条",
-      "introMarkdown": "给一个话题就写脚本、找画面、配音、烧字幕、出成片和发布文案，默认零成本跑通第一条",
-      "status": "live",
-      "date": "2026-09-24",
-      "url": "https://os.aiolaola.com/",
-      "author": "jnMetaCode",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jnMetaCode"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9198370c7510",
-      "board": "main",
-      "name": "Instagram Transcript",
-      "intro": "Instagram 视频转文字工具，粘贴 Reel / 视频链接即可免注册提取带时间戳的逐字稿，支持 SRT/VTT 字幕导出、多语种翻译与 AI 爆款钩子提炼，内存即时转录不存源视频",
-      "introMarkdown": "Instagram 视频转文字工具，粘贴 Reel / 视频链接即可免注册提取带时间戳的逐字稿，支持 SRT/VTT 字幕导出、多语种翻译与 AI 爆款钩子提炼，内存即时转录不存源视频",
-      "status": "live",
-      "date": "2026-09-23",
-      "url": "https://ins-transcript.com",
-      "author": "Maaaaph",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Maaaaph"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7af5e6003379",
-      "board": "main",
-      "name": "ShortsMonkey",
-      "intro": "YouTube 爆款选题工具，每天发现低订阅频道中播放量远超订阅量的 Shorts 和长视频，按播放量/订阅数比值筛选，帮助创作者寻找内容灵感",
-      "introMarkdown": "YouTube 爆款选题工具，每天发现低订阅频道中播放量远超订阅量的 Shorts 和长视频，按播放量/订阅数比值筛选，帮助创作者寻找内容灵感",
-      "status": "live",
-      "date": "2026-09-23",
-      "url": "https://www.shortsmonkey.com/",
-      "author": "Linhao Cui",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/cuilinhao"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f7cbdefadb2c",
-      "board": "main",
-      "name": "本地工作控制台 lwc",
-      "intro": "无需联网、无需注册，双击单文件即用的本地待办与计划管理台，数据全留在自己电脑",
-      "introMarkdown": "无需联网、无需注册，双击单文件即用的本地待办与计划管理台，数据全留在自己电脑",
-      "status": "live",
-      "date": "2026-09-23",
-      "url": "https://github.com/aks-666888/local-work-console",
-      "author": "夜猫子小强",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/aks-666888"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "84722d617de4",
-      "board": "main",
-      "name": "What To Build",
-      "intro": "独立开发机会发现站，从新上线网站的订单增长、流量趋势和真实搜索需求中，筛选已被市场验证的 SaaS 与 AI 工具方向",
-      "introMarkdown": "独立开发机会发现站，从新上线网站的订单增长、流量趋势和真实搜索需求中，筛选已被市场验证的 SaaS 与 AI 工具方向",
-      "status": "live",
-      "date": "2026-09-23",
-      "url": "https://whattobuild.today/",
-      "author": "一箭",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/whattobuildtoday"
-        },
-        {
-          "label": "博客",
-          "url": "https://x.com/zhngcho130830"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "bb370d4122ac",
-      "board": "main",
-      "name": "Video to URL",
-      "intro": "视频转链接工具（免费），上传视频文件后生成可分享链接，无需注册、无水印，源文件不重新编码",
-      "introMarkdown": "视频转链接工具（免费），上传视频文件后生成可分享链接，无需注册、无水印，源文件不重新编码",
-      "status": "live",
-      "date": "2026-09-23",
-      "url": "https://videotourl.net/",
-      "author": "StrokMitream",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/StrokMitream"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4bea319ab0d3",
-      "board": "main",
-      "name": "Jev.StockAI.Trade",
-      "intro": "基于 Jev 模型的 AI 选股工具，专注中国 A 股，免费无广告",
-      "introMarkdown": "基于 Jev 模型的 AI 选股工具，专注中国 A 股，免费无广告",
-      "status": "live",
-      "date": "2026-09-23",
-      "url": "https://jev.stockai.trade/",
-      "author": "yvonuk",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yvonuk"
-        },
-        {
-          "label": "推特",
-          "url": "https://x.com/mcwangcn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "596a6b18e3a2",
+      "board": "game",
+      "name": "西游vs三国",
+      "intro": "孙悟空打吕布，一个键盘坐两个人，浏览器点开就能打。水墨格斗，给小时候跟人抢过一个键盘的人。笔记本没小键盘也能挤：悟空用 WASD 加 F G H，吕布用方向键加逗号句号斜杠。旁边没人就去打每日擂台，三个对手，输一阵从头来",
+      "introMarkdown": "孙悟空打吕布，一个键盘坐两个人，浏览器点开就能打。水墨格斗，给小时候跟人抢过一个键盘的人。笔记本没小键盘也能挤：悟空用 WASD 加 F G H，吕布用方向键加逗号句号斜杠。旁边没人就去打每日擂台，三个对手，输一阵从头来",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://xyvsg.billpwchan.art/?ref=li-xyvsg-202",
+      "author": "Bill Chan",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/billpwchan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d6d387b95271",
+      "board": "game",
+      "name": "NyelipGuide",
+      "intro": "非官方 NYELIP! 游戏攻略站，覆盖 4 条路线（TB Simatupang、Kopo、Tunjungan、Medan–Binjai）、操作、计分与 English guide；不托管游戏、不提供 APK，只链接 INSYNTIVE 官方入口",
+      "introMarkdown": "非官方 NYELIP! 游戏攻略站，覆盖 4 条路线（TB Simatupang、Kopo、Tunjungan、Medan–Binjai）、操作、计分与 English guide；不托管游戏、不提供 APK，只链接 INSYNTIVE 官方入口 - [更多介绍](https://nyelipguide.com/tentang/)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://nyelipguide.com",
+      "author": "sddzlsc",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/sddzlsc"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5dadaa6e24ef",
+      "board": "game",
+      "name": "蓝色大肥鱼",
+      "intro": "大家一起养的网页宠物，所有人照顾同一只鲸鱼娘，可以摸头、喂饭、留言，还能玩接白饭、钓鱼等小游戏，免费、免登录，支持中英文；粉丝自制的非商业同人，非 DeepSeek 官方，含 AI 生成内容，素材署名见网站底部",
+      "introMarkdown": "大家一起养的网页宠物，所有人照顾同一只鲸鱼娘，可以摸头、喂饭、留言，还能玩接白饭、钓鱼等小游戏，免费、免登录，支持中英文；粉丝自制的非商业同人，非 DeepSeek 官方，含 AI 生成内容，素材署名见网站底部",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://whale.yzxzyz.top",
+      "author": "yzxzyz",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/yzxzyz"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "cf7ac81d1d81",
       "board": "game",
@@ -31233,6 +30867,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "215e39706ff3",
+      "board": "programmer",
+      "name": "绿光 Relay Check",
+      "intro": "零依赖 Node.js 命令行工具，从脱敏记录里找出 HTTP 200 却没有正文的请求，离线计算有效回复率、中位延迟和 P95，附 8 条可复算样例",
+      "introMarkdown": "零依赖 Node.js 命令行工具，从脱敏记录里找出 HTTP 200 却没有正文的请求，离线计算有效回复率、中位延迟和 P95，附 8 条可复算样例 - [在线成功率计算器](https://apijiance.com/topics/ai-api-availability-test.html#tool)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://github.com/ppppww/greenlight-relay-check",
+      "author": "ppppww",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ppppww"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "bbf1634e9cf5",
       "board": "programmer",
