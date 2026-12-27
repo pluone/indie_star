@@ -1,16 +1,210 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-27T16:07:14.888Z",
-    "statsSyncedAt": "2026-12-27T16:07:14.888Z",
-    "upstreamSha": "b9fee591de5d74ce9ba8a17f3944699c8451e0e7",
+    "contentSyncedAt": "2026-12-27T18:07:00.652Z",
+    "statsSyncedAt": "2026-12-27T18:07:00.652Z",
+    "upstreamSha": "684867b9dac059716fce98ba953365bc7a5723a6",
     "counts": {
-      "main": 1380,
-      "game": 280,
-      "programmer": 628,
-      "total": 2288
+      "main": 1371,
+      "game": 282,
+      "programmer": 630,
+      "total": 2283
     }
   },
   "main": [
+    {
+      "slug": "7c7d4ed4ed2f",
+      "board": "main",
+      "name": "MortisBox",
+      "intro": "Windows 和 macOS 上的开源桌面工具箱，可以把截图贴在窗口旁离线提取文字，把录屏剪成 GIF，或把剪贴板里的内容存成备忘录和提醒",
+      "introMarkdown": "Windows 和 macOS 上的开源桌面工具箱，可以把截图贴在窗口旁离线提取文字，把录屏剪成 GIF，或把剪贴板里的内容存成备忘录和提醒 - [开源仓库](https://github.com/emperorduck88/MortisBox)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://emperorduck88.github.io/MortisBox/",
+      "author": "emperorduck88",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "1ff8c2639198",
+      "board": "main",
+      "name": "Excel订单合并去重练习",
+      "intro": "用 6 行模拟订单免费试选去重列，保留同单不同商品，找出实收冲突，可下载两份 CSV。处理自己的多张表可选 WorkBuddy 批量版，买断 9 元",
+      "introMarkdown": "用 6 行模拟订单免费试选去重列，保留同单不同商品，找出实收冲突，可下载两份 CSV。处理自己的多张表可选 WorkBuddy 批量版，买断 9 元",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://von-shop-tools.pages.dev/excel/",
+      "author": "Von",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "80fb4b4c848c",
+      "board": "main",
+      "name": "整箱补货计算器",
+      "intro": "输入销量、可用库存、预计到货和每箱件数，免费试算单品缺口与整箱数。多款商品可选 WorkBuddy 批量版，买断 29 元",
+      "introMarkdown": "输入销量、可用库存、预计到货和每箱件数，免费试算单品缺口与整箱数。多款商品可选 WorkBuddy 批量版，买断 29 元",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://von-shop-tools.pages.dev/",
+      "author": "Von",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "956fdb91b9e0",
+      "board": "main",
+      "name": "omask",
+      "intro": "AI 聊天脱敏工具，把文字发给 ChatGPT、DeepSeek 之前，自动把姓名、手机号、地址、身份证号和密码换成标记，AI 的回复贴回来一键还原。在浏览器本地处理不上传，网页版免费、不用注册，扩展每天免费 10 次",
+      "introMarkdown": "AI 聊天脱敏工具，把文字发给 ChatGPT、DeepSeek 之前，自动把姓名、手机号、地址、身份证号和密码换成标记，AI 的回复贴回来一键还原。在浏览器本地处理不上传，网页版免费、不用注册，扩展每天免费 10 次 - [浏览器扩展](https://chromewebstore.google.com/detail/cnoggcbiancnbdblgblnkdohgnakfbki)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://omask.com/zh/",
+      "author": "omask",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/omaskcom"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ed1ae5d008d8",
+      "board": "main",
+      "name": "身份证照片加水印",
+      "intro": "给证件照片铺满“仅供……使用，他用无效”和当天日期，同一页还能用黑块盖住对方用不到的号码。支持照片和 PDF，免费、不限次数、不用注册，照片不上传",
+      "introMarkdown": "给证件照片铺满“仅供……使用，他用无效”和当天日期，同一页还能用黑块盖住对方用不到的号码。支持照片和 PDF，免费、不限次数、不用注册，照片不上传",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://omask.com/zh/watermark/",
+      "author": "omask",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/omaskcom"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "03d5a6029a79",
+      "board": "main",
+      "name": "PDF 打码体检",
+      "intro": "PDF 涂黑检查工具，列出黑框下面、白色文字和隐藏图层里还能读到的内容，点“掀开黑框”就能看到下面是什么。检查免费、数量不限，文件不上传，另存安全副本是付费功能",
+      "introMarkdown": "PDF 涂黑检查工具，列出黑框下面、白色文字和隐藏图层里还能读到的内容，点“掀开黑框”就能看到下面是什么。检查免费、数量不限，文件不上传，另存安全副本是付费功能",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://omask.com/zh/check/",
+      "author": "omask",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/omaskcom"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "04d82e489890",
+      "board": "main",
+      "name": "Musepool",
+      "intro": "给设计师用的本地图库，Mac 和 Windows 都能用。网上看到的图片、视频、网页一键存到自己电脑，不打标签，写一句「逆光、白裙子、海边」就能搜到；还能讲清一张图的构图、光线和配色，Claude、ChatGPT 也能直接读你的图库。图库免费，不限数量",
+      "introMarkdown": "给设计师用的本地图库，Mac 和 Windows 都能用。网上看到的图片、视频、网页一键存到自己电脑，不打标签，写一句「逆光、白裙子、海边」就能搜到；还能讲清一张图的构图、光线和配色，Claude、ChatGPT 也能直接读你的图库。图库免费，不限数量",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://musepool.art/zh",
+      "author": "Yusen",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yusen-dev"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ff268ef98d3d",
+      "board": "main",
+      "name": "500 Miles",
+      "intro": "成年人用一个问题认识附近的人，授权定位后按双方设定的距离匹配，接受邀请就能一对一文字聊天，离开当地也能接着聊",
+      "introMarkdown": "成年人用一个问题认识附近的人，授权定位后按双方设定的距离匹配，接受邀请就能一对一文字聊天，离开当地也能接着聊",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://500miles.app/",
+      "author": "xuxizhen",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xuxizhen"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7f42fc0a405e",
+      "board": "main",
+      "name": "SymboPop",
+      "intro": "给讲义或表格编号时，输入“带圈数字21到50”就能整串复制㉑到㊿，支持每行一个，也可以按 Unicode 码位查符号",
+      "introMarkdown": "给讲义或表格编号时，输入“带圈数字21到50”就能整串复制㉑到㊿，支持每行一个，也可以按 Unicode 码位查符号",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://symbopop.com/",
+      "author": "xuxizhen",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xuxizhen"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "1f80f54354be",
+      "board": "main",
+      "name": "PixBento",
+      "intro": "在浏览器本机批量转换 HEIC、调整图片尺寸或按目标 KB 压缩报名照，处理后的图片可以打包下载",
+      "introMarkdown": "在浏览器本机批量转换 HEIC、调整图片尺寸或按目标 KB 压缩报名照，处理后的图片可以打包下载",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://pixbento.com/",
+      "author": "xuxizhen",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xuxizhen"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "17126a2cc7da",
+      "board": "main",
+      "name": "Practice Exam Lab",
+      "intro": "美国护理入学考试 TEAS 7 英文练习网站，数学、科学、阅读和英语共 110 道免费题，免登录交卷后可查看得分和逐题解析，完整计时模拟考另收费",
+      "introMarkdown": "美国护理入学考试 TEAS 7 英文练习网站，数学、科学、阅读和英语共 110 道免费题，免登录交卷后可查看得分和逐题解析，完整计时模拟考另收费",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://practiceexamlab.com/",
+      "author": "traxy111",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/traxy111"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "534ec00e5f7f",
       "board": "main",
@@ -25605,389 +25799,42 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "1e7c7ee09b70",
-      "board": "main",
-      "name": "问迹 wenjiAI",
-      "intro": "AI 原生创投情报站，按问题找赛道，给出赛道分析、赛道榜单和商业速览，并追踪热点事件与论文，帮创业者和投资人找准方向",
-      "introMarkdown": "AI 原生创投情报站，按问题找赛道，给出赛道分析、赛道榜单和商业速览，并追踪热点事件与论文，帮创业者和投资人找准方向",
-      "status": "live",
-      "date": "2026-10-05",
-      "url": "https://wenjiai.cn",
-      "author": "Ethan Lian",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/lianyixin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6bbfb78f6780",
-      "board": "main",
-      "name": "InkDoo",
-      "intro": "贴一篇文章或链接，AI 自动挑出该配图的段落，用同一个手绘小角色画出整套配图，支持上传自己的 IP 形象；注册送免费额度，按张一次性付费",
-      "introMarkdown": "贴一篇文章或链接，AI 自动挑出该配图的段落，用同一个手绘小角色画出整套配图，支持上传自己的 IP 形象；注册送免费额度，按张一次性付费 - [更多介绍](https://github.com/xianyu110/inkdoo-ai-illustration)",
-      "status": "live",
-      "date": "2026-10-05",
-      "url": "https://inkdoo.app/zh",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 1,
-      "comments": 0
-    },
-    {
-      "slug": "214b12a30e22",
-      "board": "main",
-      "name": "HallowPaws",
-      "intro": "上传一张猫狗照片，选 16 款万圣节造型之一，约 30 秒生成保留品种、毛色和五官的高清变装照；免费带水印预览无需注册，注册后可保存高清图，高清包 $1.99 起一次性付费无订阅",
-      "introMarkdown": "上传一张猫狗照片，选 16 款万圣节造型之一，约 30 秒生成保留品种、毛色和五官的高清变装照；免费带水印预览无需注册，注册后可保存高清图，高清包 $1.99 起一次性付费无订阅 - [更多介绍](https://github.com/xianyu110/hallowpaws-ai-pet-halloween)",
-      "status": "live",
-      "date": "2026-10-05",
-      "url": "https://hallowpaws.com",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "fd0abc50d3f4",
-      "board": "main",
-      "name": "摊账",
-      "intro": "面向市集摊主的免费单场经营结余试算网页，扣除售出货品成本、损耗和活动费用后计算结余；无需注册，金额按人民币展示，提供中英文界面",
-      "introMarkdown": "面向市集摊主的免费单场经营结余试算网页，扣除售出货品成本、损耗和活动费用后计算结余；无需注册，金额按人民币展示，提供中英文界面",
-      "status": "live",
-      "date": "2026-10-05",
-      "url": "https://tanzhang-market-kit.hypebeast2k17.chatgpt.site/",
-      "author": "Harry Jia",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/thefakearchitectstudio-oss"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "328135cfb70d",
-      "board": "main",
-      "name": "Gas Station Dance",
-      "intro": "上传一到三张照片生成加油站日落前的潮流短视频，跳舞、自拍、下车三段镜头逐个换上你和朋友的脸，场景与运镜固定不变，输出 10 秒 9:16 无声 MP4；按积分计费",
-      "introMarkdown": "上传一到三张照片生成加油站日落前的潮流短视频，跳舞、自拍、下车三段镜头逐个换上你和朋友的脸，场景与运镜固定不变，输出 10 秒 9:16 无声 MP4；按积分计费",
-      "status": "live",
-      "date": "2026-10-05",
-      "url": "https://gasstationdance.pro",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d5a58e2609cc",
-      "board": "main",
-      "name": "Raindance AI",
-      "intro": "上传两人各一张照片生成日落码头与海滩的多机位潮流短视频，整段镜头的两位表演者换成你们，保留原始运镜与配音，输出 28 秒 MP4；按积分计费",
-      "introMarkdown": "上传两人各一张照片生成日落码头与海滩的多机位潮流短视频，整段镜头的两位表演者换成你们，保留原始运镜与配音，输出 28 秒 MP4；按积分计费",
-      "status": "live",
-      "date": "2026-10-05",
-      "url": "https://raindance-ai.pro/",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7d1387be3852",
-      "board": "main",
-      "name": "AI Hair Color Changer",
-      "intro": "上传自拍选一个发色即可预览换色效果，只改头发，脸、发型和背景保持原样；内置 20 种发色与 5 种染法，可自定义颜色，基于 Ideogram 4.5 Edit，新账号首次免费，之后按积分计费",
-      "introMarkdown": "上传自拍选一个发色即可预览换色效果，只改头发，脸、发型和背景保持原样；内置 20 种发色与 5 种染法，可自定义颜色，基于 Ideogram 4.5 Edit，新账号首次免费，之后按积分计费",
-      "status": "live",
-      "date": "2026-10-05",
-      "url": "https://aihaircolorchanger.im",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "793a980f661c",
-      "board": "main",
-      "name": "AI Video Extender",
-      "intro": "上传一段视频并描述后续情节，在片段结尾续上 5 到 15 秒并合成一个 MP4；可选 MiniMax H3 Max、H3 Max Turbo 或 Veo 3.1 Fast 三种模型，Veo 保持同一镜头、H3 换新机位，按积分计费，新账号送 6 积分",
-      "introMarkdown": "上传一段视频并描述后续情节，在片段结尾续上 5 到 15 秒并合成一个 MP4；可选 MiniMax H3 Max、H3 Max Turbo 或 Veo 3.1 Fast 三种模型，Veo 保持同一镜头、H3 换新机位，按积分计费，新账号送 6 积分",
-      "status": "live",
-      "date": "2026-10-05",
-      "url": "https://ai-videoextender.pro/",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7f8b3fdac53f",
-      "board": "main",
-      "name": "South Park Test",
-      "intro": "回答 35 道简短陈述题，测出你最像《南方公园》里的哪个角色；非官方粉丝测试，无需注册",
-      "introMarkdown": "回答 35 道简短陈述题，测出你最像《南方公园》里的哪个角色；非官方粉丝测试，无需注册",
-      "status": "live",
-      "date": "2026-10-05",
-      "url": "https://southparktest.pro/",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d9fcc4c5ba8b",
-      "board": "main",
-      "name": "Attractiveness Test",
-      "intro": "上传一张照片，用 478 个面部特征点算出 0 到 100 的对称性与比例评分并逐项解释；浏览器内运行，照片不出设备",
-      "introMarkdown": "上传一张照片，用 478 个面部特征点算出 0 到 100 的对称性与比例评分并逐项解释；浏览器内运行，照片不出设备",
-      "status": "live",
-      "date": "2026-10-05",
-      "url": "https://attractivenesstest.pro",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b98a2bfd1214",
-      "board": "main",
-      "name": "Flow AI Video",
-      "intro": "输入文字或上传单张图片生成几秒带同步音效的动态视频，画面保持原图风格；可选 Gemini Omni 1.1 Flash 等模型，有免费额度",
-      "introMarkdown": "输入文字或上传单张图片生成几秒带同步音效的动态视频，画面保持原图风格；可选 Gemini Omni 1.1 Flash 等模型，有免费额度",
-      "status": "live",
-      "date": "2026-10-05",
-      "url": "https://flowaivideo.im",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "332b2e84e55e",
-      "board": "main",
-      "name": "Unblur Video",
-      "intro": "上传一段模糊视频，修复手抖、过度放大和弱光拍摄造成的画面，输出带原音频的清晰 MP4；首帧还原免费预览，无需安装软件",
-      "introMarkdown": "上传一段模糊视频，修复手抖、过度放大和弱光拍摄造成的画面，输出带原音频的清晰 MP4；首帧还原免费预览，无需安装软件",
-      "status": "live",
-      "date": "2026-10-05",
-      "url": "https://unblurvideo.pro",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ed8f686bdc9b",
-      "board": "main",
-      "name": "AI Zombie",
-      "intro": "上传本人或宠物的两张照片，生成一段 AI 僵尸潮流短视频，人物转身变成僵尸后切到最快乐的回忆镜头；固定场景与运镜，按积分计费",
-      "introMarkdown": "上传本人或宠物的两张照片，生成一段 AI 僵尸潮流短视频，人物转身变成僵尸后切到最快乐的回忆镜头；固定场景与运镜，按积分计费",
-      "status": "live",
-      "date": "2026-10-05",
-      "url": "https://aizombie.pro/",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f76177fa2941",
-      "board": "main",
-      "name": "Decisions API",
-      "intro": "决策模型对比与调用平台，在同一个在线 Playground 里比较 Jev、Laya、Kev、Solar、Span 等多种模型，用「状态 + 问题」的结构一次提出最多 8 个类型化问题，返回带概率的选择、评分与是非判断；Playground 不限量免费，接入后端用统一 REST API 与积分计费",
-      "introMarkdown": "决策模型对比与调用平台，在同一个在线 Playground 里比较 Jev、Laya、Kev、Solar、Span 等多种模型，用「状态 + 问题」的结构一次提出最多 8 个类型化问题，返回带概率的选择、评分与是非判断；Playground 不限量免费，接入后端用统一 REST API 与积分计费",
-      "status": "live",
-      "date": "2026-10-04",
-      "url": "https://decisionapi.net/",
-      "author": "James Parker",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/paidx2006"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8db92cc91d96",
-      "board": "main",
-      "name": "生命之祭 · 地缘风险沙盘",
-      "intro": "战争伤亡数据网站，每个数字都标出信源和统计口径，并写明这是「经核实的最低确证数」；已核实事实与推演情景分成两栏，推演一律加标签",
-      "introMarkdown": "战争伤亡数据网站，每个数字都标出信源和统计口径，并写明这是「经核实的最低确证数」；已核实事实与推演情景分成两栏，推演一律加标签",
-      "status": "live",
-      "date": "2026-10-04",
-      "url": "https://0603wangxiao.github.io/geosandbox/",
-      "author": "王潇",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/0603wangxiao"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f98aa2289e2c",
-      "board": "main",
-      "name": "《三变·六反》知识图谱",
-      "intro": "网页版知识图谱，把一套自创分析框架画成可缩放的节点图，三章、六反、卦象与偈文依序展开，点开每个节点能看到释义和出处；整个图谱是单个 HTML 文件，无任何外部依赖",
-      "introMarkdown": "网页版知识图谱，把一套自创分析框架画成可缩放的节点图，三章、六反、卦象与偈文依序展开，点开每个节点能看到释义和出处；整个图谱是单个 HTML 文件，无任何外部依赖",
-      "status": "live",
-      "date": "2026-10-04",
-      "url": "https://0603wangxiao.github.io/36wx/kg/",
-      "author": "王潇",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/0603wangxiao"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "28b0bc304e0f",
-      "board": "main",
-      "name": "三变·六反 · 投资策略图谱",
-      "intro": "投资研究知识图谱，把同一套分析框架用在投资上的展开，讲的是概念关系与操作次序，不含任何具体标的或买卖建议",
-      "introMarkdown": "投资研究知识图谱，把同一套分析框架用在投资上的展开，讲的是概念关系与操作次序，不含任何具体标的或买卖建议",
-      "status": "live",
-      "date": "2026-10-04",
-      "url": "https://0603wangxiao.github.io/36wx/invest/",
-      "author": "王潇",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/0603wangxiao"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0909047d4df9",
-      "board": "main",
-      "name": "今日宜",
-      "intro": "微信小程序，测星座、双人趣味匹配、周公解梦与周易摇卦体验；目前已开放功能免费，仅供民俗文化与休闲娱乐参考",
-      "introMarkdown": "微信小程序，测星座、双人趣味匹配、周公解梦与周易摇卦体验；目前已开放功能免费，仅供民俗文化与休闲娱乐参考",
-      "status": "live",
-      "date": "2026-10-04",
-      "url": "https://github.com/ljinkai/weekly/issues/386",
-      "author": "今日宜运营团队",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/homily-qq"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f87a29e354de",
-      "board": "main",
-      "name": "「自听」MyListen",
-      "intro": "把 AI 长文和读书笔记在 iPhone/iPad 本地变成音频节目，支持锁屏播放与断点续听；可试用，完整功能需 App 内解锁，无订阅、无广告",
-      "introMarkdown": "把 AI 长文和读书笔记在 iPhone/iPad 本地变成音频节目，支持锁屏播放与断点续听；可试用，完整功能需 App 内解锁，无订阅、无广告 - [更多介绍](https://mylisten.vibestation.cn/)",
-      "status": "live",
-      "date": "2026-10-04",
-      "url": "https://apps.apple.com/cn/app/id6790382144",
-      "author": "Ryan Zhu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/GODGOD126"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "bf9b8fb24461",
-      "board": "main",
-      "name": "求原图",
-      "intro": "抖音、小红书、快手、B站、YouTube 等 30 多个平台的无水印视频和原图提取，实况图能打包成 iPhone 实况或安卓动态照片，视频可截一段转 GIF 或实况；免费不用登录，MIT 开源",
-      "introMarkdown": "抖音、小红书、快手、B站、YouTube 等 30 多个平台的无水印视频和原图提取，实况图能打包成 iPhone 实况或安卓动态照片，视频可截一段转 GIF 或实况；免费不用登录，MIT 开源 - [GitHub](https://github.com/hiyufan/shizhen)",
-      "status": "live",
-      "date": "2026-10-04",
-      "url": "https://ynvan.com",
-      "author": "hiyufan",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hiyufan"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "cd92064e30fc",
+      "board": "game",
+      "name": "移植游戏",
+      "intro": "老 Java 手机游戏的非官方移植版，浏览器里直接玩，免费免注册，含原版素材",
+      "introMarkdown": "老 Java 手机游戏的非官方移植版，浏览器里直接玩，免费免注册，含原版素材 - [更多介绍](https://github.com/xianliflc/java_port_games)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://xianliflc.github.io/java_port_games/",
+      "author": "xianliflc",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xianliflc"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "cb55e00f85ad",
+      "board": "game",
+      "name": "小蚁搬搬队",
+      "intro": "微信益智小游戏，在五个槽位里安排蚂蚁搬走同色像素方块，闯过海岛十二关可寄出灯塔明信片。链接为玩法演示，在微信搜「小蚁搬搬队」即可游玩，含可选激励视频广告",
+      "introMarkdown": "微信益智小游戏，在五个槽位里安排蚂蚁搬走同色像素方块，闯过海岛十二关可寄出灯塔明信片。链接为玩法演示，在微信搜「小蚁搬搬队」即可游玩，含可选激励视频广告",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://www.bilibili.com/video/BV1kX27zXEcN/",
+      "author": "小蚁搬搬队",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "e2e9b5e4c945",
       "board": "game",
@@ -31186,6 +31033,44 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "f27c40f425a6",
+      "board": "programmer",
+      "name": "HaryAI",
+      "intro": "视频、图片和对话模型的 API，有 Seedance、可灵、Wan、DeepSeek、Claude 等，预充值、按用量扣费，能在 Claude Code、Codex、ComfyUI、n8n 里用",
+      "introMarkdown": "视频、图片和对话模型的 API，有 Seedance、可灵、Wan、DeepSeek、Claude 等，预充值、按用量扣费，能在 Claude Code、Codex、ComfyUI、n8n 里用 - [接口文档](https://haryai.com/zh/docs/api)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://haryai.com/zh",
+      "author": "sunsiyuan",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sunsiyuan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "cf774e11d198",
+      "board": "programmer",
+      "name": "comfyui-haryai",
+      "intro": "ComfyUI 节点包，在工作流里调用 HaryAI 的视频、图片和 DeepSeek 对话模型，附示例工作流，代码开源",
+      "introMarkdown": "ComfyUI 节点包，在工作流里调用 HaryAI 的视频、图片和 DeepSeek 对话模型，附示例工作流，代码开源",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://github.com/haryai-com/comfyui-haryai",
+      "author": "sunsiyuan",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sunsiyuan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "2ddd0b1d0a96",
       "board": "programmer",
