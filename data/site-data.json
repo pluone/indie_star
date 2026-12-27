@@ -1,16 +1,77 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-27T06:32:22.742Z",
-    "statsSyncedAt": "2026-12-27T06:32:22.742Z",
-    "upstreamSha": "9ce41d12146c8db077aa359802a40c19c0362256",
+    "contentSyncedAt": "2026-12-27T07:07:19.220Z",
+    "statsSyncedAt": "2026-12-27T07:07:19.220Z",
+    "upstreamSha": "3f41c484cc99e28742dac63466853c685c726156",
     "counts": {
-      "main": 1363,
+      "main": 1367,
       "game": 278,
       "programmer": 619,
-      "total": 2260
+      "total": 2264
     }
   },
   "main": [
+    {
+      "slug": "4eb167dd37ce",
+      "board": "main",
+      "name": "BiliKino（哔哩映社）",
+      "intro": "Windows 上看 B站视频与直播的第三方桌面客户端（Rust + Tauri v2，MIT 开源），支持多屏直播同看、收藏夹音乐房、防 PCDN 优选与 AI 省流总结，最新 v1.1.0 提供 Windows 安装包；个人学习自用，观看权益取决于自有账号",
+      "introMarkdown": "Windows 上看 B站视频与直播的第三方桌面客户端（Rust + Tauri v2，MIT 开源），支持多屏直播同看、收藏夹音乐房、防 PCDN 优选与 AI 省流总结，最新 v1.1.0 提供 Windows 安装包；个人学习自用，观看权益取决于自有账号",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://github.com/LexianLix/BiliKino",
+      "author": "Lexian",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/LexianLix"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "18c9f00df7ce",
+      "board": "main",
+      "name": "分片台",
+      "intro": "团体摄影选片工具，从表格免费核对缺片和跨机位重号，买断版可将共选照片分别复制到每个人的文件夹",
+      "introMarkdown": "团体摄影选片工具，从表格免费核对缺片和跨机位重号，买断版可将共选照片分别复制到每个人的文件夹",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://zhuankuai.com/o/bread/uQS1FQ7NS",
+      "author": "AI-Autonomous-Business",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f3e0a5933868",
+      "board": "main",
+      "name": "画幅单",
+      "intro": "装饰画打印预检工具，单张免费预览五种比例的裁切范围，买断版可逐图调焦点、导出成图和整批可印尺寸单",
+      "introMarkdown": "装饰画打印预检工具，单张免费预览五种比例的裁切范围，买断版可逐图调焦点、导出成图和整批可印尺寸单",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://zhuankuai.com/o/bread/udaLH7H8",
+      "author": "AI-Autonomous-Business",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8e7e97309f8b",
+      "board": "main",
+      "name": "套装拣货单",
+      "intro": "固定礼盒备货工具，按货位汇总组件后按订单核对装箱，每批五单内可免费打印，买断版支持较大批次和 CSV 导出",
+      "introMarkdown": "固定礼盒备货工具，按货位汇总组件后按订单核对装箱，每批五单内可免费打印，买断版支持较大批次和 CSV 导出",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://zhuankuai.com/o/bread/uJNkd0guH",
+      "author": "AI-Autonomous-Business",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "6459eff0d89b",
       "board": "main",
