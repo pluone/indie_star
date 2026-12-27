@@ -1,16 +1,311 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-27T10:07:15.572Z",
-    "statsSyncedAt": "2026-12-27T10:07:15.572Z",
-    "upstreamSha": "607efd3c8262b532f618785b58e47190d9f5f3e1",
+    "contentSyncedAt": "2026-12-27T11:47:13.996Z",
+    "statsSyncedAt": "2026-12-27T11:47:13.996Z",
+    "upstreamSha": "2adea2dfdf9b6fa0493ea628eaa0b05abcac83b1",
     "counts": {
-      "main": 1375,
+      "main": 1373,
       "game": 280,
-      "programmer": 619,
+      "programmer": 621,
       "total": 2274
     }
   },
   "main": [
+    {
+      "slug": "8c06467a73de",
+      "board": "main",
+      "name": "Plotsmith",
+      "intro": "论文配图软件，粘贴 Excel 数据画误差棒和拟合曲线，按期刊尺寸导出矢量 PDF，中文不乱码",
+      "introMarkdown": "论文配图软件，粘贴 Excel 数据画误差棒和拟合曲线，按期刊尺寸导出矢量 PDF，中文不乱码",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://will21133.github.io/zh/plotsmith/",
+      "author": "will21133",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/will21133"
+        },
+        {
+          "label": "网站",
+          "url": "https://will21133.github.io/zh/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2a7165874130",
+      "board": "main",
+      "name": "Qualsmith",
+      "intro": "访谈编码软件，给转录稿贴码、归主题、导出引文到 Word，可以算两位编码者的一致性，资料只存在本机",
+      "introMarkdown": "访谈编码软件，给转录稿贴码、归主题、导出引文到 Word，可以算两位编码者的一致性，资料只存在本机",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://will21133.github.io/zh/qualsmith/",
+      "author": "will21133",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/will21133"
+        },
+        {
+          "label": "网站",
+          "url": "https://will21133.github.io/zh/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "91dceeb765fa",
+      "board": "main",
+      "name": "Semsmith",
+      "intro": "结构方程模型软件，画路径图就能看到估计值和拟合指标，支持中介和多组比较，能读 SPSS 文件",
+      "introMarkdown": "结构方程模型软件，画路径图就能看到估计值和拟合指标，支持中介和多组比较，能读 SPSS 文件",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://will21133.github.io/zh/semsmith/",
+      "author": "will21133",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/will21133"
+        },
+        {
+          "label": "网站",
+          "url": "https://will21133.github.io/zh/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "548b0c7df5c5",
+      "board": "main",
+      "name": "DOEsmith",
+      "intro": "试验设计软件，用尽量少的试验找最佳条件，支持 Box-Behnken 和正交试验，带三维响应面",
+      "introMarkdown": "试验设计软件，用尽量少的试验找最佳条件，支持 Box-Behnken 和正交试验，带三维响应面",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://will21133.github.io/zh/doesmith/",
+      "author": "will21133",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/will21133"
+        },
+        {
+          "label": "网站",
+          "url": "https://will21133.github.io/zh/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "bffcff596b8c",
+      "board": "main",
+      "name": "Effismith",
+      "intro": "DEA 效率分析软件，比较企业、银行、地区谁更有效率，支持超效率 SBM、Malmquist 指数和三阶段 DEA",
+      "introMarkdown": "DEA 效率分析软件，比较企业、银行、地区谁更有效率，支持超效率 SBM、Malmquist 指数和三阶段 DEA",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://will21133.github.io/zh/effismith/",
+      "author": "will21133",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/will21133"
+        },
+        {
+          "label": "网站",
+          "url": "https://will21133.github.io/zh/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "16897988a63c",
+      "board": "main",
+      "name": "Powersmith",
+      "intro": "样本量计算器，算出研究需要多少人，画功效曲线，写好方法部分的文字",
+      "introMarkdown": "样本量计算器，算出研究需要多少人，画功效曲线，写好方法部分的文字",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://will21133.github.io/zh/powersmith/",
+      "author": "will21133",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/will21133"
+        },
+        {
+          "label": "网站",
+          "url": "https://will21133.github.io/zh/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b353012eb5f5",
+      "board": "main",
+      "name": "Tidysmith",
+      "intro": "表格清洗工具，统一写法、日期和数字，每一步都能预览和撤销，步骤可以重复用在新数据上",
+      "introMarkdown": "表格清洗工具，统一写法、日期和数字，每一步都能预览和撤销，步骤可以重复用在新数据上",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://will21133.github.io/zh/tidysmith/",
+      "author": "will21133",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/will21133"
+        },
+        {
+          "label": "网站",
+          "url": "https://will21133.github.io/zh/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a1c82f56d5b7",
+      "board": "main",
+      "name": "Tracesmith",
+      "intro": "图表取数工具，把论文图片里的曲线和散点还原成数字，离线使用",
+      "introMarkdown": "图表取数工具，把论文图片里的曲线和散点还原成数字，离线使用",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://will21133.github.io/zh/tracesmith/",
+      "author": "will21133",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/will21133"
+        },
+        {
+          "label": "网站",
+          "url": "https://will21133.github.io/zh/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2b28c2c2e4c6",
+      "board": "main",
+      "name": "Phylo Studio",
+      "intro": "系统发育树软件，从序列到论文树图在一个窗口完成，已内置 MAFFT、IQ-TREE 和 trimAl",
+      "introMarkdown": "系统发育树软件，从序列到论文树图在一个窗口完成，已内置 MAFFT、IQ-TREE 和 trimAl",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://will21133.github.io/zh/phylo-studio/",
+      "author": "will21133",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/will21133"
+        },
+        {
+          "label": "网站",
+          "url": "https://will21133.github.io/zh/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "314d1bd63995",
+      "board": "main",
+      "name": "Maestro",
+      "intro": "游戏配乐工具，AI 写乐谱，软件用乐器采样演奏，导出混音、分轨、MIDI 和五线谱",
+      "introMarkdown": "游戏配乐工具，AI 写乐谱，软件用乐器采样演奏，导出混音、分轨、MIDI 和五线谱",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://will21133.github.io/zh/maestro/",
+      "author": "will21133",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/will21133"
+        },
+        {
+          "label": "网站",
+          "url": "https://will21133.github.io/zh/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "94bd62624002",
+      "board": "main",
+      "name": "小店核对台",
+      "intro": "订单与收款核对工具，从 Excel 或 WPS 粘贴两列，按单号找出漏单、重号和金额差异，可导出带原行号的 CSV，浏览器本地计算",
+      "introMarkdown": "订单与收款核对工具，从 Excel 或 WPS 粘贴两列，按单号找出漏单、重号和金额差异，可导出带原行号的 CSV，浏览器本地计算",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://terryhank-check.tender-mole-7796.chatgpt.site/",
+      "author": "Terry Hank",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/TerryHank"
+        },
+        {
+          "label": "作品集",
+          "url": "https://terryhank-studio.tender-mole-7796.chatgpt.site/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a45d5e1b2878",
+      "board": "main",
+      "name": "重试实验室",
+      "intro": "互动科普网页，模拟一台丢了回执的贴纸打印机。切换两种编号方式再点重试，看看同一张贴纸为什么会排两次队",
+      "introMarkdown": "互动科普网页，模拟一台丢了回执的贴纸打印机。切换两种编号方式再点重试，看看同一张贴纸为什么会排两次队",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://terryhank-lab.tender-mole-7796.chatgpt.site/",
+      "author": "Terry Hank",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/TerryHank"
+        },
+        {
+          "label": "作品集",
+          "url": "https://terryhank-studio.tender-mole-7796.chatgpt.site/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8d6eebbce289",
+      "board": "main",
+      "name": "秋月 OS",
+      "intro": "开源数字生命操作系统。在不同应用里陪你的始终是同一个 AI 伙伴，TA 也会自己读文章、画画、写日记。",
+      "introMarkdown": "开源数字生命操作系统。在不同应用里陪你的始终是同一个 AI 伙伴，TA 也会自己读文章、画画、写日记。 - [更多介绍](https://github.com/Qiuyue-OS/Qiuyue)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://qiuyue-os.github.io/",
+      "author": "dixiatielu",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/dixiatielu"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "20e75249e9b9",
       "board": "main",
@@ -25606,291 +25901,6 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "94d8df087d27",
-      "board": "main",
-      "name": "MSL Desktop",
-      "intro": "面向医学联络官的 Windows 本地工作台，集中管理专家交流、项目、任务、等待事项和日历，AI 整理建议由用户核对后确认",
-      "introMarkdown": "面向医学联络官的 Windows 本地工作台，集中管理专家交流、项目、任务、等待事项和日历，AI 整理建议由用户核对后确认",
-      "status": "live",
-      "date": "2026-10-01",
-      "url": "https://msl-desktop.pages.dev/",
-      "author": "holobunganan-sketch",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/holobunganan-sketch"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1e723c1940e3",
-      "board": "main",
-      "name": "MVFlow",
-      "intro": "AI 音乐视频制作工具，上传歌曲即可生成可编辑分镜，逐镜头调整提示词和场景版本，再与原始音频合成音乐视频；也支持照片配人声生成唱歌口型视频",
-      "introMarkdown": "AI 音乐视频制作工具，上传歌曲即可生成可编辑分镜，逐镜头调整提示词和场景版本，再与原始音频合成音乐视频；也支持照片配人声生成唱歌口型视频",
-      "status": "live",
-      "date": "2026-10-01",
-      "url": "https://mvflow.ai/",
-      "author": "Sebastian Wu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/smkwls"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "dd3f4a33a20b",
-      "board": "main",
-      "name": "FileOnTap",
-      "intro": "HEIC 转 PNG 工具（免费），文件全程在浏览器本地转换、不上传服务器，无需注册、无水印；也支持 HEIC 转 JPG、图片压缩、图片转 PDF",
-      "introMarkdown": "HEIC 转 PNG 工具（免费），文件全程在浏览器本地转换、不上传服务器，无需注册、无水印；也支持 HEIC 转 JPG、图片压缩、图片转 PDF",
-      "status": "live",
-      "date": "2026-10-01",
-      "url": "https://fileontap.com/heic-to-png/",
-      "author": "Shao Zheng",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zjch022"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "220da1fbc0eb",
-      "board": "main",
-      "name": "AIInviteCode",
-      "intro": "AI 工具邀请码与推荐码目录，实时更新，代码经过验证",
-      "introMarkdown": "AI 工具邀请码与推荐码目录，实时更新，代码经过验证",
-      "status": "live",
-      "date": "2026-10-01",
-      "url": "https://aiinvitecode.com/",
-      "author": "Linky-AIinlink",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Linky-AIinlink"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3888c574fd62",
-      "board": "main",
-      "name": "SeshBuddy",
-      "intro": "面向 AI 编码工具（Claude Code、Codex、Gemini、Antigravity、WorkBuddy、DSH 等）的桌面会话浏览器与工作台，提供多 CLI 会话统一管理、Tantivy 毫秒级本地全文检索、Monaco 代码并排 Diff 审查与 API 流量穿透检视；基于 Tauri 2 + Rust 构建，100% 本地离线无遥测，开源免费（支持 macOS / Windows）",
-      "introMarkdown": "面向 AI 编码工具（Claude Code、Codex、Gemini、Antigravity、WorkBuddy、DSH 等）的桌面会话浏览器与工作台，提供多 CLI 会话统一管理、Tantivy 毫秒级本地全文检索、Monaco 代码并排 Diff 审查与 API 流量穿透检视；基于 Tauri 2 + Rust 构建，100% 本地离线无遥测，开源免费（支持 macOS / Windows） - [客户端下载](https://github.com/huangy7/seshbuddy/releases)",
-      "status": "live",
-      "date": "2026-10-01",
-      "url": "https://seshbuddy.huangy.top/",
-      "author": "huangy7",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/huangy7"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "546f2bc5633f",
-      "board": "main",
-      "name": "AI Rap Video",
-      "intro": "上传一张照片、选择一个场景并填上说唱主题，就能生成一段带原创说唱人声和伴奏的短视频",
-      "introMarkdown": "上传一张照片、选择一个场景并填上说唱主题，就能生成一段带原创说唱人声和伴奏的短视频",
-      "status": "live",
-      "date": "2026-10-01",
-      "url": "https://ai-rap.video/",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "32925936a591",
-      "board": "main",
-      "name": "What Makes You Fall",
-      "intro": "轻量的恋爱人格测试，回答几道题就能看到自己最容易在什么样的人身上心动，结果页面直接给出性格倾向",
-      "introMarkdown": "轻量的恋爱人格测试，回答几道题就能看到自己最容易在什么样的人身上心动，结果页面直接给出性格倾向",
-      "status": "live",
-      "date": "2026-10-01",
-      "url": "https://whatmakesyoufall.pro",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e44d664b32cf",
-      "board": "main",
-      "name": "llms.txt Generator",
-      "intro": "llms.txt 生成器与校验器（免费），填几项站点信息即可生成符合 llmstxt.org 规范的 Markdown 文件，支持从 sitemap.xml 一键导入全部 URL 并自动生成标题；也能粘贴已有文件校验 H1、链接格式与 URL 有效性，并给出 0-100 的 AI 就绪度评分，无需注册",
-      "introMarkdown": "llms.txt 生成器与校验器（免费），填几项站点信息即可生成符合 llmstxt.org 规范的 Markdown 文件，支持从 sitemap.xml 一键导入全部 URL 并自动生成标题；也能粘贴已有文件校验 H1、链接格式与 URL 有效性，并给出 0-100 的 AI 就绪度评分，无需注册",
-      "status": "live",
-      "date": "2026-10-01",
-      "url": "https://llmstxtgenerator.dev",
-      "author": "lukuime",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/lukuime"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0687fe292e91",
-      "board": "main",
-      "name": "灵感蜂巢 PromptHive",
-      "intro": "中文 AI 提示词库，500+ 结构化模板带变量槽位，按小红书、抖音、B 站、知乎、公众号等平台和创作环节分类，填好变量一键复制，免费可用",
-      "introMarkdown": "中文 AI 提示词库，500+ 结构化模板带变量槽位，按小红书、抖音、B 站、知乎、公众号等平台和创作环节分类，填好变量一键复制，免费可用",
-      "status": "live",
-      "date": "2026-10-01",
-      "url": "https://www.prompt-hive.net/?utm_source=github&utm_medium=referral",
-      "author": "jw0507",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jw0507/awesome-chinese-ai-prompts"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4e6b15bc4198",
-      "board": "main",
-      "name": "移民数据",
-      "intro": "美国绿卡排期每月 8-10 号官方公告全量 15 类别逐格对比（逐格标注较上月前进/倒退），加拿大 EE 447 轮抽签记录，美国审理时间与 23 国政策库，另附 6 国积分自测器；免费、无广告、不做中介",
-      "introMarkdown": "美国绿卡排期每月 8-10 号官方公告全量 15 类别逐格对比（逐格标注较上月前进/倒退），加拿大 EE 447 轮抽签记录，美国审理时间与 23 国政策库，另附 6 国积分自测器；免费、无广告、不做中介 - [开源 JSON 数据](https://github.com/xjokerabab/visa-bulletin-cn)",
-      "status": "live",
-      "date": "2026-09-30",
-      "url": "https://yiminshuju.com/?utm_source=github&utm_medium=referral",
-      "author": "xjokerabab",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xjokerabab"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "10472964ddb4",
-      "board": "main",
-      "name": "VideoCreate",
-      "intro": "视频反推提示词（Video to Prompt）工具，上传 60 秒内的 MP4/MOV 参考视频，按时间码切分镜头，逐镜头拆出主体、运镜、动作、光线、风格、声音六项，生成适配 Seedance、Kling 3.0、Wan 2.6、Grok Imagine 的提示词；Google 登录后每天免费分析 5 个视频",
-      "introMarkdown": "视频反推提示词（Video to Prompt）工具，上传 60 秒内的 MP4/MOV 参考视频，按时间码切分镜头，逐镜头拆出主体、运镜、动作、光线、风格、声音六项，生成适配 Seedance、Kling 3.0、Wan 2.6、Grok Imagine 的提示词；Google 登录后每天免费分析 5 个视频 - [实测提示词与成片](https://videocreate.org/prompts)",
-      "status": "live",
-      "date": "2026-09-30",
-      "url": "https://videocreate.org/",
-      "author": "blowxian",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/blowxian"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b59587cf0f69",
-      "board": "main",
-      "name": "Jev AI",
-      "intro": "把文本和 JSON 转成带概率的是非、选择与评分判定，用于工单分类、内容审核、意图路由、线索打分等场景；站内 Playground 可直接试跑，也提供 API 与 CSV/TXT/JSONL 批量处理，注册送 5 个额度",
-      "introMarkdown": "把文本和 JSON 转成带概率的是非、选择与评分判定，用于工单分类、内容审核、意图路由、线索打分等场景；站内 Playground 可直接试跑，也提供 API 与 CSV/TXT/JSONL 批量处理，注册送 5 个额度",
-      "status": "live",
-      "date": "2026-09-30",
-      "url": "https://ai-jev.pro/",
-      "author": "jj2772486-svg",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/jj2772486-svg"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "49f7004237d1",
-      "board": "main",
-      "name": "Online Tone Generator",
-      "intro": "音调与频率生成工具（免费），在浏览器中生成指定频率的音频信号，支持正弦波、方波、三角波、锯齿波、频率调节、左右声道控制和 WAV 导出，并提供 Frequency Sweep、Multiple Tone、Speaker Test、Subwoofer Test 等音频测试工具，音频处理在浏览器本地完成，无需上传文件或安装软件",
-      "introMarkdown": "音调与频率生成工具（免费），在浏览器中生成指定频率的音频信号，支持正弦波、方波、三角波、锯齿波、频率调节、左右声道控制和 WAV 导出，并提供 Frequency Sweep、Multiple Tone、Speaker Test、Subwoofer Test 等音频测试工具，音频处理在浏览器本地完成，无需上传文件或安装软件",
-      "status": "live",
-      "date": "2026-09-30",
-      "url": "https://online-tone-generator.org/",
-      "author": "pandaupup",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/pandaupup"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8cd36d180511",
-      "board": "main",
-      "name": "FPS Tester",
-      "intro": "浏览器 FPS、帧时间与显示测试工具集（免费），可测试实时 FPS、Frame Time、1% Low、FPS Stability、FPS Drop 和刷新率，并提供 FPS Comparison、Screen Tearing、Motion Blur、Monitor Test、Mouse Polling Rate、Reaction Time 等相关测试工具，用于检查浏览器动画性能、显示效果和游戏输入表现",
-      "introMarkdown": "浏览器 FPS、帧时间与显示测试工具集（免费），可测试实时 FPS、Frame Time、1% Low、FPS Stability、FPS Drop 和刷新率，并提供 FPS Comparison、Screen Tearing、Motion Blur、Monitor Test、Mouse Polling Rate、Reaction Time 等相关测试工具，用于检查浏览器动画性能、显示效果和游戏输入表现",
-      "status": "live",
-      "date": "2026-09-30",
-      "url": "https://fpstester.org/",
-      "author": "pandaupup",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/pandaupup"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5f2476bed258",
-      "board": "main",
-      "name": "MidiTake",
-      "intro": "Convert MP3, WAV or video to MIDI in your browser",
-      "introMarkdown": "Convert MP3, WAV or video to MIDI in your browser",
-      "status": "live",
-      "date": "2026-09-30",
-      "url": "https://miditake.com/?utm_source=github&utm_medium=referral&utm_campaign=backlink",
-      "author": "muke1838-cloud",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/muke1838-cloud"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -31093,6 +31103,25 @@
   ],
   "programmer": [
     {
+      "slug": "5f70a2d66917",
+      "board": "programmer",
+      "name": "ResumeLens",
+      "intro": "Codex 长会话用量自查工具，在浏览器本地读取一条 JSONL，按未缓存输入量找出续聊后命中率骤降的请求，免费版无需登录、可断网运行",
+      "introMarkdown": "Codex 长会话用量自查工具，在浏览器本地读取一条 JSONL，按未缓存输入量找出续聊后命中率骤降的请求，免费版无需登录、可断网运行 - [单文件下载与统计口径](https://github.com/MiraPhase/ResumeLens)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://resumelens.xstephenmoody1982x.chatgpt.site/",
+      "author": "MiraPhase",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/MiraPhase"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "215e39706ff3",
       "board": "programmer",
       "name": "绿光 Relay Check",
@@ -31609,6 +31638,29 @@
       "status": "live",
       "date": "2026-12-23",
       "url": "https://github.com/stillcuriouscat/orchplay",
+      "author": "stillcuriouscat",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/stillcuriouscat"
+        },
+        {
+          "label": "博客",
+          "url": "https://stillcuriouscat.com"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "677a63828b77",
+      "board": "programmer",
+      "name": "VoType",
+      "intro": "Linux 离线语音输入工具，按一下快捷键说话，再按一下文字就出现在光标处，中英文可以混着说；开源免费，用命令行安装，支持 Ubuntu 22.04/24.04 的 Xorg 登录（不支持 Wayland）",
+      "introMarkdown": "Linux 离线语音输入工具，按一下快捷键说话，再按一下文字就出现在光标处，中英文可以混着说；开源免费，用命令行安装，支持 Ubuntu 22.04/24.04 的 Xorg 登录（不支持 Wayland）",
+      "status": "live",
+      "date": "2026-12-23",
+      "url": "https://github.com/stillcuriouscat/votype",
       "author": "stillcuriouscat",
       "authorLinks": [
         {
