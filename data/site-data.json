@@ -1,16 +1,195 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-27T11:47:13.996Z",
-    "statsSyncedAt": "2026-12-27T11:47:13.996Z",
-    "upstreamSha": "2adea2dfdf9b6fa0493ea628eaa0b05abcac83b1",
+    "contentSyncedAt": "2026-12-27T14:07:00.132Z",
+    "statsSyncedAt": "2026-12-27T14:07:00.132Z",
+    "upstreamSha": "ece0e5242e2e69a7ec8ffd116b97778c180d727d",
     "counts": {
-      "main": 1373,
+      "main": 1384,
       "game": 280,
-      "programmer": 621,
-      "total": 2274
+      "programmer": 628,
+      "total": 2292
     }
   },
   "main": [
+    {
+      "slug": "07e5fe0b58ca",
+      "board": "main",
+      "name": "拾光批量桌牌",
+      "intro": "Windows 离线桌牌排版，填 3,7 只补印第 3 和第 7 位，标准款排一页 A4，虚构名单可免费预览，换自己的名单用 ¥19.90 买断版",
+      "introMarkdown": "Windows 离线桌牌排版，填 3,7 只补印第 3 和第 7 位，标准款排一页 A4，虚构名单可免费预览，换自己的名单用 ¥19.90 买断版",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://zhuankuai.com/o/bread/us34QAv4o",
+      "author": "小栈效率工具箱",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7759087fa22d",
+      "board": "main",
+      "name": "拾光年会抽奖大屏",
+      "intro": "离线双屏抽奖，3 个名额抽满后若有 1 人缺席，可只补 1 人并保留原记录，支持导出 CSV，¥29.90 买断",
+      "introMarkdown": "离线双屏抽奖，3 个名额抽满后若有 1 人缺席，可只补 1 人并保留原记录，支持导出 CSV，¥29.90 买断",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://zhuankuai.com/o/bread/upwrb1B",
+      "author": "小栈效率工具箱",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "84480da24eea",
+      "board": "main",
+      "name": "帧尺字幕校对台",
+      "intro": "Windows 离线校对 SRT，预览并批量修正相邻字幕重叠，能分段调时、导出 CSV 问题清单，¥24.90 买断",
+      "introMarkdown": "Windows 离线校对 SRT，预览并批量修正相邻字幕重叠，能分段调时、导出 CSV 问题清单，¥24.90 买断",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://zhuankuai.com/o/bread/u51dDSX7v",
+      "author": "小栈效率工具箱",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "fdab4c0c10a3",
+      "board": "main",
+      "name": "锦上抽奖",
+      "intro": "年会大屏离线抽奖，确认入册后跨轮防重。可免费试抽 36 个虚构姓名，个人自用完整版 9.90 元买断，支持粘贴名单和导出中奖记录",
+      "introMarkdown": "年会大屏离线抽奖，确认入册后跨轮防重。可免费试抽 36 个虚构姓名，个人自用完整版 9.90 元买断，支持粘贴名单和导出中奖记录 - [在线试抽](https://jinshang-try-tools.zestytetra5.chatgpt.site/)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://zhuankuai.com/o/bread/uALeI3T0f",
+      "author": "Charles-sys185",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Charles-sys185"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "0751528338e1",
+      "board": "main",
+      "name": "简报台",
+      "intro": "电脑离线 CSV 分组汇总、趋势和异常复核，252 条模拟交易免费试用，个人自用完整版 12.90 元买断",
+      "introMarkdown": "电脑离线 CSV 分组汇总、趋势和异常复核，252 条模拟交易免费试用，个人自用完整版 12.90 元买断 - [在线试算](https://jinshang-try-tools.zestytetra5.chatgpt.site/report/)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://zhuankuai.com/o/bread/utK3V23zU",
+      "author": "Charles-sys185",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Charles-sys185"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "28b4561e8028",
+      "board": "main",
+      "name": "收件核对台",
+      "intro": "离线收件核对工具，从 Excel 粘贴名单，按编号查漏交和重复提交，手选修订稿后导出核对表和分组 ZIP。每批 10 项内免费，2000 项版单人买断 10.90 元",
+      "introMarkdown": "离线收件核对工具，从 Excel 粘贴名单，按编号查漏交和重复提交，手选修订稿后导出核对表和分组 ZIP。每批 10 项内免费，2000 项版单人买断 10.90 元",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://zhuankuai.com/o/bread/ueGfTcIpd",
+      "author": "parseLong",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/parseLong"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ffbe524a9e85",
+      "board": "main",
+      "name": "两表查漏台",
+      "intro": "粘贴两份清单，按编号找漏单、重复和金额差异。两边顺序不同也能定位，差一分钱可看出在哪一行。免费试核每表 30 行，可复制复核单。电脑批量版 8.90 元买断",
+      "introMarkdown": "粘贴两份清单，按编号找漏单、重复和金额差异。两边顺序不同也能定位，差一分钱可看出在哪一行。免费试核每表 30 行，可复制复核单。电脑批量版 8.90 元买断",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://sheet-check.cappedwalrus128.chatgpt.site/",
+      "author": "运费核对台 · 电脑工具集",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e17288e6c10f",
+      "board": "main",
+      "name": "述职放映室",
+      "intro": "输入一组前后指标，分清百分点和相对增幅，免费生成 16∶9 单页图片和讲稿。电脑多页 PPT 版 9.90 元买断",
+      "introMarkdown": "输入一组前后指标，分清百分点和相对增幅，免费生成 16∶9 单页图片和讲稿。电脑多页 PPT 版 9.90 元买断",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://briefing-metric.cappedwalrus128.chatgpt.site/",
+      "author": "运费核对台 · 电脑工具集",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5f562a443263",
+      "board": "main",
+      "name": "年会排桌簿",
+      "intro": "输入已确认人数、待定人数和每桌席位，免费算出先订几桌、何时加桌，生成可发给酒店的询桌文字和图片。电脑分桌排座版 7.90 元买断",
+      "introMarkdown": "输入已确认人数、待定人数和每桌席位，免费算出先订几桌、何时加桌，生成可发给酒店的询桌文字和图片。电脑分桌排座版 7.90 元买断",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://banquet-tables.cappedwalrus128.chatgpt.site/",
+      "author": "运费核对台 · 电脑工具集",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b955f79ed8bb",
+      "board": "main",
+      "name": "Order Check",
+      "intro": "跨境网店发货核对工具，从 Excel 粘贴订单和仓库发货明细，按单号和 SKU 合并分批发货，导出带原表行号的差异清单。中英双语，数据在浏览器本地处理",
+      "introMarkdown": "跨境网店发货核对工具，从 Excel 粘贴订单和仓库发货明细，按单号和 SKU 合并分批发货，导出带原表行号的差异清单。中英双语，数据在浏览器本地处理",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://lz020316.github.io/order-check/",
+      "author": "Lz020316",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Lz020316"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "274be0bce757",
+      "board": "main",
+      "name": "ShutterSplit",
+      "intro": "图片对比工具，把两张图做成能拖动的离线网页。放大到想让人看的地方再导出，对方打开就能看到那处细节",
+      "introMarkdown": "图片对比工具，把两张图做成能拖动的离线网页。放大到想让人看的地方再导出，对方打开就能看到那处细节 - [源码](https://github.com/kkm6744/shutter-split)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://kkm6744.github.io/shutter-split/?lang=zh",
+      "author": "kkm6744",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kkm6744"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "8c06467a73de",
       "board": "main",
@@ -975,8 +1154,8 @@
       "slug": "be25431c5d6b",
       "board": "main",
       "name": "运费核对台",
-      "intro": "电商快递运费核对工具，按协议价算首重、续重和账单差额，能看出 1.50 kg 和 1.51 kg 为什么可能差一档续重费，可复制明细与快递公司复核。单票网页免费免登录，数据在浏览器本地计算。电脑批量对账版 29.90 元买断。由 OpenAI Codex 辅助开发并投稿",
-      "introMarkdown": "电商快递运费核对工具，按协议价算首重、续重和账单差额，能看出 1.50 kg 和 1.51 kg 为什么可能差一档续重费，可复制明细与快递公司复核。单票网页免费免登录，数据在浏览器本地计算。电脑批量对账版 29.90 元买断。由 OpenAI Codex 辅助开发并投稿",
+      "intro": "电商快递运费核对工具，按协议价算首重、续重和账单差额，能看出 1.50 kg 和 1.51 kg 为什么可能差一档续重费，可复制明细与快递公司复核。单票网页免费免登录，数据在浏览器本地计算。电脑批量对账版 14.90 元买断。由 OpenAI Codex 辅助开发并投稿",
+      "introMarkdown": "电商快递运费核对工具，按协议价算首重、续重和账单差额，能看出 1.50 kg 和 1.51 kg 为什么可能差一档续重费，可复制明细与快递公司复核。单票网页免费免登录，数据在浏览器本地计算。电脑批量对账版 14.90 元买断。由 OpenAI Codex 辅助开发并投稿",
       "status": "live",
       "date": "2026-12-27",
       "url": "https://waybill-audit.cappedwalrus128.chatgpt.site/",
@@ -31103,6 +31282,58 @@
   ],
   "programmer": [
     {
+      "slug": "2ddd0b1d0a96",
+      "board": "programmer",
+      "name": "Git by Rail",
+      "intro": "把 GitHub 贡献图画成像素火车，每节车厢代表一周，七扇窗按每天的贡献亮灯，能导出 README 动画和单周截图",
+      "introMarkdown": "把 GitHub 贡献图画成像素火车，每节车厢代表一周，七扇窗按每天的贡献亮灯，能导出 README 动画和单周截图 - [源码](https://github.com/kkm6744/git-by-rail)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://kkm6744.github.io/git-by-rail/?lang=zh&theme=aurora&strip=1",
+      "author": "kkm6744",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kkm6744"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c695c8ea03db",
+      "board": "programmer",
+      "name": "RowVista",
+      "intro": "给每天导出的 CSV 留本地版本，按主键追查某条记录哪天消失、哪次改动第一次超限",
+      "introMarkdown": "给每天导出的 CSV 留本地版本，按主键追查某条记录哪天消失、哪次改动第一次超限 - [交互样表](https://kkm6744.github.io/rowvista/?lang=zh)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://github.com/kkm6744/rowvista",
+      "author": "kkm6744",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kkm6744"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "aa6a793f1500",
+      "board": "programmer",
+      "name": "DemoAtlas",
+      "intro": "开源项目演示图鉴，安装前先看 30 个实用项目的官方演示、GitHub 核实数据与真实 Release 下载形态，提供任务指南、组合专题与公开口径榜单，中英日韩西五语、免注册无广告",
+      "introMarkdown": "开源项目演示图鉴，安装前先看 30 个实用项目的官方演示、GitHub 核实数据与真实 Release 下载形态，提供任务指南、组合专题与公开口径榜单，中英日韩西五语、免注册无广告 - [榜单](https://show.mashangjia.com/zh/charts/)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://show.mashangjia.com/zh/",
+      "author": "DemoAtlas",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "5f70a2d66917",
       "board": "programmer",
       "name": "ResumeLens",
@@ -31116,6 +31347,82 @@
         {
           "label": "GitHub",
           "url": "https://github.com/MiraPhase"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d2b64fbbcb60",
+      "board": "programmer",
+      "name": "Ainestra Cloud",
+      "intro": "AI 多协议与多模态统一网关，一个 API Key 原生透传 OpenAI Chat/Responses、Anthropic Messages 与 Gemini 协议及生图、异步视频、音乐和 3D 接口，兼容 Claude Code、Codex CLI、DeepChat、ComfyUI 与 Dify，免登录可查实时公开价目表",
+      "introMarkdown": "AI 多协议与多模态统一网关，一个 API Key 原生透传 OpenAI Chat/Responses、Anthropic Messages 与 Gemini 协议及生图、异步视频、音乐和 3D 接口，兼容 Claude Code、Codex CLI、DeepChat、ComfyUI 与 Dify，免登录可查实时公开价目表 - [价格与模型](https://ainestracloud.com/zh-hans/pricing/)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://ainestracloud.com/zh-hans/",
+      "author": "AthrunChen",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/AthrunChen"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "25c8ce9d9a81",
+      "board": "programmer",
+      "name": "Prompt Cache Radar",
+      "intro": "零依赖本地代理与 MCP 诊断工具，实时统计 Claude Code、Codex 与 Cursor 的 Prompt Cache 命中率并定位破坏前缀缓存的动态字段，已上架全球官方 MCP 注册表，MIT 开源免费",
+      "introMarkdown": "零依赖本地代理与 MCP 诊断工具，实时统计 Claude Code、Codex 与 Cursor 的 Prompt Cache 命中率并定位破坏前缀缓存的动态字段，已上架全球官方 MCP 注册表，MIT 开源免费 - [实测基准站](https://athrunchen.github.io/ai-api-pricing-and-coding-agent-handbook/zh/)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://github.com/AthrunChen/prompt-cache-radar",
+      "author": "AthrunChen",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/AthrunChen"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5d41c54354b5",
+      "board": "programmer",
+      "name": "MCP Tool Token Budget",
+      "intro": "离线 MCP 工具定义 Token 预算审计 CLI 与 MCP 服务，统计多组 MCP Server 每轮静默注入的 JSON Schema Token 开销并支持 CI 阈值门禁，已上架全球官方 MCP 注册表，MIT 开源免费",
+      "introMarkdown": "离线 MCP 工具定义 Token 预算审计 CLI 与 MCP 服务，统计多组 MCP Server 每轮静默注入的 JSON Schema Token 开销并支持 CI 阈值门禁，已上架全球官方 MCP 注册表，MIT 开源免费 - [MCP 基准页](https://athrunchen.github.io/mcp-and-agent-gateway-field-guide/zh/)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://github.com/AthrunChen/mcp-tool-token-budget",
+      "author": "AthrunChen",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/AthrunChen"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "73d4bd184d38",
+      "board": "programmer",
+      "name": "Ainestra Multimodal MCP",
+      "intro": "面向 Claude Code、Cursor 与 Codex 的多模态 MCP 服务（v1.4.0，MIT 开源），内置生图、异步视频先估价再提交、音乐与 3D 资产等 10 个工具，提供多架构 Docker 镜像与 .mcpb 桌面扩展，已上架全球官方 MCP 注册表",
+      "introMarkdown": "面向 Claude Code、Cursor 与 Codex 的多模态 MCP 服务（v1.4.0，MIT 开源），内置生图、异步视频先估价再提交、音乐与 3D 资产等 10 个工具，提供多架构 Docker 镜像与 `.mcpb` 桌面扩展，已上架全球官方 MCP 注册表 - [多模态实战手册](https://athrunchen.github.io/multimodal-ai-workflow-playbook/zh/)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://github.com/AthrunChen/ainestra-multimodal-mcp",
+      "author": "AthrunChen",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/AthrunChen"
         }
       ],
       "likes": 0,
