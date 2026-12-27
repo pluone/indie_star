@@ -1,16 +1,92 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-27T00:18:24.501Z",
-    "statsSyncedAt": "2026-12-27T00:18:24.501Z",
-    "upstreamSha": "787240eaf14fad0c7073dde153689bd38ae219df",
+    "contentSyncedAt": "2026-12-27T00:56:58.624Z",
+    "statsSyncedAt": "2026-12-27T00:56:58.624Z",
+    "upstreamSha": "f6b94863c11c470991ef9c17108f8e623dcf2c22",
     "counts": {
-      "main": 1375,
+      "main": 1379,
       "game": 275,
       "programmer": 618,
-      "total": 2268
+      "total": 2272
     }
   },
   "main": [
+    {
+      "slug": "d9e9511535df",
+      "board": "main",
+      "name": "SlidePeel",
+      "intro": "在课件截图、PDF 或图片型 PPT 里点选一行改字，导出后还能在 PowerPoint 里继续编辑。免费开源，浏览器本地处理",
+      "introMarkdown": "在课件截图、PDF 或图片型 PPT 里点选一行改字，导出后还能在 PowerPoint 里继续编辑。免费开源，浏览器本地处理 - [源码和示例](https://github.com/zuythu3-sudo/slidepeel/blob/main/README.zh-CN.md)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://zuythu3-sudo.github.io/slidepeel/?mode=single&lang=zh",
+      "author": "zuythu3-sudo",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/zuythu3-sudo"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "eed217224b9e",
+      "board": "main",
+      "name": "313 周后",
+      "intro": "对照 2021 和 2027 年日历，查出双休调休下班休互换的 18 天，可保存单日卡片、打印月历和下载 3D 卡座模型",
+      "introMarkdown": "对照 2021 和 2027 年日历，查出双休调休下班休互换的 18 天，可保存单日卡片、打印月历和下载 3D 卡座模型 - [制作说明](https://github.com/Vanilla99/313weeks)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://vanilla99.github.io/313weeks/",
+      "author": "Vanilla99",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Vanilla99"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4cd91b1b73ce",
+      "board": "main",
+      "name": "迷宫生成器",
+      "intro": "可打印的迷宫练习纸制作工具，自选难度和版式，导出带答案的 PDF，适合课堂和亲子活动",
+      "introMarkdown": "可打印的迷宫练习纸制作工具，自选难度和版式，导出带答案的 PDF，适合课堂和亲子活动",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://maze.sevru.com/zh/generator",
+      "author": "tomkluas",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/tomkluas"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c68aa57755c8",
+      "board": "main",
+      "name": "格子研究 gezilabs",
+      "intro": "A 股产业链研究工具，按上中下游环节查个股、ETF 与龙头归属，输入代码或公司名反查所属产业链，景气日志按政策、价格、订单、产能、业绩整理产业事实并附来源，盘后日更产业景气日报；另有 10 个只读 MCP 工具，接入 Claude Desktop、Cursor 即可在对话里查链与检索日志，匿名可看链目录与日报，登录送 7 天试用",
+      "introMarkdown": "A 股产业链研究工具，按上中下游环节查个股、ETF 与龙头归属，输入代码或公司名反查所属产业链，景气日志按政策、价格、订单、产能、业绩整理产业事实并附来源，盘后日更产业景气日报；另有 10 个只读 MCP 工具，接入 Claude Desktop、Cursor 即可在对话里查链与检索日志，匿名可看链目录与日报，登录送 7 天试用 - [接入文档](https://gezilabs.com/docs)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://gezilabs.com",
+      "author": "yzqzy",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/yzqzy"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "a6e610dc2c5d",
       "board": "main",
