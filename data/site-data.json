@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-28T14:21:26.652Z",
-    "statsSyncedAt": "2026-12-28T14:21:26.652Z",
-    "upstreamSha": "6460601d07e5276084414242146295fde0e18956",
+    "contentSyncedAt": "2026-12-28T14:26:49.137Z",
+    "statsSyncedAt": "2026-12-28T14:26:49.137Z",
+    "upstreamSha": "fc154a03de599506175f31a2cb13a64cd506f443",
     "counts": {
-      "main": 1392,
+      "main": 1393,
       "game": 287,
-      "programmer": 646,
-      "total": 2325
+      "programmer": 647,
+      "total": 2327
     }
   },
   "main": [
+    {
+      "slug": "1c049fbba1f2",
+      "board": "main",
+      "name": "Orbitdeck",
+      "intro": "把电脑画成星系的科幻终端，能回看最近 30 分钟是谁让电脑变卡，能看到 AI 编程助手正在做什么，Mac、Windows、Linux 都有安装包",
+      "introMarkdown": "把电脑画成星系的科幻终端，能回看最近 30 分钟是谁让电脑变卡，能看到 AI 编程助手正在做什么，Mac、Windows、Linux 都有安装包",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://github.com/will21133/orbitdeck",
+      "author": "will21133",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/will21133"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "7c84919d76b9",
       "board": "main",
@@ -31463,6 +31482,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "d72562ee9726",
+      "board": "programmer",
+      "name": "Commit Coast",
+      "intro": "GitHub 贡献图生成器，输入用户名就能看到像素列车驶过一年的记录，支持本地导入 Git 日期和导出 GIF、SVG 动画",
+      "introMarkdown": "GitHub 贡献图生成器，输入用户名就能看到像素列车驶过一年的记录，支持本地导入 Git 日期和导出 GIF、SVG 动画 - [更多介绍](https://github.com/zichen0116/commit-coast/blob/main/README.zh-CN.md)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://zichen0116.github.io/commit-coast/?lang=zh",
+      "author": "zichen0116",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/zichen0116"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "f5fddfbc5483",
       "board": "programmer",
