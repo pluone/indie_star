@@ -1,16 +1,49 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-28T04:11:48.149Z",
-    "statsSyncedAt": "2026-12-28T04:11:48.149Z",
-    "upstreamSha": "fd302413e3c3ed5b65996cdd56bb1e0de848bd08",
+    "contentSyncedAt": "2026-12-28T06:06:23.575Z",
+    "statsSyncedAt": "2026-12-28T06:06:23.575Z",
+    "upstreamSha": "5f57a2d0785d245e991989916bc150e687b03a18",
     "counts": {
-      "main": 1373,
+      "main": 1377,
       "game": 284,
-      "programmer": 636,
-      "total": 2293
+      "programmer": 639,
+      "total": 2300
     }
   },
   "main": [
+    {
+      "slug": "4626590768ea",
+      "board": "main",
+      "name": "KixPDF",
+      "intro": "在线 PDF 工具集，包含 132 个 PDF 工具、支持 18 种语言，覆盖 PDF 合并、拆分、压缩、旋转、加水印、提取页面、图片转 PDF、格式转换等常用操作，浏览器打开即可使用，无需安装软件",
+      "introMarkdown": "在线 PDF 工具集，包含 132 个 PDF 工具、支持 18 种语言，覆盖 PDF 合并、拆分、压缩、旋转、加水印、提取页面、图片转 PDF、格式转换等常用操作，浏览器打开即可使用，无需安装软件",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://pdf.kixtools.com",
+      "author": "AI星码",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/qq8099"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "97aa3daf3520",
+      "board": "main",
+      "name": "核两列",
+      "intro": "团服核货与分袋工具，粘贴登记表和到货表，逐款查错码，整袋缺件就暂缓，可导出 Excel 和打印 A4 袋签，免费免登录，表格在本机处理，可另行付费定制",
+      "introMarkdown": "团服核货与分袋工具，粘贴登记表和到货表，逐款查错码，整袋缺件就暂缓，可导出 Excel 和打印 A4 袋签，免费免登录，表格在本机处理，可另行付费定制",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://he-liang-lie.zlpzlppzlpppzlppppzlpppp.chatgpt.site/",
+      "author": "核两列",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "326274c37f72",
       "board": "main",
@@ -381,6 +414,44 @@
         {
           "label": "GitHub",
           "url": "https://github.com/Sloan-Yang"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "961d7ab78a25",
+      "board": "main",
+      "name": "拼够",
+      "intro": "拼豆和积木图纸生成器，按手头每种颜色的余量排出 48 × 48 图案，可打印四张分板，导出逐色用量和格子坐标",
+      "introMarkdown": "拼豆和积木图纸生成器，按手头每种颜色的余量排出 48 × 48 图案，可打印四张分板，导出逐色用量和格子坐标",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://vanilla99.github.io/four-trays/",
+      "author": "Vanilla99",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Vanilla99"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4c8db0165e15",
+      "board": "main",
+      "name": "住进图纸",
+      "intro": "小卧室家具试摆工具，填入床和书桌的尺寸，拖动椅子，对比桌子靠墙和靠窗时还能往后拉多远",
+      "introMarkdown": "小卧室家具试摆工具，填入床和书桌的尺寸，拖动椅子，对比桌子靠墙和靠窗时还能往后拉多远",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://vanilla99.github.io/cut/bed/",
+      "author": "Vanilla99",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Vanilla99"
         }
       ],
       "likes": 0,
@@ -31099,6 +31170,63 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "7c4d62d51c74",
+      "board": "programmer",
+      "name": "数卡星球 Shuka Planet",
+      "intro": "AI 订阅第三方报价比价站，ChatGPT Plus/Claude/Gemini 等同规格报价按价格排序，免费价格 API 与 MCP 查询免登录可用；本站自营 Plus ¥128/月（2026-12-28 核价），自营条目有标识、不置顶",
+      "introMarkdown": "AI 订阅第三方报价比价站，ChatGPT Plus/Claude/Gemini 等同规格报价按价格排序，免费价格 API 与 MCP 查询免登录可用；本站自营 Plus ¥128/月（2026-12-28 核价），自营条目有标识、不置顶 - [更多介绍](https://github.com/xwdeshenghuo/ai-subscription-price-compare)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://shukaplanet.com",
+      "author": "xwdeshenghuo",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/xwdeshenghuo"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f7790ffc8b60",
+      "board": "programmer",
+      "name": "微信桥（Weixin Bridge）",
+      "intro": "开源 MCP 工具，电脑保持在线时，用个人微信继续已有的 Codex 桌面对话、查看任务进度、下载文件原件",
+      "introMarkdown": "开源 MCP 工具，电脑保持在线时，用个人微信继续已有的 Codex 桌面对话、查看任务进度、下载文件原件",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://github.com/joinwell52-AI/weixin-bridge",
+      "author": "joinwell52",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/joinwell52-AI"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "70e8270e528e",
+      "board": "programmer",
+      "name": "Glean",
+      "intro": "自托管语音笔记，搜一句话就能回听原声，「每日回响」把后来的进展放回当天的待办旁",
+      "introMarkdown": "自托管语音笔记，搜一句话就能回听原声，「每日回响」把后来的进展放回当天的待办旁 - [更多介绍](https://bearea.github.io/Glean/daily-echo-zh.html)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://github.com/bearea/Glean",
+      "author": "bearea",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/bearea"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "e743d7c41c86",
       "board": "programmer",
