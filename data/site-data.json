@@ -1,16 +1,167 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-28T12:06:49.257Z",
-    "statsSyncedAt": "2026-12-28T12:06:49.257Z",
-    "upstreamSha": "6ca1844a464c276a6369ff13e0595ed615dfa464",
+    "contentSyncedAt": "2026-12-28T14:21:26.652Z",
+    "statsSyncedAt": "2026-12-28T14:21:26.652Z",
+    "upstreamSha": "6460601d07e5276084414242146295fde0e18956",
     "counts": {
-      "main": 1382,
-      "game": 286,
+      "main": 1392,
+      "game": 287,
       "programmer": 646,
-      "total": 2314
+      "total": 2325
     }
   },
   "main": [
+    {
+      "slug": "7c84919d76b9",
+      "board": "main",
+      "name": "清对表",
+      "intro": "帮网店卖家核对分笔回款，试算扣除退款和手续费后还差多少，可展开样例追查重复流水，免费下载无宏 Excel 样表",
+      "introMarkdown": "帮网店卖家核对分笔回款，试算扣除退款和手续费后还差多少，可展开样例追查重复流水，免费下载无宏 Excel 样表",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://qingdui-order-check.workspace-080544.chatgpt.site/",
+      "author": "Qingdui",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c44558638a3d",
+      "board": "main",
+      "name": "Huss Huss Huss Video Generator",
+      "intro": "AI 照片转梗视频工具，上传一张人像照片，可选健身房、球场或厨房场景，生成 9:16 竖屏 Huss Huss Huss 视频并下载",
+      "introMarkdown": "AI 照片转梗视频工具，上传一张人像照片，可选健身房、球场或厨房场景，生成 9:16 竖屏 Huss Huss Huss 视频并下载",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://husshusshuss.top",
+      "author": "kiya0908",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/kiya0908"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5376e26f14fd",
+      "board": "main",
+      "name": "I Love The Smiths AI Video Generator",
+      "intro": "用两张照片生成 I Love The Smiths AI 视频，把你和朋友放进 (500) Days of Summer 电梯场景，导出适合 TikTok 和 Reels 的 9:16 视频",
+      "introMarkdown": "用两张照片生成 I Love The Smiths AI 视频，把你和朋友放进 (500) Days of Summer 电梯场景，导出适合 TikTok 和 Reels 的 9:16 视频",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://ilovethesmiths.pro",
+      "author": "kiya0908",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/kiya0908"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "0d6cab0b32c3",
+      "board": "main",
+      "name": "AI Santa Video",
+      "intro": "免费圣诞老人视频生成器，输入名字和一句祝福，把北极雪地来信变成 12 秒竖屏圣诞视频。免费，无需注册，不上传照片",
+      "introMarkdown": "免费圣诞老人视频生成器，输入名字和一句祝福，把北极雪地来信变成 12 秒竖屏圣诞视频。免费，无需注册，不上传照片",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://aisantavideo.video",
+      "author": "kiya0908",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/kiya0908"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a07a0fdc89dc",
+      "board": "main",
+      "name": "AI Tiny Desk Generator",
+      "intro": "用一张成年人肖像生成 15 秒 AI Tiny Desk 风格演唱会视频，可选再上传照片安排四个乐队角色",
+      "introMarkdown": "用一张成年人肖像生成 15 秒 AI Tiny Desk 风格演唱会视频，可选再上传照片安排四个乐队角色",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://ai-tiny-desk.net",
+      "author": "kiya0908",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/kiya0908"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "da0226527a47",
+      "board": "main",
+      "name": "短信接码号码（SMS Verification Number）",
+      "intro": "注册账号时自动在表单中填入临时手机号和短信验证码，号码需付费",
+      "introMarkdown": "注册账号时自动在表单中填入临时手机号和短信验证码，号码需付费 - [Chrome Web Store](https://chromewebstore.google.com/detail/hideihfncekabkmpilfonfanhjbdjmhh)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://sms-verification-number.com/",
+      "author": "SV Number",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "33c994cbc1ca",
+      "board": "main",
+      "name": "后会有信",
+      "intro": "中文互动书信网页，可以免费给久未联系的人写一封信，也可以用一句俏皮话表达不好开口的心意，带有昼夜两种视觉主题",
+      "introMarkdown": "中文互动书信网页，可以免费给久未联系的人写一封信，也可以用一句俏皮话表达不好开口的心意，带有昼夜两种视觉主题",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://onemoreletter.web.app/",
+      "author": "Yiyi Xu",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jazzending"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a67885c7d0de",
+      "board": "main",
+      "name": "商家报价复核助手",
+      "intro": "粘贴两张指定格式的报价表，查出小计没变但数量或单价变了的商品，分别下载顾客单和店内留底，固定样例免费，完整版 9.90 元买断",
+      "introMarkdown": "粘贴两张指定格式的报价表，查出小计没变但数量或单价变了的商品，分别下载顾客单和店内留底，固定样例免费，完整版 9.90 元买断",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://zhuankuai.com/o/bread/u4iOQWlHN",
+      "author": "yibing1996",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f05d5d0f9a26",
+      "board": "main",
+      "name": "台词核对",
+      "intro": "将标好角色的台本按角色导出 CSV，单稿免费，双稿版按角色和整句核对重复次数，列出待回听的候选句，9.90 元买断",
+      "introMarkdown": "将标好角色的台本按角色导出 CSV，单稿免费，双稿版按角色和整句核对重复次数，列出待回听的候选句，9.90 元买断",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://zhuankuai.com/o/bread/u9lVIEmyy",
+      "author": "yibing1996",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "546cc11482d4",
       "board": "main",
@@ -4569,6 +4720,25 @@
       "status": "live",
       "date": "2026-12-24",
       "url": "https://bonus-card-calendar.reassuringpineapple64.chatgpt.site/gift-card-discount-zh",
+      "author": "EFANCY LLC",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/efancyllc"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6adf79318ad4",
+      "board": "main",
+      "name": "供应商交期确认",
+      "intro": "外贸跟单工具，填两次回复的日期和含义，都是发货日或都是到货日时计算提前或推迟几天，一次说发货、一次说到货时生成中英文邮件让你问清楚，免费免注册",
+      "introMarkdown": "外贸跟单工具，填两次回复的日期和含义，都是发货日或都是到货日时计算提前或推迟几天，一次说发货、一次说到货时生成中英文邮件让你问清楚，免费免注册 - [工具直达](https://invoice-row-check.reassuringpineapple64.chatgpt.site/po-date-check-zh)",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://invoice-row-check.reassuringpineapple64.chatgpt.site/",
       "author": "EFANCY LLC",
       "authorLinks": [
         {
@@ -25977,6 +26147,20 @@
     }
   ],
   "game": [
+    {
+      "slug": "2513a47a5984",
+      "board": "game",
+      "name": "潮汐邮船",
+      "intro": "24 关的航线解谜游戏，收走信件后小船就不能再停在原处，得借浮标和水流规划返航路线",
+      "introMarkdown": "24 关的航线解谜游戏，收走信件后小船就不能再停在原处，得借浮标和水流规划返航路线",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://wakeward-mail.workspace-080544.chatgpt.site/",
+      "author": "Qingdui",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "ba3352403575",
       "board": "game",
