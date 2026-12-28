@@ -1,16 +1,130 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-28T00:30:08.643Z",
-    "statsSyncedAt": "2026-12-28T00:30:08.643Z",
-    "upstreamSha": "11e3e230595780618460069bded2f8a607d4cf55",
+    "contentSyncedAt": "2026-12-28T02:11:24.262Z",
+    "statsSyncedAt": "2026-12-28T02:11:24.262Z",
+    "upstreamSha": "4c3377f8c7c94f973a6fdfa5a47a82264d16c259",
     "counts": {
-      "main": 1378,
-      "game": 282,
-      "programmer": 631,
-      "total": 2291
+      "main": 1384,
+      "game": 283,
+      "programmer": 633,
+      "total": 2300
     }
   },
   "main": [
+    {
+      "slug": "391876fc4e44",
+      "board": "main",
+      "name": "手写猫",
+      "intro": "文字转手写网站，传几页自己写的字，就能用本人笔迹写贺卡、错题本、教案和笔记，公式按手写的样子排，现在免费",
+      "introMarkdown": "文字转手写网站，传几页自己写的字，就能用本人笔迹写贺卡、错题本、教案和笔记，公式按手写的样子排，现在免费 - [更多介绍](https://shouxiemao.com/guanyu/)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://shouxiemao.com/",
+      "author": "SPACELUX",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/SPACELUX"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9d8123272cab",
+      "board": "main",
+      "name": "回款找单",
+      "intro": "回款匹配工具，客户合并付款没写单号时，粘贴 Excel 里的待收金额，查找合计相符的单据组合，退款和已知手续费也能一起算，网页免费",
+      "introMarkdown": "回款匹配工具，客户合并付款没写单号时，粘贴 Excel 里的待收金额，查找合计相符的单据组合，退款和已知手续费也能一起算，网页免费",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://which-invoices.enzoz0911.chatgpt.site/zh",
+      "author": "yuqianz750-oss",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/yuqianz750-oss"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "14737df8270b",
+      "board": "main",
+      "name": "找差单",
+      "intro": "对照订单与收款流水，同一编号下 5＋15 元和 10＋10 元的笔数、合计都相同，也能标出拆分差；支持粘贴 Excel 单元格、导入 CSV 和导出明细，中文离线网页应用，一次购买 19.90 元",
+      "introMarkdown": "对照订单与收款流水，同一编号下 5＋15 元和 10＋10 元的笔数、合计都相同，也能标出拆分差；支持粘贴 Excel 单元格、导入 CSV 和导出明细，中文离线网页应用，一次购买 19.90 元",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://www.xiaostarfire.cn/creators/linecheck-lab/products/order-diff/",
+      "author": "行间校验室",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/qcllskz"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "57a853a8af9f",
+      "board": "main",
+      "name": "小店手记",
+      "intro": "给小店主的网页工具，收摊按可用余货估算次日备货，对比两档满减的保本单量，从 Excel 粘贴商品和价格就能排出每页 18 张的 A4 价签，免费免登录",
+      "introMarkdown": "给小店主的网页工具，收摊按可用余货估算次日备货，对比两档满减的保本单量，从 Excel 粘贴商品和价格就能排出每页 18 张的 A4 价签，免费免登录 - [更多介绍](https://xiaodian-shouji-stock.spectacularpage4096.chatgpt.site/kit)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://xiaodian-shouji-stock.spectacularpage4096.chatgpt.site/",
+      "author": "小店手记",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/woshigodness"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "1a98f713099a",
+      "board": "main",
+      "name": "见微 Tracewise",
+      "intro": "网页变化监测与库存补货提醒，跟踪公开网页和商品库存，发现变化后通过邮件通知，并保留变化记录；还支持 AI 摘要和邮件通知",
+      "introMarkdown": "网页变化监测与库存补货提醒，跟踪公开网页和商品库存，发现变化后通过邮件通知，并保留变化记录；还支持 AI 摘要和邮件通知",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://tracewise.sanzhigou.cn/",
+      "author": "Open Books",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/kaixiangliuran"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "748fd41f17a6",
+      "board": "main",
+      "name": "毛选研读",
+      "intro": "在线阅读《毛泽东选集》，提供原文阅读、每日语录、主题导读和个人笔记，帮助读者循序研读经典",
+      "introMarkdown": "在线阅读《毛泽东选集》，提供原文阅读、每日语录、主题导读和个人笔记，帮助读者循序研读经典",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://mx.sanzhigou.cn/#/",
+      "author": "Open Books",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/kaixiangliuran"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "127a025b68f4",
       "board": "main",
@@ -25931,6 +26045,25 @@
   ],
   "game": [
     {
+      "slug": "f8a85c9d5be0",
+      "board": "game",
+      "name": "Wickhollow",
+      "intro": "免费 3D 网页肉鸽割草游戏，点开就能玩；同时点亮四座火盆灼烧全场敌人，带上会打拳的兔子，看你能撑几夜，支持中英文",
+      "introMarkdown": "免费 3D 网页肉鸽割草游戏，点开就能玩；同时点亮四座火盆灼烧全场敌人，带上会打拳的兔子，看你能撑几夜，支持中英文",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://wickhollow.pingchengtech.com/",
+      "author": "pingcheng",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/pingcheng"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "cd92064e30fc",
       "board": "game",
       "name": "移植游戏",
@@ -31161,6 +31294,44 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "50f91bd2bc6f",
+      "board": "programmer",
+      "name": "QuotaSlate",
+      "intro": "Codex 用量核对工具，在浏览器本地对多份日志去重，找出用量最高的连续 5 分钟，免费导出不含对话、代码和路径的中英文核对单，可隐藏时间；另有多报告对比版，目前只接受询价（由 Codex 辅助开发）",
+      "introMarkdown": "Codex 用量核对工具，在浏览器本地对多份日志去重，找出用量最高的连续 5 分钟，免费导出不含对话、代码和路径的中英文核对单，可隐藏时间；另有多报告对比版，目前只接受询价（由 Codex 辅助开发） - [试用模拟日志](https://quotaslate.neonhyssop256.chatgpt.site/tool#zh)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://quotaslate.neonhyssop256.chatgpt.site/?lang=zh&ref=directory",
+      "author": "ll12136",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ll12136"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "1db1ca9f780a",
+      "board": "programmer",
+      "name": "Chilun UI（齿轮组件库）",
+      "intro": "11,997 项浏览器实时交互的 React/Tailwind 前端资产与 AI 复刻提示词工作台（170 款 React+Motion 动效、842 款 Shadow DOM 纯 CSS 微动效、134 套品牌 DESIGN.md 规范、配色/图标/字体/底纹），配套零依赖 npx chilun-ui CLI 与 chilun-ui-mcp MCP 服务接入 Cursor/Claude/WorkBuddy；核心 120 款动效与全站基础资产永久 MIT 免费，50 款 Pro 扩展微件支持月付 ¥18/$5 或永久 ¥99/$29",
+      "introMarkdown": "11,997 项浏览器实时交互的 React/Tailwind 前端资产与 AI 复刻提示词工作台（170 款 React+Motion 动效、842 款 Shadow DOM 纯 CSS 微动效、134 套品牌 DESIGN.md 规范、配色/图标/字体/底纹），配套零依赖 `npx chilun-ui` CLI 与 `chilun-ui-mcp` MCP 服务接入 Cursor/Claude/WorkBuddy；核心 120 款动效与全站基础资产永久 MIT 免费，50 款 Pro 扩展微件支持月付 ¥18/$5 或永久 ¥99/$29 - [源码](https://github.com/chilunlab/chilun-ui)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://ui.chilunlab.com",
+      "author": "CHILUN LAB",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/chilunlab"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "c7ca4fe929f9",
       "board": "programmer",
