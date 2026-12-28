@@ -1,16 +1,49 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-28T14:26:49.137Z",
-    "statsSyncedAt": "2026-12-28T14:26:49.137Z",
-    "upstreamSha": "fc154a03de599506175f31a2cb13a64cd506f443",
+    "contentSyncedAt": "2026-12-28T18:06:25.244Z",
+    "statsSyncedAt": "2026-12-28T18:06:25.244Z",
+    "upstreamSha": "6b8a3ea84f8cb083a4aa5971afbe60aac64bdab8",
     "counts": {
-      "main": 1393,
+      "main": 1395,
       "game": 287,
-      "programmer": 647,
-      "total": 2327
+      "programmer": 649,
+      "total": 2331
     }
   },
   "main": [
+    {
+      "slug": "5ff5ea13e208",
+      "board": "main",
+      "name": "Kabe",
+      "intro": "骚扰电话总换尾号？输入开头几位，一条规则最多拦下 10 万个号码，还能过滤诈骗短信，这两项永久免费、无广告（iPhone）",
+      "introMarkdown": "骚扰电话总换尾号？输入开头几位，一条规则最多拦下 10 万个号码，还能过滤诈骗短信，这两项永久免费、无广告（iPhone） - [更多介绍](https://kabe-app.com/index-zh.html)",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://apps.apple.com/cn/app/id6763714399",
+      "author": "Kabe 团队",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3a6a3b31fea4",
+      "board": "main",
+      "name": "剪字 CutWord",
+      "intro": "双语字幕校时工具，视频剪好后导入保留片段 CSV 和两轨原字幕，自动重排时间，跨剪口的半句话留给你核对，免费免登录",
+      "introMarkdown": "双语字幕校时工具，视频剪好后导入保留片段 CSV 和两轨原字幕，自动重排时间，跨剪口的半句话留给你核对，免费免登录 - [更多介绍](https://github.com/wang-builds/cutword)",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://wang-builds.github.io/cutword/sync.html#zh",
+      "author": "贺洋",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/a3152557994-ship-it"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "1c049fbba1f2",
       "board": "main",
@@ -31483,6 +31516,39 @@
   ],
   "programmer": [
     {
+      "slug": "809933eaefce",
+      "board": "programmer",
+      "name": "QuoteMem",
+      "intro": "本地记忆工具，让 Claude Code 和 Codex 共用记忆，每条都能查到原话，修改后保留旧版；需配置对话模型 API 密钥",
+      "introMarkdown": "本地记忆工具，让 Claude Code 和 Codex 共用记忆，每条都能查到原话，修改后保留旧版；需配置对话模型 API 密钥",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://quotemem.github.io/QuoteMem/zh/",
+      "author": "Quei",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "262ce2e39a88",
+      "board": "programmer",
+      "name": "NewRouters",
+      "intro": "面向开发者的图片、视频生成与 Gemini 协议语言模型 API，图片和视频通过 POST /v1/tasks 异步提交再按任务 ID 查询结果，免登录可查实时模型目录 /v1/models 与公开价目 /v1/public-model-pricing，按量计费",
+      "introMarkdown": "面向开发者的图片、视频生成与 Gemini 协议语言模型 API，图片和视频通过 POST /v1/tasks 异步提交再按任务 ID 查询结果，免登录可查实时模型目录 /v1/models 与公开价目 /v1/public-model-pricing，按量计费 - [接入文档](https://newrouters.com/zh/docs)",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://newrouters.com/zh",
+      "author": "junejuneli",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/junejuneli"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "d72562ee9726",
       "board": "programmer",
       "name": "Commit Coast",
@@ -32524,8 +32590,8 @@
       "slug": "677a63828b77",
       "board": "programmer",
       "name": "VoType",
-      "intro": "Linux 离线语音输入工具，按一下快捷键说话，再按一下文字就出现在光标处，中英文可以混着说；开源免费，用命令行安装，支持 Ubuntu 22.04/24.04 的 Xorg 登录（不支持 Wayland）",
-      "introMarkdown": "Linux 离线语音输入工具，按一下快捷键说话，再按一下文字就出现在光标处，中英文可以混着说；开源免费，用命令行安装，支持 Ubuntu 22.04/24.04 的 Xorg 登录（不支持 Wayland）",
+      "intro": "Ubuntu 上的语音输入工具，按一下快捷键说话，再按一下文字就出现在光标处，一句话里能夹着说两种语言（比如西班牙语夹英语）；在自己电脑上识别、不需要显卡，开源免费，用一条命令安装，支持 Ubuntu 24.04/26.04",
+      "introMarkdown": "Ubuntu 上的语音输入工具，按一下快捷键说话，再按一下文字就出现在光标处，一句话里能夹着说两种语言（比如西班牙语夹英语）；在自己电脑上识别、不需要显卡，开源免费，用一条命令安装，支持 Ubuntu 24.04/26.04 - [更多介绍](https://stillcuriouscat.com/votype/)",
       "status": "live",
       "date": "2026-12-23",
       "url": "https://github.com/stillcuriouscat/votype",
