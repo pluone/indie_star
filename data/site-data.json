@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-28T03:36:25.541Z",
-    "statsSyncedAt": "2026-12-28T03:36:25.541Z",
-    "upstreamSha": "3e60fc5037a467e21d754030e57449a9f08b995d",
+    "contentSyncedAt": "2026-12-28T03:41:50.723Z",
+    "statsSyncedAt": "2026-12-28T03:41:50.723Z",
+    "upstreamSha": "82e1c508445c9a45fec92aed88c6853c45b206d5",
     "counts": {
-      "main": 1372,
+      "main": 1373,
       "game": 283,
       "programmer": 636,
-      "total": 2291
+      "total": 2292
     }
   },
   "main": [
+    {
+      "slug": "326274c37f72",
+      "board": "main",
+      "name": "Torto 小龟阅读",
+      "intro": "免费开源的跨平台电子书阅读器。专注模式让下一段移到同一位置，长段落可临时按句换行，读本地书无需注册",
+      "introMarkdown": "免费开源的跨平台电子书阅读器。专注模式让下一段移到同一位置，长段落可临时按句换行，读本地书无需注册 - [源码](https://github.com/TortoTech/torto)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://tortotech.github.io/",
+      "author": "Jiahui Liang",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/L-Chris"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "3927e272b041",
       "board": "main",
