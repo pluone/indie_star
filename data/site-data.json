@@ -1,16 +1,182 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-28T02:11:24.262Z",
-    "statsSyncedAt": "2026-12-28T02:11:24.262Z",
-    "upstreamSha": "4c3377f8c7c94f973a6fdfa5a47a82264d16c259",
+    "contentSyncedAt": "2026-12-28T03:36:25.541Z",
+    "statsSyncedAt": "2026-12-28T03:36:25.541Z",
+    "upstreamSha": "3e60fc5037a467e21d754030e57449a9f08b995d",
     "counts": {
-      "main": 1384,
+      "main": 1372,
       "game": 283,
-      "programmer": 633,
-      "total": 2300
+      "programmer": 636,
+      "total": 2291
     }
   },
   "main": [
+    {
+      "slug": "3927e272b041",
+      "board": "main",
+      "name": "CueDocket",
+      "intro": "离线双语字幕审校工具，按时码对照 SRT / WebVTT 原稿与返稿，提示疑似漏句、拆并句和数字变化，可导出带时码的客户报告；单人买断 5 美元，Codex 辅助开发",
+      "introMarkdown": "离线双语字幕审校工具，按时码对照 SRT / WebVTT 原稿与返稿，提示疑似漏句、拆并句和数字变化，可导出带时码的客户报告；单人买断 5 美元，Codex 辅助开发 - [更多介绍与免费练习](https://payhip.com/FrameQuillStudio/blog/news/how-to-spot-missing-subtitles-when-two-srt-or-webvtt-files-have-the-same-cue-count)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://payhip.com/b/1d7DJ",
+      "author": "FrameQuill Studio",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "085ee3dc8ca8",
+      "board": "main",
+      "name": "齐片商品拍摄核对",
+      "intro": "商品图核对工具，按货号和拍摄角度检查文件名，即使总张数对得上，也能找出正面重复、背面漏拍的款，免费导出补拍清单，照片不用上传",
+      "introMarkdown": "商品图核对工具，按货号和拍摄角度检查文件名，即使总张数对得上，也能找出正面重复、背面漏拍的款，免费导出补拍清单，照片不用上传 - [更多介绍](https://github.com/jansonliut/sku-photo-check#four-files-one-missing-view)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://qipian-studio.janson124.chatgpt.site/check",
+      "author": "jansonliut",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/jansonliut"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5c02bcc2043f",
+      "board": "main",
+      "name": "TinyGIF",
+      "intro": "免费免登录的浏览器本地 GIF 压缩与表情缩放工具，基于 WebAssembly 运行、文件不上传服务器，一键适配 Discord（256 KB）、Slack（128 KB）、Twitch、Kick 和 Steam 动态表情体积限制，并支持视频/WebP/APNG 转 GIF 与 GIF 转 MP4",
+      "introMarkdown": "免费免登录的浏览器本地 GIF 压缩与表情缩放工具，基于 WebAssembly 运行、文件不上传服务器，一键适配 Discord（256 KB）、Slack（128 KB）、Twitch、Kick 和 Steam 动态表情体积限制，并支持视频/WebP/APNG 转 GIF 与 GIF 转 MP4",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://tinygif.app",
+      "author": "DannysLiu",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/DannysLiu"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3a5407f604a5",
+      "board": "main",
+      "name": "小妙打字通网页版",
+      "intro": "小学生与零基础成人的免费拼音盲打练习站，292 关中文拼音与 26 键指法、ü/平翘舌易错专项、小学与中考英语单词打字默写及 60 秒测速，免注册无广告，数据存本地",
+      "introMarkdown": "小学生与零基础成人的免费拼音盲打练习站，292 关中文拼音与 26 键指法、ü/平翘舌易错专项、小学与中考英语单词打字默写及 60 秒测速，免注册无广告，数据存本地",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://typing.englishserver.cloud/",
+      "author": "passmetheplay",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/passmetheplay"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "09b7bb9b2486",
+      "board": "main",
+      "name": "听写神器官网",
+      "intro": "同步 12 册小学语文与 8 册人教 PEP 英语词表的在线报听写工具，支持单字带组词防听混播报、自定义词表、本机错字本与无水印 A4 看拼音写词语田字格打印，网页端免费免登录",
+      "introMarkdown": "同步 12 册小学语文与 8 册人教 PEP 英语词表的在线报听写工具，支持单字带组词防听混播报、自定义词表、本机错字本与无水印 A4 看拼音写词语田字格打印，网页端免费免登录",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://tingxie.englishserver.cloud/",
+      "author": "passmetheplay",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/passmetheplay"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "abd88825f6d4",
+      "board": "main",
+      "name": "儿童英语单词卡官网",
+      "intro": "3–8 岁英语启蒙在线闪卡，10 大生活主题 100 张 3D 毛绒词卡真人原声点读、30 词动态视频试播、听音选图与无水印 A4 3×3 裁剪闪卡打印，免注册无广告",
+      "introMarkdown": "3–8 岁英语启蒙在线闪卡，10 大生活主题 100 张 3D 毛绒词卡真人原声点读、30 词动态视频试播、听音选图与无水印 A4 3×3 裁剪闪卡打印，免注册无广告",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://wordcard.englishserver.cloud/",
+      "author": "passmetheplay",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/passmetheplay"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "eda76bd7adc6",
+      "board": "main",
+      "name": "天天听英语官网",
+      "intro": "多端逐句英语精听与影子跟读指南及工具入口，支持模糊字幕盲听、单句循环、播客/外刊/本地音视频离线转字幕，采用透明买断制不自动续费",
+      "introMarkdown": "多端逐句英语精听与影子跟读指南及工具入口，支持模糊字幕盲听、单句循环、播客/外刊/本地音视频离线转字幕，采用透明买断制不自动续费",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://listen.englishserver.cloud/",
+      "author": "passmetheplay",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/passmetheplay"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6187e734a86a",
+      "board": "main",
+      "name": "小妙学习工具总站",
+      "intro": "免登录无水印的家庭学习小工具合集，含带拼音田字格/米字格字帖生成、小学 85 首必背古诗词挖空默写、舒尔特方格计时、86/98 五笔反查与汉字转声调拼音",
+      "introMarkdown": "免登录无水印的家庭学习小工具合集，含带拼音田字格/米字格字帖生成、小学 85 首必背古诗词挖空默写、舒尔特方格计时、86/98 五笔反查与汉字转声调拼音 - [开源字帖仓库](https://github.com/passmetheplay/pinyin-copybook)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://xiaomiao.englishserver.cloud/",
+      "author": "passmetheplay",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/passmetheplay"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "237b0a90aaf1",
+      "board": "main",
+      "name": "StarWord 星词",
+      "intro": "北斋风浮世绘插画雅思高频背词站，永久免费免登录开放 100 词（10 大星座）英美双音+例句朗读、词根助记、100 组易混词辨析表、无水印 A4 默写打印与本地 FSRS 间隔重复排程",
+      "introMarkdown": "北斋风浮世绘插画雅思高频背词站，永久免费免登录开放 100 词（10 大星座）英美双音+例句朗读、词根助记、100 组易混词辨析表、无水印 A4 默写打印与本地 FSRS 间隔重复排程",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://star.mateby.com/",
+      "author": "passmetheplay",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/passmetheplay"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "391876fc4e44",
       "board": "main",
@@ -12482,6 +12648,29 @@
       "status": "live",
       "date": "2026-12-05",
       "url": "https://lowpower.me/tools/",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "fca659f1eb3c",
+      "board": "main",
+      "name": "LLM Wiki",
+      "intro": "LLM 知识库公开只读演示，支持知识搜索、每条事实的来源追溯和三维关系图，演示数据均为虚构",
+      "introMarkdown": "LLM 知识库公开只读演示，支持知识搜索、每条事实的来源追溯和三维关系图，演示数据均为虚构 - [源码](https://github.com/359392475-blue-sky/llm-wiki-public)",
+      "status": "live",
+      "date": "2026-12-05",
+      "url": "https://llm.lowpower.me/",
       "author": "蓝天 BlueSky",
       "authorLinks": [
         {
@@ -25619,428 +25808,6 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "6ec3fb6a037e",
-      "board": "main",
-      "name": "公众号发现",
-      "intro": "微信公众号目录网站，可按领域、账号类型、近 30 天更新频率筛号，每个号附带 AI 内容画像与带原文引用的评分，文章页可跳回微信阅读原文；精选分好类的公众号约 180 个，覆盖科技、财经、生活、教育、媒体与时政 5 个领域，另有约 9900 个仅收录基础资料的信息源，中文界面、免费、浏览无需注册",
-      "introMarkdown": "微信公众号目录网站，可按领域、账号类型、近 30 天更新频率筛号，每个号附带 AI 内容画像与带原文引用的评分，文章页可跳回微信阅读原文；精选分好类的公众号约 180 个，覆盖科技、财经、生活、教育、媒体与时政 5 个领域，另有约 9900 个仅收录基础资料的信息源，中文界面、免费、浏览无需注册",
-      "status": "live",
-      "date": "2026-10-08",
-      "url": "https://wechat.aim888888.xyz/wechat",
-      "author": "stia-mora",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/stia-mora"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3d1924b91336",
-      "board": "main",
-      "name": "Loretypes",
-      "intro": "自我探索测验合集（英文），气场颜色、Archetype、道德阵营、色彩季型、灵动物、前世六套测验，每套 21 到 24 题、约 3 到 4 分钟出完整结果，无需注册免费使用；Archetype 结果页可生成一段 AI 反思，前世测验页面明确标注为虚构，仅供娱乐与自我反思",
-      "introMarkdown": "自我探索测验合集（英文），气场颜色、Archetype、道德阵营、色彩季型、灵动物、前世六套测验，每套 21 到 24 题、约 3 到 4 分钟出完整结果，无需注册免费使用；Archetype 结果页可生成一段 AI 反思，前世测验页面明确标注为虚构，仅供娱乐与自我反思",
-      "status": "live",
-      "date": "2026-10-08",
-      "url": "https://loretypes.com/",
-      "author": "zizhu-ai",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zizhu-ai"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "344bf0b227a9",
-      "board": "main",
-      "name": "Caplo",
-      "intro": "Mac 录屏工具，录制时记录点击与指针轨迹，按操作节奏自动生成推近与跟随镜头，可手动增删每个镜头片段；支持 40 种光标样式、点击高亮、多轨时间线剪辑、macOS 离线语音识别字幕、敏感区域打码与章节卡片，导出 MP4 / HEVC / ProRes / GIF，素材与工程只保存在本机；要求 macOS 15 及以上，源码在 GitHub 开源",
-      "introMarkdown": "Mac 录屏工具，录制时记录点击与指针轨迹，按操作节奏自动生成推近与跟随镜头，可手动增删每个镜头片段；支持 40 种光标样式、点击高亮、多轨时间线剪辑、macOS 离线语音识别字幕、敏感区域打码与章节卡片，导出 MP4 / HEVC / ProRes / GIF，素材与工程只保存在本机；要求 macOS 15 及以上，源码在 GitHub 开源",
-      "status": "live",
-      "date": "2026-10-08",
-      "url": "https://caplo.app/",
-      "author": "icloudza",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/icloudza"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7c39f55b1acf",
-      "board": "main",
-      "name": "漫阅 ManYue",
-      "intro": "iPhone / iPad 漫画阅读器，可导入 Venera 漫画源（JS 源文件或源链接）在线浏览、搜索与追更，也能从「文件」导入 CBZ、CBR、CB7、ZIP、RAR、7z、PDF 等本地漫画离线阅读；支持 WebDAV 与 SMB 访问个人网盘 NAS，并能连接 Suwayomi / Tachidesk、Komga、Kavita、LANraragi、OPDS 书库；¥3 付费下载",
-      "introMarkdown": "iPhone / iPad 漫画阅读器，可导入 Venera 漫画源（JS 源文件或源链接）在线浏览、搜索与追更，也能从「文件」导入 CBZ、CBR、CB7、ZIP、RAR、7z、PDF 等本地漫画离线阅读；支持 WebDAV 与 SMB 访问个人网盘 NAS，并能连接 Suwayomi / Tachidesk、Komga、Kavita、LANraragi、OPDS 书库；¥3 付费下载",
-      "status": "live",
-      "date": "2026-10-08",
-      "url": "https://apps.apple.com/mo/app/id6753895889",
-      "author": "SoBison",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/SoBison"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "61273606986b",
-      "board": "main",
-      "name": "New Site Radar",
-      "intro": "每日更新的新站雷达，跟踪 168 万个新注册域名、已收录 16,973 个刚上线并确认有实际内容和定价页的网站，按 AI、软件、App、视频、设计、Agent 等领域筛选，也可按注册起止日期区间或关键词搜索；浏览与搜索免费无需注册",
-      "introMarkdown": "每日更新的新站雷达，跟踪 168 万个新注册域名、已收录 16,973 个刚上线并确认有实际内容和定价页的网站，按 AI、软件、App、视频、设计、Agent 等领域筛选，也可按注册起止日期区间或关键词搜索；浏览与搜索免费无需注册",
-      "status": "live",
-      "date": "2026-10-08",
-      "url": "https://newsiteradar.aibit.im/zh/",
-      "author": "zxcHolmes",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zxcHolmes"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "55a7655f6cb5",
-      "board": "main",
-      "name": "Mistral Large 4",
-      "intro": "Mistral Large 4 模型的在线 playground 与接入指南，1M 上下文，支持文本与图片输入，可调推理档位、温度、最大输出 token 与 JSON 输出格式；playground 免费，超出免费额度按积分计费（积分为模型美元成本 × 12,000），非 Mistral 官方站点",
-      "introMarkdown": "Mistral Large 4 模型的在线 playground 与接入指南，1M 上下文，支持文本与图片输入，可调推理档位、温度、最大输出 token 与 JSON 输出格式；playground 免费，超出免费额度按积分计费（积分为模型美元成本 × 12,000），非 Mistral 官方站点",
-      "status": "live",
-      "date": "2026-10-08",
-      "url": "https://mistrallarge4.com/",
-      "author": "paidx2006",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/paidx2006"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e8029602dcf9",
-      "board": "main",
-      "name": "Kandinsky 6.0",
-      "intro": "输入文字或上传一张图片生成带同步音频的 AI 视频，可选 Lite 或 Pro 两档模型，输出 480p 或 1080p；底层跑的是 Kandinsky Lab 开源的 Kandinsky 6.0（MIT 协议，Lite 3B / Pro 29B），非官方站点，注册送 1 条免费视频，之后按积分计费",
-      "introMarkdown": "输入文字或上传一张图片生成带同步音频的 AI 视频，可选 Lite 或 Pro 两档模型，输出 480p 或 1080p；底层跑的是 Kandinsky Lab 开源的 Kandinsky 6.0（MIT 协议，Lite 3B / Pro 29B），非官方站点，注册送 1 条免费视频，之后按积分计费",
-      "status": "live",
-      "date": "2026-10-08",
-      "url": "https://kandinsky6.pro/",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6a8dce22251f",
-      "board": "main",
-      "name": "Utopai X",
-      "intro": "文生视频工具，主打原生同步音频，2026 年 9 月上架 Artificial Analysis 文生视频带音频榜第2 名（Elo 1150），音频同步与物理表现均排第1；可选 5/10/15 秒、480p 或 720p，另有 H3 Max Turbo 图生视频可选，35 欢迎积分，按积分计费",
-      "introMarkdown": "文生视频工具，主打原生同步音频，2026 年 9 月上架 Artificial Analysis 文生视频带音频榜第2 名（Elo 1150），音频同步与物理表现均排第1；可选 5/10/15 秒、480p 或 720p，另有 H3 Max Turbo 图生视频可选，35 欢迎积分，按积分计费",
-      "status": "live",
-      "date": "2026-10-08",
-      "url": "https://utopaix.video/",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e2a64166c38b",
-      "board": "main",
-      "name": "Zombie AI Trend",
-      "intro": "上传本人、狗或猫的两张照片，生成一段 25 秒的僵尸风格带音乐 MP4，人物转身变成僵尸后切到温暖的回忆镜头；可选 9:16竖屏或 16:9 横屏，输出 720p，每条 90 积分（单条 $9.99），新账号初始积分为 0",
-      "introMarkdown": "上传本人、狗或猫的两张照片，生成一段 25 秒的僵尸风格带音乐 MP4，人物转身变成僵尸后切到温暖的回忆镜头；可选 9:16竖屏或 16:9 横屏，输出 720p，每条 90 积分（单条 $9.99），新账号初始积分为 0",
-      "status": "live",
-      "date": "2026-10-08",
-      "url": "https://zombieaitrend.pro/",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3581f204a876",
-      "board": "main",
-      "name": "nano banana 2.1",
-      "intro": "图像生成与编辑工作台，主打 Nano Banana 2.1 与 2.1 Pro（Pro 是同模型的 7 积分 4K 预设），可选 1K/2K/4K，编辑模式支持上传 1 到 14 张参考图；底层跑 Google Gemini 图像模型，非官方站点，新账号一次性赠送 3 积分，按积分计费",
-      "introMarkdown": "图像生成与编辑工作台，主打 Nano Banana 2.1 与 2.1 Pro（Pro 是同模型的 7 积分 4K 预设），可选 1K/2K/4K，编辑模式支持上传 1 到 14 张参考图；底层跑 Google Gemini 图像模型，非官方站点，新账号一次性赠送 3 积分，按积分计费",
-      "status": "live",
-      "date": "2026-10-08",
-      "url": "https://nanobanana21.pro/",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "75ce22b9fe0f",
-      "board": "main",
-      "name": "barcodegen.net",
-      "intro": "在线条码生成工具，支持 Code 128、EAN-13、UPC-A、二维码、Data Matrix、PDF417 等 35 种条码，可导出 SVG/PNG/JPG，支持批量导入 CSV 打包 ZIP 下载，另有条码标签打印与扫码识别；免费、无需注册、无水印、可商用，界面含中文在内共 11 种语言",
-      "introMarkdown": "在线条码生成工具，支持 Code 128、EAN-13、UPC-A、二维码、Data Matrix、PDF417 等 35 种条码，可导出 SVG/PNG/JPG，支持批量导入 CSV 打包 ZIP 下载，另有条码标签打印与扫码识别；免费、无需注册、无水印、可商用，界面含中文在内共 11 种语言",
-      "status": "live",
-      "date": "2026-10-08",
-      "url": "https://www.barcodegen.net",
-      "author": "surfacex-dev",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/surfacex-dev"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "50e6b9f9cbfb",
-      "board": "main",
-      "name": "AddressGen",
-      "intro": "随机地址生成器（免费），生成美国和日本的随机地址，含邮编和联系方式，无需注册，适合表单测试、跨境业务模拟注册和产品演示",
-      "introMarkdown": "随机地址生成器（免费），生成美国和日本的随机地址，含邮编和联系方式，无需注册，适合表单测试、跨境业务模拟注册和产品演示",
-      "status": "live",
-      "date": "2026-10-07",
-      "url": "https://addressgen.net/",
-      "author": "zx88cvb",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zx88cvb"
-        },
-        {
-          "label": "博客",
-          "url": "https://haydenbi.com/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "419d40b1782f",
-      "board": "main",
-      "name": "MacClean",
-      "intro": "Mac 磁盘清理工具，查看微信图片视频的占用、查找重复文件，清理前逐项预览和选择；扫描与查看结果免费，完整功能可试用 7 天，试用后清理需要许可证，支持 macOS 14+",
-      "introMarkdown": "Mac 磁盘清理工具，查看微信图片视频的占用、查找重复文件，清理前逐项预览和选择；扫描与查看结果免费，完整功能可试用 7 天，试用后清理需要许可证，支持 macOS 14+",
-      "status": "live",
-      "date": "2026-10-07",
-      "url": "https://thulem.com/",
-      "author": "jinglings",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/jinglings"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e047c08bfff9",
-      "board": "main",
-      "name": "移ろい Utsuroi",
-      "intro": "浏览器里的 3D 京都町屋和庭院，滚动页面就是时钟，从天亮前的院门走到夜里的锦鲤池，一共 14 个停留点；光照用 Cycles 离线烘焙、按时辰混合，可切换四季，声音全部实时合成，无需下载和注册",
-      "introMarkdown": "浏览器里的 3D 京都町屋和庭院，滚动页面就是时钟，从天亮前的院门走到夜里的锦鲤池，一共 14 个停留点；光照用 Cycles 离线烘焙、按时辰混合，可切换四季，声音全部实时合成，无需下载和注册 - [GitHub 仓库](https://github.com/billpwchan/utsuroi)",
-      "status": "live",
-      "date": "2026-10-07",
-      "url": "https://utsuroi.billpwchan.art",
-      "author": "Bill Chan",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/billpwchan"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "70cc4643cbba",
-      "board": "main",
-      "name": "Halcyon",
-      "intro": "浏览器里的 3D 热带环礁，可以在沙滩散步、潜进珊瑚礁、开船出泻湖、飞过 330 米高的山峰；海浪是实时 FFT，岛上有 4.3 万株扫描植物，一天 36 分钟，天气自己变，入夜海面会发光，无需下载和注册",
-      "introMarkdown": "浏览器里的 3D 热带环礁，可以在沙滩散步、潜进珊瑚礁、开船出泻湖、飞过 330 米高的山峰；海浪是实时 FFT，岛上有 4.3 万株扫描植物，一天 36 分钟，天气自己变，入夜海面会发光，无需下载和注册 - [GitHub 仓库](https://github.com/billpwchan/halcyon)",
-      "status": "live",
-      "date": "2026-10-07",
-      "url": "https://halcyon.billpwchan.art",
-      "author": "Bill Chan",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/billpwchan"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4cd4e8e1a41d",
-      "board": "main",
-      "name": "Posegeni",
-      "intro": "3D 姿势参考与制作工具，870+ 姿势库、可摆姿势的人体模型、多角度视图、PNG 和 ControlNet 导出，无需注册，浏览器内即可操作",
-      "introMarkdown": "3D 姿势参考与制作工具，870+ 姿势库、可摆姿势的人体模型、多角度视图、PNG 和 ControlNet 导出，无需注册，浏览器内即可操作",
-      "status": "live",
-      "date": "2026-10-07",
-      "url": "https://posegeni.com/",
-      "author": "Linky",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Linky-AIinlink"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "222020125e3f",
-      "board": "main",
-      "name": "Lokii",
-      "intro": "专为 Mac 打造的亚毫秒级原生文件即时搜索工具，像 Everything 一样键入即出；底层采用 Rust 内存倒排索引，50 万+ 文件检索延迟 <10ms，内存常驻 <100MB，FSEvents 实时无感监听变动，100% 离线隐私无遥测",
-      "introMarkdown": "专为 Mac 打造的亚毫秒级原生文件即时搜索工具，像 Everything 一样键入即出；底层采用 Rust 内存倒排索引，50 万+ 文件检索延迟 <10ms，内存常驻 <100MB，FSEvents 实时无感监听变动，100% 离线隐私无遥测 - [客户端下载](https://github.com/huangy7/lokii/releases) · [源码仓库](https://github.com/huangy7/lokii)",
-      "status": "live",
-      "date": "2026-10-07",
-      "url": "https://lokii.huangy.top/",
-      "author": "huangy7",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/huangy7"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3944ce5c3bd3",
-      "board": "main",
-      "name": "桜幻想 Sakura Fantasy",
-      "intro": "浏览器里的 3D 日本河谷，坐小船从晨雾浅滩一路漂到千本鸟居，季节、时辰和天气都能切换，配水声和筝，无需下载和注册",
-      "introMarkdown": "浏览器里的 3D 日本河谷，坐小船从晨雾浅滩一路漂到千本鸟居，季节、时辰和天气都能切换，配水声和筝，无需下载和注册 - [GitHub 仓库](https://github.com/billpwchan/sakura-fantasy)",
-      "status": "live",
-      "date": "2026-10-06",
-      "url": "https://sakura.billpwchan.art",
-      "author": "Bill Chan",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/billpwchan"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1ef5e9286880",
-      "board": "main",
-      "name": "cetxt",
-      "intro": "llms.txt 中文生成与体检工具，填表单 30 秒生成规范文件，在线体检打分，附 1000 中文大站实测数据",
-      "introMarkdown": "llms.txt 中文生成与体检工具，填表单 30 秒生成规范文件，在线体检打分，附 1000 中文大站实测数据 - [GitHub 仓库](https://github.com/yehyakin/llms-txt-cn)",
-      "status": "live",
-      "date": "2026-10-06",
-      "url": "https://cetxt.com/",
-      "author": "YehyaKin",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yehyakin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2497d4c0df97",
-      "board": "main",
-      "name": "Image to Anime",
-      "intro": "浏览器内的 AI 照片转动漫风格工具，照片和插画都能上传，选定风格后保留人物关键特征，生成完可直接下载",
-      "introMarkdown": "浏览器内的 AI 照片转动漫风格工具，照片和插画都能上传，选定风格后保留人物关键特征，生成完可直接下载",
-      "status": "live",
-      "date": "2026-10-06",
-      "url": "https://imagetoanime.co/",
-      "author": "Ayden",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Ayden-123"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "026ec43ffcb8",
-      "board": "main",
-      "name": "高性价比人生指南",
-      "intro": "把建议当成一笔笔账来算的实用手册，34 章 650 条覆盖健康急救、金钱法律、工作住房与家庭阶段，每条标注成本、收益和证据等级，支持全文搜索",
-      "introMarkdown": "把建议当成一笔笔账来算的实用手册，34 章 650 条覆盖健康急救、金钱法律、工作住房与家庭阶段，每条标注成本、收益和证据等级，支持全文搜索",
-      "status": "live",
-      "date": "2026-10-06",
-      "url": "https://renshengzhinan.co/",
-      "author": "clarkloveProduct",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/clarkloveProduct"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "47fd0bb8e70c",
-      "board": "main",
-      "name": "ioe",
-      "intro": "面向零售门店的网页进销存，统一管理商品、库存、收银和会员；托管版提供 14 天试用，之后付费，MIT 开源版可自行部署",
-      "introMarkdown": "面向零售门店的网页进销存，统一管理商品、库存、收银和会员；托管版提供 14 天试用，之后付费，MIT 开源版可自行部署 - [源码与部署说明](https://github.com/zhtyyx/ioe)",
-      "status": "live",
-      "date": "2026-10-06",
-      "url": "https://ioea.xianist.com/",
-      "author": "zhtyyx",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zhtyyx"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -31294,6 +31061,62 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "e743d7c41c86",
+      "board": "programmer",
+      "name": "太长不看",
+      "intro": "Agent Skill（智能体技能），把长文章和文档整理成结论优先的一屏短消息，保留影响判断的条件、关键数字和风险，可用于 Codex、Claude",
+      "introMarkdown": "Agent Skill（智能体技能），把长文章和文档整理成结论优先的一屏短消息，保留影响判断的条件、关键数字和风险，可用于 Codex、Claude - [源码](https://github.com/359392475-blue-sky/too-long-to-read)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://lowpower.me/projects/too-long-to-read/",
+      "author": "蓝天 BlueSky",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/359392475-blue-sky"
+        },
+        {
+          "label": "作品集",
+          "url": "https://lowpower.me/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3bfbe2016c11",
+      "board": "programmer",
+      "name": "Holm",
+      "intro": "给 Claude Code / Codex 用的 macOS & iOS 原生 SwiftUI 交互外壳（Rust 核心 + 本地 SQLite），Agent 干活时调一条 MCP 就能弹出可缩放原生面板，支持截图点击打点视觉验收、分层架构拓扑图、耗时瀑布流、带自定义想法的多方案拍板卡与代码 Diff，确认后结构化 JSON 直接回传终端，MIT 开源免登录零遥测",
+      "introMarkdown": "给 Claude Code / Codex 用的 macOS & iOS 原生 SwiftUI 交互外壳（Rust 核心 + 本地 SQLite），Agent 干活时调一条 MCP 就能弹出可缩放原生面板，支持截图点击打点视觉验收、分层架构拓扑图、耗时瀑布流、带自定义想法的多方案拍板卡与代码 Diff，确认后结构化 JSON 直接回传终端，MIT 开源免登录零遥测 - [更多介绍](https://github.com/tony-sha/holm)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://tony-sha.github.io/holm/zh/",
+      "author": "tony-sha",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tony-sha"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f5dbd61d3636",
+      "board": "programmer",
+      "name": "Bingo 个人版",
+      "intro": "基于 OpenMinis 自研的安卓和 iPhone 编程助手，接入 GPT-6.3 Astra 后，可用 @ 选文件改代码、补测试；配置 SSH 后可连回自己的开发电脑",
+      "introMarkdown": "基于 OpenMinis 自研的安卓和 iPhone 编程助手，接入 GPT-6.3 Astra 后，可用 @ 选文件改代码、补测试；配置 SSH 后可连回自己的开发电脑",
+      "status": "developing",
+      "date": "2026-12-28",
+      "url": "https://dodocode.top/go/m-f2fb3766a6f8c79a",
+      "author": "DODO Code 团队",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "50f91bd2bc6f",
       "board": "programmer",
