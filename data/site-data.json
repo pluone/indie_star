@@ -1,16 +1,163 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-28T06:06:23.575Z",
-    "statsSyncedAt": "2026-12-28T06:06:23.575Z",
-    "upstreamSha": "5f57a2d0785d245e991989916bc150e687b03a18",
+    "contentSyncedAt": "2026-12-28T07:46:52.303Z",
+    "statsSyncedAt": "2026-12-28T07:46:52.303Z",
+    "upstreamSha": "af0a49579c5261fed1dcdc6d299926f167e855e1",
     "counts": {
-      "main": 1377,
-      "game": 284,
-      "programmer": 639,
-      "total": 2300
+      "main": 1382,
+      "game": 285,
+      "programmer": 642,
+      "total": 2309
     }
   },
   "main": [
+    {
+      "slug": "544382d37d68",
+      "board": "main",
+      "name": "DoodleShift",
+      "intro": "网页涂鸦创作工具，随手画一个角色就能让它陪你专注、从自写菜单钓午饭、录制五秒换角动画，也可导出 Codex 宠物包；免费免登录，支持离线，MIT 开源",
+      "introMarkdown": "网页涂鸦创作工具，随手画一个角色就能让它陪你专注、从自写菜单钓午饭、录制五秒换角动画，也可导出 Codex 宠物包；免费免登录，支持离线，MIT 开源 - [开源仓库](https://github.com/ZEVIN17/DoodleShift)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://zevin17.github.io/DoodleShift/zh.html",
+      "author": "Zevin",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ZEVIN17"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "86c4724609ea",
+      "board": "main",
+      "name": "齐图",
+      "intro": "电商商品图核对工具，按货号找缺图、重名和尺寸异常，预览改名并导出 CSV，离线网页应用，图片在本机处理",
+      "introMarkdown": "电商商品图核对工具，按货号找缺图、重名和尺寸异常，预览改名并导出 CSV，离线网页应用，图片在本机处理 - [在线试用](https://qitu-sku.arphyiii.workers.dev/)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://github.com/arphyiii-hub/qitu-sku",
+      "author": "七格纸",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "77fb52c382d8",
+      "board": "main",
+      "name": "名单体检",
+      "intro": "免费网页，粘贴 Excel 或 WPS 的一列编号，定位空白和重复项的原行号，按原顺序复制去重结果，最多 2 万行",
+      "introMarkdown": "免费网页，粘贴 Excel 或 WPS 的一列编号，定位空白和重复项的原行号，按原顺序复制去重结果，最多 2 万行 - [试用 10 行样例](https://mingdan-cleanlist.harshwinter.chatgpt.site/#demo)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://mingdan-cleanlist.harshwinter.chatgpt.site/",
+      "author": "A-harshwinter",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/A-harshwinter"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "37362dda031f",
+      "board": "main",
+      "name": "两份名称清单核对",
+      "intro": "比较两份写法不同的客户名单，提示相近名称和编号，逐行复核后导出 CSV，离线版 4.90 元",
+      "introMarkdown": "比较两份写法不同的客户名单，提示相近名称和编号，逐行复核后导出 CSV，离线版 4.90 元",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://mbd.pub/o/bread/YZaZm5hrbA==",
+      "author": "A-harshwinter",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/A-harshwinter"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e24157c39f31",
+      "board": "main",
+      "name": "按部门或客户拆表",
+      "intro": "粘贴带表头的数据，按指定列或固定行数拆成多个 XLSX 文件，按文本保留编号前导零，离线版 4.90 元",
+      "introMarkdown": "粘贴带表头的数据，按指定列或固定行数拆成多个 XLSX 文件，按文本保留编号前导零，离线版 4.90 元",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://mbd.pub/o/bread/YZaZm5hraw==",
+      "author": "A-harshwinter",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/A-harshwinter"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "71aea5f4c281",
+      "board": "main",
+      "name": "批量生成 Word 文档",
+      "intro": "把名单里的时间、地点和称呼填入文字模板，每行生成一份可编辑 DOCX，离线版 4.90 元",
+      "introMarkdown": "把名单里的时间、地点和称呼填入文字模板，每行生成一份可编辑 DOCX，离线版 4.90 元",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://mbd.pub/o/bread/YZaZm5hsaQ==",
+      "author": "A-harshwinter",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/A-harshwinter"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "130dbbd43838",
+      "board": "main",
+      "name": "按清单批量改名",
+      "intro": "用新旧文件名对照表批量改名，打包下载副本和对照清单，原件保留，离线版 4.90 元",
+      "introMarkdown": "用新旧文件名对照表批量改名，打包下载副本和对照清单，原件保留，离线版 4.90 元",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://mbd.pub/o/bread/YZaZm5hrag==",
+      "author": "A-harshwinter",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/A-harshwinter"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2f762ccd4107",
+      "board": "main",
+      "name": "Tensor Geometry",
+      "intro": "交互式数学导读，在 63 篇论文之间追踪定理的使用，点开每一步可跳到原文对应行，英文，免费免注册",
+      "introMarkdown": "交互式数学导读，在 63 篇论文之间追踪定理的使用，点开每一步可跳到原文对应行，英文，免费免注册 - [更多介绍](https://github.com/Eidolve/Tensor-Geometry)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://eidolve.github.io/Tensor-Geometry/",
+      "author": "Shuxing Yang",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/Eidolve"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "4626590768ea",
       "board": "main",
@@ -116,44 +263,6 @@
       "comments": 0
     },
     {
-      "slug": "3a5407f604a5",
-      "board": "main",
-      "name": "小妙打字通网页版",
-      "intro": "小学生与零基础成人的免费拼音盲打练习站，292 关中文拼音与 26 键指法、ü/平翘舌易错专项、小学与中考英语单词打字默写及 60 秒测速，免注册无广告，数据存本地",
-      "introMarkdown": "小学生与零基础成人的免费拼音盲打练习站，292 关中文拼音与 26 键指法、ü/平翘舌易错专项、小学与中考英语单词打字默写及 60 秒测速，免注册无广告，数据存本地",
-      "status": "live",
-      "date": "2026-12-28",
-      "url": "https://typing.englishserver.cloud/",
-      "author": "passmetheplay",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/passmetheplay"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "09b7bb9b2486",
-      "board": "main",
-      "name": "听写神器官网",
-      "intro": "同步 12 册小学语文与 8 册人教 PEP 英语词表的在线报听写工具，支持单字带组词防听混播报、自定义词表、本机错字本与无水印 A4 看拼音写词语田字格打印，网页端免费免登录",
-      "introMarkdown": "同步 12 册小学语文与 8 册人教 PEP 英语词表的在线报听写工具，支持单字带组词防听混播报、自定义词表、本机错字本与无水印 A4 看拼音写词语田字格打印，网页端免费免登录",
-      "status": "live",
-      "date": "2026-12-28",
-      "url": "https://tingxie.englishserver.cloud/",
-      "author": "passmetheplay",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/passmetheplay"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "slug": "abd88825f6d4",
       "board": "main",
       "name": "儿童英语单词卡官网",
@@ -162,25 +271,6 @@
       "status": "live",
       "date": "2026-12-28",
       "url": "https://wordcard.englishserver.cloud/",
-      "author": "passmetheplay",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/passmetheplay"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "eda76bd7adc6",
-      "board": "main",
-      "name": "天天听英语官网",
-      "intro": "多端逐句英语精听与影子跟读指南及工具入口，支持模糊字幕盲听、单句循环、播客/外刊/本地音视频离线转字幕，采用透明买断制不自动续费",
-      "introMarkdown": "多端逐句英语精听与影子跟读指南及工具入口，支持模糊字幕盲听、单句循环、播客/外刊/本地音视频离线转字幕，采用透明买断制不自动续费",
-      "status": "live",
-      "date": "2026-12-28",
-      "url": "https://listen.englishserver.cloud/",
       "author": "passmetheplay",
       "authorLinks": [
         {
@@ -25902,6 +25992,25 @@
   ],
   "game": [
     {
+      "slug": "ec24e067b9ca",
+      "board": "game",
+      "name": "火花",
+      "intro": "装在火柴盒里的网页小游戏，一盒一世界，划一根火柴打开一盒；现有弹珠台、玩具滑雪、圣诞木头人三盒，手机电脑都能玩，免费免登录，更多游戏持续开发中",
+      "introMarkdown": "装在火柴盒里的网页小游戏，一盒一世界，划一根火柴打开一盒；现有弹珠台、玩具滑雪、圣诞木头人三盒，手机电脑都能玩，免费免登录，更多游戏持续开发中",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://spark.charbos.com/?utm_source=1c7",
+      "author": "Charbo",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Charbo23"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "528187b9080a",
       "board": "game",
       "name": "Rue Express",
@@ -31170,6 +31279,63 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "884b255414d8",
+      "board": "programmer",
+      "name": "Align",
+      "intro": "Apple 芯片 Mac 上的编程助手工作台，用独立的 Git 工作树并行运行本机 Claude Code 和 Codex，合并前逐项查看改动",
+      "introMarkdown": "Apple 芯片 Mac 上的编程助手工作台，用独立的 Git 工作树并行运行本机 Claude Code 和 Codex，合并前逐项查看改动 - [更多介绍](https://github.com/kevinflynn0503/align)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://align-site.pages.dev/",
+      "author": "kevinflynn0503",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/kevinflynn0503"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2a2a5f41fa16",
+      "board": "programmer",
+      "name": "TaskBaton",
+      "intro": "让一个编程助手写代码，另一个在独立会话里审查，重试时分清每条回复属于哪一轮",
+      "introMarkdown": "让一个编程助手写代码，另一个在独立会话里审查，重试时分清每条回复属于哪一轮 - [五组回执实验](https://juejin.cn/post/7723987073485766656)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://github.com/jason-namehard/TaskBaton",
+      "author": "jason-namehard",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jason-namehard"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "668b0ce5e540",
+      "board": "programmer",
+      "name": "栖光工作室",
+      "intro": "Windows 桌宠，把 Codex、Claude Code 等最多四个编程助手放进同一间小屋，谁在写代码、谁在等你确认一眼就能看到，也能投到 ESP32-P4 触屏",
+      "introMarkdown": "Windows 桌宠，把 Codex、Claude Code 等最多四个编程助手放进同一间小屋，谁在写代码、谁在等你确认一眼就能看到，也能投到 ESP32-P4 触屏 - [免安装试玩](https://51909058-cpu.github.io/ai-state-dock/?lang=zh#waiting)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://github.com/51909058-cpu/ai-state-dock",
+      "author": "51909058-cpu",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/51909058-cpu"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "7c4d62d51c74",
       "board": "programmer",
