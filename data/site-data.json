@@ -1,16 +1,49 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-28T10:06:51.812Z",
-    "statsSyncedAt": "2026-12-28T10:06:51.812Z",
-    "upstreamSha": "c03469d766d636380e8f91317ba813218bed364b",
+    "contentSyncedAt": "2026-12-28T11:46:54.265Z",
+    "statsSyncedAt": "2026-12-28T11:46:54.265Z",
+    "upstreamSha": "a19c1e7a62ed1da81cff2be6054fabccecf66df0",
     "counts": {
-      "main": 1380,
-      "game": 285,
-      "programmer": 645,
-      "total": 2310
+      "main": 1382,
+      "game": 286,
+      "programmer": 646,
+      "total": 2314
     }
   },
   "main": [
+    {
+      "slug": "546cc11482d4",
+      "board": "main",
+      "name": "TVOD 全能播放器",
+      "intro": "免费无广告的影视播放器，电影、电视剧、短剧和电视直播一个软件看完，支持 Windows、Android 手机与电视。电视版安装后即可看央视、卫视，最低支持 Android 5.0 的老电视，无需注册",
+      "introMarkdown": "免费无广告的影视播放器，电影、电视剧、短剧和电视直播一个软件看完，支持 Windows、Android 手机与电视。电视版安装后即可看央视、卫视，最低支持 Android 5.0 的老电视，无需注册 - [更多介绍](https://github.com/CyberTvod/TVOD)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://cybertvod.github.io/TVOD/",
+      "author": "CyberTvod",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/CyberTvod"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f421c6d0c9e1",
+      "board": "main",
+      "name": "清单印社 · 补货计算器",
+      "intro": "粘贴库存和销量，按预算、箱规和起订量算补货件数，按供应商分单，6 款以内免费，免登录，本地计算",
+      "introMarkdown": "粘贴库存和销量，按预算、箱规和起订量算补货件数，按供应商分单，6 款以内免费，免登录，本地计算 - [补货计算器直达](https://paperquote-studio.subtlehinny65.chatgpt.site/restock-zh)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://paperquote-studio.subtlehinny65.chatgpt.site/",
+      "author": "清单印社",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "ce90c9e79589",
       "board": "main",
@@ -25945,6 +25978,20 @@
   ],
   "game": [
     {
+      "slug": "ba3352403575",
+      "board": "game",
+      "name": "有空马聚一起",
+      "intro": "多人聚会游戏小程序，用 6 位号码加入同一局，手机同步出牌、猜数和揭晓结果。网页可先玩一局红黑牌猜人挑战，还有 18 道聚会破冰题",
+      "introMarkdown": "多人聚会游戏小程序，用 6 位号码加入同一局，手机同步出牌、猜数和揭晓结果。网页可先玩一局红黑牌猜人挑战，还有 18 道聚会破冰题",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://youkongma-redblack.neive.chatgpt.site/",
+      "author": "Neivewang",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "ec24e067b9ca",
       "board": "game",
       "name": "火花",
@@ -31232,6 +31279,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "f5fddfbc5483",
+      "board": "programmer",
+      "name": "BulkMail",
+      "intro": "邮件发送 API，用自己的域名发验证码、通知和订单邮件，自动 DKIM 签名，每封信能查投递结果，退信和投诉推送到 webhook，每月 150 封免费",
+      "introMarkdown": "邮件发送 API，用自己的域名发验证码、通知和订单邮件，自动 DKIM 签名，每封信能查投递结果，退信和投诉推送到 webhook，每月 150 封免费 - [文档](https://bulkmail.dev/docs)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://bulkmail.dev/zh/",
+      "author": "BulkMail",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/bulkmail-dev"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "dc1272a64f32",
       "board": "programmer",
