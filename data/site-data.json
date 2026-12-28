@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-28T03:41:50.723Z",
-    "statsSyncedAt": "2026-12-28T03:41:50.723Z",
-    "upstreamSha": "82e1c508445c9a45fec92aed88c6853c45b206d5",
+    "contentSyncedAt": "2026-12-28T04:11:48.149Z",
+    "statsSyncedAt": "2026-12-28T04:11:48.149Z",
+    "upstreamSha": "fd302413e3c3ed5b65996cdd56bb1e0de848bd08",
     "counts": {
       "main": 1373,
-      "game": 283,
+      "game": 284,
       "programmer": 636,
-      "total": 2292
+      "total": 2293
     }
   },
   "main": [
@@ -12169,8 +12169,8 @@
       "slug": "27b7eecdfdfd",
       "board": "main",
       "name": "Parle Français",
-      "intro": "iPhone 和 iPad 法语口语练习应用，看带字幕的短对话，逐句回放并录下自己的回答；前 4 个入门任务和 35 个发音示范免费，完整课程需订阅",
-      "introMarkdown": "iPhone 和 iPad 法语口语练习应用，看带字幕的短对话，逐句回放并录下自己的回答；前 4 个入门任务和 35 个发音示范免费，完整课程需订阅",
+      "intro": "法语口语练习 App，支持 iPhone、iPad 和 Android 手机。看带字幕的短对话，逐句回放并录音作答。前 4 个任务和 35 个发音示范免费，完整课程需订阅",
+      "introMarkdown": "法语口语练习 App，支持 iPhone、iPad 和 Android 手机。看带字幕的短对话，逐句回放并录音作答。前 4 个任务和 35 个发音示范免费，完整课程需订阅 - [网页试练](https://getparle.app/french-speaking-course/first-contact/#mission_a0_first_contact_1-dialogue)",
       "status": "live",
       "date": "2026-12-05",
       "url": "https://getparle.app/app/",
@@ -25830,6 +25830,25 @@
     }
   ],
   "game": [
+    {
+      "slug": "528187b9080a",
+      "board": "game",
+      "name": "Rue Express",
+      "intro": "法语问路网页游戏，按法语提示送快递，先在路口选方向，再判断门在街道哪一侧。共 24 条路线，可查看英文提示，免费免注册",
+      "introMarkdown": "法语问路网页游戏，按法语提示送快递，先在路口选方向，再判断门在街道哪一侧。共 24 条路线，可查看英文提示，免费免注册 - [听法语指路示例](https://getparle.app/french-phrases/tournez-a-droite-puis-c-est-a-gauche/)",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://levindong2026.github.io/parle-french-pronunciation-data/rue-express/",
+      "author": "Levin",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/levindong2026"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "f8a85c9d5be0",
       "board": "game",
