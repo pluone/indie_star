@@ -1,8 +1,8 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-29T02:06:51.465Z",
-    "statsSyncedAt": "2026-12-29T02:06:51.465Z",
-    "upstreamSha": "ad08331be13737e36d7e1d575595ce1b44894b9d",
+    "contentSyncedAt": "2026-12-29T02:21:22.663Z",
+    "statsSyncedAt": "2026-12-29T02:21:22.663Z",
+    "upstreamSha": "1c790751a4c262561bcbdd31f1e65fecaefcf4ec",
     "counts": {
       "main": 1398,
       "game": 287,
@@ -420,8 +420,8 @@
       "slug": "0630fa0ef7c3",
       "board": "main",
       "name": "留这张",
-      "intro": "iPhone 上挑照片用的，相似的照片放一起看，不想留的先标出来，确认之前不会删（中国区 App Store 还没有，香港等地区可以下载）",
-      "introMarkdown": "iPhone 上挑照片用的，相似的照片放一起看，不想留的先标出来，确认之前不会删（中国区 App Store 还没有，香港等地区可以下载）",
+      "intro": "iPhone 上挑照片用的，相似的照片放一起看，不想留的先标出来，确认之前不会删",
+      "introMarkdown": "iPhone 上挑照片用的，相似的照片放一起看，不想留的先标出来，确认之前不会删 - [App Store](https://apps.apple.com/cn/app/id6847416857)",
       "status": "live",
       "date": "2026-12-28",
       "url": "https://keepthis.amlun.com/zh/",
