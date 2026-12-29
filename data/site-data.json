@@ -1,16 +1,252 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-29T18:16:31.564Z",
-    "statsSyncedAt": "2026-12-29T18:16:31.564Z",
-    "upstreamSha": "d1b2794493c88b25020f3e455a90451a3a6c6249",
+    "contentSyncedAt": "2026-12-29T20:21:55.317Z",
+    "statsSyncedAt": "2026-12-29T20:21:55.317Z",
+    "upstreamSha": "ae3fa39ef96e0a9d8916c6ebc3658a7dc18bbe76",
     "counts": {
-      "main": 1384,
-      "game": 273,
+      "main": 1395,
+      "game": 274,
       "programmer": 633,
-      "total": 2290
+      "total": 2302
     }
   },
   "main": [
+    {
+      "slug": "20458914c056",
+      "board": "main",
+      "name": "OpenPCManager（开放电脑管家）",
+      "intro": "开源、默认离线的 Windows 10/11 电脑管家，内置 102 条公开清理规则、只读空间地图、Defender 安全中心、统一恢复中心与 16 个只读本地 MCP 工具，免费无广告且不装第三方内核驱动",
+      "introMarkdown": "开源、默认离线的 Windows 10/11 电脑管家，内置 102 条公开清理规则、只读空间地图、Defender 安全中心、统一恢复中心与 16 个只读本地 MCP 工具，免费无广告且不装第三方内核驱动 - [更多介绍](https://github.com/web-casa/openPCManager)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://openpcmanager.com",
+      "author": "WebCasa",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/web-casa"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f91d89802906",
+      "board": "main",
+      "name": "Nuance Labs AI",
+      "intro": "浏览器在线 AI 短视频与图像工作室，可从文字和照片生成产品镜头、动画肖像或社交媒体开场，支持 Veo、Kling、Seedance 等视频模型与 Nano Banana 图像生成编辑，保留每次生成的原始提示词，便于修改细节和比较不同版本",
+      "introMarkdown": "浏览器在线 AI 短视频与图像工作室，可从文字和照片生成产品镜头、动画肖像或社交媒体开场，支持 Veo、Kling、Seedance 等视频模型与 Nano Banana 图像生成编辑，保留每次生成的原始提示词，便于修改细节和比较不同版本",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://nuancelabs.video/",
+      "author": "w6393496-spec",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "eab922c4665d",
+      "board": "main",
+      "name": "轻框截图",
+      "intro": "免费开源的 Windows 截图工具，框选报错按 T 贴到编辑器上，按 O 本地识字或按 V 只录这块区域，Rust 编写，便携包不到 650 KB",
+      "introMarkdown": "免费开源的 Windows 截图工具，框选报错按 T 贴到编辑器上，按 O 本地识字或按 V 只录这块区域，Rust 编写，便携包不到 650 KB - [更多介绍](https://qingkuang.nerionx.com/)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://github.com/ScalarCore/QingKuang",
+      "author": "小简的软件铺",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ScalarCore"
+        },
+        {
+          "label": "软件工具墙",
+          "url": "https://nerionx.com/#products"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8f70c463bae9",
+      "board": "main",
+      "name": "轻传舟",
+      "intro": "Windows 局域网传输工具，两台电脑核对设备码后直接发文件或文件夹，接收方逐批确认（免费）",
+      "introMarkdown": "Windows 局域网传输工具，两台电脑核对设备码后直接发文件或文件夹，接收方逐批确认（免费）",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://qingchuanzhou.nerionx.com/",
+      "author": "小简的软件铺",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ScalarCore"
+        },
+        {
+          "label": "软件工具墙",
+          "url": "https://nerionx.com/#products"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6575f5bec533",
+      "board": "main",
+      "name": "轻屏护眼",
+      "intro": "按日出日落调屏幕色温和亮度，能给修图程序设例外，在前台打开时暂停调色",
+      "introMarkdown": "按日出日落调屏幕色温和亮度，能给修图程序设例外，在前台打开时暂停调色",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://qingping.nerionx.com/",
+      "author": "小简的软件铺",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ScalarCore"
+        },
+        {
+          "label": "软件工具墙",
+          "url": "https://nerionx.com/#products"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9c5368d11d97",
+      "board": "main",
+      "name": "轻启键",
+      "intro": "按 Alt + Q 搜索程序和文件，记不清全名时可以输拼音首字母，搜索范围自己选",
+      "introMarkdown": "按 Alt + Q 搜索程序和文件，记不清全名时可以输拼音首字母，搜索范围自己选",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://qingqijian.nerionx.com/",
+      "author": "小简的软件铺",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ScalarCore"
+        },
+        {
+          "label": "软件工具墙",
+          "url": "https://nerionx.com/#products"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "26a0197d13a8",
+      "board": "main",
+      "name": "轻写笺",
+      "intro": "Markdown 编辑器，左边改原文右边看排版，草稿单独暂存，专业版可导出 Word 和 PDF",
+      "introMarkdown": "Markdown 编辑器，左边改原文右边看排版，草稿单独暂存，专业版可导出 Word 和 PDF",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://qingxiejian.nerionx.com/",
+      "author": "小简的软件铺",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ScalarCore"
+        },
+        {
+          "label": "软件工具墙",
+          "url": "https://nerionx.com/#products"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "730eb3ffcb75",
+      "board": "main",
+      "name": "轻卸",
+      "intro": "批量卸载时依次调用软件原厂向导，核对残留缓存后可先隔离，在恢复区查看",
+      "introMarkdown": "批量卸载时依次调用软件原厂向导，核对残留缓存后可先隔离，在恢复区查看",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://qingxie.nerionx.com/",
+      "author": "小简的软件铺",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ScalarCore"
+        },
+        {
+          "label": "软件工具墙",
+          "url": "https://nerionx.com/#products"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ade4f0ebcd60",
+      "board": "main",
+      "name": "纸简 PDF",
+      "intro": "Windows 本地 PDF 编辑器，合并、压缩等共 38 个工具，有免费基础版，专业版可试用 7 天",
+      "introMarkdown": "Windows 本地 PDF 编辑器，合并、压缩等共 38 个工具，有免费基础版，专业版可试用 7 天",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://zhijian.nerionx.com/",
+      "author": "小简的软件铺",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ScalarCore"
+        },
+        {
+          "label": "软件工具墙",
+          "url": "https://nerionx.com/#products"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4dafab274ef0",
+      "board": "main",
+      "name": "轻始开始菜单",
+      "intro": "Windows 开始菜单替换工具，三种免费布局，按 Win 再输 kzmb 就能找控制面板，支持恢复系统菜单",
+      "introMarkdown": "Windows 开始菜单替换工具，三种免费布局，按 Win 再输 kzmb 就能找控制面板，支持恢复系统菜单",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://qingshi.nerionx.com/",
+      "author": "小简的软件铺",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ScalarCore"
+        },
+        {
+          "label": "软件工具墙",
+          "url": "https://nerionx.com/#products"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6098d1911db7",
+      "board": "main",
+      "name": "小满档期",
+      "intro": "给模特、主播和自由接单者做的排期对账微信小程序，用月历排档期、记工时，月底逐单核对约定报酬和待结尾款，目前可预约上线通知",
+      "introMarkdown": "给模特、主播和自由接单者做的排期对账微信小程序，用月历排档期、记工时，月底逐单核对约定报酬和待结尾款，目前可预约上线通知",
+      "status": "developing",
+      "date": "2026-12-30",
+      "url": "https://kamisama.si/#projects",
+      "author": "Nuff5a1d",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Nuff5a1d"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "0b80d4ae5323",
       "board": "main",
@@ -4325,8 +4561,8 @@
       "slug": "4ced11f5ffd4",
       "board": "main",
       "name": "搜盘岛考勤表",
-      "intro": "选好月份就能免费打印 15 人考勤空表，上午和下午分开记，无需登录。2027 年全年 Excel 通过夸克网盘领取，可能需要登录，站方可能获得推广收益",
-      "introMarkdown": "选好月份就能免费打印 15 人考勤空表，上午和下午分开记，无需登录。2027 年全年 Excel 通过夸克网盘领取，可能需要登录，站方可能获得推广收益",
+      "intro": "搜盘岛考勤表提供 2027 年全年 Excel 模板，按月打印、上下午分开记录。文件从夸克网盘免费领取，保存可能需登录，分享者可能获得推广收益",
+      "introMarkdown": "搜盘岛考勤表提供 2027 年全年 Excel 模板，按月打印、上下午分开记录。文件从夸克网盘免费领取，保存可能需登录，分享者可能获得推广收益",
       "status": "live",
       "date": "2026-12-25",
       "url": "https://soupandao.top/r/attendance-2027",
@@ -25872,6 +26108,29 @@
     }
   ],
   "game": [
+    {
+      "slug": "50af89744e44",
+      "board": "game",
+      "name": "海鹦扫雷和 NerionX 小游戏",
+      "intro": "从海图中央找出 22 枚水雷，声呐只能用一次。同页还有纸鹤湾、橘子小蛇、梅枝数独和狐岭五子棋，电脑和手机均可在 itch.io 免费游玩，无需注册",
+      "introMarkdown": "从海图中央找出 22 枚水雷，声呐只能用一次。同页还有纸鹤湾、橘子小蛇、梅枝数独和狐岭五子棋，电脑和手机均可在 itch.io 免费游玩，无需注册",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://nerionx.com/games/",
+      "author": "小简的软件铺",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ScalarCore"
+        },
+        {
+          "label": "软件工具墙",
+          "url": "https://nerionx.com/#products"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "3fdbeb4aa6e9",
       "board": "game",
