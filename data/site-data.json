@@ -1,16 +1,54 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-29T08:56:50.048Z",
-    "statsSyncedAt": "2026-12-29T08:56:50.048Z",
-    "upstreamSha": "8aa40676a8d813592f140fc3d408ad18d98d47e5",
+    "contentSyncedAt": "2026-12-29T10:06:49.140Z",
+    "statsSyncedAt": "2026-12-29T10:06:49.140Z",
+    "upstreamSha": "02515bd703273125dbf6e4cd835ffaf108e405d2",
     "counts": {
-      "main": 1388,
+      "main": 1390,
       "game": 290,
-      "programmer": 655,
-      "total": 2333
+      "programmer": 657,
+      "total": 2337
     }
   },
   "main": [
+    {
+      "slug": "9b6bab1279ba",
+      "board": "main",
+      "name": "轻叙 Qingxu",
+      "intro": "开源 AI 聊天客户端，Android 和 Windows 双端，把长回复排成文章，支持图文混排、时间线和 WebDAV 多端增量同步",
+      "introMarkdown": "开源 AI 聊天客户端，Android 和 Windows 双端，把长回复排成文章，支持图文混排、时间线和 WebDAV 多端增量同步",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://github.com/jedzqer/qingxu",
+      "author": "jedzqer",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jedzqer"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d2ab8d4f3599",
+      "board": "main",
+      "name": "Manga Translator",
+      "intro": "开源 Android 漫画翻译工具，本机 OCR 识别文字后由自选的 AI 服务翻译，支持整章翻译、悬浮窗翻译和一键嵌字",
+      "introMarkdown": "开源 Android 漫画翻译工具，本机 OCR 识别文字后由自选的 AI 服务翻译，支持整章翻译、悬浮窗翻译和一键嵌字",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://github.com/jedzqer/manga-translator-android",
+      "author": "jedzqer",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jedzqer"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "28bf21f8fae9",
       "board": "main",
@@ -3810,7 +3848,7 @@
       "introMarkdown": "文件搜索工具，移动硬盘拔下后也能搜到里面的文件，并告诉你该接哪块盘，支持 Mac 和 Windows，离线搜索免费",
       "status": "live",
       "date": "2026-12-25",
-      "url": "https://www.otterpier.com/otterseek/",
+      "url": "https://otterpier.relaxcloud.cn/otterseek/",
       "author": "OtterPier",
       "authorLinks": [
         {
@@ -3829,7 +3867,7 @@
       "introMarkdown": "照片和文件备份工具，把安卓手机和电脑里的内容备份到自己的 NAS，误删或改过的旧版本都能取回，备份和取回免费",
       "status": "live",
       "date": "2026-12-25",
-      "url": "https://www.otterpier.com/armoredvehicle/",
+      "url": "https://otterpier.relaxcloud.cn/armoredvehicle/",
       "author": "OtterPier",
       "authorLinks": [
         {
@@ -31404,6 +31442,34 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "d8ca8365ccd9",
+      "board": "programmer",
+      "name": "CountDock 盘点台",
+      "intro": "uni-app 库存盘点组件，支持盲盘、撤销和差异 CSV 导出，可免费模拟扫码，组件付费；另有扫码枪键盘测试，可测前导零、回车与 Tab",
+      "introMarkdown": "uni-app 库存盘点组件，支持盲盘、撤销和差异 CSV 导出，可免费模拟扫码，组件付费；另有[扫码枪键盘测试](https://waycheck-labs.xiayi-3251.chatgpt.site/barcode-scanner-test?lang=zh&via=github)，可测前导零、回车与 Tab",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://waycheck-labs.xiayi-3251.chatgpt.site/countdock?lang=zh&via=github",
+      "author": "WayCheck Labs",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c53185193aaa",
+      "board": "programmer",
+      "name": "CartBeacon 商品页巡检",
+      "intro": "检查商品页在手机和桌面宽度下的购买按钮、跳转地址和标价，验证页面管理权后可申请一次免费巡检，也能先用本地 HTML 检查器找出同名按钮指向不同商品的问题",
+      "introMarkdown": "检查商品页在手机和桌面宽度下的购买按钮、跳转地址和标价，验证页面管理权后可申请一次免费巡检，也能先用[本地 HTML 检查器](https://waycheck-labs.xiayi-3251.chatgpt.site/buy-button-check?lang=zh&via=github)找出同名按钮指向不同商品的问题",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://waycheck-labs.xiayi-3251.chatgpt.site/cartbeacon?lang=zh&via=github",
+      "author": "WayCheck Labs",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "7f9e854c9b8d",
       "board": "programmer",
