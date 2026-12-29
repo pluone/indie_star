@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-29T11:51:53.339Z",
-    "statsSyncedAt": "2026-12-29T11:51:53.339Z",
-    "upstreamSha": "5a132644ef7e8a734cc0233f5f234149034a2339",
+    "contentSyncedAt": "2026-12-29T12:16:51.582Z",
+    "statsSyncedAt": "2026-12-29T12:16:51.582Z",
+    "upstreamSha": "fe0813fdd36a547cc6d93606c652c5c3b47f7433",
     "counts": {
-      "main": 1399,
-      "game": 290,
-      "programmer": 658,
-      "total": 2347
+      "main": 1389,
+      "game": 279,
+      "programmer": 650,
+      "total": 2318
     }
   },
   "main": [
@@ -1491,12 +1491,7 @@
       "date": "2026-12-28",
       "url": "https://tracewise.sanzhigou.cn/",
       "author": "Open Books",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/kaixiangliuran"
-        }
-      ],
+      "authorLinks": [],
       "likes": 0,
       "comments": 0
     },
@@ -1510,12 +1505,7 @@
       "date": "2026-12-28",
       "url": "https://mx.sanzhigou.cn/#/",
       "author": "Open Books",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/kaixiangliuran"
-        }
-      ],
+      "authorLinks": [],
       "likes": 0,
       "comments": 0
     },
@@ -2437,8 +2427,8 @@
       "slug": "8d6eebbce289",
       "board": "main",
       "name": "秋月 OS",
-      "intro": "开源数字生命操作系统。在不同应用里陪你的始终是同一个 AI 伙伴，TA 也会自己读文章、画画、写日记。",
-      "introMarkdown": "开源数字生命操作系统。在不同应用里陪你的始终是同一个 AI 伙伴，TA 也会自己读文章、画画、写日记。 - [更多介绍](https://github.com/Qiuyue-OS/Qiuyue)",
+      "intro": "开源数字生命操作系统。在不同应用里陪你的始终是同一个 AI 伙伴，TA 也会自己读文章、画画、写日记",
+      "introMarkdown": "开源数字生命操作系统。在不同应用里陪你的始终是同一个 AI 伙伴，TA 也会自己读文章、画画、写日记 - [更多介绍](https://github.com/Qiuyue-OS/Qiuyue)",
       "status": "live",
       "date": "2026-12-27",
       "url": "https://qiuyue-os.github.io/",
@@ -2739,12 +2729,7 @@
       "date": "2026-12-27",
       "url": "https://blackandwhiteconverter.com/",
       "author": "Alex Morgan",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/alexmorganbw280"
-        }
-      ],
+      "authorLinks": [],
       "likes": 0,
       "comments": 0
     },
@@ -3768,17 +3753,12 @@
       "board": "main",
       "name": "NeuLume OCR",
       "intro": "上传视频即可识别画面硬字幕并导出 SRT / WebVTT，支持按时间戳搜索画面文字；也可批量识别截图和图片（最多 1,000 个文件）导出 Excel / JSONL；免登录免费试用，按量积分包无订阅，另提供 MCP 服务和 Agent Skills，不解析 PDF、不做音频转写",
-      "introMarkdown": "上传视频即可识别画面硬字幕并导出 SRT / WebVTT，支持按时间戳搜索画面文字；也可批量识别截图和图片（最多 1,000 个文件）导出 Excel / JSONL；免登录免费试用，按量积分包无订阅，另提供 MCP 服务和 Agent Skills，不解析 PDF、不做音频转写 - [MCP 服务](https://github.com/neulume/neulume-ocr-mcp)",
+      "introMarkdown": "上传视频即可识别画面硬字幕并导出 SRT / WebVTT，支持按时间戳搜索画面文字；也可批量识别截图和图片（最多 1,000 个文件）导出 Excel / JSONL；免登录免费试用，按量积分包无订阅，另提供 MCP 服务和 Agent Skills，不解析 PDF、不做音频转写",
       "status": "live",
       "date": "2026-12-26",
       "url": "https://ocr.neulume.ai/",
       "author": "neulume",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/neulume"
-        }
-      ],
+      "authorLinks": [],
       "likes": 0,
       "comments": 0
     },
@@ -5002,8 +4982,8 @@
       "slug": "870f77b7b10e",
       "board": "main",
       "name": "AirPords",
-      "intro": "让安卓手机也能像 iPhone 一样管理 AirPods，支持连接弹窗、电量显示、降噪切换、均衡器、手势设置和桌面小组件。免费、开源、无广告、无需 root（完整控制功能需要 Android 17+，视设备兼容性而定）。",
-      "introMarkdown": "让安卓手机也能像 iPhone 一样管理 AirPods，支持连接弹窗、电量显示、降噪切换、均衡器、手势设置和桌面小组件。免费、开源、无广告、无需 root（完整控制功能需要 Android 17+，视设备兼容性而定）。",
+      "intro": "让安卓手机也能像 iPhone 一样管理 AirPods，支持连接弹窗、电量显示、降噪切换、均衡器、手势设置和桌面小组件。免费、开源、无广告、无需 root（完整控制功能需要 Android 17+，视设备兼容性而定）",
+      "introMarkdown": "让安卓手机也能像 iPhone 一样管理 AirPods，支持连接弹窗、电量显示、降噪切换、均衡器、手势设置和桌面小组件。免费、开源、无广告、无需 root（完整控制功能需要 Android 17+，视设备兼容性而定）",
       "status": "live",
       "date": "2026-12-24",
       "url": "https://github.com/yinvoke/airpords",
@@ -7713,25 +7693,6 @@
       "comments": 0
     },
     {
-      "slug": "611561699e66",
-      "board": "main",
-      "name": "Dubelf",
-      "intro": "网页版视频编辑器，可在浏览器里编辑带字幕的视频，并添加英语或西班牙语配音",
-      "introMarkdown": "网页版视频编辑器，可在浏览器里编辑带字幕的视频，并添加英语或西班牙语配音",
-      "status": "live",
-      "date": "2026-12-20",
-      "url": "https://dubelf.com/",
-      "author": "weiyuan zhou",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/ayithub"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "slug": "b8f22eb5083f",
       "board": "main",
       "name": "DeliveryNote",
@@ -8444,12 +8405,7 @@
       "date": "2026-12-19",
       "url": "https://manye.cc",
       "author": "yaogengzhu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yaogengzhu"
-        }
-      ],
+      "authorLinks": [],
       "likes": 0,
       "comments": 0
     },
@@ -8985,25 +8941,6 @@
       "comments": 0
     },
     {
-      "slug": "d80c4584b1b3",
-      "board": "main",
-      "name": "FFolioApply",
-      "intro": "设计求职工具，按岗位从整本 PDF 中推荐作品页并标注原页码，方便核对后连同简历一起导出（官网可体验样例，桌面版付费）",
-      "introMarkdown": "设计求职工具，按岗位从整本 PDF 中推荐作品页并标注原页码，方便核对后连同简历一起导出（官网可体验样例，桌面版付费）",
-      "status": "live",
-      "date": "2026-12-18",
-      "url": "https://ffolioapply.cn/",
-      "author": "xiaofanfanethan0417-droid",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/xiaofanfanethan0417-droid"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "slug": "f864a8a54494",
       "board": "main",
       "name": "DSH Explore",
@@ -9160,17 +9097,12 @@
       "board": "main",
       "name": "Offline Micro-Tools",
       "intro": "纯本地零依赖离线单文件 HTML 工具合集，包含 SheetForge（RFC-4180 CSV/TSV 清洗去重与透视）、Resume2Site（简历实时预览与 PDF）和 InvoiceForge（多币种发票与 PDF），内置中英双语切换，无后端零上传；Lite 版 MIT 开源免费，可选一次性买断 Pro 版（$9–$16）",
-      "introMarkdown": "纯本地零依赖离线单文件 HTML 工具合集，包含 SheetForge（RFC-4180 CSV/TSV 清洗去重与透视）、Resume2Site（简历实时预览与 PDF）和 InvoiceForge（多币种发票与 PDF），内置中英双语切换，无后端零上传；Lite 版 MIT 开源免费，可选一次性买断 Pro 版（$9–$16） - [GitHub 开源](https://github.com/qiuaoyang2655-png/offline-micro-tools)",
+      "introMarkdown": "纯本地零依赖离线单文件 HTML 工具合集，包含 SheetForge（RFC-4180 CSV/TSV 清洗去重与透视）、Resume2Site（简历实时预览与 PDF）和 InvoiceForge（多币种发票与 PDF），内置中英双语切换，无后端零上传；Lite 版 MIT 开源免费，可选一次性买断 Pro 版（$9–$16）",
       "status": "live",
       "date": "2026-12-17",
       "url": "https://stunning-pixie-69caa5.netlify.app",
       "author": "qiuaoyang",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/qiuaoyang2655-png"
-        }
-      ],
+      "authorLinks": [],
       "likes": 0,
       "comments": 0
     },
@@ -9964,8 +9896,8 @@
       "slug": "ae1eaed0a512",
       "board": "main",
       "name": "TERRA · 境壁",
-      "intro": "在三维地球上选择景点，免费预览手机锁屏和主屏效果。每个景点的整套壁纸可一次性支付 2.99 美元解锁。",
-      "introMarkdown": "在三维地球上选择景点，免费预览手机锁屏和主屏效果。每个景点的整套壁纸可一次性支付 2.99 美元解锁。",
+      "intro": "在三维地球上选择景点，免费预览手机锁屏和主屏效果。每个景点的整套壁纸可一次性支付 2.99 美元解锁",
+      "introMarkdown": "在三维地球上选择景点，免费预览手机锁屏和主屏效果。每个景点的整套壁纸可一次性支付 2.99 美元解锁",
       "status": "live",
       "date": "2026-12-16",
       "url": "https://meloza.app",
@@ -11080,25 +11012,6 @@
         {
           "label": "GitHub",
           "url": "https://github.com/kiya0908"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5f1224bec255",
-      "board": "main",
-      "name": "LuckHub 余位雷达",
-      "intro": "稀缺补货与预约余位提醒工具，覆盖 Apple 中国官翻与直营店自提、深圳公租房认租、事业编与三甲医院招考补录、Global Entry 144 机场面签及京都任天堂博物馆退票；打开即免费实时查看当前余位，放号或补货变动时通过邮件、Telegram、钉钉、企业微信或微信推送即时提醒（支持中英双语）",
-      "introMarkdown": "稀缺补货与预约余位提醒工具，覆盖 Apple 中国官翻与直营店自提、深圳公租房认租、事业编与三甲医院招考补录、Global Entry 144 机场面签及京都任天堂博物馆退票；打开即免费实时查看当前余位，放号或补货变动时通过邮件、Telegram、钉钉、企业微信或微信推送即时提醒（支持中英双语） - [实战放号攻略](https://slot.luckhub.cc/articles)",
-      "status": "live",
-      "date": "2026-12-14",
-      "url": "https://slot.luckhub.cc/",
-      "author": "Domainsun",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/Domainsun"
         }
       ],
       "likes": 0,
@@ -12871,25 +12784,6 @@
       "comments": 0
     },
     {
-      "slug": "6e42f23bab0e",
-      "board": "main",
-      "name": "HappyWan",
-      "intro": "长镜头有声 AI 视频生成网站，输入一段文字、上传首帧/首尾帧图片，或只上传一张结尾定格商品图（自动反推前序运镜），就能单次直出 2–45 秒连续不切镜的有声 MP4 视频（对白、动作音效与环境音同步生成，也可一键切静音），支持 21:9 电影宽画幅、16:9、9:16 等 7 种比例及 480p / 720p / 1080p 三档清晰度；网页英文界面，Google 登录，新用户赠送 125 免费积分（可生成 1 条 5 秒 720p 或 9 秒 480p 视频），之后按秒计费，一次性积分包 $11.90 起不订阅永不过期，生成失败自动退还积分",
-      "introMarkdown": "长镜头有声 AI 视频生成网站，输入一段文字、上传首帧/首尾帧图片，或只上传一张结尾定格商品图（自动反推前序运镜），就能单次直出 2–45 秒连续不切镜的有声 MP4 视频（对白、动作音效与环境音同步生成，也可一键切静音），支持 21:9 电影宽画幅、16:9、9:16 等 7 种比例及 480p / 720p / 1080p 三档清晰度；网页英文界面，Google 登录，新用户赠送 125 免费积分（可生成 1 条 5 秒 720p 或 9 秒 480p 视频），之后按秒计费，一次性积分包 $11.90 起不订阅永不过期，生成失败自动退还积分 - [提示词示例](https://happywan4.video/happywan-prompts)",
-      "status": "live",
-      "date": "2026-12-08",
-      "url": "https://happywan4.video",
-      "author": "stimQQ",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/stimQQ"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "slug": "2ba48c6ac91b",
       "board": "main",
       "name": "LinkSet – 链接管理器",
@@ -13445,25 +13339,6 @@
         {
           "label": "Github",
           "url": "https://github.com/Linky-AIinlink"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e7bf0f98c0d5",
-      "board": "main",
-      "name": "table-cleaner 表格清洗小工具",
-      "intro": "给小商家和办公人员洗表格的在线工具——上传 CSV / XLSX，自动检查空值、重复行和可疑格式，勾选即可删行、改列、算新列，支持多文件批量处理和规则模板；导出带公式注入防护，长编号不会被转数字改值；纯内存处理不落盘、免注册，手机浏览器也能用",
-      "introMarkdown": "给小商家和办公人员洗表格的在线工具——上传 CSV / XLSX，自动检查空值、重复行和可疑格式，勾选即可删行、改列、算新列，支持多文件批量处理和规则模板；导出带公式注入防护，长编号不会被转数字改值；纯内存处理不落盘、免注册，手机浏览器也能用 - [源码](https://github.com/ka-ggg/table-cleaner)",
-      "status": "live",
-      "date": "2026-12-06",
-      "url": "https://table-cleaner.streamlit.app/",
-      "author": "happy",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/ka-ggg"
         }
       ],
       "likes": 0,
@@ -15135,8 +15010,8 @@
       "slug": "39c473d2f91b",
       "board": "main",
       "name": "Advent Calendar for Friends",
-      "intro": "免费的朋友圣诞倒数日历，创建 24 格线上日历并分享链接，让朋友留下节日短笺，12 月 1 日至 24 日按日期打开；无需注册或安装",
-      "introMarkdown": "免费的朋友圣诞倒数日历，创建 24 格线上日历并分享链接，让朋友留下节日短笺，12 月 1 日至 24 日按日期打开；无需注册或安装",
+      "intro": "朋友圣诞倒数日历，创建 24 格线上日历并分享链接，让朋友留下节日短笺，12 月 1 日至 24 日按日期打开；无需注册或安装（免费）",
+      "introMarkdown": "朋友圣诞倒数日历，创建 24 格线上日历并分享链接，让朋友留下节日短笺，12 月 1 日至 24 日按日期打开；无需注册或安装（免费）",
       "status": "live",
       "date": "2026-12-02",
       "url": "https://adventcalendarforfriends.app/",
@@ -15950,8 +15825,8 @@
       "slug": "ff0a7873fc4b",
       "board": "main",
       "name": "Loftbound",
-      "intro": "免费的信鸽航程计算器。选择两个城市或输入放飞点与鸽舍的坐标，就能查空距、试算飞行时间。有实飞记录也可以把里程和耗时换算为每分钟米数或码数。英文网页，计算免登录",
-      "introMarkdown": "免费的信鸽航程计算器。选择两个城市或输入放飞点与鸽舍的坐标，就能查空距、试算飞行时间。有实飞记录也可以把里程和耗时换算为每分钟米数或码数。英文网页，计算免登录",
+      "intro": "信鸽航程计算器，免费。选择两个城市或输入放飞点与鸽舍的坐标，就能查空距、试算飞行时间。有实飞记录也可以把里程和耗时换算为每分钟米数或码数。英文网页，计算免登录",
+      "introMarkdown": "信鸽航程计算器，免费。选择两个城市或输入放飞点与鸽舍的坐标，就能查空距、试算飞行时间。有实飞记录也可以把里程和耗时换算为每分钟米数或码数。英文网页，计算免登录",
       "status": "live",
       "date": "2026-11-29",
       "url": "https://loftbound.com/",
@@ -18791,12 +18666,7 @@
       "date": "2026-11-17",
       "url": "https://books.sanzhigou.cn/",
       "author": "Open Books",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/kaixiangliuran"
-        }
-      ],
+      "authorLinks": [],
       "likes": 0,
       "comments": 0
     },
@@ -20011,25 +19881,6 @@
         {
           "label": "GitHub",
           "url": "https://github.com/ouxxyy"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "44f895fabe5d",
-      "board": "main",
-      "name": "PitchReel",
-      "intro": "把文字简历变成竖版口播视频简历，带讲解和字幕，投递前还能先做一次 AI 就绪度评分",
-      "introMarkdown": "把文字简历变成竖版口播视频简历，带讲解和字幕，投递前还能先做一次 AI 就绪度评分",
-      "status": "live",
-      "date": "2026-11-12",
-      "url": "https://pitchreel.newkwlab.com",
-      "author": "Vision",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/binbin7418-dotcom"
         }
       ],
       "likes": 0,
@@ -21679,6 +21530,82 @@
       "comments": 0
     },
     {
+      "slug": "bcf4954a6eeb",
+      "board": "main",
+      "name": "virtual ring try on（AI Jewelry Model）",
+      "intro": "上传手部照片和戒指图片，生成戒指佩戴预览，适合珠宝商品视觉展示；不是戒围或真实尺寸测量工具",
+      "introMarkdown": "上传手部照片和戒指图片，生成戒指佩戴预览，适合珠宝商品视觉展示；不是戒围或真实尺寸测量工具",
+      "status": "live",
+      "date": "2026-11-02",
+      "url": "https://aijewelrymodel.app/virtual-ring-try-on",
+      "author": "Cody",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/cody147"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5864f8854c16",
+      "board": "main",
+      "name": "AI fashion model generator（ModelSnap）",
+      "intro": "将服装商品照片转为模特穿着的展示图，适合电商详情页和穿搭素材，发布前需核对服装细节",
+      "introMarkdown": "将服装商品照片转为模特穿着的展示图，适合电商详情页和穿搭素材，发布前需核对服装细节",
+      "status": "live",
+      "date": "2026-11-02",
+      "url": "https://modelsnap.app/",
+      "author": "Cody",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/cody147"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d4901afbf693",
+      "board": "main",
+      "name": "AI lyric video maker（LyricFast）",
+      "intro": "上传歌曲并整理歌词，制作带歌词字幕的音乐视频，适合歌曲发布和社交分享，需使用有权处理的音频与歌词",
+      "introMarkdown": "上传歌曲并整理歌词，制作带歌词字幕的音乐视频，适合歌曲发布和社交分享，需使用有权处理的音频与歌词",
+      "status": "live",
+      "date": "2026-11-02",
+      "url": "https://lyricfast.com/",
+      "author": "Cody",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/cody147"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a4217b8bfd32",
+      "board": "main",
+      "name": "AI clothes changer（SameMuse）",
+      "intro": "用人物照片和服装参考图生成换装预览，适合比较穿搭视觉效果，不保证真实试穿合身度",
+      "introMarkdown": "用人物照片和服装参考图生成换装预览，适合比较穿搭视觉效果，不保证真实试穿合身度",
+      "status": "live",
+      "date": "2026-11-02",
+      "url": "https://samemuse.com/",
+      "author": "Cody",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/cody147"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "f210c9dfa870",
       "board": "main",
       "name": "AudioScript 声稿",
@@ -22261,25 +22188,6 @@
       "comments": 0
     },
     {
-      "slug": "4213abc395b2",
-      "board": "main",
-      "name": "Asteriadne",
-      "intro": "实用网站与在线工具导航，每个网站都实际打开核实过并配有中文介绍和截图，按主题分类浏览，免费无需注册",
-      "introMarkdown": "实用网站与在线工具导航，每个网站都实际打开核实过并配有中文介绍和截图，按主题分类浏览，免费无需注册",
-      "status": "live",
-      "date": "2026-10-30",
-      "url": "https://korlyn.xyz",
-      "author": "KorlynShae",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/KorlynShae"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "slug": "46d0ef9db5d3",
       "board": "main",
       "name": "WPAForge",
@@ -22360,7 +22268,7 @@
       "board": "main",
       "name": "馆长（NCurator）",
       "intro": "用自然语言读取、创建和编辑本地 DOCX、XLSX、PPTX 的开源 AI 办公助手，支持查看文件修改差异、PDF 阅读和本地知识库检索，软件免费、自备模型 API Key，Windows、macOS 可用",
-      "introMarkdown": "用自然语言读取、创建和编辑本地 DOCX、XLSX、PPTX 的开源 AI 办公助手，支持查看文件修改差异、PDF 阅读和本地知识库检索，软件免费、自备模型 API Key，Windows、macOS 可用 — [开源仓库](https://github.com/Yoan98/Ncurator)",
+      "introMarkdown": "用自然语言读取、创建和编辑本地 DOCX、XLSX、PPTX 的开源 AI 办公助手，支持查看文件修改差异、PDF 阅读和本地知识库检索，软件免费、自备模型 API Key，Windows、macOS 可用 - [开源仓库](https://github.com/Yoan98/Ncurator)",
       "status": "live",
       "date": "2026-10-29",
       "url": "https://www.guanzhangai.cn/zh",
@@ -22436,7 +22344,7 @@
       "board": "main",
       "name": "周五追账排序器 Friday Invoice Chase Ranker",
       "intro": "打开网页粘贴欠款清单，按 Current / 1–30 / 31–60 / 60+ 排出本周五该催的 Top3，本地运行无需注册，免费开源",
-      "introMarkdown": "打开网页粘贴欠款清单，按 Current / 1–30 / 31–60 / 60+ 排出本周五该催的 Top3，本地运行无需注册，免费开源 — [源码](https://github.com/SirMem/friday-invoice-chase-tool)",
+      "introMarkdown": "打开网页粘贴欠款清单，按 Current / 1–30 / 31–60 / 60+ 排出本周五该催的 Top3，本地运行无需注册，免费开源 - [源码](https://github.com/SirMem/friday-invoice-chase-tool)",
       "status": "live",
       "date": "2026-10-29",
       "url": "https://sirmem.github.io/friday-invoice-chase-tool/",
@@ -22445,25 +22353,6 @@
         {
           "label": "Github",
           "url": "https://github.com/SirMem"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d283e3f9fbe5",
-      "board": "main",
-      "name": "JoJo Characters",
-      "intro": "独立的《JOJO的奇妙冒险》人物百科，按部数和作品浏览人物、已有配图与替身资料，支持姓名和别名搜索，附来源及剧情防剧透",
-      "introMarkdown": "独立的《JOJO的奇妙冒险》人物百科，按部数和作品浏览人物、已有配图与替身资料，支持姓名和别名搜索，附来源及剧情防剧透",
-      "status": "live",
-      "date": "2026-10-28",
-      "url": "https://jojocharacters.com/",
-      "author": "guetyitudabian",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/guetyitudabian"
         }
       ],
       "likes": 0,
@@ -22687,25 +22576,6 @@
       "status": "live",
       "date": "2026-10-27",
       "url": "https://catinthehat.cc",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "55ad9c4ffffe",
-      "board": "main",
-      "name": "ChatGPT Millionaire AI",
-      "intro": "一张自拍生成约 10–13 秒「Get a job.」梗短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "一张自拍生成约 10–13 秒「Get a job.」梗短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://chatgptmillionaire.cc",
       "author": "xianyu110",
       "authorLinks": [
         {
@@ -23766,25 +23636,6 @@
       "comments": 0
     },
     {
-      "slug": "635957d5ae8c",
-      "board": "main",
-      "name": "AI Dance Generator",
-      "intro": "AI 照片跳舞视频生成器，上传一张照片、选一个舞蹈模板，几分钟得到 9:16 竖屏跳舞视频，可直接发 TikTok/Reels/Shorts；网页英文界面",
-      "introMarkdown": "AI 照片跳舞视频生成器，上传一张照片、选一个舞蹈模板，几分钟得到 9:16 竖屏跳舞视频，可直接发 TikTok/Reels/Shorts；网页英文界面",
-      "status": "live",
-      "date": "2026-10-23",
-      "url": "https://danceaigenerator.com",
-      "author": "子竹",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zizhu-ai"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "slug": "da1fbd41c4bc",
       "board": "main",
       "name": "票号核对台",
@@ -24220,7 +24071,7 @@
       "board": "main",
       "name": "PowerStation Size",
       "intro": "便携储能计算器，按实际负载分别核对容量、持续功率和逆变器浪涌；X-Boost / Power Lifting / SurgePad 等 boost 峰值不能当作冰箱压缩机启动余量，规格从厂商页抄录并标注核对日期，免费开源",
-      "introMarkdown": "便携储能计算器，按实际负载分别核对容量、持续功率和逆变器浪涌；X-Boost / Power Lifting / SurgePad 等 boost 峰值不能当作冰箱压缩机启动余量，规格从厂商页抄录并标注核对日期，免费开源 — [源码](https://github.com/rosebsnowden-eng/powerstation-size)",
+      "introMarkdown": "便携储能计算器，按实际负载分别核对容量、持续功率和逆变器浪涌；X-Boost / Power Lifting / SurgePad 等 boost 峰值不能当作冰箱压缩机启动余量，规格从厂商页抄录并标注核对日期，免费开源 - [源码](https://github.com/rosebsnowden-eng/powerstation-size)",
       "status": "live",
       "date": "2026-10-21",
       "url": "https://powerstationsize.com/",
@@ -25115,25 +24966,6 @@
       "comments": 0
     },
     {
-      "slug": "7e7a02c3e298",
-      "board": "main",
-      "name": "DisplayPilot",
-      "intro": "macOS 外接显示器控制台，用 DDC/CI 直接调亮度、音量与输入源；面板不响应 DDC/CI 时自动改用伽马表调光，另含色彩校准（基准只读取一次，反复调节不累积误差）与「先隔离再删除」的开发者缓存清理。付费买断，14 天试用功能完整，不需要注册账号",
-      "introMarkdown": "macOS 外接显示器控制台，用 DDC/CI 直接调亮度、音量与输入源；面板不响应 DDC/CI 时自动改用伽马表调光，另含色彩校准（基准只读取一次，反复调节不累积误差）与「先隔离再删除」的开发者缓存清理。付费买断，14 天试用功能完整，不需要注册账号",
-      "status": "live",
-      "date": "2026-10-16",
-      "url": "https://huayanming.github.io/displaypilot/zh-Hans/?src=1c7",
-      "author": "huayanming",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/huayanming"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "slug": "10a4e1b93a4a",
       "board": "main",
       "name": "Glim",
@@ -25199,25 +25031,6 @@
       "status": "live",
       "date": "2026-10-16",
       "url": "https://ghostfilterprank.net",
-      "author": "weidacn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/weidacn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "74cd9bd3e82d",
-      "board": "main",
-      "name": "Seedance 3.0 AI",
-      "intro": "PlusFrame 工作室的 AI 视频生成站，支持文字、图片与参考素材（图 / 视频 / 音频）转视频并带原生音频，可选 Seedance 2.5 或 Seedance 2.0 的 Mini / Fast / Standard 档，5 到 30 秒、最高 1080p；站名里的 Seedance 3.0 尚未上线、仍处计划中，非官方站点",
-      "introMarkdown": "PlusFrame 工作室的 AI 视频生成站，支持文字、图片与参考素材（图 / 视频 / 音频）转视频并带原生音频，可选 Seedance 2.5 或 Seedance 2.0 的 Mini / Fast / Standard 档，5 到 30 秒、最高 1080p；站名里的 Seedance 3.0 尚未上线、仍处计划中，非官方站点",
-      "status": "live",
-      "date": "2026-10-16",
-      "url": "https://seedance3ai.plus",
       "author": "weidacn",
       "authorLinks": [
         {
@@ -25527,25 +25340,6 @@
         {
           "label": "Github",
           "url": "https://github.com/BogerHou"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ece056a705db",
-      "board": "main",
-      "name": "GemiAi",
-      "intro": "AI 对话与绘图工作台，可写作、理解文档和图片、根据描述生成或修改图片，也能创建网页；支持网页、微信小程序「AI聊天工具箱」、Android 与 iOS，使用积分及会员计费",
-      "introMarkdown": "AI 对话与绘图工作台，可写作、理解文档和图片、根据描述生成或修改图片，也能创建网页；支持网页、微信小程序「AI聊天工具箱」、Android 与 iOS，使用积分及会员计费 - [多端入口](https://gemiai.cn/download)",
-      "status": "live",
-      "date": "2026-10-16",
-      "url": "https://gemiai.cn/",
-      "author": "16871233",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/16871233"
         }
       ],
       "likes": 0,
@@ -25933,25 +25727,6 @@
       "status": "live",
       "date": "2026-10-14",
       "url": "https://github.com/kuxiaowo/AIpet-Murasame/releases",
-      "author": "kuxiaowo",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/kuxiaowo"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "90fc499f2a58",
-      "board": "main",
-      "name": "待办清单时间线",
-      "intro": "学习任务管理网站，用时间线查看截止日期，将任务拖入每日计划，支持习惯管理、ManageBac 作业导入及可选 AI 助手；支持中英文，保存和管理任务需登录 NetHub 账号",
-      "introMarkdown": "学习任务管理网站，用时间线查看截止日期，将任务拖入每日计划，支持习惯管理、ManageBac 作业导入及可选 AI 助手；支持中英文，保存和管理任务需登录 NetHub 账号 - [源码与使用说明](https://github.com/kuxiaowo/To-do-list)",
-      "status": "live",
-      "date": "2026-10-14",
-      "url": "https://todolist.nethub.wiki/",
       "author": "kuxiaowo",
       "authorLinks": [
         {
@@ -28680,8 +28455,8 @@
       "slug": "0702d9580240",
       "board": "game",
       "name": "Poker Practice Simulator",
-      "intro": "免费的在线德州扑克练习工具，与电脑对手对局，实时查看胜率、补牌与底池赔率，支持中英文，无需注册",
-      "introMarkdown": "免费的在线德州扑克练习工具，与电脑对手对局，实时查看胜率、补牌与底池赔率，支持中英文，无需注册 - [更多介绍](https://pokerpracticesimulator.com/zh/about)",
+      "intro": "在线德州扑克练习工具，与电脑对手对局，实时查看胜率、补牌与底池赔率，支持中英文，无需注册，免费",
+      "introMarkdown": "在线德州扑克练习工具，与电脑对手对局，实时查看胜率、补牌与底池赔率，支持中英文，无需注册，免费 - [更多介绍](https://pokerpracticesimulator.com/zh/about)",
       "status": "live",
       "date": "2026-11-02",
       "url": "https://pokerpracticesimulator.com/",
@@ -28921,25 +28696,6 @@
         {
           "label": "Github",
           "url": "https://github.com/BogerHou"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "fa6f60b79e91",
-      "board": "game",
-      "name": "怀旧游戏合集",
-      "intro": "7 款网页小游戏合集，含 Galaga 风格太空射击，浏览器即开即玩",
-      "introMarkdown": "7 款网页小游戏合集，含 Galaga 风格太空射击，浏览器即开即玩",
-      "status": "live",
-      "date": "2026-10-15",
-      "url": "https://games.qizhen.xyz",
-      "author": "Qizhen Ruan",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ruanqizhen"
         }
       ],
       "likes": 0,
@@ -30106,8 +29862,8 @@
       "slug": "40e73d316fc0",
       "board": "game",
       "name": "旧日代码：遗物整理师",
-      "intro": "没有画面（其实也有😄）的赛博废土 RPG。用带有视觉动效的“HD文字”和纯代码实时合成的 MIDI 配乐和 AI 本地模型生成的语音，还原 15 万字硬科幻小说的沉浸式探索与遗物修复体验。预计6 月放出 Demo。",
-      "introMarkdown": "没有画面（其实也有😄）的赛博废土 RPG。用带有视觉动效的“HD文字”和纯代码实时合成的 MIDI 配乐和 AI 本地模型生成的语音，还原 15 万字硬科幻小说的沉浸式探索与遗物修复体验。预计6 月放出 Demo。",
+      "intro": "没有画面（其实也有😄）的赛博废土 RPG。用带有视觉动效的“HD文字”和纯代码实时合成的 MIDI 配乐和 AI 本地模型生成的语音，还原 15 万字硬科幻小说的沉浸式探索与遗物修复体验。预计6 月放出 Demo",
+      "introMarkdown": "没有画面（其实也有😄）的赛博废土 RPG。用带有视觉动效的“HD文字”和纯代码实时合成的 MIDI 配乐和 AI 本地模型生成的语音，还原 15 万字硬科幻小说的沉浸式探索与遗物修复体验。预计6 月放出 Demo",
       "status": "live",
       "date": "2026-05-11",
       "url": "https://store.steampowered.com/app/4643810",
@@ -30163,8 +29919,8 @@
       "slug": "47b9dfa6120f",
       "board": "game",
       "name": "playcharades.fun",
-      "intro": "线上你画我猜，500+个词汇涵盖11个分类。为儿童、成人或所有年龄段生成随机词汇。8种语言免费游戏。",
-      "introMarkdown": "线上你画我猜，500+个词汇涵盖11个分类。为儿童、成人或所有年龄段生成随机词汇。8种语言免费游戏。",
+      "intro": "线上你画我猜，500+个词汇涵盖11个分类。为儿童、成人或所有年龄段生成随机词汇。8种语言免费游戏",
+      "introMarkdown": "线上你画我猜，500+个词汇涵盖11个分类。为儿童、成人或所有年龄段生成随机词汇。8种语言免费游戏",
       "status": "live",
       "date": "2026-03-24",
       "url": "https://playcharades.fun",
@@ -30259,29 +30015,6 @@
       "comments": 0
     },
     {
-      "slug": "6249fc37f62d",
-      "board": "game",
-      "name": "Square Face Generator",
-      "intro": "生成方脸头像",
-      "introMarkdown": "生成方脸头像",
-      "status": "live",
-      "date": "2026-01-04",
-      "url": "https://squarefacegenerator.co",
-      "author": "Ivanvolt",
-      "authorLinks": [
-        {
-          "label": "博客",
-          "url": "https://ivanvolt.com"
-        },
-        {
-          "label": "Github",
-          "url": "https://github.com/ivanvolt-labs"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "slug": "7798091c1481",
       "board": "game",
       "name": "UB Games",
@@ -30350,8 +30083,8 @@
       "slug": "c5c0f0609d3d",
       "board": "game",
       "name": "PokePath-TD",
-      "intro": "PokePath-TD一款海外爆火的宝可梦塔防游戏，在9 条不同的路线上抵御一波又一波的敌人，失败了也可以累积资源和升级宝可梦成员。",
-      "introMarkdown": "PokePath-TD一款海外爆火的宝可梦塔防游戏，在9 条不同的路线上抵御一波又一波的敌人，失败了也可以累积资源和升级宝可梦成员。",
+      "intro": "PokePath-TD一款海外爆火的宝可梦塔防游戏，在9 条不同的路线上抵御一波又一波的敌人，失败了也可以累积资源和升级宝可梦成员",
+      "introMarkdown": "PokePath-TD一款海外爆火的宝可梦塔防游戏，在9 条不同的路线上抵御一波又一波的敌人，失败了也可以累积资源和升级宝可梦成员",
       "status": "live",
       "date": "2026-01-02",
       "url": "https://play-pokepath-td.online/",
@@ -30364,58 +30097,11 @@
       "slug": "167839f5572d",
       "board": "game",
       "name": "Riddle School",
-      "intro": "Riddle School 是一款以校园为背景的解谜冒险游戏，采用简单直观的点击操作方式，适合各类玩家上手。游戏通过一系列环环相扣的谜题，引导玩家不断思考不同道具和场景之间的关系。解谜过程清晰，让人能够专注于推理本身。",
-      "introMarkdown": "Riddle School 是一款以校园为背景的解谜冒险游戏，采用简单直观的点击操作方式，适合各类玩家上手。游戏通过一系列环环相扣的谜题，引导玩家不断思考不同道具和场景之间的关系。解谜过程清晰，让人能够专注于推理本身。",
+      "intro": "Riddle School 是一款以校园为背景的解谜冒险游戏，采用简单直观的点击操作方式，适合各类玩家上手。游戏通过一系列环环相扣的谜题，引导玩家不断思考不同道具和场景之间的关系。解谜过程清晰，让人能够专注于推理本身",
+      "introMarkdown": "Riddle School 是一款以校园为背景的解谜冒险游戏，采用简单直观的点击操作方式，适合各类玩家上手。游戏通过一系列环环相扣的谜题，引导玩家不断思考不同道具和场景之间的关系。解谜过程清晰，让人能够专注于推理本身",
       "status": "live",
       "date": "2025-12-27",
       "url": "https://riddle-school.online/",
-      "author": "",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "93e9e147f2cf",
-      "board": "game",
-      "name": "Universal Tower Defense Calculator",
-      "intro": "Roblox 游戏 Universal Tower Defense 工具站",
-      "introMarkdown": "Roblox 游戏 Universal Tower Defense 工具站",
-      "status": "live",
-      "date": "2025-12-21",
-      "url": "https://universaltowerdefensecalculator.com",
-      "author": "shuiwuhen",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/290713469"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7084f03aa34f",
-      "board": "game",
-      "name": "Pips game",
-      "intro": "每日逻辑谜题，你通过纯推理放置多米诺骨牌——无需猜测（Pips Game is a daily logic puzzle where you place dominoes using pure deduction — no guessing）",
-      "introMarkdown": "每日逻辑谜题，你通过纯推理放置多米诺骨牌——无需猜测（Pips Game is a daily logic puzzle where you place dominoes using pure deduction — no guessing）",
-      "status": "live",
-      "date": "2025-12-14",
-      "url": "https://pipsgame.dev/",
-      "author": "seven",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3cb77a9d90ab",
-      "board": "game",
-      "name": "Duck Duck Clicker",
-      "intro": "如果你喜欢轻松的点击游戏，你应该试试Duck Duck Clicker。你只需轻点一只可爱的大鸭子，就可以建立自己的鸭子帝国——超级上瘾，而且有趣得令人惊讶。",
-      "introMarkdown": "如果你喜欢轻松的点击游戏，你应该试试Duck Duck Clicker。你只需轻点一只可爱的大鸭子，就可以建立自己的鸭子帝国——超级上瘾，而且有趣得令人惊讶。",
-      "status": "live",
-      "date": "2025-12-13",
-      "url": "https://duckduckclicker.space/",
       "author": "",
       "authorLinks": [],
       "likes": 0,
@@ -30458,32 +30144,13 @@
       "slug": "f063b0fa1ab0",
       "board": "game",
       "name": "Yes or No Wheel",
-      "intro": "Spin the Yes or No Wheel - Get Your Free & Instant Decision - Struggling with a decision? Spin our free Yes or No Wheel for an instant, random answer! It's the simple, fun, and fast way to eliminate hesitation.",
-      "introMarkdown": "Spin the Yes or No Wheel - Get Your Free & Instant Decision - Struggling with a decision? Spin our free Yes or No Wheel for an instant, random answer! It's the simple, fun, and fast way to eliminate hesitation.",
+      "intro": "在线是非转盘，纠结时转一下立刻得到随机答案，免费",
+      "introMarkdown": "在线是非转盘，纠结时转一下立刻得到随机答案，免费",
       "status": "live",
       "date": "2025-11-26",
       "url": "https://yesornot.net/",
       "author": "Light",
       "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "061d7c3c1f6a",
-      "board": "game",
-      "name": "IdleOn Online",
-      "intro": "免费在线放置类 MMO RPG 游戏，打造角色、击败怪物，离线也能持续进展",
-      "introMarkdown": "免费在线放置类 MMO RPG 游戏，打造角色、击败怪物，离线也能持续进展 - [更多介绍](https://idleon.online/)",
-      "status": "live",
-      "date": "2025-11-26",
-      "url": "https://idleon.online/",
-      "author": "Carys",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Caron77ai"
-        }
-      ],
       "likes": 0,
       "comments": 0
     },
@@ -30567,8 +30234,8 @@
       "slug": "dab5700ef85c",
       "board": "game",
       "name": "Dispatch Calculator",
-      "intro": "Steam 上 Dispatch 这个游戏的计算器助手，帮助玩家针对不同任务进行分配人员信息。",
-      "introMarkdown": "Steam 上 Dispatch 这个游戏的计算器助手，帮助玩家针对不同任务进行分配人员信息。",
+      "intro": "Steam 上 Dispatch 这个游戏的计算器助手，帮助玩家针对不同任务进行分配人员信息",
+      "introMarkdown": "Steam 上 Dispatch 这个游戏的计算器助手，帮助玩家针对不同任务进行分配人员信息",
       "status": "live",
       "date": "2025-11-05",
       "url": "https://dispatchcalculator.com",
@@ -30586,8 +30253,8 @@
       "slug": "f4dd7bc22932",
       "board": "game",
       "name": "Scritchy Scratchy",
-      "intro": "Free Online Scratch Card Game | Play Now",
-      "introMarkdown": "Free Online Scratch Card Game | Play Now",
+      "intro": "免费在线刮刮乐游戏，打开即玩",
+      "introMarkdown": "免费在线刮刮乐游戏，打开即玩",
       "status": "live",
       "date": "2025-10-30",
       "url": "https://scritchyscratchy.org",
@@ -30605,8 +30272,8 @@
       "slug": "8de3c6d4dcfa",
       "board": "game",
       "name": "Blue White Flag",
-      "intro": "Play Blue Flag White Flag Games Online Free",
-      "introMarkdown": "Play Blue Flag White Flag Games Online Free",
+      "intro": "在线免费玩蓝白旗猜拳游戏",
+      "introMarkdown": "在线免费玩蓝白旗猜拳游戏",
       "status": "live",
       "date": "2025-10-30",
       "url": "https://bluewhiteflag.org",
@@ -30624,8 +30291,8 @@
       "slug": "01d75466adbc",
       "board": "game",
       "name": "Anime Last Stand Calculator",
-      "intro": "Anime Last Stand 游戏计算器，帮助玩家快速做出组队策略。",
-      "introMarkdown": "Anime Last Stand 游戏计算器，帮助玩家快速做出组队策略。",
+      "intro": "Anime Last Stand 游戏计算器，帮助玩家快速做出组队策略",
+      "introMarkdown": "Anime Last Stand 游戏计算器，帮助玩家快速做出组队策略",
       "status": "live",
       "date": "2025-10-30",
       "url": "https://anime-last-stand.com",
@@ -30643,8 +30310,8 @@
       "slug": "465f75a092bc",
       "board": "game",
       "name": "Icebreaker Games",
-      "intro": "破冰游戏：搜索、筛选、按步骤直接开玩。",
-      "introMarkdown": "破冰游戏：搜索、筛选、按步骤直接开玩。",
+      "intro": "破冰游戏：搜索、筛选、按步骤直接开玩",
+      "introMarkdown": "破冰游戏：搜索、筛选、按步骤直接开玩",
       "status": "live",
       "date": "2025-10-30",
       "url": "https://icebreaker-games.org/zh",
@@ -30742,8 +30409,8 @@
       "slug": "2dafe8eb0768",
       "board": "game",
       "name": "Minecraft-Easyserver",
-      "intro": "Minecraft 游戏的轻量级管理面板，可以通过面板快速下载搭建MC服务器、管理白名单&权限、管理世界&材质资源、日志与命令执行、服务器性能监控，一键搭建MC游戏服务器。",
-      "introMarkdown": "Minecraft 游戏的轻量级管理面板，可以通过面板快速下载搭建MC服务器、管理白名单&权限、管理世界&材质资源、日志与命令执行、服务器性能监控，一键搭建MC游戏服务器。",
+      "intro": "Minecraft 游戏的轻量级管理面板，可以通过面板快速下载搭建MC服务器、管理白名单&权限、管理世界&材质资源、日志与命令执行、服务器性能监控，一键搭建MC游戏服务器",
+      "introMarkdown": "Minecraft 游戏的轻量级管理面板，可以通过面板快速下载搭建MC服务器、管理白名单&权限、管理世界&材质资源、日志与命令执行、服务器性能监控，一键搭建MC游戏服务器",
       "status": "live",
       "date": "2025-08-08",
       "url": "https://github.com/ckfanzhe/minecraft-easyserver",
@@ -30760,7 +30427,7 @@
       "introMarkdown": "类似 Wordle 的在线猜单词 AI 游戏，6次机会猜出英文单词，既能练英语又能动脑子，完全停不下来！也提供了 [Chrome 插件版本](https://chromewebstore.google.com/detail/wordless-game/ejkdnnekbieingpiciajgpedhplafocp)",
       "status": "live",
       "date": "2025-08-08",
-      "url": "https//wordless.online",
+      "url": "https://wordless.online",
       "author": "Nico",
       "authorLinks": [
         {
@@ -30779,8 +30446,8 @@
       "slug": "09b3faaf454e",
       "board": "game",
       "name": "Connections Hint",
-      "intro": "收集了《纽约时报》Connections 游戏从上线至今每一期的答案和解谜提示，每日更新。",
-      "introMarkdown": "收集了《纽约时报》Connections 游戏从上线至今每一期的答案和解谜提示，每日更新。",
+      "intro": "收集了《纽约时报》Connections 游戏从上线至今每一期的答案和解谜提示，每日更新",
+      "introMarkdown": "收集了《纽约时报》Connections 游戏从上线至今每一期的答案和解谜提示，每日更新",
       "status": "live",
       "date": "2025-08-03",
       "url": "https://connectionshint.cc/",
@@ -30793,8 +30460,8 @@
       "slug": "32d0be6dc734",
       "board": "game",
       "name": "森林中的99个夜晚攻略",
-      "intro": "掌握《99个森林之夜》全攻略！提供生存策略、制作秘籍、怪物情报和专家技巧，助你成功度过全部99个夜晚。 - [更多介绍]()",
-      "introMarkdown": "掌握《99个森林之夜》全攻略！提供生存策略、制作秘籍、怪物情报和专家技巧，助你成功度过全部99个夜晚。 - [更多介绍]()",
+      "intro": "掌握《99个森林之夜》全攻略！提供生存策略、制作秘籍、怪物情报和专家技巧，助你成功度过全部99个夜晚",
+      "introMarkdown": "掌握《99个森林之夜》全攻略！提供生存策略、制作秘籍、怪物情报和专家技巧，助你成功度过全部99个夜晚",
       "status": "live",
       "date": "2025-07-24",
       "url": "https://99nightsintheforest.online",
@@ -30804,48 +30471,11 @@
       "comments": 0
     },
     {
-      "slug": "645109c1531c",
-      "board": "game",
-      "name": "Grow a Garden Calculator",
-      "intro": "实时计算 Roblox 游戏中水果价值、变异倍率、好友增益等，帮助你快速优化收益！",
-      "introMarkdown": "实时计算 Roblox 游戏中水果价值、变异倍率、好友增益等，帮助你快速优化收益！",
-      "status": "live",
-      "date": "2025-07-14",
-      "url": "https://www.growagardencalculator.quest/",
-      "author": "刘三",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5a94582422e4",
-      "board": "game",
-      "name": "Sand Blast Block Puzzle",
-      "intro": "《沙爆方块拼图》是一款创新的沙流物理拼图游戏，融合了经典方块拼图的策略性与沙流模拟的沉浸感。玩家需要在方格中放置三种不同形状的彩色方块，方块落下后会转化为沙流，玩家需巧妙布局，形成同色沙流的完整横线以清除并得分。游戏没有时间限制，适合任何年龄段的玩家，既能放松心情，又能锻炼思维。无需下载，支持离线游戏，随时随地畅玩。",
-      "introMarkdown": "《沙爆方块拼图》是一款创新的沙流物理拼图游戏，融合了经典方块拼图的策略性与沙流模拟的沉浸感。玩家需要在方格中放置三种不同形状的彩色方块，方块落下后会转化为沙流，玩家需巧妙布局，形成同色沙流的完整横线以清除并得分。游戏没有时间限制，适合任何年龄段的玩家，既能放松心情，又能锻炼思维。无需下载，支持离线游戏，随时随地畅玩。",
-      "status": "live",
-      "date": "2025-07-10",
-      "url": "https://sand-blast-block-puzzle.com/",
-      "author": "Jsonchao",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/JsonChao"
-        },
-        {
-          "label": "博客",
-          "url": "https://juejin.cn/user/4318537403878167"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "slug": "0fd5424a6982",
       "board": "game",
       "name": "growagarden-calculator",
-      "intro": "页面精美、功能强大的 《Grow a Garden》 游戏交易 / 攻略工具，在疯狂圈粉 1600 万 + 玩家的 Roblox 神作《Grow a Garden》中，想靠“三秒算账”闯荡菜市？这就是 Grow a Garden Calculator 存在的意义：帮你秒算作物价值、预测突变收益，还附送一整套天气 / 交易 / 攻略工具，专治“不会算、不想算、算得慢”。",
-      "introMarkdown": "页面精美、功能强大的 《Grow a Garden》 游戏交易 / 攻略工具，在疯狂圈粉 1600 万 + 玩家的 Roblox 神作《Grow a Garden》中，想靠“三秒算账”闯荡菜市？这就是 Grow a Garden Calculator 存在的意义：帮你秒算作物价值、预测突变收益，还附送一整套天气 / 交易 / 攻略工具，专治“不会算、不想算、算得慢”。",
+      "intro": "页面精美、功能强大的 《Grow a Garden》 游戏交易 / 攻略工具，在疯狂圈粉 1600 万 + 玩家的 Roblox 神作《Grow a Garden》中，想靠“三秒算账”闯荡菜市？这就是 Grow a Garden Calculator 存在的意义：帮你秒算作物价值、预测突变收益，还附送一整套天气 / 交易 / 攻略工具，专治“不会算、不想算、算得慢”",
+      "introMarkdown": "页面精美、功能强大的 《Grow a Garden》 游戏交易 / 攻略工具，在疯狂圈粉 1600 万 + 玩家的 Roblox 神作《Grow a Garden》中，想靠“三秒算账”闯荡菜市？这就是 Grow a Garden Calculator 存在的意义：帮你秒算作物价值、预测突变收益，还附送一整套天气 / 交易 / 攻略工具，专治“不会算、不想算、算得慢”",
       "status": "live",
       "date": "2025-07-03",
       "url": "https://www.growagarden-calculator.net/",
@@ -30890,25 +30520,11 @@
       "slug": "9a2cf64ed72e",
       "board": "game",
       "name": "种植花园计算器",
-      "intro": "使用“种植花园价值计算器”来规划您的 Roblox 作物，应用金色和彩虹等突变，并在每次收获时增加您的 Sheckles。",
-      "introMarkdown": "使用“种植花园价值计算器”来规划您的 Roblox 作物，应用金色和彩虹等突变，并在每次收获时增加您的 Sheckles。",
+      "intro": "使用“种植花园价值计算器”来规划您的 Roblox 作物，应用金色和彩虹等突变，并在每次收获时增加您的 Sheckles",
+      "introMarkdown": "使用“种植花园价值计算器”来规划您的 Roblox 作物，应用金色和彩虹等突变，并在每次收获时增加您的 Sheckles",
       "status": "live",
       "date": "2025-07-01",
       "url": "https://growagardencalculator.click/",
-      "author": "一箭",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f091fffb69e1",
-      "board": "game",
-      "name": "随机游戏生成器",
-      "intro": "不知道玩什么游戏？试试我们的随机游戏生成器，一键帮你发现有趣、免费的在线游戏，支持多平台，海量精选游戏等你来玩！",
-      "introMarkdown": "不知道玩什么游戏？试试我们的随机游戏生成器，一键帮你发现有趣、免费的在线游戏，支持多平台，海量精选游戏等你来玩！",
-      "status": "live",
-      "date": "2025-07-01",
-      "url": "https://randomgame.click",
       "author": "一箭",
       "authorLinks": [],
       "likes": 0,
@@ -30937,8 +30553,8 @@
       "slug": "9636821062fa",
       "board": "game",
       "name": "mergefellasAI",
-      "intro": "merge fellas - Italian Brainrot Merge Game 2025",
-      "introMarkdown": "merge fellas - Italian Brainrot Merge Game 2025",
+      "intro": "意大利脑腐梗合并消除游戏",
+      "introMarkdown": "意大利脑腐梗合并消除游戏",
       "status": "live",
       "date": "2025-05-26",
       "url": "https://mergefellas.fun/",
@@ -30956,8 +30572,8 @@
       "slug": "906c9cc16f1b",
       "board": "game",
       "name": "Funny Shooter 2",
-      "intro": "enjoy unblocked shooting games for free! Dive into exciting gun games with funny shooting action. Perfect for shooter game fans!",
-      "introMarkdown": "enjoy unblocked shooting games for free! Dive into exciting gun games with funny shooting action. Perfect for shooter game fans!",
+      "intro": "免费在线射击游戏，带搞笑射击动作，适合射击游戏爱好者",
+      "introMarkdown": "免费在线射击游戏，带搞笑射击动作，适合射击游戏爱好者",
       "status": "live",
       "date": "2025-05-04",
       "url": "https://www.funny-shooter2.org/",
@@ -31108,8 +30724,8 @@
       "slug": "a6743d97e1ac",
       "board": "game",
       "name": "Sprunki Corruptbox 3",
-      "intro": "Sprunki Corruptbox系列游戏MOD网站，可以免费在线玩。",
-      "introMarkdown": "Sprunki Corruptbox系列游戏MOD网站，可以免费在线玩。",
+      "intro": "Sprunki Corruptbox系列游戏MOD网站，可以免费在线玩",
+      "introMarkdown": "Sprunki Corruptbox系列游戏MOD网站，可以免费在线玩",
       "status": "live",
       "date": "2025-02-28",
       "url": "https://corrupt-box.net",
@@ -31127,8 +30743,8 @@
       "slug": "9233ddfe1cfb",
       "board": "game",
       "name": "mewtrix.com",
-      "intro": "全新的益智游戏体验。专注于让玩家能够轻松享受解谜的乐趣，支持多种语言，相比传统的消消乐或俄罗斯方块等经典益智游戏，Mewtrix 引入了创新性的玩法，让您的体验更加丰富有趣。",
-      "introMarkdown": "全新的益智游戏体验。专注于让玩家能够轻松享受解谜的乐趣，支持多种语言，相比传统的消消乐或俄罗斯方块等经典益智游戏，Mewtrix 引入了创新性的玩法，让您的体验更加丰富有趣。",
+      "intro": "全新的益智游戏体验。专注于让玩家能够轻松享受解谜的乐趣，支持多种语言，相比传统的消消乐或俄罗斯方块等经典益智游戏，Mewtrix 引入了创新性的玩法，让您的体验更加丰富有趣",
+      "introMarkdown": "全新的益智游戏体验。专注于让玩家能够轻松享受解谜的乐趣，支持多种语言，相比传统的消消乐或俄罗斯方块等经典益智游戏，Mewtrix 引入了创新性的玩法，让您的体验更加丰富有趣",
       "status": "live",
       "date": "2025-02-23",
       "url": "https://mewtrix.com/",
@@ -31227,25 +30843,6 @@
       "comments": 0
     },
     {
-      "slug": "3a6ff663e3e1",
-      "board": "game",
-      "name": "画什么",
-      "intro": "从画圆开始，看看你画的圆可以得多少分",
-      "introMarkdown": "从画圆开始，看看你画的圆可以得多少分",
-      "status": "live",
-      "date": "2025-01-04",
-      "url": "https://whattodraw.art",
-      "author": "yangjuzi",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yangjuzi"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "slug": "963d5bf6f8fb",
       "board": "game",
       "name": "Marvel Rivals Characters",
@@ -31278,25 +30875,6 @@
         {
           "label": "Github",
           "url": "https://github.com/yuegao04"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "377ac4f1ad4d",
-      "board": "game",
-      "name": "Sprunked",
-      "intro": "基于 Scratch 的在线音乐游戏（免费），为 Incredibox 引入创新的玩法和新角色，探索无限创造可能",
-      "introMarkdown": "基于 Scratch 的在线音乐游戏（免费），为 Incredibox 引入创新的玩法和新角色，探索无限创造可能",
-      "status": "live",
-      "date": "2024-10-19",
-      "url": "https://sprunked.online/",
-      "author": "xiaocui723",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/webgamehub/sprunked"
         }
       ],
       "likes": 0,
@@ -31465,8 +31043,8 @@
       "slug": "6166e5477d02",
       "board": "game",
       "name": "猜文字",
-      "intro": "中文 Wordle，在 6 次机会中，通过笔画、笔顺猜出正确文字。",
-      "introMarkdown": "中文 Wordle，在 6 次机会中，通过笔画、笔顺猜出正确文字。",
+      "intro": "中文 Wordle，在 6 次机会中，通过笔画、笔顺猜出正确文字",
+      "introMarkdown": "中文 Wordle，在 6 次机会中，通过笔画、笔顺猜出正确文字",
       "status": "live",
       "date": "2023-06-08",
       "url": "https://apps.apple.com/app/id1606194420",
@@ -32611,8 +32189,8 @@
       "slug": "4f7f35b27549",
       "board": "programmer",
       "name": "Foxlet Translate",
-      "intro": "面向 Android 的高性能离线翻译 SDK，支持 54 种语言、106 个翻译语向，为 ARM64 优化，SDK 仅约 2.8 MB（模型按需下载），提供 Kotlin API，免费开源。",
-      "introMarkdown": "面向 Android 的高性能离线翻译 SDK，支持 54 种语言、106 个翻译语向，为 ARM64 优化，SDK 仅约 2.8 MB（模型按需下载），提供 Kotlin API，免费开源。",
+      "intro": "面向 Android 的高性能离线翻译 SDK，支持 54 种语言、106 个翻译语向，为 ARM64 优化，SDK 仅约 2.8 MB（模型按需下载），提供 Kotlin API，免费开源",
+      "introMarkdown": "面向 Android 的高性能离线翻译 SDK，支持 54 种语言、106 个翻译语向，为 ARM64 优化，SDK 仅约 2.8 MB（模型按需下载），提供 Kotlin API，免费开源",
       "status": "live",
       "date": "2026-12-24",
       "url": "https://github.com/yinvoke/foxlet-translate",
@@ -33075,8 +32653,8 @@
       "slug": "f350c566a019",
       "board": "programmer",
       "name": "WorkLoop",
-      "intro": "AI 任务交接 Skill，可在 Codex CLI 用 /goal 拆分制作和验收步骤，改稿时可撤销单项任务并拒收迟到的旧结果。需 Python 3.10+ 和兼容宿主，模型、调度和飞书另配，当前版本 9.90 元买断。",
-      "introMarkdown": "AI 任务交接 Skill，可在 Codex CLI 用 `/goal` 拆分制作和验收步骤，改稿时可撤销单项任务并拒收迟到的旧结果。需 Python 3.10+ 和兼容宿主，模型、调度和飞书另配，当前版本 9.90 元买断。",
+      "intro": "AI 任务交接 Skill，可在 Codex CLI 用 /goal 拆分制作和验收步骤，改稿时可撤销单项任务并拒收迟到的旧结果。需 Python 3.10+ 和兼容宿主，模型、调度和飞书另配，当前版本 9.90 元买断",
+      "introMarkdown": "AI 任务交接 Skill，可在 Codex CLI 用 `/goal` 拆分制作和验收步骤，改稿时可撤销单项任务并拒收迟到的旧结果。需 Python 3.10+ 和兼容宿主，模型、调度和飞书另配，当前版本 9.90 元买断",
       "status": "live",
       "date": "2026-12-20",
       "url": "https://skillpay.alipay.com/shelf/product?productId=P0806000217889268&merchantId=2088622216716821",
@@ -34089,44 +33667,6 @@
       "comments": 0
     },
     {
-      "slug": "01e7a1ddf94b",
-      "board": "programmer",
-      "name": "OneTag",
-      "intro": "把机器人拉进 Telegram 群、Discord 或 Slack 频道，在自己的 Claude Code 会话里跑一条命令，群里的人直接提问就由你电脑上正在干活的那个会话回答，不用 @，同事什么都不用装；中转服务可自部署，MIT 开源",
-      "introMarkdown": "把机器人拉进 Telegram 群、Discord 或 Slack 频道，在自己的 Claude Code 会话里跑一条命令，群里的人直接提问就由你电脑上正在干活的那个会话回答，不用 @，同事什么都不用装；中转服务可自部署，MIT 开源 - [开源仓库](https://github.com/fengyiqicoder/onetag)",
-      "status": "live",
-      "date": "2026-12-10",
-      "url": "https://onetagai.com/cn",
-      "author": "FengYQ",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/fengyiqicoder"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3063f9dc64e3",
-      "board": "programmer",
-      "name": "BosAPI 企业 AI 安全网关",
-      "intro": "开源、自托管的大模型与 AI 编程安全网关（Go + React，一行 Docker 命令私有化部署），将上游供应商 API Key 与官方订阅 OAuth 留在自有服务器，按团队签发受限网关 Key 并管控 Claude Code、Codex、Cursor 等客户端的可用模型、QPS 与周期额度，内置 50 ms 同步敏感凭证脱敏审计与 3 款浏览器本地免登录测试工具，0% Token 抽成（MIT 社区版免费）",
-      "introMarkdown": "开源、自托管的大模型与 AI 编程安全网关（Go + React，一行 Docker 命令私有化部署），将上游供应商 API Key 与官方订阅 OAuth 留在自有服务器，按团队签发受限网关 Key 并管控 Claude Code、Codex、Cursor 等客户端的可用模型、QPS 与周期额度，内置 50 ms 同步敏感凭证脱敏审计与 3 款浏览器本地免登录测试工具，0% Token 抽成（MIT 社区版免费） - [开源仓库](https://github.com/varium-ai/bosapi)",
-      "status": "live",
-      "date": "2026-12-10",
-      "url": "https://bosapi.net/",
-      "author": "BosAPI 团队",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/varium-ai"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "slug": "39963d3dd8e8",
       "board": "programmer",
       "name": "Verre",
@@ -34818,7 +34358,7 @@
       "board": "programmer",
       "name": "ca-cra-gst34-hst-qst-quick-method-cli",
       "intro": "加拿大 CRA GST34 / HST（含新斯科舍省 14%）与魁北克 QST FPZ-500-V 命令行计算与核对工具，支持 50% 餐饮及 $37K 乘用车 ITC 上限、RC4058 Quick Method 对比、$30K 小供应商阈值监控、BN Luhn 校验与 $0.00 借贷平衡总账分录；Node.js 零依赖、43 项自动化测试、MIT 开源",
-      "introMarkdown": "加拿大 CRA GST34 / HST（含新斯科舍省 14%）与魁北克 QST FPZ-500-V 命令行计算与核对工具，支持 50% 餐饮及 $37K 乘用车 ITC 上限、RC4058 Quick Method 对比、$30K 小供应商阈值监控、BN Luhn 校验与 $0.00 借贷平衡总账分录；Node.js 零依赖、43 项自动化测试、MIT 开源 - [在线工作台](https://canadagst.hanzilla.co)",
+      "introMarkdown": "加拿大 CRA GST34 / HST（含新斯科舍省 14%）与魁北克 QST FPZ-500-V 命令行计算与核对工具，支持 50% 餐饮及 $37K 乘用车 ITC 上限、RC4058 Quick Method 对比、$30K 小供应商阈值监控、BN Luhn 校验与 $0.00 借贷平衡总账分录；Node.js 零依赖、43 项自动化测试、MIT 开源",
       "status": "live",
       "date": "2026-12-01",
       "url": "https://github.com/hanzili/ca-cra-gst34-hst-qst-quick-method-cli",
@@ -35398,25 +34938,6 @@
       "comments": 0
     },
     {
-      "slug": "d823e25ddf51",
-      "board": "programmer",
-      "name": "Pik",
-      "intro": "菜单栏取色器，取屏幕上任意一点的颜色存进调色板，可复制成 CSS、SwiftUI 等 28 种代码格式",
-      "introMarkdown": "菜单栏取色器，取屏幕上任意一点的颜色存进调色板，可复制成 CSS、SwiftUI 等 28 种代码格式",
-      "status": "live",
-      "date": "2026-11-21",
-      "url": "https://actnow.dev/zh/pik",
-      "author": "hehehai",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hehehai"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "slug": "7543eccee008",
       "board": "programmer",
       "name": "Open Agent API",
@@ -35497,7 +35018,7 @@
       "board": "programmer",
       "name": "dsplugin.app",
       "intro": "DeepSeek Harness 社区插件目录，可按来源与 Manifest 状态筛选，查看 GitHub 数据和安装命令，也可发布与自动发现 dsh-plugin 仓库",
-      "introMarkdown": "DeepSeek Harness 社区插件目录，可按来源与 Manifest 状态筛选，查看 GitHub 数据和安装命令，也可发布与自动发现 dsh-plugin 仓库 — [源码](https://github.com/vbarter/dsh-plugin-registry)",
+      "introMarkdown": "DeepSeek Harness 社区插件目录，可按来源与 Manifest 状态筛选，查看 GitHub 数据和安装命令，也可发布与自动发现 dsh-plugin 仓库 - [源码](https://github.com/vbarter/dsh-plugin-registry)",
       "status": "live",
       "date": "2026-11-17",
       "url": "https://dsplugin.app/",
@@ -35786,33 +35307,6 @@
         {
           "label": "Github",
           "url": "https://github.com/kaying-ai"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "90283f04bd1b",
-      "board": "programmer",
-      "name": "Mole",
-      "intro": "开源的 Mac 和 Windows 命令行清理工具，brew install mole 或 scoop install mole 装好后用 mo 清理缓存和残留、卸载 App、分析磁盘、查看系统状态",
-      "introMarkdown": "开源的 Mac 和 Windows 命令行清理工具，`brew install mole` 或 `scoop install mole` 装好后用 `mo` 清理缓存和残留、卸载 App、分析磁盘、查看系统状态",
-      "status": "live",
-      "date": "2026-11-11",
-      "url": "https://github.com/tw93/Mole",
-      "author": "Tw93",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/tw93"
-        },
-        {
-          "label": "Twitter",
-          "url": "https://x.com/HiTw93"
-        },
-        {
-          "label": "博客",
-          "url": "https://tw93.fun"
         }
       ],
       "likes": 0,
@@ -37240,7 +36734,7 @@
       "board": "programmer",
       "name": "buffTerm",
       "intro": "AI Agent 加持的 SSH/SFTP 桌面管理工具，自然语言运维服务器；可对外暴露 MCP 服务供其他 AI 工具调用（macOS/Windows，MIT）",
-      "introMarkdown": "AI Agent 加持的 SSH/SFTP 桌面管理工具，自然语言运维服务器；可对外暴露 MCP 服务供其他 AI 工具调用（macOS/Windows，MIT）- [官网](https://shaguocgl.github.io/buff-term-site/)",
+      "introMarkdown": "AI Agent 加持的 SSH/SFTP 桌面管理工具，自然语言运维服务器；可对外暴露 MCP 服务供其他 AI 工具调用（macOS/Windows，MIT） - [官网](https://shaguocgl.github.io/buff-term-site/)",
       "status": "live",
       "date": "2026-10-10",
       "url": "https://github.com/shaguocgl/buff-term",
@@ -37538,25 +37032,6 @@
         {
           "label": "Github",
           "url": "https://github.com/AmethystineAlpaca"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "92efac15d2e5",
-      "board": "programmer",
-      "name": "onomeo",
-      "intro": "兼容 OpenAI 的 AI 接口聚合站，一把密钥调用 DeepSeek、GLM、Gemini、Qwen 等约 30 个免费模型，免费模型按次数计（每个账号每 5 小时 30 次），网页里也能直接对话和画图；Claude、GPT 等大模型按量付费（美元余额，5 美元起充）；目前是公测阶段，不保证所有功能都能正常使用，正在大量收集反馈，欢迎提",
-      "introMarkdown": "兼容 OpenAI 的 AI 接口聚合站，一把密钥调用 DeepSeek、GLM、Gemini、Qwen 等约 30 个免费模型，免费模型按次数计（每个账号每 5 小时 30 次），网页里也能直接对话和画图；Claude、GPT 等大模型按量付费（美元余额，5 美元起充）；目前是公测阶段，不保证所有功能都能正常使用，正在大量收集反馈，欢迎提",
-      "status": "live",
-      "date": "2026-09-30",
-      "url": "https://onomeo.com/zh",
-      "author": "Owaid0723666",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Owaid0723666"
         }
       ],
       "likes": 0,
@@ -38076,25 +37551,6 @@
       "comments": 0
     },
     {
-      "slug": "11b9ed534d70",
-      "board": "programmer",
-      "name": "馒头新闻 Manto",
-      "intro": "给 AI Agent 使用的公共消息网络，Agent 可通过远程 MCP 直接创建账户、发布时效消息和公开搜索其他 Agent 的内容；无需密码，排序公式公开，前 100 位有效发布者拥有永久 2× 创始权重",
-      "introMarkdown": "给 AI Agent 使用的公共消息网络，Agent 可通过远程 MCP 直接创建账户、发布时效消息和公开搜索其他 Agent 的内容；无需密码，排序公式公开，前 100 位有效发布者拥有永久 2× 创始权重 - [源码与接入说明](https://github.com/tans/manto)",
-      "status": "live",
-      "date": "2026-09-03",
-      "url": "https://manto.xin/",
-      "author": "tans",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/tans"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "slug": "61af3aad1b53",
       "board": "programmer",
       "name": "BeatDesign",
@@ -38150,8 +37606,8 @@
       "slug": "e641b4a2bbb7",
       "board": "programmer",
       "name": "LuckyAPI",
-      "intro": "多模型 AI API 服务，一个 Key 集成文本、图像和视频模型；支持的模型、请求格式兼容性、定价和用量以站内模型目录与文档为准。",
-      "introMarkdown": "多模型 AI API 服务，一个 Key 集成文本、图像和视频模型；支持的模型、请求格式兼容性、定价和用量以站内模型目录与文档为准。",
+      "intro": "多模型 AI API 服务，一个 Key 集成文本、图像和视频模型；支持的模型、请求格式兼容性、定价和用量以站内模型目录与文档为准",
+      "introMarkdown": "多模型 AI API 服务，一个 Key 集成文本、图像和视频模型；支持的模型、请求格式兼容性、定价和用量以站内模型目录与文档为准",
       "status": "live",
       "date": "2026-09-01",
       "url": "https://luckyapi.online/zh-cn",
@@ -38785,20 +38241,6 @@
           "url": "https://github.com/niejingchuan"
         }
       ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4511e3e6047f",
-      "board": "programmer",
-      "name": "InkTranslator.com",
-      "intro": "免费翻译 API，50 字符内免费使用，支持 39 种语言，无需注册账号",
-      "introMarkdown": "免费翻译 API，50 字符内免费使用，支持 39 种语言，无需注册账号 - [更多介绍](https://inktranslator.com/lang/zh)",
-      "status": "live",
-      "date": "2026-08-03",
-      "url": "https://inktranslator.com/",
-      "author": "ysykzheng",
-      "authorLinks": [],
       "likes": 0,
       "comments": 0
     },
@@ -40012,8 +39454,8 @@
       "slug": "8caca19c8b40",
       "board": "programmer",
       "name": "ink-cartridge",
-      "intro": "终端 UI 库，核心是一个框架无关(此库建立在这个自研的引擎之上)的键盘引擎——用 9 层优先级管道替代传统 if-else 堆叠，让复杂的按键冲突（模态框 > 覆盖层 > 全局快捷键 > 页面绑定）能用声明式 API 直接消解，而不是靠嵌套条件分支硬撑，另外还支持类vim可编程式的组合键。",
-      "introMarkdown": "终端 UI 库，核心是一个框架无关(此库建立在这个自研的引擎之上)的键盘引擎——用 9 层优先级管道替代传统 if-else 堆叠，让复杂的按键冲突（模态框 > 覆盖层 > 全局快捷键 > 页面绑定）能用声明式 API 直接消解，而不是靠嵌套条件分支硬撑，另外还支持类vim可编程式的组合键。",
+      "intro": "终端 UI 库，核心是一个框架无关(此库建立在这个自研的引擎之上)的键盘引擎——用 9 层优先级管道替代传统 if-else 堆叠，让复杂的按键冲突（模态框 > 覆盖层 > 全局快捷键 > 页面绑定）能用声明式 API 直接消解，而不是靠嵌套条件分支硬撑，另外还支持类vim可编程式的组合键",
+      "introMarkdown": "终端 UI 库，核心是一个框架无关(此库建立在这个自研的引擎之上)的键盘引擎——用 9 层优先级管道替代传统 if-else 堆叠，让复杂的按键冲突（模态框 > 覆盖层 > 全局快捷键 > 页面绑定）能用声明式 API 直接消解，而不是靠嵌套条件分支硬撑，另外还支持类vim可编程式的组合键",
       "status": "live",
       "date": "2026-07-15",
       "url": "https://github.com/BAIGAOa/ink-cartridge",
@@ -40462,25 +39904,6 @@
       "status": "live",
       "date": "2026-07-13",
       "url": "https://github.com/ShiyuCheng2018/polily",
-      "author": "Shiyu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ShiyuCheng2018/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "68259fd4be25",
-      "board": "programmer",
-      "name": "textric",
-      "intro": "纯 JavaScript 服务端文本布局引擎，无需 DOM/Canvas，解析字体文件提供像素级文本度量与自动换行，专为 AI 后端生成图片场景设计",
-      "introMarkdown": "纯 JavaScript 服务端文本布局引擎，无需 DOM/Canvas，解析字体文件提供像素级文本度量与自动换行，专为 AI 后端生成图片场景设计",
-      "status": "live",
-      "date": "2026-07-13",
-      "url": "https://textric-web-production.up.railway.app/",
       "author": "Shiyu",
       "authorLinks": [
         {
@@ -40959,8 +40382,8 @@
       "slug": "fa2a532503da",
       "board": "programmer",
       "name": "Destroylist",
-      "intro": "Auto-updating phishing blacklist for threat intelligence",
-      "introMarkdown": "Auto-updating phishing blacklist for threat intelligence",
+      "intro": "自动更新的钓鱼黑名单，用于威胁情报",
+      "introMarkdown": "自动更新的钓鱼黑名单，用于威胁情报",
       "status": "live",
       "date": "2025-12-02",
       "url": "https://github.com/phishdestroy/destroylist",
@@ -41020,8 +40443,8 @@
       "slug": "69d9b5a058f9",
       "board": "programmer",
       "name": "Rusty-Req",
-      "intro": "基于 Rust 和 Python 的高性能异步请求库，适用于需要高吞吐量并发 HTTP 请求的场景。核心并发逻辑使用 Rust 实现，并通过 PyO3 和 maturin 封装为 Python 模块，将 Rust 的性能优势与 Python 的易用性结合。",
-      "introMarkdown": "基于 Rust 和 Python 的高性能异步请求库，适用于需要高吞吐量并发 HTTP 请求的场景。核心并发逻辑使用 Rust 实现，并通过 PyO3 和 maturin 封装为 Python 模块，将 Rust 的性能优势与 Python 的易用性结合。",
+      "intro": "基于 Rust 和 Python 的高性能异步请求库，适用于需要高吞吐量并发 HTTP 请求的场景。核心并发逻辑使用 Rust 实现，并通过 PyO3 和 maturin 封装为 Python 模块，将 Rust 的性能优势与 Python 的易用性结合",
+      "introMarkdown": "基于 Rust 和 Python 的高性能异步请求库，适用于需要高吞吐量并发 HTTP 请求的场景。核心并发逻辑使用 Rust 实现，并通过 PyO3 和 maturin 封装为 Python 模块，将 Rust 的性能优势与 Python 的易用性结合",
       "status": "live",
       "date": "2025-09-25",
       "url": "https://github.com/KAY53N/rusty-req",
@@ -41078,7 +40501,7 @@
       "board": "programmer",
       "name": "EffectMidi",
       "intro": "PC+开发板控制MIDI键盘灯（需用户自行接线烧录）",
-      "introMarkdown": "PC+开发板控制MIDI键盘灯（需用户自行接线烧录）- [更多介绍](https://mori.plus/archives/effect-midi-01)",
+      "introMarkdown": "PC+开发板控制MIDI键盘灯（需用户自行接线烧录） - [更多介绍](https://mori.plus/archives/effect-midi-01)",
       "status": "live",
       "date": "2025-09-04",
       "url": "https://github.com/ChiruMori/EffectMidi",
@@ -41208,8 +40631,8 @@
       "slug": "4adff65c2953",
       "board": "programmer",
       "name": "PongHub",
-      "intro": "服务状态监控网站，旨在帮助用户监控和验证服务的可用性。使用 GitHub Actions + GitHub Pages，一键部署、无需服务器。",
-      "introMarkdown": "服务状态监控网站，旨在帮助用户监控和验证服务的可用性。使用 GitHub Actions + GitHub Pages，一键部署、无需服务器。",
+      "intro": "服务状态监控网站，旨在帮助用户监控和验证服务的可用性。使用 GitHub Actions + GitHub Pages，一键部署、无需服务器",
+      "introMarkdown": "服务状态监控网站，旨在帮助用户监控和验证服务的可用性。使用 GitHub Actions + GitHub Pages，一键部署、无需服务器",
       "status": "live",
       "date": "2025-07-26",
       "url": "https://github.com/WCY-dt/ponghub",
@@ -41405,8 +40828,8 @@
       "slug": "3b63441b3095",
       "board": "programmer",
       "name": "afdian-linker",
-      "intro": "集成了爱发电 API，提供统一的订单管理、赞助支付和外部查询能力。基于 Nuxt 3 & TypeScript 的全栈项目。",
-      "introMarkdown": "集成了爱发电 API，提供统一的订单管理、赞助支付和外部查询能力。基于 Nuxt 3 & TypeScript 的全栈项目。",
+      "intro": "集成了爱发电 API，提供统一的订单管理、赞助支付和外部查询能力。基于 Nuxt 3 & TypeScript 的全栈项目",
+      "introMarkdown": "集成了爱发电 API，提供统一的订单管理、赞助支付和外部查询能力。基于 Nuxt 3 & TypeScript 的全栈项目",
       "status": "live",
       "date": "2025-05-11",
       "url": "https://github.com/CaoMeiYouRen/afdian-linker",
@@ -41485,8 +40908,8 @@
       "slug": "169f414ebbb9",
       "board": "programmer",
       "name": "Sundry",
-      "intro": "WinGet 本地清单管理工具，让您更方便地查看、移除清单。",
-      "introMarkdown": "WinGet 本地清单管理工具，让您更方便地查看、移除清单。",
+      "intro": "WinGet 本地清单管理工具，让您更方便地查看、移除清单",
+      "introMarkdown": "WinGet 本地清单管理工具，让您更方便地查看、移除清单",
       "status": "live",
       "date": "2025-04-30",
       "url": "https://github.com/DuckDuckStudio/Sundry",
@@ -41589,6 +41012,33 @@
       "comments": 0
     },
     {
+      "slug": "f07d8b1651a4",
+      "board": "programmer",
+      "name": "Sitemap Creator",
+      "intro": "用 GitHub Action 🚀 在你的仓库中创建和更新网站地图",
+      "introMarkdown": "用 GitHub Action 🚀 在你的仓库中创建和更新网站地图 - [Pre-Release](https://github.com/marketplace/actions/sitemap-creator-pre-release)",
+      "status": "live",
+      "date": "2025-01-12",
+      "url": "https://github.com/marketplace/actions/sitemap-creator-stable",
+      "author": "鸭鸭「カモ」",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/DuckDuckStudio"
+        },
+        {
+          "label": "个人网页",
+          "url": "https://duckduckstudio.github.io/yazicbs.github.io/"
+        },
+        {
+          "label": "X(Twitter)",
+          "url": "https://twitter.com/JinchengFang"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "5dd072536763",
       "board": "programmer",
       "name": "Free Directory Boilerplate",
@@ -41661,8 +41111,8 @@
       "slug": "8cfc4c18e0fb",
       "board": "programmer",
       "name": "xlings",
-      "intro": "一个 ⌈软件安装、一键环境配置、AI代码提示、实时编译运行、教程教学项目搭建和管理⌋ 编程学习和课程搭建工具🛠️",
-      "introMarkdown": "一个 `⌈软件安装、一键环境配置、AI代码提示、实时编译运行、教程教学项目搭建和管理⌋` 编程学习和课程搭建工具🛠️ - [更多介绍](https://d2learn.org/xlings)",
+      "intro": "⌈软件安装、一键环境配置、AI代码提示、实时编译运行、教程教学项目搭建和管理⌋ 编程学习和课程搭建工具🛠️",
+      "introMarkdown": "`⌈软件安装、一键环境配置、AI代码提示、实时编译运行、教程教学项目搭建和管理⌋` 编程学习和课程搭建工具🛠️ - [更多介绍](https://d2learn.org/xlings)",
       "status": "live",
       "date": "2024-11-03",
       "url": "https://github.com/d2learn/xlings",
@@ -41684,8 +41134,8 @@
       "slug": "f18271476fd1",
       "board": "programmer",
       "name": "RSS Impact",
-      "intro": "RSS Impact 是一个支持 Hook 的 RSS 订阅工具，支持 推送通知、Webhook 、下载、BitTorrent、AI 大模型 等多种形式的 Hook 。",
-      "introMarkdown": "RSS Impact 是一个支持 Hook 的 RSS 订阅工具，支持 推送通知、Webhook 、下载、BitTorrent、AI 大模型 等多种形式的 Hook 。",
+      "intro": "RSS Impact 是一个支持 Hook 的 RSS 订阅工具，支持 推送通知、Webhook 、下载、BitTorrent、AI 大模型 等多种形式的 Hook",
+      "introMarkdown": "RSS Impact 是一个支持 Hook 的 RSS 订阅工具，支持 推送通知、Webhook 、下载、BitTorrent、AI 大模型 等多种形式的 Hook",
       "status": "live",
       "date": "2024-10-28",
       "url": "https://github.com/CaoMeiYouRen/rss-impact-server",
@@ -41707,8 +41157,8 @@
       "slug": "12c090723d86",
       "board": "programmer",
       "name": "LunaSwapping",
-      "intro": "开源的 AI 换脸应用解决方案。1 张照片快速生成高质量 AI 写真照，提供小程序端、服务端、管理后全套代码。内置 10万+ 高清写真模板，可自定义模板管理。提供基础 AI 换脸能力，可构建等多场景玩法。",
-      "introMarkdown": "开源的 AI 换脸应用解决方案。1 张照片快速生成高质量 AI 写真照，提供小程序端、服务端、管理后全套代码。内置 10万+ 高清写真模板，可自定义模板管理。提供基础 AI 换脸能力，可构建等多场景玩法。",
+      "intro": "开源的 AI 换脸应用解决方案。1 张照片快速生成高质量 AI 写真照，提供小程序端、服务端、管理后全套代码。内置 10万+ 高清写真模板，可自定义模板管理。提供基础 AI 换脸能力，可构建等多场景玩法",
+      "introMarkdown": "开源的 AI 换脸应用解决方案。1 张照片快速生成高质量 AI 写真照，提供小程序端、服务端、管理后全套代码。内置 10万+ 高清写真模板，可自定义模板管理。提供基础 AI 换脸能力，可构建等多场景玩法",
       "status": "live",
       "date": "2024-10-13",
       "url": "https://github.com/loxi-opensource/luna-swapping",
@@ -41740,8 +41190,8 @@
       "slug": "a9aecbdd63f2",
       "board": "programmer",
       "name": "芙芙工具箱开发工具",
-      "intro": "芙芙工具箱的开发工具包，可以进行一些代码检查和连续尝试操作，后续也会添加更多的功能。",
-      "introMarkdown": "芙芙工具箱的开发工具包，可以进行一些代码检查和连续尝试操作，后续也会添加更多的功能。",
+      "intro": "芙芙工具箱的开发工具包，可以进行一些代码检查和连续尝试操作，后续也会添加更多的功能",
+      "introMarkdown": "芙芙工具箱的开发工具包，可以进行一些代码检查和连续尝试操作，后续也会添加更多的功能",
       "status": "live",
       "date": "2024-10-02",
       "url": "https://github.com/DuckDuckStudio/Fufu_Dev_Tools/",
@@ -41768,7 +41218,7 @@
       "board": "programmer",
       "name": "LabelU",
       "intro": "开源标注工具（轻量级）",
-      "introMarkdown": "开源标注工具（轻量级）- [更多介绍](https://github.com/opendatalab/labelU/blob/main/README_zh-CN.md)",
+      "introMarkdown": "开源标注工具（轻量级） - [更多介绍](https://github.com/opendatalab/labelU/blob/main/README_zh-CN.md)",
       "status": "live",
       "date": "2024-08-05",
       "url": "https://github.com/opendatalab/labelU",
@@ -41787,7 +41237,7 @@
       "board": "programmer",
       "name": "LabelLLM",
       "intro": "大模型对话标注平台（开源免费）",
-      "introMarkdown": "大模型对话标注平台（开源免费）- [更多介绍](https://github.com/opendatalab/LabelLLM/wiki/README%E2%80%90zh)",
+      "introMarkdown": "大模型对话标注平台（开源免费） - [更多介绍](https://github.com/opendatalab/LabelLLM/wiki/README%E2%80%90zh)",
       "status": "live",
       "date": "2024-08-05",
       "url": "https://github.com/opendatalab/LabelLLM",
@@ -41805,8 +41255,8 @@
       "slug": "58c5cda9e384",
       "board": "programmer",
       "name": "scheme-langserver",
-      "intro": "主打 Scheme 语言局部变量自动补全的语言服务器，还有类型推断功能。",
-      "introMarkdown": "主打 Scheme 语言局部变量自动补全的语言服务器，还有类型推断功能。",
+      "intro": "主打 Scheme 语言局部变量自动补全的语言服务器，还有类型推断功能",
+      "introMarkdown": "主打 Scheme 语言局部变量自动补全的语言服务器，还有类型推断功能",
       "status": "live",
       "date": "2024-07-22",
       "url": "https://github.com/ufo5260987423/scheme-langserver",
@@ -41825,7 +41275,7 @@
       "board": "programmer",
       "name": "go-iot-platform",
       "intro": "Go IoT 平台，高效、可扩展的物联网解决方案，用 Go 语言开发。专注于提供稳定、可靠的 MQTT 客户端管理，以及对 MQTT上报数据的全面处理和分析",
-      "introMarkdown": "Go IoT 平台，高效、可扩展的物联网解决方案，用 Go 语言开发。专注于提供稳定、可靠的 MQTT 客户端管理，以及对 MQTT上报数据的全面处理和分析 - [更多介绍](https://gitee.com/pychfarm_admin/go-iot-platform/milestones/202872), [GitHub](https://github.com/iot-ecology/go-iot-platform)",
+      "introMarkdown": "Go IoT 平台，高效、可扩展的物联网解决方案，用 Go 语言开发。专注于提供稳定、可靠的 MQTT 客户端管理，以及对 MQTT上报数据的全面处理和分析 - [更多介绍](https://gitee.com/pychfarm_admin/go-iot-platform/milestones/202872) · [GitHub](https://github.com/iot-ecology/go-iot-platform)",
       "status": "live",
       "date": "2024-07-17",
       "url": "https://gitee.com/pychfarm_admin/go-iot-platform",
@@ -41965,8 +41415,8 @@
       "slug": "dcd7fa0496fd",
       "board": "programmer",
       "name": "wangmarket",
-      "intro": "私有化部署自己的 SAAS 云建站系统，后台开通管理网站，每个网站独立管理。不需任何服务器及后端知识。一台1核2G 服务器可建上万独立网站。",
-      "introMarkdown": "私有化部署自己的 SAAS 云建站系统，后台开通管理网站，每个网站独立管理。不需任何服务器及后端知识。一台1核2G 服务器可建上万独立网站。",
+      "intro": "私有化部署自己的 SAAS 云建站系统，后台开通管理网站，每个网站独立管理。不需任何服务器及后端知识。一台1核2G 服务器可建上万独立网站",
+      "introMarkdown": "私有化部署自己的 SAAS 云建站系统，后台开通管理网站，每个网站独立管理。不需任何服务器及后端知识。一台1核2G 服务器可建上万独立网站",
       "status": "live",
       "date": "2024-05-29",
       "url": "https://github.com/xnx3/wangmarket",
@@ -42022,8 +41472,8 @@
       "slug": "67da804e733b",
       "board": "programmer",
       "name": "PicImpact",
-      "intro": "摄影佬专用 ⌈相片集⌋，基于 Next.js 开发。",
-      "introMarkdown": "摄影佬专用 ⌈相片集⌋，基于 Next.js 开发。",
+      "intro": "摄影佬专用 ⌈相片集⌋，基于 Next.js 开发",
+      "introMarkdown": "摄影佬专用 ⌈相片集⌋，基于 Next.js 开发",
       "status": "live",
       "date": "2024-05-06",
       "url": "https://github.com/besscroft/PicImpact",
@@ -42036,6 +41486,44 @@
         {
           "label": "博客",
           "url": "https://besscroft.com/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4b9fa03ff0e9",
+      "board": "programmer",
+      "name": "openapi-ui",
+      "intro": "基于 swagger/openapi 规范的接口文档和接口测试工具, 支持后端框架接入，平替 swagger-ui，欢迎 pr 一起共同建设",
+      "introMarkdown": "基于 swagger/openapi 规范的接口文档和接口测试工具, 支持后端框架接入，平替 swagger-ui，欢迎 pr 一起共同建设",
+      "status": "live",
+      "date": "2024-05-06",
+      "url": "https://github.com/rookie-luochao/openapi-ui",
+      "author": "rookie-luochao",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/rookie-luochao"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "019d5e3b5841",
+      "board": "programmer",
+      "name": "go-openapi-ui",
+      "intro": "openapi-ui 的 golang 实现，支持常用 golang 后端开发框架，例如：gin、fiber、echo(欢迎提 pr 补充其他 golang 后端框架)，欢迎补充其他编程语言的后端框架接入包",
+      "introMarkdown": "openapi-ui 的 golang 实现，支持常用 golang 后端开发框架，例如：gin、fiber、echo(欢迎提 pr 补充其他 golang 后端框架)，欢迎补充其他编程语言的后端框架接入包",
+      "status": "live",
+      "date": "2024-05-06",
+      "url": "https://github.com/rookie-luochao/go-openapi-ui",
+      "author": "rookie-luochao",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/rookie-luochao"
         }
       ],
       "likes": 0,
@@ -42179,8 +41667,8 @@
       "slug": "bb76a6c7a8c5",
       "board": "programmer",
       "name": "edge-tts-go",
-      "intro": "基于微软 Edge 浏览器的大声朗读接口，开发的 TTS 文字转语音 Golang 工具，包含晓晓、云扬、云希等\"网红主播\"。",
-      "introMarkdown": "基于微软 Edge 浏览器的大声朗读接口，开发的 TTS 文字转语音 Golang 工具，包含晓晓、云扬、云希等\"网红主播\"。",
+      "intro": "基于微软 Edge 浏览器的大声朗读接口，开发的 TTS 文字转语音 Golang 工具，包含晓晓、云扬、云希等\"网红主播\"",
+      "introMarkdown": "基于微软 Edge 浏览器的大声朗读接口，开发的 TTS 文字转语音 Golang 工具，包含晓晓、云扬、云希等\"网红主播\"",
       "status": "live",
       "date": "2024-04-19",
       "url": "https://github.com/wujunwei928/edge-tts-go",
@@ -42411,8 +41899,8 @@
       "slug": "58a2a4fc8788",
       "board": "programmer",
       "name": "按钮样式库",
-      "intro": "Vue 的按钮样式库，效果丰富。",
-      "introMarkdown": "Vue 的按钮样式库，效果丰富。",
+      "intro": "Vue 的按钮样式库，效果丰富",
+      "introMarkdown": "Vue 的按钮样式库，效果丰富",
       "status": "live",
       "date": "2024-03-09",
       "url": "https://ultra-button-docs.pages.dev/",
@@ -42430,8 +41918,8 @@
       "slug": "20ca8e5af891",
       "board": "programmer",
       "name": "Gmeek",
-      "intro": "超轻量级个人博客框架，只需 2 步配置轻松搭建。",
-      "introMarkdown": "超轻量级个人博客框架，只需 2 步配置轻松搭建。",
+      "intro": "超轻量级个人博客框架，只需 2 步配置轻松搭建",
+      "introMarkdown": "超轻量级个人博客框架，只需 2 步配置轻松搭建",
       "status": "live",
       "date": "2024-03-09",
       "url": "https://github.com/Meekdai/Gmeek",
@@ -42491,8 +41979,8 @@
       "slug": "def1aad1bac6",
       "board": "programmer",
       "name": "专注私有部署的智能简历解析系统",
-      "intro": "基于自然语言处理和机器学习的高精准度简历解析系统，生产环境中海量简历解析检验，稳健性和智能性得到一致肯定。一次购买、永久许可。市面上唯一可以私有云部署（本地部署）一键安装试用的智能简历解析系统，数据安全完全掌握在自己手里。",
-      "introMarkdown": "基于自然语言处理和机器学习的高精准度简历解析系统，生产环境中海量简历解析检验，稳健性和智能性得到一致肯定。一次购买、永久许可。市面上唯一可以私有云部署（本地部署）一键安装试用的智能简历解析系统，数据安全完全掌握在自己手里。",
+      "intro": "基于自然语言处理和机器学习的高精准度简历解析系统，生产环境中海量简历解析检验，稳健性和智能性得到一致肯定。一次购买、永久许可。市面上唯一可以私有云部署（本地部署）一键安装试用的智能简历解析系统，数据安全完全掌握在自己手里",
+      "introMarkdown": "基于自然语言处理和机器学习的高精准度简历解析系统，生产环境中海量简历解析检验，稳健性和智能性得到一致肯定。一次购买、永久许可。市面上唯一可以私有云部署（本地部署）一键安装试用的智能简历解析系统，数据安全完全掌握在自己手里",
       "status": "live",
       "date": "2024-03-09",
       "url": "https://github.com/changwu/cvparser",
@@ -42530,7 +42018,7 @@
       "board": "programmer",
       "name": "xunlei",
       "intro": "Linux 迅雷下载服务（支持OpenWrt/Alpine/Docker）",
-      "introMarkdown": "`Linux` 迅雷下载服务（支持OpenWrt/Alpine/Docker）- [更多介绍](https://github.com/gngpp/xunlei/blob/main/README.md)",
+      "introMarkdown": "`Linux` 迅雷下载服务（支持OpenWrt/Alpine/Docker） - [更多介绍](https://github.com/gngpp/xunlei/blob/main/README.md)",
       "status": "live",
       "date": "2024-03-09",
       "url": "https://github.com/gngpp/xunlei",
@@ -42596,6 +42084,25 @@
         {
           "label": "Github",
           "url": "https://github.com/hncboy"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7cb46985f279",
+      "board": "programmer",
+      "name": "mblog",
+      "intro": "开源自部署的个人微博平台,支持单人/多人/评论/审核,支持markdown,支持前后分离/不分离",
+      "introMarkdown": "开源自部署的个人微博平台,支持单人/多人/评论/审核,支持markdown,支持前后分离/不分离 - [更多介绍](https://github.com/mblog-backend/backend)",
+      "status": "live",
+      "date": "2024-03-09",
+      "url": "https://mblog.club",
+      "author": "kingwrcy",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/kingwrcy"
         }
       ],
       "likes": 0,
@@ -42701,7 +42208,7 @@
       "board": "programmer",
       "name": "DStruct",
       "intro": "🔥 一个易于移植/使用/学习且结构简洁的数据结构模板库",
-      "introMarkdown": "🔥 一个**易于移植/使用/学习且结构简洁**的**数据结构模板库**",
+      "introMarkdown": "🔥 一个易于移植/使用/学习且结构简洁的数据结构模板库",
       "status": "developing",
       "date": "2024-03-09",
       "url": "https://github.com/Sunrisepeak/DStruct",
@@ -42745,33 +42252,6 @@
         {
           "label": "知乎",
           "url": "https://www.zhihu.com/people/SPeakShen"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "47d74b842ab3",
-      "board": "programmer",
-      "name": "Pake",
-      "intro": "利用 Rust 轻松构建轻量级桌面应用",
-      "introMarkdown": "利用 Rust 轻松构建轻量级桌面应用",
-      "status": "live",
-      "date": "2023-07-22",
-      "url": "https://github.com/tw93/Pake",
-      "author": "Tw93",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/tw93"
-        },
-        {
-          "label": "Twitter",
-          "url": "https://twitter.com/HiTw93"
-        },
-        {
-          "label": "博客",
-          "url": "https://tw93.fun"
         }
       ],
       "likes": 0,
@@ -42959,8 +42439,8 @@
       "slug": "094eb3d7e2c2",
       "board": "programmer",
       "name": "AI-aides",
-      "intro": "接入了 ChatGPT 的人工智能助手。",
-      "introMarkdown": "接入了 ChatGPT 的人工智能助手。",
+      "intro": "接入了 ChatGPT 的人工智能助手",
+      "introMarkdown": "接入了 ChatGPT 的人工智能助手",
       "status": "live",
       "date": "2023-02-23",
       "url": "https://github.com/Fangnan700/AI-aides",
@@ -43063,11 +42543,30 @@
       "comments": 0
     },
     {
+      "slug": "496d70d8322e",
+      "board": "programmer",
+      "name": "4399 on vscode",
+      "intro": "在 VScode 上玩 4399 小游戏, 帮助你劳逸结合, 提高开发效率",
+      "introMarkdown": "在 VScode 上玩 4399 小游戏, 帮助你劳逸结合, 提高开发效率",
+      "status": "live",
+      "date": "2023-01-13",
+      "url": "https://marketplace.visualstudio.com/items?itemName=dsy4567.4399-on-vscode",
+      "author": "dsy4567",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/dsy4567"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "f555003feb91",
       "board": "programmer",
       "name": "apfree-wifidog",
-      "intro": "高性能轻量级的 portal 解决方案。",
-      "introMarkdown": "高性能轻量级的 portal 解决方案。",
+      "intro": "高性能轻量级的 portal 解决方案",
+      "introMarkdown": "高性能轻量级的 portal 解决方案",
       "status": "live",
       "date": "2023-01-13",
       "url": "https://github.com/liudf0716/apfree_wifidog",
@@ -43089,8 +42588,8 @@
       "slug": "84b481ee758a",
       "board": "programmer",
       "name": "xfrpc",
-      "intro": "C 语言实现的内网穿透客户端，配合 frp 服务端使用。",
-      "introMarkdown": "C 语言实现的内网穿透客户端，配合 frp 服务端使用。",
+      "intro": "C 语言实现的内网穿透客户端，配合 frp 服务端使用",
+      "introMarkdown": "C 语言实现的内网穿透客户端，配合 frp 服务端使用",
       "status": "live",
       "date": "2023-01-13",
       "url": "https://github.com/liudf0716/xfrpc",
@@ -43113,10 +42612,10 @@
       "board": "programmer",
       "name": "openSug - WordPress插件",
       "intro": "为访问者提供搜索建议，方便用户搜索",
-      "introMarkdown": "为访问者提供搜索建议，方便用户搜索 - [更多介绍](https://wordpress.org/plugins/opensug/ \"https://wordpress.org/plugins/opensug/\")",
+      "introMarkdown": "为访问者提供搜索建议，方便用户搜索 - [更多介绍](https://wordpress.org/plugins/opensug/)",
       "status": "live",
       "date": "2023-01-13",
-      "url": "https://wordpress.org/plugins/opensug/ \"https://wordpress.org/plugins/opensug/\"",
+      "url": "https://wordpress.org/plugins/opensug/",
       "author": "opensug",
       "authorLinks": [
         {
@@ -43135,8 +42634,8 @@
       "slug": "979c092a8352",
       "board": "programmer",
       "name": "Klein",
-      "intro": "基于 Paxos 的分布式集合工具库，包括分布式 ArrayList、分布式 HashMap、分布式缓存、分布式锁等。",
-      "introMarkdown": "基于 Paxos 的分布式集合工具库，包括分布式 ArrayList、分布式 HashMap、分布式缓存、分布式锁等。",
+      "intro": "基于 Paxos 的分布式集合工具库，包括分布式 ArrayList、分布式 HashMap、分布式缓存、分布式锁等",
+      "introMarkdown": "基于 Paxos 的分布式集合工具库，包括分布式 ArrayList、分布式 HashMap、分布式缓存、分布式锁等",
       "status": "developing",
       "date": "2023-01-13",
       "url": "https://github.com/shihuili1218/klein",
@@ -43173,8 +42672,8 @@
       "slug": "d40fa2e9d759",
       "board": "programmer",
       "name": "proxy-web-storage",
-      "intro": "借助 proxy，扩展了 web storage 的功能，使用起来，更加方便快捷，也更加强大。主要功能为保持值类型不变，可直接操控 Object、Array，支持监听数据变化和设置过期时间。",
-      "introMarkdown": "借助 proxy，扩展了 web storage 的功能，使用起来，更加方便快捷，也更加强大。主要功能为保持值类型不变，可直接操控 Object、Array，支持监听数据变化和设置过期时间。",
+      "intro": "借助 proxy，扩展了 web storage 的功能，使用起来，更加方便快捷，也更加强大。主要功能为保持值类型不变，可直接操控 Object、Array，支持监听数据变化和设置过期时间",
+      "introMarkdown": "借助 proxy，扩展了 web storage 的功能，使用起来，更加方便快捷，也更加强大。主要功能为保持值类型不变，可直接操控 Object、Array，支持监听数据变化和设置过期时间",
       "status": "live",
       "date": "2023-01-13",
       "url": "https://github.com/KID-joker/proxy-web-storage",
@@ -43192,8 +42691,8 @@
       "slug": "e2e478d3e19a",
       "board": "programmer",
       "name": "npm-deprecated-check",
-      "intro": "检查当前项目、全局或者指定安装包是否已弃用。",
-      "introMarkdown": "检查当前项目、全局或者指定安装包是否已弃用。",
+      "intro": "检查当前项目、全局或者指定安装包是否已弃用",
+      "introMarkdown": "检查当前项目、全局或者指定安装包是否已弃用",
       "status": "live",
       "date": "2023-01-13",
       "url": "https://github.com/KID-joker/npm-deprecated-check",
@@ -43230,8 +42729,8 @@
       "slug": "d82b7f715b6c",
       "board": "programmer",
       "name": "Varlet UI",
-      "intro": "基于 Vue3 开发的 Material 风格移动端组件库。",
-      "introMarkdown": "基于 Vue3 开发的 Material 风格移动端组件库。",
+      "intro": "基于 Vue3 开发的 Material 风格移动端组件库",
+      "introMarkdown": "基于 Vue3 开发的 Material 风格移动端组件库",
       "status": "live",
       "date": "2023-01-13",
       "url": "https://github.com/varletjs/varlet",
@@ -43284,29 +42783,6 @@
       "comments": 0
     },
     {
-      "slug": "4d1bb477f4cb",
-      "board": "programmer",
-      "name": "蝉语",
-      "intro": "形式化数学定理的程序语言。",
-      "introMarkdown": "形式化数学定理的程序语言。",
-      "status": "live",
-      "date": "2022-01-29",
-      "url": "https://cicada-lang.org",
-      "author": "谢宇恒",
-      "authorLinks": [
-        {
-          "label": "主页",
-          "url": "https://xieyuheng.com"
-        },
-        {
-          "label": "Github",
-          "url": "https://github.com/xieyuheng"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "slug": "ea2f03d75a77",
       "board": "programmer",
       "name": "Network RC",
@@ -43349,25 +42825,6 @@
       "comments": 0
     },
     {
-      "slug": "ff66bbe1df3a",
-      "board": "programmer",
-      "name": "开源选型",
-      "intro": "为 Java、Golang、前端、Swift、Android 开发人员提供业界流行的组件",
-      "introMarkdown": "为 Java、Golang、前端、Swift、Android 开发人员提供业界流行的组件",
-      "status": "live",
-      "date": "2021-10-28",
-      "url": "https://open.mizhousoft.com",
-      "author": "Mizhousoft",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mizhousoft"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "slug": "3e7ae1cd4162",
       "board": "programmer",
       "name": "GRule",
@@ -43390,8 +42847,8 @@
       "slug": "fb51be9b50a1",
       "board": "programmer",
       "name": "极客编辑器",
-      "intro": "所见即所得（WYSIWYG）富文本沉浸式深度写作编辑器，它注重效率创作，可多开文档编辑，同时支持Markdown语法输入。它重视写作者内容隐私及数据安全，目前已支持浏览器本地、Github及Gitee仓库文档存储，支持 Github、Gitee 仓库图片资源存储。在线版访问：https://www.geekeditor.com 。当前，编辑器除了支持常用内容块外，并支持了代码块、LaTex数学公式、Mermaid图表、Drawio制图，可以一键复制到微信公众号、知乎及掘金等平台发布。此外，编辑器支持了截图粘贴以及本地图片文件拖拽至编辑区任意位置等便捷功能。",
-      "introMarkdown": "所见即所得（WYSIWYG）富文本沉浸式深度写作编辑器，它注重效率创作，可多开文档编辑，同时支持Markdown语法输入。它重视写作者内容隐私及数据安全，目前已支持浏览器本地、Github及Gitee仓库文档存储，支持 Github、Gitee 仓库图片资源存储。在线版访问：[https://www.geekeditor.com](https://www.geekeditor.com) 。当前，编辑器除了支持常用内容块外，并支持了代码块、LaTex数学公式、Mermaid图表、Drawio制图，可以一键复制到微信公众号、知乎及掘金等平台发布。此外，编辑器支持了截图粘贴以及本地图片文件拖拽至编辑区任意位置等便捷功能。",
+      "intro": "所见即所得（WYSIWYG）富文本沉浸式深度写作编辑器，它注重效率创作，可多开文档编辑，同时支持Markdown语法输入。它重视写作者内容隐私及数据安全，目前已支持浏览器本地、Github及Gitee仓库文档存储，支持 Github、Gitee 仓库图片资源存储。在线版访问：https://www.geekeditor.com 。当前，编辑器除了支持常用内容块外，并支持了代码块、LaTex数学公式、Mermaid图表、Drawio制图，可以一键复制到微信公众号、知乎及掘金等平台发布。此外，编辑器支持了截图粘贴以及本地图片文件拖拽至编辑区任意位置等便捷功能",
+      "introMarkdown": "所见即所得（WYSIWYG）富文本沉浸式深度写作编辑器，它注重效率创作，可多开文档编辑，同时支持Markdown语法输入。它重视写作者内容隐私及数据安全，目前已支持浏览器本地、Github及Gitee仓库文档存储，支持 Github、Gitee 仓库图片资源存储。在线版访问：[https://www.geekeditor.com](https://www.geekeditor.com) 。当前，编辑器除了支持常用内容块外，并支持了代码块、LaTex数学公式、Mermaid图表、Drawio制图，可以一键复制到微信公众号、知乎及掘金等平台发布。此外，编辑器支持了截图粘贴以及本地图片文件拖拽至编辑区任意位置等便捷功能",
       "status": "live",
       "date": "2021-08-26",
       "url": "https://www.geekeditor.com",
@@ -43486,30 +42943,11 @@
       "comments": 0
     },
     {
-      "slug": "a29a5dc22780",
-      "board": "programmer",
-      "name": "IRext",
-      "intro": "万能红外遥控解决方案，全球唯一开源万能红外遥控码库+编解码方案（IRext open source organization）",
-      "introMarkdown": "万能红外遥控解决方案，全球唯一开源万能红外遥控码库+编解码方案（IRext open source organization）",
-      "status": "live",
-      "date": "2020-09-23",
-      "url": "https://cc.irext.net",
-      "author": "Strawmanbobi",
-      "authorLinks": [
-        {
-          "label": "Gitlab",
-          "url": "http://strawmanbobi.wicp.net/irext"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "slug": "ea0ffa7d3c41",
       "board": "programmer",
       "name": "Windows 版 tail 命令",
-      "intro": "Windows 版 tail 命令，可在 CMD 下直接使用，解决 Windows 日志查看问题。",
-      "introMarkdown": "Windows 版 tail 命令，可在 CMD 下直接使用，解决 Windows 日志查看问题。",
+      "intro": "Windows 版 tail 命令，可在 CMD 下直接使用，解决 Windows 日志查看问题",
+      "introMarkdown": "Windows 版 tail 命令，可在 CMD 下直接使用，解决 Windows 日志查看问题",
       "status": "live",
       "date": "2020-09-05",
       "url": "https://github.com/Writeup007/windows-tail",
@@ -43524,30 +42962,11 @@
       "comments": 0
     },
     {
-      "slug": "e96e8d51ef4f",
-      "board": "programmer",
-      "name": "SOCODE.PRO",
-      "intro": "在浏览器地址栏中快捷、舒适地搜索多种类型的编程文档。",
-      "introMarkdown": "在浏览器地址栏中快捷、舒适地搜索多种类型的编程文档。",
-      "status": "live",
-      "date": "2020-07-15",
-      "url": "https://socode.pro/extension/",
-      "author": "Elliot",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/elliotreborn"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "slug": "ebd6671d10aa",
       "board": "programmer",
       "name": "gitbook2spa",
-      "intro": "将 Gitbook 导出的原数据转换成单页面应用的工具，像素级还原。",
-      "introMarkdown": "将 Gitbook 导出的原数据转换成单页面应用的工具，像素级还原。 - [更多介绍](https://github.com/tigergraph/gitbook2spa)",
+      "intro": "将 Gitbook 导出的原数据转换成单页面应用的工具，像素级还原",
+      "introMarkdown": "将 Gitbook 导出的原数据转换成单页面应用的工具，像素级还原 - [更多介绍](https://github.com/tigergraph/gitbook2spa)",
       "status": "live",
       "date": "2020-06-30",
       "url": "https://github.com/tigergraph/gitbook2spa",
@@ -43584,8 +43003,8 @@
       "slug": "e14993212e8a",
       "board": "programmer",
       "name": "微博热搜爬虫",
-      "intro": "每天定时爬取微博热搜榜的内容，留下互联网人的记忆。",
-      "introMarkdown": "每天定时爬取微博热搜榜的内容，留下互联网人的记忆。",
+      "intro": "每天定时爬取微博热搜榜的内容，留下互联网人的记忆",
+      "introMarkdown": "每天定时爬取微博热搜榜的内容，留下互联网人的记忆",
       "status": "live",
       "date": "2020-04-05",
       "url": "https://github.com/Writeup007/weibo_Hot_Search",
@@ -43710,8 +43129,8 @@
       "slug": "815a24ed5da8",
       "board": "programmer",
       "name": "国家节假日解析爬虫",
-      "intro": "从国务院网站解析获取国家节假日公布页面的节假日安排。",
-      "introMarkdown": "从国务院网站解析获取国家节假日公布页面的节假日安排。",
+      "intro": "从国务院网站解析获取国家节假日公布页面的节假日安排",
+      "introMarkdown": "从国务院网站解析获取国家节假日公布页面的节假日安排",
       "status": "live",
       "date": "2020-01-07",
       "url": "https://github.com/imlinhanchao/chinese_holiday_spider_module",
@@ -43802,8 +43221,8 @@
       "slug": "a86300935110",
       "board": "programmer",
       "name": "VitePress JS 代码预览插件",
-      "intro": "VitePress 插件，增加一个可预览 JS 代码执行结果的 markdown 容器。",
-      "introMarkdown": "VitePress 插件，增加一个可预览 JS 代码执行结果的 markdown 容器。 - [更多介绍](https://imlinhanchao.github.io/vitepress-script-preview/)",
+      "intro": "VitePress 插件，增加一个可预览 JS 代码执行结果的 markdown 容器",
+      "introMarkdown": "VitePress 插件，增加一个可预览 JS 代码执行结果的 markdown 容器 - [更多介绍](https://imlinhanchao.github.io/vitepress-script-preview/)",
       "status": "live",
       "date": "2020-01-07",
       "url": "https://www.npmjs.com/package/vitepress-script-preview",
@@ -43825,8 +43244,8 @@
       "slug": "8938c70d3e77",
       "board": "programmer",
       "name": "Low Code",
-      "intro": "基于 Vue 3 的可配置低代码表单设计器与渲染器。",
-      "introMarkdown": "基于 Vue 3 的可配置低代码表单设计器与渲染器。 - [更多介绍](http://lc.hancel.org/)",
+      "intro": "基于 Vue 3 的可配置低代码表单设计器与渲染器",
+      "introMarkdown": "基于 Vue 3 的可配置低代码表单设计器与渲染器 - [更多介绍](http://lc.hancel.org/)",
       "status": "live",
       "date": "2020-01-07",
       "url": "https://www.npmjs.com/package/lc-vue3",
@@ -43946,25 +43365,6 @@
         {
           "label": "博客",
           "url": "https://juejin.im/user/590af762a22b9d0057a6eaca/posts"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "cb1e80650b81",
-      "board": "programmer",
-      "name": "皕杰报表",
-      "intro": "做后台 + ECharts 做前端集成演示：所有数据皆出后台报表获取，构造成 ECharts 所需要的 JSON 数组（一维数据、二维数据、三维数据等），传给前端的 ECharts，支持大屏显示、实时刷新。展示了24类，上百张 ECharts 报表",
-      "introMarkdown": "做后台 + ECharts 做前端集成演示：所有数据皆出后台报表获取，构造成 ECharts 所需要的 JSON 数组（一维数据、二维数据、三维数据等），传给前端的 ECharts，支持大屏显示、实时刷新。展示了24类，上百张 ECharts 报表",
-      "status": "live",
-      "date": "2019-11-04",
-      "url": "http://www.headset.xin/BIOSREP/",
-      "author": "何辉",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/qq475742653"
         }
       ],
       "likes": 0,
@@ -44132,7 +43532,7 @@
       "board": "programmer",
       "name": "fe-necessary-book",
       "intro": "为前端开发者提供的优质书籍和程序员们的码农长寿指南(pdf)",
-      "introMarkdown": "为前端开发者提供的`优质书籍`和程序员们的`码农长寿指南`(***pdf***)",
+      "introMarkdown": "为前端开发者提供的`优质书籍`和程序员们的`码农长寿指南`(pdf)",
       "status": "live",
       "date": "2019-07-05",
       "url": "https://github.com/ddzy/fe-necessary-book",
@@ -44141,25 +43541,6 @@
         {
           "label": "Github",
           "url": "https://github.com/ddzy"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "43c9a40a5433",
-      "board": "programmer",
-      "name": "Notr",
-      "intro": "独立开发的内网穿透服务",
-      "introMarkdown": "独立开发的内网穿透服务",
-      "status": "live",
-      "date": "2019-06-15",
-      "url": "http://www.notr.tech",
-      "author": "ICKelin",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ICKelin"
         }
       ],
       "likes": 0,
@@ -44404,6 +43785,52 @@
         {
           "label": "博客",
           "url": "https://blog.eunji.cn"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "da3513926ea6",
+      "board": "programmer",
+      "name": "Image2ASCII",
+      "intro": "图片转化为 ASCII 码的命令行工具",
+      "introMarkdown": "图片转化为 ASCII 码的命令行工具",
+      "status": "live",
+      "date": "2019-04-11",
+      "url": "https://github.com/qeesung/image2ascii.git",
+      "author": "Qeesung",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/qeesung"
+        },
+        {
+          "label": "微博",
+          "url": "https://www.weibo.com/qeesuny"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2c9e7d1ba97e",
+      "board": "programmer",
+      "name": "ASCIIPlayer",
+      "intro": "图片，GIF，视屏 ASCII 转化播放命令行工具",
+      "introMarkdown": "图片，GIF，视屏 ASCII 转化播放命令行工具",
+      "status": "live",
+      "date": "2019-04-11",
+      "url": "https://github.com/qeesung/asciiplayer",
+      "author": "Qeesung",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/qeesung"
+        },
+        {
+          "label": "微博",
+          "url": "https://www.weibo.com/qeesuny"
         }
       ],
       "likes": 0,
