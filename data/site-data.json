@@ -1,16 +1,82 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-28T22:11:51.132Z",
-    "statsSyncedAt": "2026-12-28T22:11:51.132Z",
-    "upstreamSha": "d44d60afb099c10057eff6bbc5fd41f637a67adc",
+    "contentSyncedAt": "2026-12-29T02:06:51.465Z",
+    "statsSyncedAt": "2026-12-29T02:06:51.465Z",
+    "upstreamSha": "ad08331be13737e36d7e1d575595ce1b44894b9d",
     "counts": {
-      "main": 1393,
+      "main": 1398,
       "game": 287,
-      "programmer": 650,
-      "total": 2330
+      "programmer": 651,
+      "total": 2336
     }
   },
   "main": [
+    {
+      "slug": "4256f61951ae",
+      "board": "main",
+      "name": "Campanula",
+      "intro": "记得住用户的个人 Agent。睡前在手机上聊的思路，第二天打开电脑不用讲第二遍；它记得你学到哪了、卡在哪了，学数学时能直接把函数图画出来。2027 年 1 月开放注册",
+      "introMarkdown": "记得住用户的个人 Agent。睡前在手机上聊的思路，第二天打开电脑不用讲第二遍；它记得你学到哪了、卡在哪了，学数学时能直接把函数图画出来。2027 年 1 月开放注册",
+      "status": "developing",
+      "date": "2026-12-29",
+      "url": "https://dl.campanula.cloud",
+      "author": "Clover",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/CloverMoonDream"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e147cb0b94fb",
+      "board": "main",
+      "name": "轻笺报价单",
+      "intro": "从 Excel 粘贴四列明细，改数量自动重算，最多 100 行，可保存草稿、打印为 A4 PDF。电脑离线使用，2 元一次购买，由 AI 制作并协助投稿",
+      "introMarkdown": "从 Excel 粘贴四列明细，改数量自动重算，最多 100 行，可保存草稿、打印为 A4 PDF。电脑离线使用，2 元一次购买，由 AI 制作并协助投稿",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://xiaostarfire.com/creators/creator-c0973efb/products/qingjian-quote-pdf/",
+      "author": "轻笺小工具",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5c10991b5871",
+      "board": "main",
+      "name": "魔偶AI",
+      "intro": "用中文画布把剧本拆成分镜，再根据角色图或商品图生成短剧片段和配音。创作需登录，生成消耗积分",
+      "introMarkdown": "用中文画布把剧本拆成分镜，再根据角色图或商品图生成短剧片段和配音。创作需登录，生成消耗积分",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://www.moouai.com/",
+      "author": "魔偶AI团队",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8742a059a1dd",
+      "board": "main",
+      "name": "Article",
+      "intro": "读海外长文的网站，一句原文对照一句中文，生词直接在原文就能查。文章归原作者，中文是 AI 模型翻译的，每篇都附着原文链接",
+      "introMarkdown": "读海外长文的网站，一句原文对照一句中文，生词直接在原文就能查。文章归原作者，中文是 AI 模型翻译的，每篇都附着原文链接",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://article.hmyy.org",
+      "author": "JasonHMY",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/JasonHMY"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "4f1f2808498f",
       "board": "main",
@@ -520,6 +586,20 @@
       "status": "live",
       "date": "2026-12-28",
       "url": "https://zhupiaoqing.mccray7.chatgpt.site/",
+      "author": "逐票清",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "18d181377d7c",
+      "board": "main",
+      "name": "毛利尺",
+      "intro": "电商活动价计算器，根据成本、投放和平台费率，反推达到每单目标贡献的最低成交价与商家优惠上限，单品免费试算，无需登录，数据在本机处理",
+      "introMarkdown": "电商活动价计算器，根据成本、投放和平台费率，反推达到每单目标贡献的最低成交价与商家优惠上限，单品免费试算，无需登录，数据在本机处理",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://zhupiaoqing.mccray7.chatgpt.site/margin",
       "author": "逐票清",
       "authorLinks": [],
       "likes": 0,
@@ -31472,6 +31552,20 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "412d0841948b",
+      "board": "programmer",
+      "name": "Two Game Audio Checks",
+      "intro": "游戏音效试听工具，在浏览器里选 2–6 个短 WAV，按每秒 3、6 或 10 次试听单声重复与多声轮换，查看相邻两次播放最多重叠多少毫秒。免费、免登录，文件留在本地",
+      "introMarkdown": "游戏音效试听工具，在浏览器里选 2–6 个短 WAV，按每秒 3、6 或 10 次试听单声重复与多声轮换，查看相邻两次播放最多重叠多少毫秒。免费、免登录，文件留在本地",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://seedcuestudio.itch.io/two-game-audio-checks",
+      "author": "SeedCueStudio",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "ab0dcad82af8",
       "board": "programmer",
