@@ -1,16 +1,120 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-29T14:11:49.520Z",
-    "statsSyncedAt": "2026-12-29T14:11:49.520Z",
-    "upstreamSha": "6359003195ac536c86a2a80fa0b89d15c544fa84",
+    "contentSyncedAt": "2026-12-29T16:06:43.984Z",
+    "statsSyncedAt": "2026-12-29T16:06:43.984Z",
+    "upstreamSha": "eeca82f396ff7b1c7a9c7397e7782ed03f6491f2",
     "counts": {
-      "main": 1374,
+      "main": 1380,
       "game": 273,
-      "programmer": 631,
-      "total": 2278
+      "programmer": 632,
+      "total": 2285
     }
   },
   "main": [
+    {
+      "slug": "2f693c095ec1",
+      "board": "main",
+      "name": "FreeKitHub",
+      "intro": "浏览器本地文件工具，支持把图片压到目标 KB 以内、无损或按目标大小压缩/合并/拆分 PDF、HEIC 转 JPG，免费无需注册，文件不上传服务器",
+      "introMarkdown": "浏览器本地文件工具，支持把图片压到目标 KB 以内、无损或按目标大小压缩/合并/拆分 PDF、HEIC 转 JPG，免费无需注册，文件不上传服务器",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://freekithub.com/zh/",
+      "author": "kithub",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/richardor"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3fc64030550e",
+      "board": "main",
+      "name": "Transpilot",
+      "intro": "会议双向语音翻译软件，你听到对方说你的语言，对方听到你说他的语言，只需你一方安装，不用机器人入会，适用 Zoom、Teams、腾讯会议、飞书等，支持 Mac 和 Windows，可免费试用，付费版按月订阅",
+      "introMarkdown": "会议双向语音翻译软件，你听到对方说你的语言，对方听到你说他的语言，只需你一方安装，不用机器人入会，适用 Zoom、Teams、腾讯会议、飞书等，支持 Mac 和 Windows，可免费试用，付费版按月订阅",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://transpilot.io/zh-cn",
+      "author": "chenchiwei",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/chenchiwei"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "0bc38265aa31",
+      "board": "main",
+      "name": "Seatingchartly",
+      "intro": "免费在线座位表工具，粘贴名单后可排婚礼桌位或教室座位，支持自动排座和分开坐、坐一起规则，可导出无水印 PNG、PDF 或 CSV",
+      "introMarkdown": "免费在线座位表工具，粘贴名单后可排婚礼桌位或教室座位，支持自动排座和分开坐、坐一起规则，可导出无水印 PNG、PDF 或 CSV",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://seatingchartly.com",
+      "author": "kiya0908",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/kiya0908"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5d593260c8b3",
+      "board": "main",
+      "name": "送货单工作台",
+      "intro": "把 Excel 或 CSV 商品明细按单号分成可编辑的 Word 送货单，免登录，一次可免费打包导出最多 100 份，另可选订单对账脚本定制（¥299/项目）",
+      "introMarkdown": "把 Excel 或 CSV 商品明细按单号分成可编辑的 Word 送货单，免登录，一次可免费打包导出最多 100 份，另可选订单对账脚本定制（¥299/项目）",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://chenchen-tools.cuddlydecor1025.chatgpt.site/",
+      "author": "陈陈",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "1e19155d56f3",
+      "board": "main",
+      "name": "LayerLab 洞洞板生成器",
+      "intro": "3D 打印洞洞板时，输入宽高就能重新排孔，缩窄板子也能保留 40 mm 同排孔距，免费、免登录，直接在浏览器导出 STL",
+      "introMarkdown": "3D 打印洞洞板时，输入宽高就能重新排孔，缩窄板子也能保留 40 mm 同排孔距，免费、免登录，直接在浏览器导出 STL",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://layerlab.ki-ki.app/zh-cn/edit/",
+      "author": "HangMine",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/HangMine"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3d063907aebc",
+      "board": "main",
+      "name": "发前查",
+      "intro": "发方案前，可按免费清单逐项排查 Word 页眉、Excel 隐藏工作表和 PPT 演讲者备注里的旧客户名，付费离线版支持批量检查自己的文件",
+      "introMarkdown": "发方案前，可按免费清单逐项排查 Word 页眉、Excel 隐藏工作表和 PPT 演讲者备注里的旧客户名，付费离线版支持批量检查自己的文件",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://faqiancha.acutecargo256.chatgpt.site/",
+      "author": "zeykmz",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "95a51306a652",
       "board": "main",
@@ -30747,6 +30851,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "510f23aa7914",
+      "board": "programmer",
+      "name": "Postman GPUI",
+      "intro": "Rust + GPUI 跨平台原生接口客户端与单二进制 CLI/MCP，无 Electron 免登录，用纯文本 YAML 串联 HTTP 请求与 SQLite/MySQL/PostgreSQL 落库断言，支持本地调试、AI 辅助写 E2E 与 CI 回归",
+      "introMarkdown": "Rust + GPUI 跨平台原生接口客户端与单二进制 CLI/MCP，无 Electron 免登录，用纯文本 YAML 串联 HTTP 请求与 SQLite/MySQL/PostgreSQL 落库断言，支持本地调试、AI 辅助写 E2E 与 CI 回归 - [中文说明](https://github.com/847850277/postman-gpui/blob/main/README-zh.md)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://github.com/847850277/postman-gpui",
+      "author": "zhengpeng",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/847850277"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "61cf25ffb272",
       "board": "programmer",
