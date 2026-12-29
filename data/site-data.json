@@ -1,16 +1,73 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-29T07:56:54.166Z",
-    "statsSyncedAt": "2026-12-29T07:56:54.166Z",
-    "upstreamSha": "5d015ac3669c8c82673870b36ac1a4c5d37e6d96",
+    "contentSyncedAt": "2026-12-29T08:56:50.048Z",
+    "statsSyncedAt": "2026-12-29T08:56:50.048Z",
+    "upstreamSha": "8aa40676a8d813592f140fc3d408ad18d98d47e5",
     "counts": {
-      "main": 1385,
+      "main": 1388,
       "game": 290,
       "programmer": 655,
-      "total": 2330
+      "total": 2333
     }
   },
   "main": [
+    {
+      "slug": "28bf21f8fae9",
+      "board": "main",
+      "name": "今晚双打·单场版",
+      "intro": "双打轮换排场表。6 位球友共用一片场，打 6 轮，每人上场 4 次。输入 4 至 8 个代号就能排好搭档、对手和轮空，赛程可复制或打印。单场版免费，多场地版 12.90 元买断",
+      "introMarkdown": "双打轮换排场表。6 位球友共用一片场，打 6 轮，每人上场 4 次。输入 4 至 8 个代号就能排好搭档、对手和轮空，赛程可复制或打印。单场版免费，多场地版 12.90 元买断",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://tonight-doubles.poisedrabbit256.chatgpt.site",
+      "author": "小场工具铺",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/erizonpostia-del"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a45954b7b62f",
+      "board": "main",
+      "name": "AI落地前线",
+      "intro": "南京独立开发者的作品站，236 个在线产品逐个点开可验，持续记录 AI 工具、Skills/MCP/Agent 与 FDE 落地实操，也承接建站、App/小程序与 SEO/GEO 服务",
+      "introMarkdown": "南京独立开发者的作品站，236 个在线产品逐个点开可验，持续记录 AI 工具、Skills/MCP/Agent 与 FDE 落地实操，也承接建站、App/小程序与 SEO/GEO 服务",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://www.gaoqiangq.cn",
+      "author": "星夥缘",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/xinhuoyuan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8124dd3f125d",
+      "board": "main",
+      "name": "轻压（QingYa）",
+      "intro": "Apple Watch 身体电量与隔夜恢复监控 App，本地回溯 60 天 Apple 健康记录建立个人参考线，可区分运动余热与午间小憩，内置 2 分钟呼吸引导，免注册、纯本地计算，基础功能永久免费，Pro 一次买断无订阅（仅海外区 App Store 上架）",
+      "introMarkdown": "Apple Watch 身体电量与隔夜恢复监控 App，本地回溯 60 天 Apple 健康记录建立个人参考线，可区分运动余热与午间小憩，内置 2 分钟呼吸引导，免注册、纯本地计算，基础功能永久免费，Pro 一次买断无订阅（仅海外区 App Store 上架） - [App Store（美区）](https://apps.apple.com/us/app/id6849596908)",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://qingya.cy91.win/",
+      "author": "star",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/ihxperfect"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "88638c45f8d2",
       "board": "main",
