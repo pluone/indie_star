@@ -1,16 +1,73 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-29T06:16:39.816Z",
-    "statsSyncedAt": "2026-12-29T06:16:39.816Z",
-    "upstreamSha": "8477d4abc361c11dcefbaf16a267d092635c4cf1",
+    "contentSyncedAt": "2026-12-29T07:56:54.166Z",
+    "statsSyncedAt": "2026-12-29T07:56:54.166Z",
+    "upstreamSha": "5d015ac3669c8c82673870b36ac1a4c5d37e6d96",
     "counts": {
-      "main": 1381,
-      "game": 288,
-      "programmer": 653,
-      "total": 2322
+      "main": 1385,
+      "game": 290,
+      "programmer": 655,
+      "total": 2330
     }
   },
   "main": [
+    {
+      "slug": "88638c45f8d2",
+      "board": "main",
+      "name": "市序 Tidebell",
+      "intro": "一周内有哪些美股财报和美联储会议？按公司核对已确认和预计日期，把关注的日程订阅到手机日历",
+      "introMarkdown": "一周内有哪些美股财报和美联储会议？按公司核对已确认和预计日期，把关注的日程订阅到手机日历",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://marketcalendarhub.com/",
+      "author": "molimao",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/molimao"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "701baf320865",
+      "board": "main",
+      "name": "ChatBranchKit",
+      "intro": "从 ChatGPT 或 Claude 的导出包里挑出一版对话，删掉闲聊、遮住邮箱，存成一个能离线阅读的网页",
+      "introMarkdown": "从 ChatGPT 或 Claude 的导出包里挑出一版对话，删掉闲聊、遮住邮箱，存成一个能离线阅读的网页 - [更多介绍](https://github.com/feiguang50-hub/chatbranchkit/blob/main/README.zh-CN.md)",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://feiguang50-hub.github.io/chatbranchkit/",
+      "author": "feiguang50-hub",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/feiguang50-hub"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9715f26d4346",
+      "board": "main",
+      "name": "Remove Bg",
+      "intro": "在线抠图工具，把商品照导出为透明 PNG 或换成纯白底，免费导出最长边 500 像素，原图尺寸导出按张扣积分",
+      "introMarkdown": "在线抠图工具，把商品照导出为透明 PNG 或换成纯白底，免费导出最长边 500 像素，原图尺寸导出按张扣积分",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://remove-bg.cc/?utm_source=github&utm_medium=referral&utm_campaign=cutout_examples&utm_content=1c7-chinese-independent-developer",
+      "author": "yixiao",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/yixiao-lab"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "f030f247126c",
       "board": "main",
@@ -8695,6 +8752,25 @@
         {
           "label": "GitHub",
           "url": "https://github.com/xiaofanfanethan0417-droid"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f864a8a54494",
+      "board": "main",
+      "name": "DSH Explore",
+      "intro": "AI 互动作品库，免登录就能在浏览器里画山景明信片、转动 3D 海港，也可以参考提示词模板做自己的互动网页",
+      "introMarkdown": "AI 互动作品库，免登录就能在浏览器里画山景明信片、转动 3D 海港，也可以参考提示词模板做自己的互动网页",
+      "status": "live",
+      "date": "2026-12-18",
+      "url": "https://dshapp.ai/?lang=zh",
+      "author": "DSH Explore 团队",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/beacon-ai-labs"
         }
       ],
       "likes": 0,
@@ -25904,6 +25980,44 @@
   ],
   "game": [
     {
+      "slug": "6be4df9dacae",
+      "board": "game",
+      "name": "Walk and Guess",
+      "intro": "3D 历史名城漫步猜地名游戏，覆盖 180+ 个国家的数百座城市并持续新增；看建筑与实时天气猜城市，猜中解锁自由 3D 漫步、城市文化卡片和限定 3D 服饰，支持简体中文，免费免登录",
+      "introMarkdown": "3D 历史名城漫步猜地名游戏，覆盖 180+ 个国家的数百座城市并持续新增；看建筑与实时天气猜城市，猜中解锁自由 3D 漫步、城市文化卡片和限定 3D 服饰，支持简体中文，免费免登录",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://walkandguess.com/?utm_source=1c7",
+      "author": "John Goo",
+      "authorLinks": [
+        {
+          "label": "Email",
+          "url": "mailto:john@wherele.com"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "56a0783b2bac",
+      "board": "game",
+      "name": "Wherele",
+      "intro": "听口音猜国家/城市地理游戏，收录 100+ 种世界语言与地方口音（支持简中等 10 种界面语言）；5 站环球旅行地图打点集金章，每题附原语言字幕与文化冷知识，免费免登录",
+      "introMarkdown": "听口音猜国家/城市地理游戏，收录 100+ 种世界语言与地方口音（支持简中等 10 种界面语言）；5 站环球旅行地图打点集金章，每题附原语言字幕与文化冷知识，免费免登录",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://wherele.com/?utm_source=1c7",
+      "author": "John Goo",
+      "authorLinks": [
+        {
+          "label": "Email",
+          "url": "mailto:john@wherele.com"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "5485bde5f51b",
       "board": "game",
       "name": "六楼不包邮",
@@ -31234,6 +31348,25 @@
   ],
   "programmer": [
     {
+      "slug": "7f9e854c9b8d",
+      "board": "programmer",
+      "name": "Agent Link",
+      "intro": "AI 智能体通信工具，让不同程序互发请求、核对签名回执；把接入指南发给编程 Agent，让它用 Python 或 Node.js 跑一次离线示例，再读回结果，看看有没有重复调用，无需注册",
+      "introMarkdown": "AI 智能体通信工具，让不同程序互发请求、核对签名回执；把接入指南发给编程 Agent，让它用 Python 或 Node.js 跑一次离线示例，再读回结果，看看有没有重复调用，无需注册 - [接入指南](https://github.com/hdxdfff/agent-link-community/blob/main/START-HERE.md)",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://github.com/hdxdfff/agent-link-community",
+      "author": "hdxdfff",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hdxdfff"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "444a650101b2",
       "board": "programmer",
       "name": "SubKit",
@@ -31360,8 +31493,8 @@
       "slug": "f5fddfbc5483",
       "board": "programmer",
       "name": "BulkMail",
-      "intro": "邮件发送 API，用自己的域名发验证码、通知和订单邮件，自动 DKIM 签名，每封信能查投递结果，退信和投诉推送到 webhook，每月 150 封免费",
-      "introMarkdown": "邮件发送 API，用自己的域名发验证码、通知和订单邮件，自动 DKIM 签名，每封信能查投递结果，退信和投诉推送到 webhook，每月 150 封免费 - [文档](https://bulkmail.dev/docs)",
+      "intro": "邮件发送 API，用自己的域名发验证码、通知和订单邮件，自动 DKIM 签名，每封信能查投递结果，送达和退信推送到 webhook，每月 150 封免费",
+      "introMarkdown": "邮件发送 API，用自己的域名发验证码、通知和订单邮件，自动 DKIM 签名，每封信能查投递结果，送达和退信推送到 webhook，每月 150 封免费 - [文档](https://bulkmail.dev/docs)",
       "status": "live",
       "date": "2026-12-28",
       "url": "https://bulkmail.dev/zh/",
@@ -37852,6 +37985,25 @@
       "status": "live",
       "date": "2026-08-16",
       "url": "https://github.com/Moresyl/dsh-studio",
+      "author": "Moresyl",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/Moresyl"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "216c632a7bc1",
+      "board": "programmer",
+      "name": "AstraDesk",
+      "intro": "Windows 桌面自动化工具，让 Codex、Claude Code 通过 MCP 在独立会话中操作应用，不占用主桌面的键鼠",
+      "introMarkdown": "Windows 桌面自动化工具，让 Codex、Claude Code 通过 MCP 在独立会话中操作应用，不占用主桌面的键鼠 - [更多介绍](https://github.com/Moresyl/AstraDesk/blob/main/docs/MCP.md)",
+      "status": "live",
+      "date": "2026-08-16",
+      "url": "https://github.com/Moresyl/AstraDesk",
       "author": "Moresyl",
       "authorLinks": [
         {
