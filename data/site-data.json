@@ -1,16 +1,106 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-29T04:11:27.881Z",
-    "statsSyncedAt": "2026-12-29T04:11:27.881Z",
-    "upstreamSha": "51cc507ecebe88646e493a016625b42a937ad656",
+    "contentSyncedAt": "2026-12-29T06:16:39.816Z",
+    "statsSyncedAt": "2026-12-29T06:16:39.816Z",
+    "upstreamSha": "8477d4abc361c11dcefbaf16a267d092635c4cf1",
     "counts": {
-      "main": 1375,
-      "game": 287,
-      "programmer": 652,
-      "total": 2314
+      "main": 1381,
+      "game": 288,
+      "programmer": 653,
+      "total": 2322
     }
   },
   "main": [
+    {
+      "slug": "f030f247126c",
+      "board": "main",
+      "name": "十三月 PDF",
+      "intro": "基于 BentoPDF 做的中文工具，可以在浏览器里从几份附件中挑出需要的页，按顺序合成一份 PDF",
+      "introMarkdown": "基于 BentoPDF 做的中文工具，可以在浏览器里从几份附件中挑出需要的页，按顺序合成一份 PDF - [更多介绍](https://afeiii.com/guides/merge-compress-pdf/)",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://pdf.afeiii.com/zh/",
+      "author": "AFeiii",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/bigzhihui"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c3a3f3d38a5b",
+      "board": "main",
+      "name": "OpenKit",
+      "intro": "iPhone 和 iPad 解压工具，可从 ZIP、RAR、7z 中筛出并单独提取一份 PDF，保留原有文件夹。网页可免费在本机查看 ZIP 目录，App 付费下载",
+      "introMarkdown": "iPhone 和 iPad 解压工具，可从 ZIP、RAR、7z 中筛出并单独提取一份 PDF，保留原有文件夹。网页可免费在本机查看 ZIP 目录，App 付费下载",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://inspirationlab.pengyifan-kiko.chatgpt.site/zh/openkit",
+      "author": "YIFAN",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/inspiration-fan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e803fb3e542f",
+      "board": "main",
+      "name": "数安视频水印（SpectrumMark）",
+      "intro": "iPhone 审片工具，同一条样片可一次导出最多 10 份带不同收件人姓名的副本。网页可免费估算所需空间，App 付费下载",
+      "introMarkdown": "iPhone 审片工具，同一条样片可一次导出最多 10 份带不同收件人姓名的副本。网页可免费估算所需空间，App 付费下载",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://inspirationlab.pengyifan-kiko.chatgpt.site/zh/spectrummark",
+      "author": "YIFAN",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/inspiration-fan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "bdc24b19f594",
+      "board": "main",
+      "name": "箱算 · 外贸装箱与运费试算",
+      "intro": "外贸装箱计算器，填一种商品的尺寸、重量和件数，比较三种纸箱搭配的包材费和运费。模拟订单中，两箱封箱高度从 314 毫米改到 315 毫米，能看到运费为何多了 8 元。免费免登录，另有 399 元离线定制，AI 辅助开发",
+      "introMarkdown": "外贸装箱计算器，填一种商品的尺寸、重量和件数，比较三种纸箱搭配的包材费和运费。模拟订单中，两箱封箱高度从 314 毫米改到 315 毫米，能看到运费为何多了 8 元。免费免登录，另有 399 元离线定制，AI 辅助开发",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://xiangsuankit.summershen09.chatgpt.site/",
+      "author": "summershen09-bot",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c5f1f87370b9",
+      "board": "main",
+      "name": "镜信（MirrorBrief）",
+      "intro": "AI/芯片/航天/机器人每日突破速览，75+ 一手信源自动去重核验，支持一键导出双主题长图海报，整套运行于 Cloudflare 免费层，免费、免登录、无广告",
+      "introMarkdown": "AI/芯片/航天/机器人每日突破速览，75+ 一手信源自动去重核验，支持一键导出双主题长图海报，整套运行于 Cloudflare 免费层，免费、免登录、无广告 - [更多介绍](https://github.com/Soulmove/daily-news-ai)",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://www.mirrorinfo.xyz/t/go?s=github_cid&tab=tech_daily&c=cid_submit",
+      "author": "Soulmove",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/Soulmove"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "4823df5c5202",
       "board": "main",
@@ -2136,6 +2226,25 @@
       "url": "https://cosmic-memoir-zh65.here.now/?via=indie",
       "author": "图序工坊",
       "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "73e75dd22794",
+      "board": "main",
+      "name": "千城路线实验室",
+      "intro": "浏览器里的旅行商问题实验台，画出 1,000 个城市的闭环，逐步换边缩短路线，导入自己排的顺序检查有没有漏点",
+      "introMarkdown": "浏览器里的旅行商问题实验台，画出 1,000 个城市的闭环，逐步换边缩短路线，导入自己排的顺序检查有没有漏点 - [开源说明](https://github.com/shengtenghou4-star/tour-1000)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://shengtenghou4-star.github.io/tour-1000/",
+      "author": "Shengteng Hou",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shengtenghou4-star"
+        }
+      ],
       "likes": 0,
       "comments": 0
     },
@@ -25795,6 +25904,20 @@
   ],
   "game": [
     {
+      "slug": "5485bde5f51b",
+      "board": "game",
+      "name": "六楼不包邮",
+      "intro": "网页物理解谜，搭弹簧和传送带把冰箱送上六楼，通关后还能拆改街坊送的机器。可免费试送五单，正篇另售，AI 辅助制作",
+      "introMarkdown": "网页物理解谜，搭弹簧和传送带把冰箱送上六楼，通关后还能拆改街坊送的机器。可免费试送五单，正篇另售，AI 辅助制作",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://guo6x.itch.io/sixth-floor-express",
+      "author": "guo6x",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "2513a47a5984",
       "board": "game",
       "name": "潮汐邮船",
@@ -31110,6 +31233,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "444a650101b2",
+      "board": "programmer",
+      "name": "SubKit",
+      "intro": "第三方 AI 会员代充与成品号选购站，汇总 ChatGPT Plus/Pro、Claude Pro/Max、Gemini、Grok 与 Codex 点数等 31 个规格的参考价、核价日期和售后边界，选中后到 shop.subkit.cc 自助下单",
+      "introMarkdown": "第三方 AI 会员代充与成品号选购站，汇总 ChatGPT Plus/Pro、Claude Pro/Max、Gemini、Grok 与 Codex 点数等 31 个规格的参考价、核价日期和售后边界，选中后到 shop.subkit.cc 自助下单",
+      "status": "live",
+      "date": "2026-12-29",
+      "url": "https://www.subkit.cc/ai-account.html",
+      "author": "Zenty",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Zenty-Me"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "3529c2a12bcb",
       "board": "programmer",
