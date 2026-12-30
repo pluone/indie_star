@@ -1,18 +1,56 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-30T04:21:53.841Z",
-    "statsSyncedAt": "2026-12-30T04:21:53.841Z",
-    "upstreamSha": "fc4ae1053ad8d0b7fafd6d08c3669ca0bea7d300",
+    "contentSyncedAt": "2026-12-30T06:11:48.279Z",
+    "statsSyncedAt": "2026-12-30T06:11:48.279Z",
+    "upstreamSha": "9a3196dabc91324bb488f39e57c9757aee34e9e3",
     "counts": {
-      "main": 1385,
-      "game": 277,
+      "main": 1388,
+      "game": 279,
       "programmer": 642,
-      "total": 2304
+      "total": 2309
     }
   },
   "main": [
     {
-      "slug": "0f483571302c",
+      "slug": "4435d8f8447a",
+      "board": "main",
+      "name": "证件防盗水印与身份证A4合成",
+      "intro": "纯本地离线隐私工具，支持证件平铺防盗水印、身份证正反面 1:1 自动排版 A4 复印件 + 黑白复印滤镜、交互式马赛克涂抹打码与一键打印 PDF，可断网运行零上传免费开源",
+      "introMarkdown": "纯本地离线隐私工具，支持证件平铺防盗水印、身份证正反面 1:1 自动排版 A4 复印件 + 黑白复印滤镜、交互式马赛克涂抹打码与一键打印 PDF，可断网运行零上传免费开源 - [更多介绍](https://github.com/dandelion-promise520/local-id-watermark)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://dandelion-promise520.github.io/local-id-watermark/",
+      "author": "Liu",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/dandelion-promise520"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2cbb9494d5f4",
+      "board": "main",
+      "name": "2027 新年头像挂件与祝福贺卡",
+      "intro": "跨年头像与拜年工具，内置 6 款矢量 2027 头像挂件（自定义印章）与 8 类对象 32 条高情商跨年祝福及宣纸贺卡 PNG 生成，照片本地处理零上传免费开源",
+      "introMarkdown": "跨年头像与拜年工具，内置 6 款矢量 2027 头像挂件（自定义印章）与 8 类对象 32 条高情商跨年祝福及宣纸贺卡 PNG 生成，照片本地处理零上传免费开源 - [更多介绍](https://github.com/dandelion-promise520/2027-avatar-frame)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://dandelion-promise520.github.io/2027-avatar-frame/",
+      "author": "Liu",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/dandelion-promise520"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2a787c351802",
       "board": "main",
       "name": "2027 跨年专属名字烟花",
       "intro": "跨年烟花与互动情书生成器，输入对方名字在夜空粒子绽放，自带 2027 倒计时、Web Audio 合成音效、逃跑表白按钮与 1080×1440 纪念海报 PNG 导出，单文件纯前端免费开源无需注册",
@@ -20,7 +58,7 @@
       "status": "live",
       "date": "2026-12-30",
       "url": "https://dandelion-promise520.github.io/2027-new-year-fireworks/",
-      "author": "Zhou",
+      "author": "Liu",
       "authorLinks": [
         {
           "label": "Github",
@@ -31,7 +69,7 @@
       "comments": 0
     },
     {
-      "slug": "d986be614cf7",
+      "slug": "e4e9cca2400c",
       "board": "main",
       "name": "2026 年度关键词海报生成器",
       "intro": "岁末年度总结海报工具，内置报纸头版号外、35mm 电影胶片、朱红日历撕页、2027 登机牌 4 套 Canvas 模板，支持本地传图与 3:4 / 9:16 高清 PNG 导出，照片零上传免费开源",
@@ -39,7 +77,7 @@
       "status": "live",
       "date": "2026-12-30",
       "url": "https://dandelion-promise520.github.io/2026-annual-wrap-card/",
-      "author": "Zhou",
+      "author": "Liu",
       "authorLinks": [
         {
           "label": "Github",
@@ -50,7 +88,7 @@
       "comments": 0
     },
     {
-      "slug": "dbd6607afe54",
+      "slug": "a4d496ca2441",
       "board": "main",
       "name": "2027 年会抽奖大屏网页版",
       "intro": "免安装离线大屏抽奖工具，支持 Excel/WPS 名单粘贴自动去重、加密随机公示、现场弃奖补抽、3 套舞台主题与一键导出含公司 Logo 和名单的定制离线单文件 HTML，免费开源无广告",
@@ -58,7 +96,7 @@
       "status": "live",
       "date": "2026-12-30",
       "url": "https://dandelion-promise520.github.io/2027-annual-lottery-web/",
-      "author": "Zhou",
+      "author": "Liu",
       "authorLinks": [
         {
           "label": "Github",
@@ -69,7 +107,7 @@
       "comments": 0
     },
     {
-      "slug": "36a3695c38e3",
+      "slug": "a6bd20107787",
       "board": "main",
       "name": "Excel / WPS 公式交互速查台",
       "intro": "职场高频表格公式工具，精选 28 条全版本兼容公式与填空式生成器，输入列号一键生成 VLOOKUP / SUMIFS / 身份证解析公式并复制，单文件离线可用免费开源",
@@ -77,7 +115,7 @@
       "status": "live",
       "date": "2026-12-30",
       "url": "https://dandelion-promise520.github.io/excel-formula-cheatsheet/",
-      "author": "Zhou",
+      "author": "Liu",
       "authorLinks": [
         {
           "label": "Github",
@@ -3512,6 +3550,25 @@
       "url": "https://cosmic-memoir-zh65.here.now/?via=indie",
       "author": "图序工坊",
       "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e30344d40ea4",
+      "board": "main",
+      "name": "天气预报复盘 Forecast Check",
+      "intro": "导入气温预报和实测记录，按城市和提前天数比较误差，看预报通常偏热还是偏冷",
+      "introMarkdown": "导入气温预报和实测记录，按城市和提前天数比较误差，看预报通常偏热还是偏冷 - [开源说明](https://github.com/shengtenghou4-star/forecast-check)",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://shengtenghou4-star.github.io/forecast-check/",
+      "author": "Shengteng Hou",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shengtenghou4-star"
+        }
+      ],
       "likes": 0,
       "comments": 0
     },
@@ -25922,6 +25979,44 @@
     }
   ],
   "game": [
+    {
+      "slug": "01a137ceede0",
+      "board": "game",
+      "name": "三国：攻城略地 Three Kingdoms: Conquest Rush",
+      "intro": "浏览器里玩的三国抢城小游戏，在 Playgama 上玩，国内可以打开；从自己的城拖到别人的城就出兵，一笔划过几座城还能合兵，一局两到四分钟；枪骑弓互相克制，可以生擒敌将收入麾下，15 场战役从黄巾军打到赤壁，另有自由征战和今日之战；免费、含广告、无需注册，请用电脑浏览器打开，游戏内有中文（Playgama 页面为英文）；武将头像由 AI 生成，代码和文字由 AI 辅助编写",
+      "introMarkdown": "浏览器里玩的三国抢城小游戏，在 Playgama 上玩，国内可以打开；从自己的城拖到别人的城就出兵，一笔划过几座城还能合兵，一局两到四分钟；枪骑弓互相克制，可以生擒敌将收入麾下，15 场战役从黄巾军打到赤壁，另有自由征战和今日之战；免费、含广告、无需注册，请用电脑浏览器打开，游戏内有中文（Playgama 页面为英文）；武将头像由 AI 生成，代码和文字由 AI 辅助编写",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://icodewoodsgames.github.io/go/sanguo-conquest-rush-playgama.html?ref=1c7",
+      "author": "iCodeWoods",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/iCodeWoodsGames"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9ded0262f20e",
+      "board": "game",
+      "name": "回声森林 Echo Grove",
+      "intro": "给零基础中文用户的英语发音网页小游戏，听单词、选中间的音，学会分清 sheep 和 ship，再把走丢的小羊带回家；单音和例词是真人录音，听完可以录下自己的声音和示范对比，录音不上传；第一章六个单元音完整免费，无需注册、没有广告，手机电脑都能玩，后面的章节还没开放；插画、配乐和部分角色问候由 AI 生成，代码和文字由 AI 辅助编写",
+      "introMarkdown": "给零基础中文用户的英语发音网页小游戏，听单词、选中间的音，学会分清 sheep 和 ship，再把走丢的小羊带回家；单音和例词是真人录音，听完可以录下自己的声音和示范对比，录音不上传；第一章六个单元音完整免费，无需注册、没有广告，手机电脑都能玩，后面的章节还没开放；插画、配乐和部分角色问候由 AI 生成，代码和文字由 AI 辅助编写",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://icodewoodsgames.github.io/echo-grove/?ref=1c7",
+      "author": "iCodeWoods",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/iCodeWoodsGames"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "070846e227f7",
       "board": "game",
