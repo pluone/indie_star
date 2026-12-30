@@ -1,16 +1,49 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-30T18:41:49.565Z",
-    "statsSyncedAt": "2026-12-30T18:41:49.565Z",
-    "upstreamSha": "9da8bda548c9796cd786d602dc4af82ac0f40726",
+    "contentSyncedAt": "2026-12-30T20:16:22.494Z",
+    "statsSyncedAt": "2026-12-30T20:16:22.494Z",
+    "upstreamSha": "3011c23ceebda9e997f1af6978d5773aa39d105e",
     "counts": {
-      "main": 1396,
+      "main": 1389,
       "game": 280,
       "programmer": 643,
-      "total": 2319
+      "total": 2312
     }
   },
   "main": [
+    {
+      "slug": "50598a0a40d9",
+      "board": "main",
+      "name": "逐框",
+      "intro": "图片标注检查器，填入一到两个矩形框的坐标，就能看到哪一边越界多少像素、两个框重叠多少，并复制检查结果。网页版免费免注册，无需上传图片。批量检查和导出清单的离线版为 29 元",
+      "introMarkdown": "图片标注检查器，填入一到两个矩形框的坐标，就能看到哪一边越界多少像素、两个框重叠多少，并复制检查结果。网页版免费免注册，无需上传图片。批量检查和导出清单的离线版为 29 元",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://threadline-demo.deed.page/box-lab/",
+      "author": "白线头",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3193f3fcfae3",
+      "board": "main",
+      "name": "星轨封面",
+      "intro": "粘贴一段介绍，切换横版分享图、项目封面和竖版海报，免费保存无水印 PNG。无需登录，文字留在本机。另可沿用文案试做官网，导出无署名山景网页的电脑离线版一次性 US$5.49",
+      "introMarkdown": "粘贴一段介绍，切换横版分享图、项目封面和竖版海报，免费保存无水印 PNG。无需登录，文字留在本机。另可沿用文案试做官网，导出无署名山景网页的电脑离线版一次性 US$5.49 - [更多介绍](https://yiyangzai.cn/studio/)",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://yiyangzai.cn/studio/cover/?from=indie",
+      "author": "亦殃在",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/969246694"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "199e6b417e61",
       "board": "main",
@@ -25935,172 +25968,6 @@
           "url": "https://github.com/tumingguang-svg"
         }
       ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "61410b0630c7",
-      "board": "main",
-      "name": "少装一点",
-      "intro": "AI 插件目录，按具体任务整理 MCP 工具、Skills 与编辑器插件，逐项给出中文用途说明、接入方式和原项目链接，已收录 124 个项目，提供中英等多语言界面",
-      "introMarkdown": "AI 插件目录，按具体任务整理 MCP 工具、Skills 与编辑器插件，逐项给出中文用途说明、接入方式和原项目链接，已收录 124 个项目，提供中英等多语言界面",
-      "status": "live",
-      "date": "2026-10-18",
-      "url": "https://lessaitools.com/",
-      "author": "makexyf-max",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/makexyf-max"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7c551f549527",
-      "board": "main",
-      "name": "Weather Trip",
-      "intro": "按未来天气筛选旅行目的地的工具站，支持按温度、降雨、湿度等条件查找全球城市，通过天气地图比较城市预报，提供中英文界面",
-      "introMarkdown": "按未来天气筛选旅行目的地的工具站，支持按温度、降雨、湿度等条件查找全球城市，通过天气地图比较城市预报，提供中英文界面 - [GitHub 仓库](https://github.com/xiaomingio/weather-trip)",
-      "status": "live",
-      "date": "2026-10-18",
-      "url": "https://weather-trip.aicake.io",
-      "author": "小明",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xiaomingio"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8e3c1ab8edf3",
-      "board": "main",
-      "name": "夸夸跨境",
-      "intro": "面向中国 Ozon 跨境卖家的免费定价计算器（免登录，按类目佣金、rFBS/FBP 物流资费、汇率与目标利润反推建议售价）与中文实操教程；可选多店体检工作台 — Web 应用",
-      "introMarkdown": "面向中国 Ozon 跨境卖家的免费定价计算器（免登录，按类目佣金、rFBS/FBP 物流资费、汇率与目标利润反推建议售价）与中文实操教程；可选多店体检工作台 — Web 应用",
-      "status": "live",
-      "date": "2026-10-18",
-      "url": "https://kuakuakua.com/tools/pricing-calculator/",
-      "author": "ikeisthere",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ikeisthere"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4752eefdba20",
-      "board": "main",
-      "name": "LayerGrab",
-      "intro": "AI 图片转图层工具，把一张图拆成可编辑的命名图层并补全被遮挡的背景，可导出 PNG/PSD，也能只提取你指名的一个元素；有 Figma 插件和 Chrome 扩展，网页英文界面，每个账号可免费试用一次",
-      "introMarkdown": "AI 图片转图层工具，把一张图拆成可编辑的命名图层并补全被遮挡的背景，可导出 PNG/PSD，也能只提取你指名的一个元素；有 Figma 插件和 Chrome 扩展，网页英文界面，每个账号可免费试用一次 - [更多介绍](https://github.com/layergrab/layergrab-plugins)",
-      "status": "live",
-      "date": "2026-10-18",
-      "url": "https://layergrab.com",
-      "author": "stimQQ",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/stimQQ"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "fba80f59deb1",
-      "board": "main",
-      "name": "SortLines",
-      "intro": "文本行处理工具，粘贴文本即可按字母、数字、自然顺序或长度排序行，并支持删除重复行、对比列表、随机打乱、反转与清理关键词列表，浏览器本地处理不上传，免费无需注册",
-      "introMarkdown": "文本行处理工具，粘贴文本即可按字母、数字、自然顺序或长度排序行，并支持删除重复行、对比列表、随机打乱、反转与清理关键词列表，浏览器本地处理不上传，免费无需注册",
-      "status": "live",
-      "date": "2026-10-18",
-      "url": "https://sortlines.com",
-      "author": "dyordo",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/dyordo"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "30c475d60a0b",
-      "board": "main",
-      "name": "BeadPattern",
-      "intro": "拼豆图案与像素画生成工具（免费），照片转 Perler/Hama/Artkal 官方色卡图案并算珠子数，纯前端零上传保护隐私，支持图纸导出与专注拼豆模式",
-      "introMarkdown": "拼豆图案与像素画生成工具（免费），照片转 Perler/Hama/Artkal 官方色卡图案并算珠子数，纯前端零上传保护隐私，支持图纸导出与专注拼豆模式",
-      "status": "live",
-      "date": "2026-10-18",
-      "url": "https://beadpattern.art/",
-      "author": "Peacoke",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Peacoke"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e1c0bcd02316",
-      "board": "main",
-      "name": "Children's Chore",
-      "intro": "面向 4–14 岁孩子家庭的家务打卡与积分奖励工具（免费），家长安排任务、孩子打卡、家长一键确认得积分换家庭自定奖励，支持重复任务、照片证明、假期暂停与共用平板模式，孩子用 PIN/二维码登录，可打印家务表免注册使用",
-      "introMarkdown": "面向 4–14 岁孩子家庭的家务打卡与积分奖励工具（免费），家长安排任务、孩子打卡、家长一键确认得积分换家庭自定奖励，支持重复任务、照片证明、假期暂停与共用平板模式，孩子用 PIN/二维码登录，可打印家务表免注册使用",
-      "status": "live",
-      "date": "2026-10-18",
-      "url": "https://childrenschoreapp.com/",
-      "author": "Linky",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Linky-AIinlink"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "032cc55cbf1a",
-      "board": "main",
-      "name": "zippic",
-      "intro": "图片压缩与格式转换工具，支持 JPG/PNG/WebP/AVIF/GIF/JXL 批量处理、共 19 个图片工具，浏览器本地运行不上传，免费无需注册",
-      "introMarkdown": "图片压缩与格式转换工具，支持 JPG/PNG/WebP/AVIF/GIF/JXL 批量处理、共 19 个图片工具，浏览器本地运行不上传，免费无需注册",
-      "status": "live",
-      "date": "2026-10-18",
-      "url": "https://zippic.app",
-      "author": "KELEN",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/imkelen"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9abc7000b3a2",
-      "board": "main",
-      "name": "EOR 雇主服务成本计算器",
-      "intro": "输入员工薪资和雇佣国家，实时对比 Deel、Remote、Playroll 三大 EOR 平台月度总成本（含雇主社保税估算），中文界面，免费无需注册",
-      "introMarkdown": "输入员工薪资和雇佣国家，实时对比 Deel、Remote、Playroll 三大 EOR 平台月度总成本（含雇主社保税估算），中文界面，免费无需注册",
-      "status": "live",
-      "date": "2026-10-18",
-      "url": "https://chinaabroadguide.com/eor-cost-calculator/",
-      "author": "Owen Zhang",
-      "authorLinks": [],
       "likes": 0,
       "comments": 0
     }
