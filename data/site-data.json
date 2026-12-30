@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-30T20:16:22.494Z",
-    "statsSyncedAt": "2026-12-30T20:16:22.494Z",
-    "upstreamSha": "3011c23ceebda9e997f1af6978d5773aa39d105e",
+    "contentSyncedAt": "2026-12-30T22:11:50.622Z",
+    "statsSyncedAt": "2026-12-30T22:11:50.622Z",
+    "upstreamSha": "3d82a6feafd5b31d3d629ba1c33cd2d6f7ec66cd",
     "counts": {
-      "main": 1389,
+      "main": 1390,
       "game": 280,
       "programmer": 643,
-      "total": 2312
+      "total": 2313
     }
   },
   "main": [
+    {
+      "slug": "5120af47214c",
+      "board": "main",
+      "name": "Agent Utopia",
+      "intro": "用网页整理你和 AI 助手做过的项目，回看文件版本、修改原因和下一步要确认的事",
+      "introMarkdown": "用网页整理你和 AI 助手做过的项目，回看文件版本、修改原因和下一步要确认的事",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://agent-utopia.com/",
+      "author": "Fredrick Chen 和 Agent Utopia 团队",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/FredrickUnderwood"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "50598a0a40d9",
       "board": "main",
