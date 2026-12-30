@@ -1,16 +1,73 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-30T01:45:39.324Z",
-    "statsSyncedAt": "2026-12-30T01:45:39.324Z",
-    "upstreamSha": "ae3fa39ef96e0a9d8916c6ebc3658a7dc18bbe76",
+    "contentSyncedAt": "2026-12-30T02:06:49.314Z",
+    "statsSyncedAt": "2026-12-30T02:06:49.314Z",
+    "upstreamSha": "ec25833b19c284fd5f463b84ac4986989431fb13",
     "counts": {
-      "main": 1395,
+      "main": 1398,
       "game": 274,
-      "programmer": 633,
-      "total": 2302
+      "programmer": 634,
+      "total": 2306
     }
   },
   "main": [
+    {
+      "slug": "807a97c96ba2",
+      "board": "main",
+      "name": "Amazon EU/UK VAT Invoice Auditor",
+      "intro": "Chrome 浏览器本地亚马逊欧英 VAT 税票审计与德国 E-Rechnung XML 核对插件，100% 本地运行不上传数据，一键导出审计底稿与发票 ZIP（v1.1.4）",
+      "introMarkdown": "Chrome 浏览器本地亚马逊欧英 VAT 税票审计与德国 E-Rechnung XML 核对插件，100% 本地运行不上传数据，一键导出审计底稿与发票 ZIP（v1.1.4） - [Chrome 商店](https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg?utm_source=github&utm_medium=directory&utm_campaign=1c7_chinese_indie_20261229)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://amazon-vat.metamirror.club/?utm_source=github&utm_medium=directory&utm_campaign=1c7_chinese_indie_20261229",
+      "author": "MetaMirror Tools",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ldc861117"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "479e346379c0",
+      "board": "main",
+      "name": "Coupang 韩国财税对账插件",
+      "intro": "Chrome 浏览器本地 Coupang 采购凭证与分离配送 VAT 4 表对账插件，支持 2027-01-01 韩国一般课税/HomeTax 核对，零上传服务器（v1.3.2）",
+      "introMarkdown": "Chrome 浏览器本地 Coupang 采购凭证与分离配送 VAT 4 表对账插件，支持 2027-01-01 韩国一般课税/HomeTax 核对，零上传服务器（v1.3.2） - [Chrome 商店](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb?utm_source=github&utm_medium=directory&utm_campaign=1c7_chinese_indie_20261229)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://coupang.metamirror.club/?utm_source=github&utm_medium=directory&utm_campaign=1c7_chinese_indie_20261229",
+      "author": "MetaMirror Tools",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ldc861117"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a47623cb3fa6",
+      "board": "main",
+      "name": "CloseTG Channels（中文 Telegram 频道搜索）",
+      "intro": "免登录网页搜索 9.8 万中文 Telegram 频道与正文，收录 16 个主题页、/llms.txt、.md/.json 接口与零鉴权远程 MCP 端点（POST /mcp）",
+      "introMarkdown": "免登录网页搜索 9.8 万中文 Telegram 频道与正文，收录 16 个主题页、`/llms.txt`、`.md/.json` 接口与零鉴权远程 MCP 端点（`POST /mcp`） - [更多介绍](https://github.com/ardour11121231/awesome-telegram-channels)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://channels.closetg.cc",
+      "author": "ardour11121231",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ardour11121231"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "20458914c056",
       "board": "main",
@@ -31176,6 +31233,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "c64549d69789",
+      "board": "programmer",
+      "name": "AskPull",
+      "intro": "AI 回答数据接口和 MCP，把问题发到豆包、DeepSeek、元宝、千问、Kimi、文心、ChatGPT 等平台的网页和 App，返回用户看到的回答、引用来源和搜索词，还能统计品牌被提到的比例；报价免费，按有效回答付费，每条 $0.0016 起，采集失败不收费",
+      "introMarkdown": "AI 回答数据接口和 MCP，把问题发到豆包、DeepSeek、元宝、千问、Kimi、文心、ChatGPT 等平台的网页和 App，返回用户看到的回答、引用来源和搜索词，还能统计品牌被提到的比例；报价免费，按有效回答付费，每条 $0.0016 起，采集失败不收费 - [更多介绍](https://github.com/askpull/askpull)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://askpull.app/",
+      "author": "AskPull",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/askpull"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "70d09446e5f3",
       "board": "programmer",
