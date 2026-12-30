@@ -1,16 +1,158 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-30T04:16:56.410Z",
-    "statsSyncedAt": "2026-12-30T04:16:56.410Z",
-    "upstreamSha": "8a3bd0eafcf1100b4eee80dc3401246aad336c1f",
+    "contentSyncedAt": "2026-12-30T04:21:53.841Z",
+    "statsSyncedAt": "2026-12-30T04:21:53.841Z",
+    "upstreamSha": "fc4ae1053ad8d0b7fafd6d08c3669ca0bea7d300",
     "counts": {
-      "main": 1378,
+      "main": 1385,
       "game": 277,
-      "programmer": 640,
-      "total": 2295
+      "programmer": 642,
+      "total": 2304
     }
   },
   "main": [
+    {
+      "slug": "0f483571302c",
+      "board": "main",
+      "name": "2027 跨年专属名字烟花",
+      "intro": "跨年烟花与互动情书生成器，输入对方名字在夜空粒子绽放，自带 2027 倒计时、Web Audio 合成音效、逃跑表白按钮与 1080×1440 纪念海报 PNG 导出，单文件纯前端免费开源无需注册",
+      "introMarkdown": "跨年烟花与互动情书生成器，输入对方名字在夜空粒子绽放，自带 2027 倒计时、Web Audio 合成音效、逃跑表白按钮与 1080×1440 纪念海报 PNG 导出，单文件纯前端免费开源无需注册 - [更多介绍](https://github.com/dandelion-promise520/2027-new-year-fireworks)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://dandelion-promise520.github.io/2027-new-year-fireworks/",
+      "author": "Zhou",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/dandelion-promise520"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d986be614cf7",
+      "board": "main",
+      "name": "2026 年度关键词海报生成器",
+      "intro": "岁末年度总结海报工具，内置报纸头版号外、35mm 电影胶片、朱红日历撕页、2027 登机牌 4 套 Canvas 模板，支持本地传图与 3:4 / 9:16 高清 PNG 导出，照片零上传免费开源",
+      "introMarkdown": "岁末年度总结海报工具，内置报纸头版号外、35mm 电影胶片、朱红日历撕页、2027 登机牌 4 套 Canvas 模板，支持本地传图与 3:4 / 9:16 高清 PNG 导出，照片零上传免费开源 - [更多介绍](https://github.com/dandelion-promise520/2026-annual-wrap-card)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://dandelion-promise520.github.io/2026-annual-wrap-card/",
+      "author": "Zhou",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/dandelion-promise520"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "dbd6607afe54",
+      "board": "main",
+      "name": "2027 年会抽奖大屏网页版",
+      "intro": "免安装离线大屏抽奖工具，支持 Excel/WPS 名单粘贴自动去重、加密随机公示、现场弃奖补抽、3 套舞台主题与一键导出含公司 Logo 和名单的定制离线单文件 HTML，免费开源无广告",
+      "introMarkdown": "免安装离线大屏抽奖工具，支持 Excel/WPS 名单粘贴自动去重、加密随机公示、现场弃奖补抽、3 套舞台主题与一键导出含公司 Logo 和名单的定制离线单文件 HTML，免费开源无广告 - [更多介绍](https://github.com/dandelion-promise520/2027-annual-lottery-web)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://dandelion-promise520.github.io/2027-annual-lottery-web/",
+      "author": "Zhou",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/dandelion-promise520"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "36a3695c38e3",
+      "board": "main",
+      "name": "Excel / WPS 公式交互速查台",
+      "intro": "职场高频表格公式工具，精选 28 条全版本兼容公式与填空式生成器，输入列号一键生成 VLOOKUP / SUMIFS / 身份证解析公式并复制，单文件离线可用免费开源",
+      "introMarkdown": "职场高频表格公式工具，精选 28 条全版本兼容公式与填空式生成器，输入列号一键生成 VLOOKUP / SUMIFS / 身份证解析公式并复制，单文件离线可用免费开源 - [更多介绍](https://github.com/dandelion-promise520/excel-formula-cheatsheet)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://dandelion-promise520.github.io/excel-formula-cheatsheet/",
+      "author": "Zhou",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/dandelion-promise520"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c049d4775d4b",
+      "board": "main",
+      "name": "注序",
+      "intro": "Word 脚注与尾注核对工具，单稿可在本机免费初查，内置示例展示改稿后「同前注」指向的变化，双稿离线版 ¥9.90 买断",
+      "introMarkdown": "Word 脚注与尾注核对工具，单稿可在本机免费初查，内置示例展示改稿后「同前注」指向的变化，双稿离线版 ¥9.90 买断",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://zhuxu-notecheck.stormyazure32.chatgpt.site/",
+      "author": "注序",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "0e1f7f17737b",
+      "board": "main",
+      "name": "ChatStoryStudio",
+      "intro": "微信风格聊天记录视频与对话长图制作工具，支持手动编排、剧本批量导入和主题一键起手，内置微信风格等 20+ 种聊天界面与 210+ 种 6 语言情感配音（含 30+ 简体中文），纯浏览器本地渲染不上传素材，免费无次数限制导出 MP4、透明背景 WebM 及 2–8 张自动切分长图",
+      "introMarkdown": "微信风格聊天记录视频与对话长图制作工具，支持手动编排、剧本批量导入和主题一键起手，内置微信风格等 20+ 种聊天界面与 210+ 种 6 语言情感配音（含 30+ 简体中文），纯浏览器本地渲染不上传素材，免费无次数限制导出 MP4、透明背景 WebM 及 2–8 张自动切分长图 - [使用指南](https://yukapero.com/zh-CN/chatstorystudio/use-cases)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://yukapero.com/zh-CN/chatstorystudio",
+      "author": "yukapero",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/yukapero-com"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "32855583b03c",
+      "board": "main",
+      "name": "ReaderMarkdown",
+      "intro": "Chrome Markdown 阅读与编辑工具，支持将文档、图片、Mermaid 图表和公式导出成单个离线 HTML 文件，也可导出 PDF，收件人无需安装插件即可阅读 HTML",
+      "introMarkdown": "Chrome Markdown 阅读与编辑工具，支持将文档、图片、Mermaid 图表和公式导出成单个离线 HTML 文件，也可导出 PDF，收件人无需安装插件即可阅读 HTML - [更多介绍](https://readermarkdown.pages.dev/guide/export)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://readermarkdown.pages.dev/",
+      "author": "zollero",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zollero"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "072661c02e09",
+      "board": "main",
+      "name": "数字标签连续编号",
+      "intro": "数字标签排号网页，从 0099 自动排到 0100 时保留开头的 0，免费排两批，每批最多 20 个号码，可免费下载 A4 标签 PDF",
+      "introMarkdown": "数字标签排号网页，从 0099 自动排到 0100 时保留开头的 0，免费排两批，每批最多 20 个号码，可免费下载 A4 标签 PDF",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "58eb8eb4eb6c",
       "board": "main",
@@ -4978,8 +5120,8 @@
       "slug": "4ced11f5ffd4",
       "board": "main",
       "name": "搜盘岛考勤表",
-      "intro": "搜盘岛考勤表提供 2027 年全年 Excel 模板，按月打印、上下午分开记录。文件从夸克网盘免费领取，保存可能需登录，分享者可能获得推广收益",
-      "introMarkdown": "搜盘岛考勤表提供 2027 年全年 Excel 模板，按月打印、上下午分开记录。文件从夸克网盘免费领取，保存可能需登录，分享者可能获得推广收益",
+      "intro": "2027 年全年 Excel 考勤表，按月打印，上午、下午分开记录。通过夸克网盘领取，保存时可能需要登录",
+      "introMarkdown": "2027 年全年 Excel 考勤表，按月打印，上午、下午分开记录。通过夸克网盘领取，保存时可能需要登录",
       "status": "live",
       "date": "2026-12-25",
       "url": "https://soupandao.top/r/attendance-2027",
@@ -5729,25 +5871,6 @@
         {
           "label": "GitHub",
           "url": "https://github.com/haoxiaolong1102"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b20fe834a739",
-      "board": "main",
-      "name": "HIFER 霍兰德职业兴趣工作表",
-      "intro": "输入六项兴趣分数生成三字代码，对照两个职业的日常任务，制定一份试做计划。无需注册，可在本地导出文本或保存为 PDF",
-      "introMarkdown": "输入六项兴趣分数生成三字代码，对照两个职业的日常任务，制定一份试做计划。无需注册，可在本地导出文本或保存为 PDF",
-      "status": "live",
-      "date": "2026-12-24",
-      "url": "https://fermatmind.hifer.ai/career/interest-worksheet/",
-      "author": "HiferAI",
-      "authorLinks": [
-        {
-          "label": "GitHub",
-          "url": "https://github.com/HiferAI"
         }
       ],
       "likes": 0,
@@ -30924,6 +31047,44 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "dfc8babe191f",
+      "board": "programmer",
+      "name": "PocketSSH",
+      "intro": "在 Mac 和安卓手机上按项目管理 SSH、数据库、操作笔记和动态验证码，用自己的 S3、R2 或 OneDrive 免费加密同步，存储费用另计",
+      "introMarkdown": "在 Mac 和安卓手机上按项目管理 SSH、数据库、操作笔记和动态验证码，用自己的 S3、R2 或 OneDrive 免费加密同步，存储费用另计",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://pocketssh.github.io/",
+      "author": "firzen",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/firzen"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2c350dc81e14",
+      "board": "programmer",
+      "name": "StoneSVN",
+      "intro": "同一文件里混着修复和未完成的改动时，可先搁置选中的代码行，提交修复后再恢复，免费开源，支持 macOS、Windows 和 Linux",
+      "introMarkdown": "同一文件里混着修复和未完成的改动时，可先搁置选中的代码行，提交修复后再恢复，免费开源，支持 macOS、Windows 和 Linux",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://stonesvn.github.io/",
+      "author": "firzen",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/firzen"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "dd07a7f2ac30",
       "board": "programmer",
