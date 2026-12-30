@@ -1,16 +1,196 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-30T02:11:30.143Z",
-    "statsSyncedAt": "2026-12-30T02:11:30.143Z",
-    "upstreamSha": "dc4b5032bd63a86f30b7bbbab9e8fdc9c3393bc1",
+    "contentSyncedAt": "2026-12-30T04:16:56.410Z",
+    "statsSyncedAt": "2026-12-30T04:16:56.410Z",
+    "upstreamSha": "8a3bd0eafcf1100b4eee80dc3401246aad336c1f",
     "counts": {
-      "main": 1368,
+      "main": 1378,
       "game": 277,
-      "programmer": 635,
-      "total": 2280
+      "programmer": 640,
+      "total": 2295
     }
   },
   "main": [
+    {
+      "slug": "58eb8eb4eb6c",
+      "board": "main",
+      "name": "映湾投屏 CastBay",
+      "intro": "免费开源 AirPlay/DLNA/MiPlay 接收端，把安卓电视变投屏大屏",
+      "introMarkdown": "免费开源 AirPlay/DLNA/MiPlay 接收端，把安卓电视变投屏大屏",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://castbay.app",
+      "author": "Weenas",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/weenas"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d6fb4aff3403",
+      "board": "main",
+      "name": "派宝 PaibaoWork",
+      "intro": "外贸制造与 B2B 企业独立站 AI 增长与搜索可见度优化平台，内置 33 项免费外贸实用诊断工具，打开即用",
+      "introMarkdown": "外贸制造与 B2B 企业独立站 AI 增长与搜索可见度优化平台，内置 33 项免费外贸实用诊断工具，打开即用",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://www.paibaowork.com",
+      "author": "沐言 AI",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/muyanaicode"
+        },
+        {
+          "label": "作品集",
+          "url": "https://muyanaicode.github.io/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "838e2a3e6fc1",
+      "board": "main",
+      "name": "博越导航 VibeNavi",
+      "intro": "零依赖同心圆分类互联网工具导航站，收录 12 大类 356 个实用网站，开源免费打开即用",
+      "introMarkdown": "零依赖同心圆分类互联网工具导航站，收录 12 大类 356 个实用网站，开源免费打开即用 - [源码](https://github.com/muyanaicode/vibenavi)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://boyue.ai",
+      "author": "沐言 AI",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/muyanaicode"
+        },
+        {
+          "label": "作品集",
+          "url": "https://muyanaicode.github.io/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "266ea7388e04",
+      "board": "main",
+      "name": "2026 内贸企业出海可行性自测表",
+      "intro": "面向内贸企业负责人的 30 题出海转型自测工具，10 分钟输出转型评估报告，免费无需注册",
+      "introMarkdown": "面向内贸企业负责人的 30 题出海转型自测工具，10 分钟输出转型评估报告，免费无需注册 - [源码](https://github.com/iPythoning/2026-Overseas-Feasibility-Assessment)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://2026-overseas-feasibility-assessmen.vercel.app",
+      "author": "沐言 AI",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/muyanaicode"
+        },
+        {
+          "label": "作品集",
+          "url": "https://muyanaicode.github.io/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e51741ef7a76",
+      "board": "main",
+      "name": "Domain Monitor Client",
+      "intro": "纯浏览器端域名与 SSL 证书过期监控工具，直连 RDAP 与 crt.sh，零后端免注册开源免费",
+      "introMarkdown": "纯浏览器端域名与 SSL 证书过期监控工具，直连 RDAP 与 crt.sh，零后端免注册开源免费 - [源码](https://github.com/iPythoning/domain-monitor-client)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://ipythoning.github.io/domain-monitor-client/",
+      "author": "沐言 AI",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/muyanaicode"
+        },
+        {
+          "label": "作品集",
+          "url": "https://muyanaicode.github.io/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b7f51055f04e",
+      "board": "main",
+      "name": "WeSlack",
+      "intro": "面向微信工作群的本地优先只读检索与 AI 桌面效率助手（Tauri 2.0 + Rust，macOS 开源客户端，数据不离本机）",
+      "introMarkdown": "面向微信工作群的本地优先只读检索与 AI 桌面效率助手（Tauri 2.0 + Rust，macOS 开源客户端，数据不离本机）",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://github.com/muyanaicode/WeSlack",
+      "author": "沐言 AI",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/muyanaicode"
+        },
+        {
+          "label": "作品集",
+          "url": "https://muyanaicode.github.io/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "203e9be2783a",
+      "board": "main",
+      "name": "派宝云课堂",
+      "intro": "外贸企业独立站建设与 AI 获客实战在线学习平台",
+      "introMarkdown": "外贸企业独立站建设与 AI 获客实战在线学习平台",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://xn--pbt132b.com/course/",
+      "author": "沐言 AI",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/muyanaicode"
+        },
+        {
+          "label": "作品集",
+          "url": "https://muyanaicode.github.io/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8933421d4bd3",
+      "board": "main",
+      "name": "GoGlobal Infra",
+      "intro": "跨境出海基础设施实践指南与内容导航，免费公开查阅",
+      "introMarkdown": "跨境出海基础设施实践指南与内容导航，免费公开查阅 - [源码](https://github.com/iPythoning/goglobal-infra)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://ipythoning.github.io/goglobal-infra/",
+      "author": "沐言 AI",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/muyanaicode"
+        },
+        {
+          "label": "作品集",
+          "url": "https://muyanaicode.github.io/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "facde1bed5e6",
       "board": "main",
@@ -1725,6 +1905,44 @@
       "status": "live",
       "date": "2026-12-28",
       "url": "https://tools.structlab.cn/",
+      "author": "StructLab",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wc360020144"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a77799918e3f",
+      "board": "main",
+      "name": "AI Interior Studio 在线室内设计编辑器",
+      "intro": "平面图/DXF 转 3D 户型，2D/3D 协同编辑家具材质灯光，导出效果图、平面图与立面图，浏览器打开即用",
+      "introMarkdown": "平面图/DXF 转 3D 户型，2D/3D 协同编辑家具材质灯光，导出效果图、平面图与立面图，浏览器打开即用",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://design.structlab.cn/",
+      "author": "StructLab",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/wc360020144"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "80dada26a8ec",
+      "board": "main",
+      "name": "StructLab 技术工作室",
+      "intro": "数字孪生大屏、3D 编辑器与本地效率工具的工作室官网，含在线室内设计编辑器与 StructKit 工具箱",
+      "introMarkdown": "数字孪生大屏、3D 编辑器与本地效率工具的工作室官网，含在线室内设计编辑器与 StructKit 工具箱",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://structlab.cn/",
       "author": "StructLab",
       "authorLinks": [
         {
@@ -30706,6 +30924,101 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "dd07a7f2ac30",
+      "board": "programmer",
+      "name": "PostPilot",
+      "intro": "开源（Apache-2.0）18 平台社媒内容发布浏览器扩展与 24/7 定时排期引擎，支持国内 7 + 海外 11 平台，内置 55 个 MCP 工具、CLI、A2A 与 Skill 四入口",
+      "introMarkdown": "开源（Apache-2.0）18 平台社媒内容发布浏览器扩展与 24/7 定时排期引擎，支持国内 7 + 海外 11 平台，内置 55 个 MCP 工具、CLI、A2A 与 Skill 四入口",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://github.com/muyanaicode/postpilot",
+      "author": "沐言 AI",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/muyanaicode"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b6245cc78467",
+      "board": "programmer",
+      "name": "OPC Vault",
+      "intro": "本地优先、端到端加密的一人公司/小微企业主体与账套金库（Go + Vue 3 + PWA，支持开源自托管）",
+      "introMarkdown": "本地优先、端到端加密的一人公司/小微企业主体与账套金库（Go + Vue 3 + PWA，支持开源自托管）",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://github.com/muyanaicode/opc-vault",
+      "author": "沐言 AI",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/muyanaicode"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4c9e6a48624c",
+      "board": "programmer",
+      "name": "Paibao AI Operator",
+      "intro": "开源 WordPress 外贸 B2B GEO 内容与 Article/FAQPage JSON-LD 结构化数据生成插件",
+      "introMarkdown": "开源 WordPress 外贸 B2B GEO 内容与 Article/FAQPage JSON-LD 结构化数据生成插件",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://github.com/iPythoning/paibao-ai-operator",
+      "author": "沐言 AI",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/muyanaicode"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d1b7334af849",
+      "board": "programmer",
+      "name": "SSL 证书完全指南",
+      "intro": "中文 SSL 证书免费部署 6 条路线、故障排查与续期监控手册，附 AI 智能体提示词",
+      "introMarkdown": "中文 SSL 证书免费部署 6 条路线、故障排查与续期监控手册，附 AI 智能体提示词 - [源码](https://github.com/iPythoning/ssl-guide-zh)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://www.paibaowork.com/ssl/",
+      "author": "沐言 AI",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/muyanaicode"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "861058a66775",
+      "board": "programmer",
+      "name": "VibeDevOps Skill",
+      "intro": "面向 Vibe Coder 的生产级 DevOps 智能体技能（变更解释契约、密钥基线、CI 门禁与回滚预案）",
+      "introMarkdown": "面向 Vibe Coder 的生产级 DevOps 智能体技能（变更解释契约、密钥基线、CI 门禁与回滚预案）",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://github.com/iPythoning/VibeDevOps-skill",
+      "author": "沐言 AI",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/muyanaicode"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "b442b7afd074",
       "board": "programmer",
