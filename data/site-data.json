@@ -1,16 +1,106 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-30T11:46:35.769Z",
-    "statsSyncedAt": "2026-12-30T11:46:35.769Z",
-    "upstreamSha": "aafef2aec5f2361ff2a28c1d02bc457b9fc03d74",
+    "contentSyncedAt": "2026-12-30T14:01:53.583Z",
+    "statsSyncedAt": "2026-12-30T14:01:53.583Z",
+    "upstreamSha": "4aead426f8493f097f5ec568650ceea3b7643870",
     "counts": {
-      "main": 1395,
+      "main": 1388,
       "game": 280,
       "programmer": 642,
-      "total": 2317
+      "total": 2310
     }
   },
   "main": [
+    {
+      "slug": "3c254c119b58",
+      "board": "main",
+      "name": "发现有样",
+      "intro": "AI 个人形象顾问，告诉小样想保留的发长和每天能花的打理时间，用自己的照片试发型、妆容和穿搭，选中喜欢的版本再微调。首次注册可免费体验",
+      "introMarkdown": "AI 个人形象顾问，告诉小样想保留的发长和每天能花的打理时间，用自己的照片试发型、妆容和穿搭，选中喜欢的版本再微调。首次注册可免费体验",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://style.aidiscover.cn/",
+      "author": "my1977",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/my1977"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "0ce862b025c3",
+      "board": "main",
+      "name": "CraftLeaf 免费浏览器小工具",
+      "intro": "证件照、双语发票和卡牌打印排版三个网页工具，打开就用、不用注册，照片和内容只在浏览器本地处理、不上传：证件照支持美国 2×2 寸、申根 35×45、中国护照 33×48 等规格，单人 4×6 寸冲印版免费无水印；发票 / 报价单 / 收据可导出中英双语 PDF；扑克牌、单词卡、名片按真实尺寸排进 A4 / Letter，带共线裁切线。基础功能免费，Pro 一次买断（证件照 $3.99，发票和卡牌各 $9）",
+      "introMarkdown": "证件照、双语发票和卡牌打印排版三个网页工具，打开就用、不用注册，照片和内容只在浏览器本地处理、不上传：证件照支持美国 2×2 寸、申根 35×45、中国护照 33×48 等规格，单人 4×6 寸冲印版免费无水印；发票 / 报价单 / 收据可导出中英双语 PDF；扑克牌、单词卡、名片按真实尺寸排进 A4 / Letter，带共线裁切线。基础功能免费，Pro 一次买断（证件照 $3.99，发票和卡牌各 $9） - [证件照](https://963239327.github.io/craftleaf-studio/tools/id-photo/?ref=1c7) - [发票](https://963239327.github.io/craftleaf-studio/tools/invoice/?lang=zh&ref=1c7) - [卡牌排版](https://963239327.github.io/craftleaf-studio/cardsheet/?ref=1c7)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://963239327.github.io/craftleaf-studio/?ref=1c7",
+      "author": "CraftLeaf & Stardust Studio",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/963239327"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "44f5aa15c9a2",
+      "board": "main",
+      "name": "电商订单自查台",
+      "intro": "免费离线网页工具，用采购单号区分通知重发和疑似重复采购，核对 SKU、数量和运单回传。下载 ZIP 解压后用浏览器打开 order-audit.html，内置 6 个虚构样例，适用一单、一个 SKU、一个包裹。工具和说明有 AI 辅助，说明页含可选的 399 元人工诊断广告",
+      "introMarkdown": "免费离线网页工具，用采购单号区分通知重发和疑似重复采购，核对 SKU、数量和运单回传。下载 ZIP 解压后用浏览器打开 order-audit.html，内置 6 个虚构样例，适用一单、一个 SKU、一个包裹。工具和说明有 AI 辅助，说明页含可选的 399 元人工诊断广告",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://gist.github.com/Cedar15243/58b600680f357c84262612df0118ba97",
+      "author": "DODO Code 团队",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "643be3c6eb08",
+      "board": "main",
+      "name": "SkyVox",
+      "intro": "开源 AI 桌面智能体，说一句话就能看屏幕、点按钮、打字操控电脑；不用 ChatGPT 账号，支持 19 家国产大模型（智谱/DeepSeek/Kimi/通义等）和本地模型",
+      "introMarkdown": "开源 AI 桌面智能体，说一句话就能看屏幕、点按钮、打字操控电脑；不用 ChatGPT 账号，支持 19 家国产大模型（智谱/DeepSeek/Kimi/通义等）和本地模型",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://github.com/crx1314/skyvox",
+      "author": "crx1314",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/crx1314"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "63224fa1727f",
+      "board": "main",
+      "name": "ZYZHeartbeat",
+      "intro": "Windows任务栏网速、内存、显卡、功耗与帧率监控工具（非AI工具）",
+      "introMarkdown": "Windows任务栏网速、内存、显卡、功耗与帧率监控工具（非AI工具）",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://github.com/youzhi1701/ZYZHeartbeat",
+      "author": "youzhi1701",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/youzhi1701"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "e0bfa55da080",
       "board": "main",
@@ -25855,238 +25945,6 @@
       "url": "https://chinaabroadguide.com/eor-cost-calculator/",
       "author": "Owen Zhang",
       "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "50f776eeaee8",
-      "board": "main",
-      "name": "Textus",
-      "intro": "所见即所得的 Markdown 编辑器，支持公式、表格和 Mermaid，可选 AI 写作助手逐句给出修改建议，支持 DeepSeek 等 20 多家模型和 Ollama 本地模型；免费开源，无需账号，支持 macOS、Windows、Linux",
-      "introMarkdown": "所见即所得的 Markdown 编辑器，支持公式、表格和 Mermaid，可选 AI 写作助手逐句给出修改建议，支持 DeepSeek 等 20 多家模型和 Ollama 本地模型；免费开源，无需账号，支持 macOS、Windows、Linux - [下载](https://github.com/CatVinci-Studio/Textus/releases/latest)",
-      "status": "live",
-      "date": "2026-10-17",
-      "url": "https://textus.catvinci.com",
-      "author": "ChengAoShen",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ChengAoShen"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c9b29d0d3ea2",
-      "board": "main",
-      "name": "Calculator365",
-      "intro": "多语言在线计算器网站（中英日等 6 种语言），提供 20 多个计算工具，覆盖数学、金融、时间和健身等领域，iOS 支持桌面小组件、输入法、语音播报等功能",
-      "introMarkdown": "多语言在线计算器网站（中英日等 6 种语言），提供 20 多个计算工具，覆盖数学、金融、时间和健身等领域，iOS 支持桌面小组件、输入法、语音播报等功能 - [下载地址](https://apps.apple.com/cn/app/id6448260851)",
-      "status": "live",
-      "date": "2026-10-17",
-      "url": "https://www.calculator-365.com/zh-Hans",
-      "author": "nbbmw",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/nbbmw"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "083bec2f0953",
-      "board": "main",
-      "name": "IP for AI",
-      "intro": "AI 网络环境检测网页，打开即测当前 IPv4 / IPv6 出口的地区、ASN 与代理 / VPN / Tor 信号，并检测 ChatGPT、Claude、Gemini 等服务公开资源的连通性、识别各 AI 厂商实际看到的出口；各维度分开列出、不给单一「纯净度」分数，另提供服务器命令行只读检测",
-      "introMarkdown": "AI 网络环境检测网页，打开即测当前 IPv4 / IPv6 出口的地区、ASN 与代理 / VPN / Tor 信号，并检测 ChatGPT、Claude、Gemini 等服务公开资源的连通性、识别各 AI 厂商实际看到的出口；各维度分开列出、不给单一「纯净度」分数，另提供服务器命令行只读检测",
-      "status": "live",
-      "date": "2026-10-17",
-      "url": "https://ipforai.cc/",
-      "author": "xjokerabab",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xjokerabab"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "cdf64482da98",
-      "board": "main",
-      "name": "AI Todo",
-      "intro": "自然语言任务管理，说一句话就改成结构化任务操作，diff 预览、确认后才执行；支持多层嵌套子任务，任务列表可升级为共享项目空间（@成员 + 甘特图）；另提供 JSON 输出的 CLI 供 AI agent 调用，在线版 https://ai-todo.stringzhao.life，开源（MIT）",
-      "introMarkdown": "自然语言任务管理，说一句话就改成结构化任务操作，diff 预览、确认后才执行；支持多层嵌套子任务，任务列表可升级为共享项目空间（@成员 + 甘特图）；另提供 JSON 输出的 CLI 供 AI agent 调用，在线版 https://ai-todo.stringzhao.life，开源（MIT）",
-      "status": "live",
-      "date": "2026-10-17",
-      "url": "https://github.com/strzhao/ai-todo",
-      "author": "strzhao",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/strzhao"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d05e14309792",
-      "board": "main",
-      "name": "拾光 Relight",
-      "intro": "本地 AI 照片库，视觉模型在本机给照片打中文美学标签、写一段描述、打质量分，每天选出「每日精选」起标题配短文，macOS 菜单栏 App 自动设成壁纸；推理默认在本机完成，照片和标签不出电脑，开源（MIT）",
-      "introMarkdown": "本地 AI 照片库，视觉模型在本机给照片打中文美学标签、写一段描述、打质量分，每天选出「每日精选」起标题配短文，macOS 菜单栏 App 自动设成壁纸；推理默认在本机完成，照片和标签不出电脑，开源（MIT）",
-      "status": "live",
-      "date": "2026-10-17",
-      "url": "https://github.com/strzhao/relight",
-      "author": "strzhao",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/strzhao"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "624274593ff0",
-      "board": "main",
-      "name": "Blob0",
-      "intro": "macOS 上的 Cloudflare R2 / S3 对象存储客户端，像管理本地文件夹一样上传、下载、整理、预览和分享文件，文件存放在自己的存储账户；支持 Obsidian / Typora 粘贴图片自动上传，内置 CLI 与 Agent Skill；完整功能免费试用 30 天，之后 $16.90 一次性买断，无订阅",
-      "introMarkdown": "macOS 上的 Cloudflare R2 / S3 对象存储客户端，像管理本地文件夹一样上传、下载、整理、预览和分享文件，文件存放在自己的存储账户；支持 Obsidian / Typora 粘贴图片自动上传，内置 CLI 与 Agent Skill；完整功能免费试用 30 天，之后 $16.90 一次性买断，无订阅",
-      "status": "live",
-      "date": "2026-10-17",
-      "url": "https://blob0.com",
-      "author": "Justin3go",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Justin3go"
-        },
-        {
-          "label": "博客",
-          "url": "https://justin3go.com"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "66ced52c6203",
-      "board": "main",
-      "name": "拉普拉斯的迷你世界",
-      "intro": "3D 科学科普网站，100 多个能转动、能拆开的交互模型（四季、潮汐、黑洞、蒸汽机、神经网络……），每页写明模型简化了什么，中英双语，免费无广告，内容 CC BY-NC 4.0",
-      "introMarkdown": "3D 科学科普网站，100 多个能转动、能拆开的交互模型（四季、潮汐、黑洞、蒸汽机、神经网络……），每页写明模型简化了什么，中英双语，免费无广告，内容 CC BY-NC 4.0",
-      "status": "live",
-      "date": "2026-10-17",
-      "url": "https://world.lapla.si/zh/",
-      "author": "Keith",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Keith-CY"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d52721a4b5a7",
-      "board": "main",
-      "name": "言の葉",
-      "intro": "JLPT 日语学习网站，9,040 个单词、828 条语法、802 个阅读短句，按 N5–N1 筛选，从五十音学起，可标记进度；入门和 N5 免费，N4 以上订阅",
-      "introMarkdown": "JLPT 日语学习网站，9,040 个单词、828 条语法、802 个阅读短句，按 N5–N1 筛选，从五十音学起，可标记进度；入门和 N5 免费，N4 以上订阅",
-      "status": "live",
-      "date": "2026-10-17",
-      "url": "https://japaneseskills.com/",
-      "author": "Keith",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Keith-CY"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "83502d7a8294",
-      "board": "main",
-      "name": "MeshMend",
-      "intro": "STL 网格检查与修复工具（英文界面），去掉重复面和零面积面、统一法线朝向、可补小的平面破洞，支持 3MF 转 STL，修复前后对比，文件在浏览器本地处理不上传，免费",
-      "introMarkdown": "STL 网格检查与修复工具（英文界面），去掉重复面和零面积面、统一法线朝向、可补小的平面破洞，支持 3MF 转 STL，修复前后对比，文件在浏览器本地处理不上传，免费",
-      "status": "live",
-      "date": "2026-10-17",
-      "url": "https://mesh-mend.pages.dev/",
-      "author": "Keith",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Keith-CY"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3b22d3da093a",
-      "board": "main",
-      "name": "VibeCV",
-      "intro": "聊天写简历的网页工具，讲讲你的经历，AI 整理成规范简历，可导出一页 PDF 或 Word，一句话生成英文版，第一份免费",
-      "introMarkdown": "聊天写简历的网页工具，讲讲你的经历，AI 整理成规范简历，可导出一页 PDF 或 Word，一句话生成英文版，第一份免费",
-      "status": "live",
-      "date": "2026-10-17",
-      "url": "https://vibecv.com",
-      "author": "Rory",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Coiggahou2002"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e284ab69456d",
-      "board": "main",
-      "name": "Fuse Bead Patterns",
-      "intro": "拼豆图纸制作工具，将自己的图片转换为 Perler／Hama／Artkal S 配色网格，支持逐格编辑、材料统计、PNG／PDF 导出及工程保存；当前免费，无需注册，图片在浏览器内处理",
-      "introMarkdown": "拼豆图纸制作工具，将自己的图片转换为 Perler／Hama／Artkal S 配色网格，支持逐格编辑、材料统计、PNG／PDF 导出及工程保存；当前免费，无需注册，图片在浏览器内处理",
-      "status": "live",
-      "date": "2026-10-17",
-      "url": "https://fusebeadpatterns.art/",
-      "author": "BogerHou",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/BogerHou"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0041bd2cb5f4",
-      "board": "main",
-      "name": "LayoutKeeper",
-      "intro": "Mac 外接屏窗口布局恢复工具，拔掉显示器再插回，窗口自动回到原来的位置和桌面（Space），家里公司换着接不同的显示器也行；还能用键盘亮度键直接调外接屏亮度，免费开源",
-      "introMarkdown": "Mac 外接屏窗口布局恢复工具，拔掉显示器再插回，窗口自动回到原来的位置和桌面（Space），家里公司换着接不同的显示器也行；还能用键盘亮度键直接调外接屏亮度，免费开源 - [下载](https://github.com/tumingke0/LayoutKeeper/releases/latest)",
-      "status": "live",
-      "date": "2026-10-17",
-      "url": "https://github.com/tumingke0/LayoutKeeper",
-      "author": "tumingke0",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/tumingke0"
-        }
-      ],
       "likes": 0,
       "comments": 0
     }
