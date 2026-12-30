@@ -1,16 +1,73 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-30T14:01:53.583Z",
-    "statsSyncedAt": "2026-12-30T14:01:53.583Z",
-    "upstreamSha": "4aead426f8493f097f5ec568650ceea3b7643870",
+    "contentSyncedAt": "2026-12-30T16:11:24.953Z",
+    "statsSyncedAt": "2026-12-30T16:11:24.953Z",
+    "upstreamSha": "07f39b5b8431c4a288f775c2f1de814dcee84a30",
     "counts": {
-      "main": 1388,
+      "main": 1391,
       "game": 280,
       "programmer": 642,
-      "total": 2310
+      "total": 2313
     }
   },
   "main": [
+    {
+      "slug": "aebdbca8011e",
+      "board": "main",
+      "name": "入轨专注 RuGui Focus",
+      "intro": "iPhone 学习计时器，把 25 分钟倒计时放进流动的黑洞里，横放手机就变成桌钟，网页可免费试用，无广告，App 仅在中国大陆以外地区上架",
+      "introMarkdown": "iPhone 学习计时器，把 25 分钟倒计时放进流动的黑洞里，横放手机就变成桌钟，网页可免费试用，无广告，App 仅在中国大陆以外地区上架",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://tancheng33.github.io/gargantua-focus/",
+      "author": "tancheng33",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tancheng33"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "279c9bcf6ff6",
+      "board": "main",
+      "name": "CleanPrint",
+      "intro": "把 DeepSeek、ChatGPT、Claude、Gemini 对话存成干净 PDF 的浏览器扩展，长代码自动换行不被截断，去掉侧栏和深色底、打印省墨，也能净化普通网页文章。内容在浏览器本地处理不上传，单个对话免费导出、不限次数；Firefox 版还可免费导出 Word，Pro（多篇合并成册、排版主题）$5.99 一次买断",
+      "introMarkdown": "把 DeepSeek、ChatGPT、Claude、Gemini 对话存成干净 PDF 的浏览器扩展，长代码自动换行不被截断，去掉侧栏和深色底、打印省墨，也能净化普通网页文章。内容在浏览器本地处理不上传，单个对话免费导出、不限次数；Firefox 版还可免费导出 Word，Pro（多篇合并成册、排版主题）$5.99 一次买断 - [Edge 版](https://microsoftedge.microsoft.com/addons/detail/niahhcohdbfbndndfabaffkojngfldag) - [开源代码](https://github.com/963239327/cleanprint-ai-chat-to-pdf)",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://addons.mozilla.org/zh-CN/firefox/addon/cleanprint-ai-chat-to-pdf/?utm_source=1c7&utm_medium=referral&utm_campaign=cleanprint",
+      "author": "CraftLeaf & Stardust Studio",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/963239327"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "42ba95a9548d",
+      "board": "main",
+      "name": "LiveSwapAI",
+      "intro": "云端实时 AI 换脸工具，适合不露脸直播与视频通话。浏览器可免装预览换脸；桌面端提供虚拟摄像头（LiveSwapAI Camera），直连 OBS、Discord、Zoom、Teams、Google Meet等。注册送 60 秒免费试用",
+      "introMarkdown": "云端实时 AI 换脸工具，适合不露脸直播与视频通话。浏览器可免装预览换脸；桌面端提供虚拟摄像头（LiveSwapAI Camera），直连 OBS、Discord、Zoom、Teams、Google Meet等。注册送 60 秒免费试用",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://liveswapai.com/",
+      "author": "jimmy0256",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/jimmy0256"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "3c254c119b58",
       "board": "main",
@@ -342,6 +399,25 @@
       "status": "live",
       "date": "2026-12-30",
       "url": "https://readermarkdown.pages.dev/",
+      "author": "zollero",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zollero"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "0b80d4ae5323",
+      "board": "main",
+      "name": "TabPico",
+      "intro": "免费 Chrome 标签页管理扩展，可按访问顺序切回刚看的标签，从桌面聊天或邮件打开的链接能先在小窗预览，再移回主窗口",
+      "introMarkdown": "免费 Chrome 标签页管理扩展，可按访问顺序切回刚看的标签，从桌面聊天或邮件打开的链接能先在小窗预览，再移回主窗口 - [更多介绍](https://tabpico.pages.dev/zh/how-to/switch-to-last-tab)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://tabpico.pages.dev/zh/",
       "author": "zollero",
       "authorLinks": [
         {
@@ -1004,25 +1080,6 @@
         {
           "label": "GitHub",
           "url": "https://github.com/Nuff5a1d"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0b80d4ae5323",
-      "board": "main",
-      "name": "TabPico",
-      "intro": "免费 Chrome 标签页管理扩展，可按访问顺序切回刚看的标签，从桌面聊天或邮件打开的链接能先在小窗预览，再移回主窗口",
-      "introMarkdown": "免费 Chrome 标签页管理扩展，可按访问顺序切回刚看的标签，从桌面聊天或邮件打开的链接能先在小窗预览，再移回主窗口 - [更多介绍](https://tabpico.pages.dev/zh/how-to/switch-to-last-tab)",
-      "status": "live",
-      "date": "2026-12-30",
-      "url": "https://tabpico.pages.dev/zh/",
-      "author": "zollero",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zollero"
         }
       ],
       "likes": 0,
