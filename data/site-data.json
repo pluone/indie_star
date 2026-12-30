@@ -1,16 +1,35 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-30T10:06:37.993Z",
-    "statsSyncedAt": "2026-12-30T10:06:37.993Z",
-    "upstreamSha": "433c655b8549037d46c60ffbacd6be05495d399d",
+    "contentSyncedAt": "2026-12-30T11:46:35.769Z",
+    "statsSyncedAt": "2026-12-30T11:46:35.769Z",
+    "upstreamSha": "aafef2aec5f2361ff2a28c1d02bc457b9fc03d74",
     "counts": {
-      "main": 1394,
+      "main": 1395,
       "game": 280,
       "programmer": 642,
-      "total": 2316
+      "total": 2317
     }
   },
   "main": [
+    {
+      "slug": "e0bfa55da080",
+      "board": "main",
+      "name": "BranchPaper",
+      "intro": "把课程笔记、读书摘录和本地配图整理成带目录书签的 PDF，下载前可逐页预览 A4 或 Letter，单份免费、无需注册",
+      "introMarkdown": "把课程笔记、读书摘录和本地配图整理成带目录书签的 PDF，下载前可逐页预览 A4 或 Letter，单份免费、无需注册 - [更多介绍](https://github.com/h975434105-design/markdown-pdf-templates/tree/main/tile-cache)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://branchpaper.com/",
+      "author": "h975434105-design",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/h975434105-design"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "36c92aff311f",
       "board": "main",
