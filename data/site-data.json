@@ -1,16 +1,96 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-30T16:11:24.953Z",
-    "statsSyncedAt": "2026-12-30T16:11:24.953Z",
-    "upstreamSha": "07f39b5b8431c4a288f775c2f1de814dcee84a30",
+    "contentSyncedAt": "2026-12-30T18:21:52.947Z",
+    "statsSyncedAt": "2026-12-30T18:21:52.947Z",
+    "upstreamSha": "effde9fe53f95e93db7b67646edad0fd90ca70cf",
     "counts": {
-      "main": 1391,
+      "main": 1395,
       "game": 280,
-      "programmer": 642,
-      "total": 2313
+      "programmer": 643,
+      "total": 2318
     }
   },
   "main": [
+    {
+      "slug": "be425570a468",
+      "board": "main",
+      "name": "Audio to MIDI",
+      "intro": "在线扒谱工具，把哼唱、钢琴录音或歌曲转成 MIDI，可对照原声改音符，也能将人声和乐器分轨导出。单轨转换免费，免注册",
+      "introMarkdown": "在线扒谱工具，把哼唱、钢琴录音或歌曲转成 MIDI，可对照原声改音符，也能将人声和乐器分轨导出。单轨转换免费，免注册",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://audiotomidi.online/zh",
+      "author": "SenYu",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mmclouds"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d1be489d0289",
+      "board": "main",
+      "name": "见事 RemindScreen",
+      "intro": "iPhone 和 Android 锁屏待办应用，把购物清单、日程或倒数日排到自己的照片上，亮屏就能看，网页可免登录试排",
+      "introMarkdown": "iPhone 和 Android 锁屏待办应用，把购物清单、日程或倒数日排到自己的照片上，亮屏就能看，网页可免登录试排 - [在线演示](https://remindscreen.com/demo)",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://remindscreen.com/",
+      "author": "见事团队",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/pythonlei"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "090a52a54596",
+      "board": "main",
+      "name": "Luthier",
+      "intro": "外语原著阅读器，点一下生词就能在书页旁看到释义，标记的掌握程度在每本书里都通用，自带离线英语词典，免费开源，支持 Mac、iPad 和 iPhone（iPhone 和 iPad 版需自行签名安装）",
+      "introMarkdown": "外语原著阅读器，点一下生词就能在书页旁看到释义，标记的掌握程度在每本书里都通用，自带离线英语词典，免费开源，支持 Mac、iPad 和 iPhone（iPhone 和 iPad 版需自行签名安装） - [更多介绍](https://github.com/Xiao-La/Luthier)",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://joyslog.top/luthier/",
+      "author": "Joyslog",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/Xiao-La"
+        },
+        {
+          "label": "博客",
+          "url": "https://joyslog.top"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9bb5fb275cfb",
+      "board": "main",
+      "name": "MoPDF",
+      "intro": "Windows 开源 PDF 阅读器，基于 SumatraPDF 二次开发，支持跨页截图、连续批注和多页合并打印，提供免安装便携版",
+      "introMarkdown": "Windows 开源 PDF 阅读器，基于 SumatraPDF 二次开发，支持跨页截图、连续批注和多页合并打印，提供免安装便携版 - [更多介绍](https://mofan6.github.io/MoPDF/)",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://github.com/mofan6/MoPDF",
+      "author": "mofan6",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mofan6"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "aebdbca8011e",
       "board": "main",
@@ -31184,6 +31264,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "7891be2385ab",
+      "board": "programmer",
+      "name": "Film2Doc",
+      "intro": "开源 AI 拉片工具，把电影和剧集转成带时间码的 Markdown 文档，可离线搜画面、台词和声音，载入原片就能跳到对应镜头回看、取帧",
+      "introMarkdown": "开源 AI 拉片工具，把电影和剧集转成带时间码的 Markdown 文档，可离线搜画面、台词和声音，载入原片就能跳到对应镜头回看、取帧 - [在线体验](https://ipwnxx.github.io/Film2Doc/archive.html)",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://github.com/iPwnXX/Film2Doc",
+      "author": "iPwnXX",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/iPwnXX"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "dfc8babe191f",
       "board": "programmer",
