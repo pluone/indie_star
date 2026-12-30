@@ -1,16 +1,49 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-30T07:51:48.349Z",
-    "statsSyncedAt": "2026-12-30T07:51:48.349Z",
-    "upstreamSha": "daaf08e7f28c47c8938aabcdeeaaad4538fe3351",
+    "contentSyncedAt": "2026-12-30T10:06:37.993Z",
+    "statsSyncedAt": "2026-12-30T10:06:37.993Z",
+    "upstreamSha": "433c655b8549037d46c60ffbacd6be05495d399d",
     "counts": {
-      "main": 1390,
-      "game": 279,
+      "main": 1394,
+      "game": 280,
       "programmer": 642,
-      "total": 2311
+      "total": 2316
     }
   },
   "main": [
+    {
+      "slug": "36c92aff311f",
+      "board": "main",
+      "name": "APEXER 免费电商图视本地预检工具箱",
+      "intro": "电商商品图与短视频上架前质检工具箱，内置白底 RGB 255 占比检查、7 平台安全裁切预览、1–10 图批量纯白补边 ZIP、超长详情图避字切图、透明 PNG 黑白底查毛边、XMP/ICC/EXIF 只读诊断与 9:16 短视频安全区预览等 7 款功能，纯浏览器本地运行零上传免登录",
+      "introMarkdown": "电商商品图与短视频上架前质检工具箱，内置白底 RGB 255 占比检查、7 平台安全裁切预览、1–10 图批量纯白补边 ZIP、超长详情图避字切图、透明 PNG 黑白底查毛边、XMP/ICC/EXIF 只读诊断与 9:16 短视频安全区预览等 7 款功能，纯浏览器本地运行零上传免登录 - [更多介绍](https://github.com/ApexerAI/ecommerce-image-video-preflight-checklist)",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://apexerai.com/free-tools",
+      "author": "APEXER 团队",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/ApexerAI"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3a915edd6317",
+      "board": "main",
+      "name": "采购比价试算台",
+      "intro": "填两份报价看拆单运费上限，按出餐份数比较两家整箱到货总价，或调运费看三家供货的 7 种组合。网页免费免登录，报价在本地计算，另有 19.90 元 Excel 表和 29.90 元餐饮离线版可选",
+      "introMarkdown": "填两份报价看拆单运费上限，按出餐份数比较两家整箱到货总价，或调运费看三家供货的 7 种组合。网页免费免登录，报价在本地计算，另有 19.90 元 Excel 表和 29.90 元餐饮离线版可选",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://caigou-bijia.sunxiaochuan777.chatgpt.site/",
+      "author": "MyThebs",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "b507f97b9fa2",
       "board": "main",
@@ -207,6 +240,34 @@
           "url": "https://github.com/zollero"
         }
       ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ea8f4e016417",
+      "board": "main",
+      "name": "双联送货单试印",
+      "intro": "双联送货单免费下固定3页A4试印PDF，0008至0010，顾客和店家各手写同号1联，离线版改店名和首号2.90元，未上架仅询价",
+      "introMarkdown": "双联送货单免费下固定3页A4试印PDF，0008至0010，顾客和店家各手写同号1联，离线版改店名和首号2.90元，未上架仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/#slips",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e92cd54b3118",
+      "board": "main",
+      "name": "年会双联券试抽",
+      "intro": "年会抽奖网页可免费试抽8个示例号，不重复，可看同号双联签到券，完整离线版支持1至500人，报价12元，未上架仅询价",
+      "introMarkdown": "年会抽奖网页可免费试抽8个示例号，不重复，可看同号双联签到券，完整离线版支持1至500人，报价12元，未上架仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/#tickets",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
       "likes": 0,
       "comments": 0
     },
@@ -26012,6 +26073,20 @@
     }
   ],
   "game": [
+    {
+      "slug": "2be4bbc9319d",
+      "board": "game",
+      "name": "游戏英语 GameEnglish",
+      "intro": "英语场景练习网站。首页可免登录练四句，手机点词、电脑打字，逐句获得反馈。登录后可探索完整课程，部分课程与功能需会员",
+      "introMarkdown": "英语场景练习网站。首页可免登录练四句，手机点词、电脑打字，逐句获得反馈。登录后可探索完整课程，部分课程与功能需会员",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://gameenglish.cn/",
+      "author": "1234-i",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "01a137ceede0",
       "board": "game",
