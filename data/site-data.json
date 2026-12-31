@@ -1,16 +1,72 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-31T15:36:37.012Z",
-    "statsSyncedAt": "2026-12-31T15:36:37.012Z",
-    "upstreamSha": "017979c969ba35b26058280b0a7adfcbdfc55516",
+    "contentSyncedAt": "2026-12-31T15:46:32.251Z",
+    "statsSyncedAt": "2026-12-31T15:46:32.251Z",
+    "upstreamSha": "d8481a541ae313148e967751efaca34caadea8d9",
     "counts": {
-      "main": 1402,
-      "game": 285,
+      "main": 1406,
+      "game": 287,
       "programmer": 651,
-      "total": 2338
+      "total": 2344
     }
   },
   "main": [
+    {
+      "slug": "29d2040d8738",
+      "board": "main",
+      "name": "年会照片快闪",
+      "intro": "年会开场视频制作工具，填公司名、选 4 到 20 张照片，在电脑浏览器里自动出一条 23 秒或 29 秒的 1080P 快闪，照片不上传。可以免费试做，成片带水印；去水印版 9.90 元，还没开卖（AI 辅助开发）",
+      "introMarkdown": "年会开场视频制作工具，填公司名、选 4 到 20 张照片，在电脑浏览器里自动出一条 23 秒或 29 秒的 1080P 快闪，照片不上传。可以免费试做，成片带水印；去水印版 9.90 元，还没开卖（AI 辅助开发）",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://nianhui.surge.sh",
+      "author": "小满研究所",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "72cedcf1f28f",
+      "board": "main",
+      "name": "照片转拼豆图纸",
+      "intro": "拼豆图纸生成器，把宠物或人像照片转成带 MARD 色号的图纸，附镜像图和每种颜色要几颗豆，免费、免注册，照片只在浏览器里处理（AI 辅助开发）",
+      "introMarkdown": "拼豆图纸生成器，把宠物或人像照片转成带 MARD 色号的图纸，附镜像图和每种颜色要几颗豆，免费、免注册，照片只在浏览器里处理（AI 辅助开发）",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://xiaoman-bead.surge.sh",
+      "author": "小满研究所",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c0b8dc8cbe65",
+      "board": "main",
+      "name": "整机标题照妖镜",
+      "intro": "电脑整机商品标题核对工具，粘贴标题就标出处理器、显卡、内存、硬盘哪一样没说清，并写好可以直接发给客服的问句，免费、免注册，偶尔会认错，以卖家文字回复为准（AI 辅助开发）",
+      "introMarkdown": "电脑整机商品标题核对工具，粘贴标题就标出处理器、显卡、内存、硬盘哪一样没说清，并写好可以直接发给客服的问句，免费、免注册，偶尔会认错，以卖家文字回复为准（AI 辅助开发）",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://xiaoman-title.surge.sh",
+      "author": "小满研究所",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "502cfad5f880",
+      "board": "main",
+      "name": "朋友圈九宫格",
+      "intro": "拼图工具，放 3 张照片，出 9 张能连成一幅的图，免费、免注册（AI 辅助开发）",
+      "introMarkdown": "拼图工具，放 3 张照片，出 9 张能连成一幅的图，免费、免注册（AI 辅助开发）",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://xiaoman-nine.surge.sh",
+      "author": "小满研究所",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "1f8209a44bb7",
       "board": "main",
@@ -26088,6 +26144,34 @@
     }
   ],
   "game": [
+    {
+      "slug": "1e910767ea0e",
+      "board": "game",
+      "name": "十年后的亲戚",
+      "intro": "除夕饭桌答题小游戏，10 道题看你十年后会变成哪种长辈，8 种结果，约两分钟，能存成海报（AI 辅助开发）",
+      "introMarkdown": "除夕饭桌答题小游戏，10 道题看你十年后会变成哪种长辈，8 种结果，约两分钟，能存成海报（AI 辅助开发）",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://xiaoman-relative.surge.sh",
+      "author": "小满研究所",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "45a1ceaddaed",
+      "board": "game",
+      "name": "忙就别回来了",
+      "intro": "聊天式互动故事，妈妈发来三条消息，怎么回，后面就怎么走，12 种结局（AI 辅助开发）",
+      "introMarkdown": "聊天式互动故事，妈妈发来三条消息，怎么回，后面就怎么走，12 种结局（AI 辅助开发）",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://xiaoman-chat.surge.sh",
+      "author": "小满研究所",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "1120dd5c3a5c",
       "board": "game",
