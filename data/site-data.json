@@ -1,16 +1,144 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-31T07:56:28.769Z",
-    "statsSyncedAt": "2026-12-31T07:56:28.769Z",
-    "upstreamSha": "420b7f71f066428f716857290f2f2404207468e4",
+    "contentSyncedAt": "2026-12-31T10:16:30.834Z",
+    "statsSyncedAt": "2026-12-31T10:16:30.834Z",
+    "upstreamSha": "b477f72ba551316ae68b3b0ae0dde00751a63180",
     "counts": {
-      "main": 1391,
+      "main": 1402,
       "game": 285,
-      "programmer": 644,
-      "total": 2320
+      "programmer": 646,
+      "total": 2333
     }
   },
   "main": [
+    {
+      "slug": "b40affdd6469",
+      "board": "main",
+      "name": "五百羅漢",
+      "intro": "免費瀏覽器 3D 線上殿堂，收有 500 尊原創羅漢（500 張不重複的臉）與 8 座燈塔，免下載、免註冊打開網頁即可沿著長廊漫步參觀並尋找最像自己的一尊；電腦與手機皆支援鍵盤、滑鼠或觸控操作（需 WebGL 2）。若要購買羅漢卡才需帳號；殿中的燈是虛擬的，不代辦實體點燈",
+      "introMarkdown": "免費瀏覽器 3D 線上殿堂，收有 500 尊原創羅漢（500 張不重複的臉）與 8 座燈塔，免下載、免註冊打開網頁即可沿著長廊漫步參觀並尋找最像自己的一尊；電腦與手機皆支援鍵盤、滑鼠或觸控操作（需 WebGL 2）。若要購買羅漢卡才需帳號；殿中的燈是虛擬的，不代辦實體點燈",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://500arhats.com/zh-tw",
+      "author": "酷約科技（香港）有限公司",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a192f177c0e3",
+      "board": "main",
+      "name": "面试龙",
+      "intro": "面向求职者的 AI 实时面试助手，免登录可听题、练追问、逐题复盘，云端转录与 AI 回答目前仅限受邀内测",
+      "introMarkdown": "面向求职者的 AI 实时面试助手，免登录可听题、练追问、逐题复盘，云端转录与 AI 回答目前仅限受邀内测 - [更多介绍](https://mianshilong.com/about/)",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://mianshilong.com/",
+      "author": "SPACELUX",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/SPACELUX"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9487cc875313",
+      "board": "main",
+      "name": "KiwiPix",
+      "intro": "离线图片处理，全能 AI 修图工作台，支持 MCP 调用",
+      "introMarkdown": "离线图片处理，全能 AI 修图工作台，支持 MCP 调用",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://www.kiwipix.app/zh",
+      "author": "侯小猴",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/houxiaohou"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "937dd2113de1",
+      "board": "main",
+      "name": "KiwiDoc",
+      "intro": "PDF 编辑、压缩、格式转换与内容识别，100% 本地离线，支持 MCP 调用",
+      "introMarkdown": "PDF 编辑、压缩、格式转换与内容识别，100% 本地离线，支持 MCP 调用",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://www.kiwidoc.app/zh",
+      "author": "侯小猴",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/houxiaohou"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c8c80cf9ebea",
+      "board": "main",
+      "name": "字幕巡检",
+      "intro": "在浏览器本地检查 SRT 字幕序号、时间码、空字幕和重叠，导出问题清单；无需上传字幕文件",
+      "introMarkdown": "在浏览器本地检查 SRT 字幕序号、时间码、空字幕和重叠，导出问题清单；无需上传字幕文件",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://zimu-xunjian-xiaoz-20261229.blossomingmouse32.chatgpt.site/",
+      "author": "肖智雄",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/xiaozhixiong-lang"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a833e900f436",
+      "board": "main",
+      "name": "TallyDiff 订单对账",
+      "intro": "网店订单与收款核对工具，按单号合并分笔和退款，标出单边记录和金额差异。浏览器本地处理，CSV 每表 500 行免费，Excel 版 9 美元买断",
+      "introMarkdown": "网店订单与收款核对工具，按单号合并分笔和退款，标出单边记录和金额差异。浏览器本地处理，CSV 每表 500 行免费，Excel 版 9 美元买断 - [更多介绍](https://tallydiff-lite.stirringquince16.chatgpt.site/excel-zh?via=indiedev)",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://tallydiff-lite.stirringquince16.chatgpt.site/?lang=zh&via=indiedev",
+      "author": "whm8016",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/whm8016"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "73eef1ebc669",
+      "board": "main",
+      "name": "Week记",
+      "intro": "不用记得打开的备忘录，按 Win + D 回到 Windows 桌面就能看到本周安排，输入“连续三周每周五下午开组会”就能一次排好三次组会，免费、离线可用",
+      "introMarkdown": "不用记得打开的备忘录，按 Win + D 回到 Windows 桌面就能看到本周安排，输入“连续三周每周五下午开组会”就能一次排好三次组会，免费、离线可用 - [Windows 便携版](https://github.com/gy4jjtzd58-dot/weekji/releases/latest)",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://github.com/gy4jjtzd58-dot/weekji",
+      "author": "gy4jjtzd58-dot",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/gy4jjtzd58-dot"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "93272cf048dd",
       "board": "main",
@@ -27,6 +155,48 @@
           "url": "https://github.com/NEILXIANG"
         }
       ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9475145aa4f6",
+      "board": "main",
+      "name": "Excel 分表防错助手",
+      "intro": "给各部门发名单前，在电脑上对照总表核查串组、漏行和不该发出的列",
+      "introMarkdown": "给各部门发名单前，在电脑上对照总表核查串组、漏行和不该发出的列",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://zhuankuai.com/o/bread/u2JyoqXXC",
+      "author": "星光智",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9403ac1ea6f4",
+      "board": "main",
+      "name": "翻面词卡与错词复练",
+      "intro": "粘贴自己的词表，翻面自测，下一轮只练刚才没记住的词",
+      "introMarkdown": "粘贴自己的词表，翻面自测，下一轮只练刚才没记住的词",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://zhuankuai.com/o/bread/uk1dFGP21",
+      "author": "星光智",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a14ddadf56de",
+      "board": "main",
+      "name": "工程收支与回款表",
+      "intro": "给项目经办人用的离线工具，按工地分别算到期未收，再汇总，避免超收掩盖欠款",
+      "introMarkdown": "给项目经办人用的离线工具，按工地分别算到期未收，再汇总，避免超收掩盖欠款",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://zhuankuai.com/o/bread/u4YbM8kx",
+      "author": "星光智",
+      "authorLinks": [],
       "likes": 0,
       "comments": 0
     },
@@ -4042,6 +4212,29 @@
         {
           "label": "GitHub",
           "url": "https://github.com/kkm6744"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "aef4576a4a89",
+      "board": "main",
+      "name": "Setsmith",
+      "intro": "定性比较分析（fsQCA）软件，从校准、真值表一直做到论文里的组态表，打开网页就能用，也有 Mac、Windows、Linux 安装包",
+      "introMarkdown": "定性比较分析（fsQCA）软件，从校准、真值表一直做到论文里的组态表，打开网页就能用，也有 Mac、Windows、Linux 安装包",
+      "status": "live",
+      "date": "2026-12-27",
+      "url": "https://will21133.github.io/zh/setsmith/",
+      "author": "will21133",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/will21133"
+        },
+        {
+          "label": "网站",
+          "url": "https://will21133.github.io/zh/"
         }
       ],
       "likes": 0,
@@ -31216,6 +31409,48 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "a8636ebc14e6",
+      "board": "programmer",
+      "name": "RouteGuard",
+      "intro": "Mac 菜单栏分流工具，让指定域名的 HTTPS 请求走自备的 WireGuard 隧道，关掉一组就断开该组的代理连接，其他组可继续用，支持离线预演",
+      "introMarkdown": "Mac 菜单栏分流工具，让指定域名的 HTTPS 请求走自备的 WireGuard 隧道，关掉一组就断开该组的代理连接，其他组可继续用，支持离线预演 - [在线试用分流规则](https://anthony-pan.github.io/routeguard-macos/?lang=zh)",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://github.com/Anthony-Pan/routeguard-macos",
+      "author": "Anthony-Pan",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Anthony-Pan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "756ae987e46f",
+      "board": "programmer",
+      "name": "Slimsmith",
+      "intro": "清理 Claude Code 和 Codex 占用的硬盘，旧聊天瘦身后能一字不差地还原，还能找出多余的项目副本，支持 Mac 和 Windows",
+      "introMarkdown": "清理 Claude Code 和 Codex 占用的硬盘，旧聊天瘦身后能一字不差地还原，还能找出多余的项目副本，支持 Mac 和 Windows",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://github.com/will21133/slimsmith",
+      "author": "will21133",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/will21133"
+        },
+        {
+          "label": "网站",
+          "url": "https://will21133.github.io/zh/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "0e5bc300462c",
       "board": "programmer",
