@@ -1,16 +1,120 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-31T14:06:31.784Z",
-    "statsSyncedAt": "2026-12-31T14:06:31.784Z",
-    "upstreamSha": "37da729390026b8944b5d6effaa2ddee56612c40",
+    "contentSyncedAt": "2026-12-31T15:36:37.012Z",
+    "statsSyncedAt": "2026-12-31T15:36:37.012Z",
+    "upstreamSha": "017979c969ba35b26058280b0a7adfcbdfc55516",
     "counts": {
-      "main": 1397,
+      "main": 1402,
       "game": 285,
-      "programmer": 650,
-      "total": 2332
+      "programmer": 651,
+      "total": 2338
     }
   },
   "main": [
+    {
+      "slug": "1f8209a44bb7",
+      "board": "main",
+      "name": "排排章",
+      "intro": "输入痛包展示窗和徽章尺寸，比较三种排法，免费导出等大 A4 定位纸样",
+      "introMarkdown": "输入痛包展示窗和徽章尺寸，比较三种排法，免费导出等大 A4 定位纸样",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://pin-parade.able-civet-1129.chatgpt.site/?lang=zh",
+      "author": "hxy-0214",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hxy-0214"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6e71d8e17594",
+      "board": "main",
+      "name": "麦回",
+      "intro": "在虚构烘焙店里问可颂几点出炉，切换到店员接手回复，还能修改 40 条常见问答并当场试问。两款均由 AI 辅助开发",
+      "introMarkdown": "在虚构烘焙店里问可颂几点出炉，切换到店员接手回复，还能修改 40 条常见问答并当场试问。两款均由 AI 辅助开发",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://crumb-desk.able-civet-1129.chatgpt.site/",
+      "author": "hxy-0214",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/hxy-0214"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "681fb1955a21",
+      "board": "main",
+      "name": "FeedLatch 多仓盘点",
+      "intro": "门店用两份 CSV 按货号和仓库对账，找出总数相抵的盘盈盘亏，区分漏盘和实盘为零，免费在浏览器导出中文复核清单，英文商用套件另购",
+      "introMarkdown": "门店用两份 CSV 按货号和仓库对账，找出总数相抵的盘盈盘亏，区分漏盘和实盘为零，免费在浏览器导出中文复核清单，英文商用套件另购",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://feedlatch.pages.dev/zh?src=indiezh",
+      "author": "kinglongxxx",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/kinglongxxx"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5d96539b7bcb",
+      "board": "main",
+      "name": "Tonebook",
+      "intro": "给染发师用的 iPhone 和 iPad 配方册，按客户保存每碗用量和成品照片，回访时能单独缩放一碗配方，官网提供免费计算器和可打印配方卡（英文）",
+      "introMarkdown": "给染发师用的 iPhone 和 iPad 配方册，按客户保存每碗用量和成品照片，回访时能单独缩放一碗配方，官网提供免费计算器和可打印配方卡（英文）",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://tonebookhair.com/",
+      "author": "selfboot",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/selfboot"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "25cee866661b",
+      "board": "main",
+      "name": "KumoPoint",
+      "intro": "打开网页，让 AI 在一台真的电脑上替你做网页、写文档、整理文件；可以用云电脑（约 0.14 元一小时起），也可以接自己的 Mac 或 Linux，手机上能接着看",
+      "introMarkdown": "打开网页，让 AI 在一台真的电脑上替你做网页、写文档、整理文件；可以用云电脑（约 0.14 元一小时起），也可以接自己的 Mac 或 Linux，手机上能接着看",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://kumopoint.com",
+      "author": "KumoPoint",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6d908c2b4c7e",
+      "board": "main",
+      "name": "安心退休",
+      "intro": "填入已有积蓄、退休后的生活费和养老金，就能算出每月还要存多少钱，也能对比早几年或晚几年退休的差别",
+      "introMarkdown": "填入已有积蓄、退休后的生活费和养老金，就能算出每月还要存多少钱，也能对比早几年或晚几年退休的差别",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://retire.blynkai.app/zh/",
+      "author": "BlynkAI",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "55c048c7bea8",
       "board": "main",
@@ -1093,25 +1197,6 @@
       "comments": 0
     },
     {
-      "slug": "63224fa1727f",
-      "board": "main",
-      "name": "ZYZHeartbeat",
-      "intro": "Windows任务栏网速、内存、显卡、功耗与帧率监控工具（非AI工具）",
-      "introMarkdown": "Windows任务栏网速、内存、显卡、功耗与帧率监控工具（非AI工具）",
-      "status": "live",
-      "date": "2026-12-30",
-      "url": "https://github.com/youzhi1701/ZYZHeartbeat",
-      "author": "youzhi1701",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/youzhi1701"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
       "slug": "e0bfa55da080",
       "board": "main",
       "name": "BranchPaper",
@@ -1186,8 +1271,8 @@
       "slug": "b0dcf2c44b1c",
       "board": "main",
       "name": "图货报价单",
-      "intro": "带图报价单工具，按货号批量配图，缺哪张就补哪张，可导出带图 Excel 或打印成 PDF。网页免登录试用 5 款商品，电脑离线版每批最多 300 行，当前版本 39 元买断",
-      "introMarkdown": "带图报价单工具，按货号批量配图，缺哪张就补哪张，可导出带图 Excel 或打印成 PDF。网页免登录试用 5 款商品，电脑离线版每批最多 300 行，当前版本 39 元买断",
+      "intro": "带图报价单工具，按货号批量配图，缺哪张就补哪张，可导出带图 Excel 或打印成 PDF。网页可看带水印的报价单效果图，电脑离线版每批最多 300 行，当前版本 39 元买断",
+      "introMarkdown": "带图报价单工具，按货号批量配图，缺哪张就补哪张，可导出带图 Excel 或打印成 PDF。网页可看带水印的报价单效果图，电脑离线版每批最多 300 行，当前版本 39 元买断",
       "status": "live",
       "date": "2026-12-30",
       "url": "https://tuhuo-quote.triplebead16.chatgpt.site/",
@@ -31270,6 +31355,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "9e7c087e126f",
+      "board": "programmer",
+      "name": "Jarvis",
+      "intro": "跟随 Mac 版 Codex 会话的桌宠。鼠标移上去，可以请另一个 AI 检查最近的代码改动，或从多轮讨论中找出遗漏的前提，再把意见带回原会话。应用免费，需登录所选 CLI，首版支持 Apple 芯片、macOS 14 及以上",
+      "introMarkdown": "跟随 Mac 版 Codex 会话的桌宠。鼠标移上去，可以请另一个 AI 检查最近的代码改动，或从多轮讨论中找出遗漏的前提，再把意见带回原会话。应用免费，需登录所选 CLI，首版支持 Apple 芯片、macOS 14 及以上 - [源码（MITNC-1.0）](https://github.com/seeyouwzy-sketch/Jarvis) · [67 秒演示](https://github.com/seeyouwzy-sketch/Jarvis/releases/download/v0.1.0/Jarvis-Demo-zh-CN.mp4)",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://github.com/seeyouwzy-sketch/Jarvis/releases/tag/v0.1.0",
+      "author": "seeyouwzy-sketch",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/seeyouwzy-sketch"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "dbf2c01bda7c",
       "board": "programmer",
