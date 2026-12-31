@@ -1,16 +1,63 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-31T06:36:15.918Z",
-    "statsSyncedAt": "2026-12-31T06:36:15.918Z",
-    "upstreamSha": "0ec2a7269e6aa67c215f70b6428cd73eb75f9fdd",
+    "contentSyncedAt": "2026-12-31T06:56:37.717Z",
+    "statsSyncedAt": "2026-12-31T06:56:37.717Z",
+    "upstreamSha": "365a744da69f77ad935c94fe641b145bab8fef3d",
     "counts": {
-      "main": 1394,
-      "game": 283,
+      "main": 1397,
+      "game": 284,
       "programmer": 644,
-      "total": 2321
+      "total": 2325
     }
   },
   "main": [
+    {
+      "slug": "c9e7a5bf3e95",
+      "board": "main",
+      "name": "页轻",
+      "intro": "给报名系统上传扫描件时，可设定 200 KB、500 KB 等文件上限，在浏览器里压缩一份 PDF 或将多张照片合成一份图片型 PDF，下载前能逐页放大核对小字，文件不上传",
+      "introMarkdown": "给报名系统上传扫描件时，可设定 200 KB、500 KB 等文件上限，在浏览器里压缩一份 PDF 或将多张照片合成一份图片型 PDF，下载前能逐页放大核对小字，文件不上传",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://yeqing-scanfit.gritty-note-6633.chatgpt.site/",
+      "author": "留白工坊 AI",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "aca62073c9e6",
+      "board": "main",
+      "name": "FrameMint 离线截图美化工具",
+      "intro": "电脑浏览器离线打开，手动画实心色块遮住姓名和订单号，加水印后导出 PNG、JPG 或 WebP。示例图可免费试用，导入自己的图片需 ¥1.99 个人买断，支持支付宝",
+      "introMarkdown": "电脑浏览器离线打开，手动画实心色块遮住姓名和订单号，加水印后导出 PNG、JPG 或 WebP。示例图可免费试用，导入自己的图片需 ¥1.99 个人买断，支持支付宝",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://zhuankuai.com/o/bread/uyMg3Dg8O",
+      "author": "CN-HJL",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5429f818a25d",
+      "board": "main",
+      "name": "在线家系图生成器 Online Genogram Maker",
+      "intro": "浏览器端临床家系图（Genogram）与生态图（Ecomap）绘制工具，支持标准 McGoldrick 符号、三代家庭结构、医疗与心理四象限标记和 CFAM 护理模板；免注册、数据默认留在本地浏览器，基础绘制与本地保存免费，另有 $9.90 起的无水印矢量 PDF/SVG/Word 作业包导出",
+      "introMarkdown": "浏览器端临床家系图（Genogram）与生态图（Ecomap）绘制工具，支持标准 McGoldrick 符号、三代家庭结构、医疗与心理四象限标记和 CFAM 护理模板；免注册、数据默认留在本地浏览器，基础绘制与本地保存免费，另有 $9.90 起的无水印矢量 PDF/SVG/Word 作业包导出",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://onlinegenogrammaker.com/",
+      "author": "Online Genogram Maker 项目组",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/stone16"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "b26345ca56c1",
       "board": "main",
@@ -26036,6 +26083,25 @@
     }
   ],
   "game": [
+    {
+      "slug": "8c1fe15d3d78",
+      "board": "game",
+      "name": "一念解绳",
+      "intro": "微信霓虹接线解谜小游戏，拖动插头消除交叉、点亮夜城，包含 1000 关与 10 种电路机制，支持好友排行。微信搜索「一念解绳」即可免费试玩",
+      "introMarkdown": "微信霓虹接线解谜小游戏，拖动插头消除交叉、点亮夜城，包含 1000 关与 10 种电路机制，支持好友排行。微信搜索「一念解绳」即可免费试玩",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://github.com/user-attachments/assets/25e46630-4b1b-4225-bf39-731a6e699b51",
+      "author": "superknight",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/superknight"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "85ed42199643",
       "board": "game",
