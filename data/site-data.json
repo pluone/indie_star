@@ -1,16 +1,49 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-31T01:29:03.655Z",
-    "statsSyncedAt": "2026-12-31T01:29:03.655Z",
-    "upstreamSha": "7e722f228d7557ca7c0a58a33819e46415c7bdb3",
+    "contentSyncedAt": "2026-12-31T02:06:49.390Z",
+    "statsSyncedAt": "2026-12-31T02:06:49.390Z",
+    "upstreamSha": "7990e4a183f2015bf6d9c5f2353bec5ef96a5174",
     "counts": {
-      "main": 1390,
+      "main": 1392,
       "game": 281,
       "programmer": 643,
-      "total": 2314
+      "total": 2316
     }
   },
   "main": [
+    {
+      "slug": "559ac1cc3350",
+      "board": "main",
+      "name": "MarkdownNote Desktop",
+      "intro": "Windows 上阅读本地 Markdown 文件的免费工具，双击直接阅读，并支持切换编辑并保存回原文件，无需导入笔记仓库",
+      "introMarkdown": "Windows 上阅读本地 Markdown 文件的免费工具，双击直接阅读，并支持切换编辑并保存回原文件，无需导入笔记仓库",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://github.com/forinx0z-hash/MarkdownNote-Releases/releases/tag/v1.0.0",
+      "author": "Forinx",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6d43b641859e",
+      "board": "main",
+      "name": "mituan 投稿追踪",
+      "intro": "查期刊投稿状态的 Edge / Chrome 插件，登录一次投稿系统后定时查询稿件状态，有变化就提醒，并记下每个阶段的日期。支持 ScholarOne、Editorial Manager、Elsevier、Springer Nature、MDPI、OpenReview 等 40 多家出版社和会议平台，免费、无需注册，查询都在本机浏览器里完成",
+      "introMarkdown": "查期刊投稿状态的 Edge / Chrome 插件，登录一次投稿系统后定时查询稿件状态，有变化就提醒，并记下每个阶段的日期。支持 ScholarOne、Editorial Manager、Elsevier、Springer Nature、MDPI、OpenReview 等 40 多家出版社和会议平台，免费、无需注册，查询都在本机浏览器里完成 - [更多介绍](https://github.com/mituan-ai/manuscript-tracker)",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://tracker.eonmaze.com/zh/",
+      "author": "mituan",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/mituan-ai"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "5120af47214c",
       "board": "main",
