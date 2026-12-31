@@ -1,16 +1,44 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-31T11:46:39.840Z",
-    "statsSyncedAt": "2026-12-31T11:46:39.840Z",
-    "upstreamSha": "a955cea539435c7620e9911ee7fc3ed5e294122a",
+    "contentSyncedAt": "2026-12-31T12:36:42.149Z",
+    "statsSyncedAt": "2026-12-31T12:36:42.149Z",
+    "upstreamSha": "1f1bacb84695bb0dac8ff540babe461a37525874",
     "counts": {
-      "main": 1399,
+      "main": 1402,
       "game": 285,
       "programmer": 648,
-      "total": 2332
+      "total": 2335
     }
   },
   "main": [
+    {
+      "slug": "4ff49e8605ed",
+      "board": "main",
+      "name": "限重压图",
+      "intro": "批量图片压缩工具，给报名照或商品图设每张的 KB 上限，在本机一次处理最多 30 张，只打包达标图片并附 CSV 清单，可免费下载离线版",
+      "introMarkdown": "批量图片压缩工具，给报名照或商品图设每张的 KB 上限，在本机一次处理最多 30 张，只打包达标图片并附 CSV 清单，可免费下载离线版",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://fit-pixels-desk.chicladle32.chatgpt.site/",
+      "author": "menucciperch871-cmd",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a260642eca73",
+      "board": "main",
+      "name": "门前客流",
+      "intro": "门店客流核对工具，导入匿名轨迹 CSV，拖动门宽、逐次回放，定位哪条轨迹漏算了一次进店，免费导出明细。附 4 段公开样片的核对结果，另有付费定制询价",
+      "introMarkdown": "门店客流核对工具，导入匿名轨迹 CSV，拖动门宽、逐次回放，定位哪条轨迹漏算了一次进店，免费导出明细。附 4 段公开样片的核对结果，另有付费定制询价",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://doorway-flow-lab.chicladle32.chatgpt.site/",
+      "author": "menucciperch871-cmd",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "f5f74f20ace9",
       "board": "main",
@@ -235,6 +263,20 @@
           "url": "https://github.com/NEILXIANG"
         }
       ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2effe09159a6",
+      "board": "main",
+      "name": "ParcelBench 跨境运费试算器",
+      "intro": "给外贸团队核对计费重的离线工具，单箱版免费，多箱版可对比逐箱与整票计费并导出报价，19.90 元买断（英文界面，附中文操作指引）",
+      "introMarkdown": "给外贸团队核对计费重的离线工具，单箱版免费，多箱版可对比逐箱与整票计费并导出报价，19.90 元买断（英文界面，附中文操作指引）",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://zhuankuai.com/o/bread/u00kh7JZu",
+      "author": "星光智",
+      "authorLinks": [],
       "likes": 0,
       "comments": 0
     },
@@ -1300,8 +1342,8 @@
       "slug": "e92cd54b3118",
       "board": "main",
       "name": "年会双联券试抽",
-      "intro": "年会抽奖网页可免费试抽8个示例号，不重复，可看同号双联签到券，完整离线版支持1至500人，报价12元，未上架仅询价",
-      "introMarkdown": "年会抽奖网页可免费试抽8个示例号，不重复，可看同号双联签到券，完整离线版支持1至500人，报价12元，未上架仅询价",
+      "intro": "年会签到抽奖工具，免费试抽8个示例号，电脑离线套装9.90元，分桌签到最多450人，451至500人需自备号码抽奖，未上架仅询价",
+      "introMarkdown": "年会签到抽奖工具，免费试抽8个示例号，电脑离线套装9.90元，分桌签到最多450人，451至500人需自备号码抽奖，未上架仅询价",
       "status": "live",
       "date": "2026-12-30",
       "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/#tickets",
