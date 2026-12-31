@@ -1,16 +1,63 @@
 {
   "meta": {
-    "contentSyncedAt": "2026-12-31T07:01:35.818Z",
-    "statsSyncedAt": "2026-12-31T07:01:35.818Z",
-    "upstreamSha": "a04285686c9fb2f4436a792539932ef363dcc062",
+    "contentSyncedAt": "2026-12-31T07:56:28.769Z",
+    "statsSyncedAt": "2026-12-31T07:56:28.769Z",
+    "upstreamSha": "420b7f71f066428f716857290f2f2404207468e4",
     "counts": {
-      "main": 1397,
-      "game": 284,
+      "main": 1391,
+      "game": 285,
       "programmer": 644,
-      "total": 2325
+      "total": 2320
     }
   },
   "main": [
+    {
+      "slug": "93272cf048dd",
+      "board": "main",
+      "name": "calcdream",
+      "intro": "免费在线计算器合集，197 个，涵盖美加税后工资、房贷、数学和健康，能展开看每一步怎么算，免注册，填的数不上传",
+      "introMarkdown": "免费在线计算器合集，197 个，涵盖美加税后工资、房贷、数学和健康，能展开看每一步怎么算，免注册，填的数不上传",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://calcdream.com/zh-hans",
+      "author": "SHIANGFORD LABS",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/NEILXIANG"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "37b14de7135a",
+      "board": "main",
+      "name": "年会大屏计分与主持台",
+      "intro": "给年会主持人用的 Windows 离线计分台，误加分能撤销，两队单轮免费，9.90 元买断版可为 2 至 12 队分轮记分、向观众独立投屏并导出赛果",
+      "introMarkdown": "给年会主持人用的 Windows 离线计分台，误加分能撤销，两队单轮免费，9.90 元买断版可为 2 至 12 队分轮记分、向观众独立投屏并导出赛果 - [四队玩法和 24 秒演示](https://zhuankuai.com/s/wangge/feed/post/si-dui-nian-hui-you-xi-zen-me-pai-15-fen-zhong-wan-san-lun-fu-zhu-chi-ci-24-zhang-ci-ka-he-ji-fen-biao)",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://zhuankuai.com/o/bread/uJ7dN7mOi",
+      "author": "星光智",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "59d1e10a8057",
+      "board": "main",
+      "name": "知页 · 鞋服售后话术库",
+      "intro": "给鞋服网店客服的免费速查工具，按场景查找和改写 20 条回复，复制时自动排除内部核验提示，另提供付费店规定制",
+      "introMarkdown": "给鞋服网店客服的免费速查工具，按场景查找和改写 20 条回复，复制时自动排除内部核验提示，另提供付费店规定制",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://zhiye-replies.sugary-dace-4022.chatgpt.site/?src=github",
+      "author": "知页",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "c9e7a5bf3e95",
       "board": "main",
@@ -940,6 +987,34 @@
           "url": "https://github.com/zollero"
         }
       ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "778274ff04f7",
+      "board": "main",
+      "name": "Excel 业绩表试算",
+      "intro": "Excel业绩表提供固定样表，可免费下载编辑，改销售额会重算实收和达成率，按你确认的算法代做每张9.90元，最多10行6列，未上架仅询价",
+      "introMarkdown": "Excel业绩表提供固定样表，可免费下载编辑，改销售额会重算实收和达成率，按你确认的算法代做每张9.90元，最多10行6列，未上架仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/#sales",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9163841f8daa",
+      "board": "main",
+      "name": "年会分桌助手",
+      "intro": "年会分桌网页免费演示23人临时加1人，指定桌号不变，演示不能贴名单，可从Excel粘贴名单、打印签到表的电脑离线版报价6元，未上架仅询价",
+      "introMarkdown": "年会分桌网页免费演示23人临时加1人，指定桌号不变，演示不能贴名单，可从Excel粘贴名单、打印签到表的电脑离线版报价6元，未上架仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/#seats",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
       "likes": 0,
       "comments": 0
     },
@@ -6769,8 +6844,8 @@
       "slug": "8de4c234ba42",
       "board": "main",
       "name": "山河岁时",
-      "intro": "中国历史时间轴配历史地图，能一步步推演 143 场战役，还能走进长安、汴京等九座古都逛街；免费，不用注册",
-      "introMarkdown": "中国历史时间轴配历史地图，能一步步推演 143 场战役，还能走进长安、汴京等九座古都逛街；免费，不用注册 - [源码](https://github.com/qtxsnwwb/shanhesuishi)",
+      "intro": "中国历史时间轴配历史地图，能一步步推演 143 场战役，还能走进长安、汴京等七座古都和圆明园、颐和园逛一逛；免费，不用注册",
+      "introMarkdown": "中国历史时间轴配历史地图，能一步步推演 143 场战役，还能走进长安、汴京等七座古都和圆明园、颐和园逛一逛；免费，不用注册 - [源码](https://github.com/qtxsnwwb/shanhesuishi)",
       "status": "live",
       "date": "2026-12-24",
       "url": "https://shanhesuishi.pages.dev",
@@ -25871,218 +25946,28 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "eea0896548f1",
-      "board": "main",
-      "name": "Notebook Generator",
-      "intro": "免费生成可打印的笔记本、手帐、日历 PDF，100 多种内页模板与多种纸张尺寸，可导出对折装订的小册子，无需注册，PDF 在浏览器本地生成",
-      "introMarkdown": "免费生成可打印的笔记本、手帐、日历 PDF，100 多种内页模板与多种纸张尺寸，可导出对折装订的小册子，无需注册，PDF 在浏览器本地生成",
-      "status": "live",
-      "date": "2026-10-21",
-      "url": "https://www.notebookgenerator.com/zh-CN/",
-      "author": "tusunsun",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/tusunsun"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4616b2151406",
-      "board": "main",
-      "name": "SliceLoft",
-      "intro": "3D 打印文件工具（免费），全部在浏览器本地运行、不上传文件：把 Bambu Studio / OrcaSlicer 的 3MF 项目按盘或按零件转成 STL，也支持 STL→3MF、OBJ→STL、STEP→STL，在线预览 3MF/STL，还能自定义生成免支撑打印的星形指尖陀螺",
-      "introMarkdown": "3D 打印文件工具（免费），全部在浏览器本地运行、不上传文件：把 Bambu Studio / OrcaSlicer 的 3MF 项目按盘或按零件转成 STL，也支持 STL→3MF、OBJ→STL、STEP→STL，在线预览 3MF/STL，还能自定义生成免支撑打印的星形指尖陀螺",
-      "status": "live",
-      "date": "2026-10-21",
-      "url": "https://sliceloft.com/",
-      "author": "abyssalyanbin",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/abyssalyanbin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "03b269e8ddc3",
-      "board": "main",
-      "name": "PowerStation Size",
-      "intro": "便携储能计算器，按实际负载分别核对容量、持续功率和逆变器浪涌；X-Boost / Power Lifting / SurgePad 等 boost 峰值不能当作冰箱压缩机启动余量，规格从厂商页抄录并标注核对日期，免费开源",
-      "introMarkdown": "便携储能计算器，按实际负载分别核对容量、持续功率和逆变器浪涌；X-Boost / Power Lifting / SurgePad 等 boost 峰值不能当作冰箱压缩机启动余量，规格从厂商页抄录并标注核对日期，免费开源 - [源码](https://github.com/rosebsnowden-eng/powerstation-size)",
-      "status": "live",
-      "date": "2026-10-21",
-      "url": "https://powerstationsize.com/",
-      "author": "Chen Jie",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/rosebsnowden-eng"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "74bee1953808",
-      "board": "main",
-      "name": "Flux3Max",
-      "intro": "FLUX 3 Max AI 视频生成器，输入一段文字或上传一张图片（也可以给首帧和尾帧两张图），就能生成 5–20 秒带声音的视频，支持 720p / 1080p 和多种画面比例；网页英文界面，Google 登录，新用户可免费生成一次 5 秒视频，之后按秒付费、积分包不订阅不过期",
-      "introMarkdown": "FLUX 3 Max AI 视频生成器，输入一段文字或上传一张图片（也可以给首帧和尾帧两张图），就能生成 5–20 秒带声音的视频，支持 720p / 1080p 和多种画面比例；网页英文界面，Google 登录，新用户可免费生成一次 5 秒视频，之后按秒付费、积分包不订阅不过期",
-      "status": "live",
-      "date": "2026-10-21",
-      "url": "https://flux3max.net",
-      "author": "stimQQ",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/stimQQ"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1fc215cd0029",
-      "board": "main",
-      "name": "ViewHTML",
-      "intro": "HTML 查看器，左边贴 HTML/CSS/JS 右边实时预览，可直接打开本地 .html 文件，适合预览 ChatGPT/Claude/Codex 生成的 HTML；一键分享为链接、二维码、PNG 或 PDF，免注册免费，另有 Claude Code/Codex/Cursor 分享 Skill",
-      "introMarkdown": "HTML 查看器，左边贴 HTML/CSS/JS 右边实时预览，可直接打开本地 .html 文件，适合预览 ChatGPT/Claude/Codex 生成的 HTML；一键分享为链接、二维码、PNG 或 PDF，免注册免费，另有 Claude Code/Codex/Cursor 分享 Skill - [Skill 源码](https://github.com/Enivel/viewhtml-share-skill)",
-      "status": "live",
-      "date": "2026-10-21",
-      "url": "https://viewhtml.app",
-      "author": "Levine",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Enivel"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d829aa4d5834",
-      "board": "main",
-      "name": "Fondo Blanco",
-      "intro": "西班牙语抠图工具，一键去掉照片背景并换成白底，保持原图尺寸，支持 JPG/PNG/WebP，适合 Amazon、Mercado Libre、Shopify 商品图和证件、头像照片，免注册免费",
-      "introMarkdown": "西班牙语抠图工具，一键去掉照片背景并换成白底，保持原图尺寸，支持 JPG/PNG/WebP，适合 Amazon、Mercado Libre、Shopify 商品图和证件、头像照片，免注册免费",
-      "status": "live",
-      "date": "2026-10-21",
-      "url": "https://fondoblanco.org",
-      "author": "Levine",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Enivel"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9a380e9bb4d3",
-      "board": "main",
-      "name": "糖包",
-      "intro": "自研「能工智人」大模型，永久免费，支持对话和文生图，新模型 tangbao-vme50-flash 已上线",
-      "introMarkdown": "自研「能工智人」大模型，永久免费，支持对话和文生图，新模型 tangbao-vme50-flash 已上线",
-      "status": "live",
-      "date": "2026-10-21",
-      "url": "https://tangbao.phaeris.cn",
-      "author": "Phaeris",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/PhaerisWakfu"
-        }
-      ],
-      "likes": 0,
-      "comments": 1
-    },
-    {
-      "slug": "b1ab0040cdf9",
-      "board": "main",
-      "name": "TradeSniper",
-      "intro": "A 股与期货行情站，手机上集合策略与做 T 辅助，方便盯盘和短线操作",
-      "introMarkdown": "A 股与期货行情站，手机上集合策略与做 T 辅助，方便盯盘和短线操作",
-      "status": "live",
-      "date": "2026-10-21",
-      "url": "https://x-swap.cn/tradesniper/",
-      "author": "yi wangyi",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/wagnyi793797714"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5d1f51e12dc7",
-      "board": "main",
-      "name": "MyFateGPT（紫微命书）",
-      "intro": "中文紫微斗数排盘与 AI 白话解读工具，免费查看十二宫命盘和部分试读；完整七章报告一次性 ¥299 / US$39，含 PDF，另有出生时间、农历闰月和排盘差异的简繁体指南",
-      "introMarkdown": "中文紫微斗数排盘与 AI 白话解读工具，免费查看十二宫命盘和部分试读；完整七章报告一次性 ¥299 / US$39，含 PDF，另有出生时间、农历闰月和排盘差异的简繁体指南",
-      "status": "live",
-      "date": "2026-10-21",
-      "url": "https://myfategpt.com/",
-      "author": "Jayden-tong",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Jayden-tong"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "52d20974a499",
-      "board": "main",
-      "name": "AjaxModel Release Tracker",
-      "intro": "Ajax 模型发布追踪站，汇总官方来源、发布时间线和本地运行指南，免登录查看；非官方项目，不提供未发布模型的权重下载",
-      "introMarkdown": "Ajax 模型发布追踪站，汇总官方来源、发布时间线和本地运行指南，免登录查看；非官方项目，不提供未发布模型的权重下载",
-      "status": "live",
-      "date": "2026-10-21",
-      "url": "https://ajaxmodel.dev/",
-      "author": "fisher-byte",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/fisher-byte"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a4264a498ab9",
-      "board": "main",
-      "name": "SongFromVideo",
-      "intro": "视频识曲工具，粘贴 TikTok/YouTube/Instagram/Facebook/X 链接或上传音视频就能找出背景音乐，登录后首次识别免费",
-      "introMarkdown": "视频识曲工具，粘贴 TikTok/YouTube/Instagram/Facebook/X 链接或上传音视频就能找出背景音乐，登录后首次识别免费",
-      "status": "live",
-      "date": "2026-10-21",
-      "url": "https://songfromvideo.com/",
-      "author": "Wen",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/coderWenzi"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "1120dd5c3a5c",
+      "board": "game",
+      "name": "冰块铺",
+      "intro": "开冰铺的网页小游戏，收来冻着东西的冰块，自己下凿取出来卖掉，每晚交租，撑过八天算赢。裂缝按落点、角度和力道当场计算，同一块冰换个地方凿，碎法就不一样。免费，无需注册，约 16 MB 就能开始；打开后在设置里换中文，itch.io 在国内有时较慢。代码、文字、模型和音乐主要由 Claude Code 写成或生成，人物头像用 Qwen-Image-Edit-2511",
+      "introMarkdown": "开冰铺的网页小游戏，收来冻着东西的冰块，自己下凿取出来卖掉，每晚交租，撑过八天算赢。裂缝按落点、角度和力道当场计算，同一块冰换个地方凿，碎法就不一样。免费，无需注册，约 16 MB 就能开始；打开后在设置里换中文，itch.io 在国内有时较慢。代码、文字、模型和音乐主要由 Claude Code 写成或生成，人物头像用 Qwen-Image-Edit-2511",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://slimwangyue.itch.io/ice-block-shop",
+      "author": "slimwangyue",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/slimwangyue"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "8c1fe15d3d78",
       "board": "game",
