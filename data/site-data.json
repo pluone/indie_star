@@ -1,16 +1,299 @@
 {
   "meta": {
-    "contentSyncedAt": "2027-01-01T01:46:36.371Z",
-    "statsSyncedAt": "2027-01-01T01:46:36.371Z",
-    "upstreamSha": "6dba84fc3f6127202b6efc4aa4162fbf69325415",
+    "contentSyncedAt": "2027-01-01T03:36:04.420Z",
+    "statsSyncedAt": "2027-01-01T03:36:04.420Z",
+    "upstreamSha": "7271548ded21a83b68ec28a5e0352aaa470a7502",
     "counts": {
-      "main": 1406,
-      "game": 287,
-      "programmer": 651,
-      "total": 2344
+      "main": 1404,
+      "game": 288,
+      "programmer": 653,
+      "total": 2345
     }
   },
   "main": [
+    {
+      "slug": "c2487f36c05d",
+      "board": "main",
+      "name": "Yado",
+      "intro": "在 Mac 上管理 iPhone 和 iPad 的原生工具，清理重复照片、大视频、旧截图和应用缓存，按月增量归档照片到 Mac 或移动硬盘，本地加密备份并可搜索导出聊天记录与备忘录；搭配国区 App Store 免费的 iPhone 搭档 支持离开自动锁屏、靠近解锁、蓝牙翻页笔和局域网加密传文件，免费试用后一次买断",
+      "introMarkdown": "在 Mac 上管理 iPhone 和 iPad 的原生工具，清理重复照片、大视频、旧截图和应用缓存，按月增量归档照片到 Mac 或移动硬盘，本地加密备份并可搜索导出聊天记录与备忘录；搭配国区 App Store 免费的 [iPhone 搭档](https://apps.apple.com/app/id6835864021) 支持离开自动锁屏、靠近解锁、蓝牙翻页笔和局域网加密传文件，免费试用后一次买断",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://yado.house/zh/",
+      "author": "Tw93",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/tw93"
+        },
+        {
+          "label": "Twitter",
+          "url": "https://x.com/HiTw93"
+        },
+        {
+          "label": "博客",
+          "url": "https://tw93.fun"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c3e877257675",
+      "board": "main",
+      "name": "AI Floor Plan Generator",
+      "intro": "在线 2D 户型图编辑器与 AI 2D/3D 渲染工具，无需注册即可用文字提示或 7 套预设生成可拖拽编辑的平面蓝图、摆放 23+ 种家具并免费导出 PNG/SVG，也支持按次购买积分生成 2K 高清 2D 彩平图与 3D 等轴测效果图（英文）",
+      "introMarkdown": "在线 2D 户型图编辑器与 AI 2D/3D 渲染工具，无需注册即可用文字提示或 7 套预设生成可拖拽编辑的平面蓝图、摆放 23+ 种家具并免费导出 PNG/SVG，也支持按次购买积分生成 2K 高清 2D 彩平图与 3D 等轴测效果图（英文）",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://aifloorplangenerator.org/",
+      "author": "jerryelvendequeso-cmyk",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/jerryelvendequeso-cmyk"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "992856248388",
+      "board": "main",
+      "name": "ChatPine",
+      "intro": "把帮助文档做成网站客服，访客要求转人工时，AI 暂停回复，客服在原对话里接着聊",
+      "introMarkdown": "把帮助文档做成网站客服，访客要求转人工时，AI 暂停回复，客服在原对话里接着聊",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://chatpine.com/",
+      "author": "liu-cn",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/liu-cn"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "00e4dad693b2",
+      "board": "main",
+      "name": "FormPine",
+      "intro": "粘贴一列问题就能生成报名表或询价单，填写人无需登录即可上传附件，制表人可导出 CSV",
+      "introMarkdown": "粘贴一列问题就能生成报名表或询价单，填写人无需登录即可上传附件，制表人可导出 CSV",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://formpine.com/",
+      "author": "liu-cn",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/liu-cn"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2665145205fc",
+      "board": "main",
+      "name": "开张印社",
+      "intro": "给小店用的菜单和价签排版工具。手机可免费做 4 款以内的价目图。Windows 版 39 元，从 Excel 或 WPS 粘贴清单就能导出菜单和分享图，还能用 A4 纸只补印改过价的那几款。开发和插画使用了 AI",
+      "introMarkdown": "给小店用的菜单和价签排版工具。手机可免费做 4 款以内的价目图。Windows 版 39 元，从 Excel 或 WPS 粘贴清单就能导出菜单和分享图，还能用 A4 纸只补印改过价的那几款。开发和插画使用了 AI",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://kaizhang-press.skillfulmule8192.chatgpt.site/",
+      "author": "开张印社",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "0d71cdd3d605",
+      "board": "main",
+      "name": "PosterMesh",
+      "intro": "免费浏览器本地多页海报拆分打印工具，将 JPG/PNG 图片（最高 36 MP）按完整 A4 或 US Letter 纸张拆分成可直接打印的多页 PDF 海报，不上传图片、免注册、无水印",
+      "introMarkdown": "免费浏览器本地多页海报拆分打印工具，将 JPG/PNG 图片（最高 36 MP）按完整 A4 或 US Letter 纸张拆分成可直接打印的多页 PDF 海报，不上传图片、免注册、无水印",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://postermesh.com/",
+      "author": "PosterMesh",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/PosterMesh"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "90441b107778",
+      "board": "main",
+      "name": "对单簿",
+      "intro": "免费 Excel 对账工具，逐单找出合计相等时互相抵消的少收和多收，标记分批到账并追溯到原表行号，账单在浏览器本地处理",
+      "introMarkdown": "免费 Excel 对账工具，逐单找出合计相等时互相抵消的少收和多收，标记分批到账并追溯到原表行号，账单在浏览器本地处理 - [更多介绍](https://github.com/Zhkey/duidanbu)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://duidanbu.zhkey12.chatgpt.site/",
+      "author": "Zhkey",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/Zhkey"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "079bd11c8032",
+      "board": "main",
+      "name": "木刻 Carve",
+      "intro": "工作笔记本，把项目、心得和入职、晋升、调岗串成一条时间轴，可免注册浏览一段从 25 岁到 40 岁的模拟经历",
+      "introMarkdown": "工作笔记本，把项目、心得和入职、晋升、调岗串成一条时间轴，可免注册浏览一段从 25 岁到 40 岁的模拟经历 - [体验木刻](https://app.carve.ink/demo)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://carve.ink/",
+      "author": "xbsura",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8550b1075382",
+      "board": "main",
+      "name": "回声音乐厅",
+      "intro": "在 108 个座位间切换钢琴独奏会的舞台视角，左右拖动比较同排视野，选好后生成纪念票。免注册，AI 辅助开发",
+      "introMarkdown": "在 108 个座位间切换钢琴独奏会的舞台视角，左右拖动比较同排视野，选好后生成纪念票。免注册，AI 辅助开发 - [更多介绍](https://portfolio.mjjmc.xyz/work?utm_source=github&utm_campaign=p2-echo)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://xinggou.mjjmc.xyz/sites/echo?utm_source=github&utm_campaign=p2-echo",
+      "author": "形构",
+      "authorLinks": [
+        {
+          "label": "博客",
+          "url": "https://blog.mjjmc.xyz/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7a359c3b469a",
+      "board": "main",
+      "name": "过片 Roll 36",
+      "intro": "互动胶片档案馆，翻看 9 张历史照片，选帧、换相纸，导出保留摄影师和馆藏编号的 JPEG 接触印样。免注册，AI 辅助开发",
+      "introMarkdown": "互动胶片档案馆，翻看 9 张历史照片，选帧、换相纸，导出保留摄影师和馆藏编号的 JPEG 接触印样。免注册，AI 辅助开发 - [更多介绍](https://portfolio.mjjmc.xyz/work?utm_source=github&utm_campaign=p2-roll)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://xinggou.mjjmc.xyz/sites/roll?utm_source=github&utm_campaign=p2-roll",
+      "author": "形构",
+      "authorLinks": [
+        {
+          "label": "博客",
+          "url": "https://blog.mjjmc.xyz/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "274c50e1db39",
+      "board": "main",
+      "name": "鲸息",
+      "intro": "座头鲸线上展馆，转动三维标本，看尾鳍缺刻，再从四张真实照片中找出同一头鲸。免注册，AI 辅助开发",
+      "introMarkdown": "座头鲸线上展馆，转动三维标本，看尾鳍缺刻，再从四张真实照片中找出同一头鲸。免注册，AI 辅助开发 - [更多介绍](https://portfolio.mjjmc.xyz/work?utm_source=github&utm_campaign=p2-whale)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://xinggou.mjjmc.xyz/sites/whale?utm_source=github&utm_campaign=p2-whale",
+      "author": "形构",
+      "authorLinks": [
+        {
+          "label": "博客",
+          "url": "https://blog.mjjmc.xyz/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "29ec50b6a2c3",
+      "board": "main",
+      "name": "QueryLatch",
+      "intro": "给投放 Google Ads 的店主和营销人员用的否定关键词测试工具，粘贴最多 50 条搜索词，逐行比较广泛、词组和完全匹配会排除哪些搜索。繁中示例可直接试，自定义完整结果需留邮箱，不用连接广告账户",
+      "introMarkdown": "给投放 Google Ads 的店主和营销人员用的否定关键词测试工具，粘贴最多 50 条搜索词，逐行比较广泛、词组和完全匹配会排除哪些搜索。繁中示例可直接试，自定义完整结果需留邮箱，不用连接广告账户",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://querylatch.noblebag4.chatgpt.site/negative-keyword-tester-zh?src=directory&t=readme",
+      "author": "not1103",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/not1103"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "132e3ab18670",
+      "board": "main",
+      "name": "新主题本机草稿",
+      "intro": "Xiuno 6.0 付费插件。写纯文字新帖前按页开启，误刷新后可在原浏览器用同一账号回到原版块，手动恢复已保存的标题和正文。只填空白框，草稿以明文保存在本机",
+      "introMarkdown": "Xiuno 6.0 付费插件。写纯文字新帖前按页开启，误刷新后可在原浏览器用同一账号回到原版块，手动恢复已保存的标题和正文。只填空白框，草稿以明文保存在本机",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://p.xiuno.cn/plugins/zhg_topic_draft",
+      "author": "智核工坊",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/superbigtomato"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "68063d56d8eb",
+      "board": "main",
+      "name": "AI Price Today",
+      "intro": "AI 订阅价格对比网站，查看 ChatGPT、Claude、Gemini 在 33 个国家和地区的官网与 App Store 价格，可计算多个订阅的每月合计，免费、免注册（AI 辅助开发）",
+      "introMarkdown": "AI 订阅价格对比网站，查看 ChatGPT、Claude、Gemini 在 33 个国家和地区的官网与 App Store 价格，可计算多个订阅的每月合计，免费、免注册（AI 辅助开发）",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://aipricetoday.com/zh-cn/",
+      "author": "100sayung",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/100sayung"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "814a2e9b1154",
+      "board": "main",
+      "name": "Recontact Ledger",
+      "intro": "AI 客服复联核查工具，在浏览器本地比对两份脱敏 CSV，找出结案后又转人工的工单，逐条确认后估算人工成本。中文试算、英文操作界面，每表 250 行内免费，离线版 49 美元买断，领取需同邮箱登录 ChatGPT",
+      "introMarkdown": "AI 客服复联核查工具，在浏览器本地比对两份脱敏 CSV，找出结案后又转人工的工单，逐条确认后估算人工成本。中文试算、英文操作界面，每表 250 行内免费，离线版 49 美元买断，领取需同邮箱登录 ChatGPT",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://recontact-ledger.friendlyden8.chatgpt.site/zh?src=directory",
+      "author": "milddrunker",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/milddrunker"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "29d2040d8738",
       "board": "main",
@@ -68,6 +351,20 @@
       "comments": 0
     },
     {
+      "slug": "56ecd0bbaa64",
+      "board": "main",
+      "name": "写完作业喂小羊",
+      "intro": "小学生作业打卡工具，写完一项得几把草，喂羊宝宝长大，星星换家长答应的心愿，进度只存在自己手机里，免费、免注册（AI 辅助开发）",
+      "introMarkdown": "小学生作业打卡工具，写完一项得几把草，喂羊宝宝长大，星星换家长答应的心愿，进度只存在自己手机里，免费、免注册（AI 辅助开发）",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://xiaoman-sheep.surge.sh",
+      "author": "小满研究所",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "1f8209a44bb7",
       "board": "main",
       "name": "排排章",
@@ -109,8 +406,8 @@
       "slug": "681fb1955a21",
       "board": "main",
       "name": "FeedLatch 多仓盘点",
-      "intro": "门店用两份 CSV 按货号和仓库对账，找出总数相抵的盘盈盘亏，区分漏盘和实盘为零，免费在浏览器导出中文复核清单，英文商用套件另购",
-      "introMarkdown": "门店用两份 CSV 按货号和仓库对账，找出总数相抵的盘盈盘亏，区分漏盘和实盘为零，免费在浏览器导出中文复核清单，英文商用套件另购",
+      "intro": "门店库存管理用的网页对表工具，用两份 CSV 表格找出总数相抵的分仓盘盈盘亏，区分漏盘和实盘为零，免费导出中文复核清单，中英文离线报告另购",
+      "introMarkdown": "门店库存管理用的网页对表工具，用两份 CSV 表格找出总数相抵的分仓盘盈盘亏，区分漏盘和实盘为零，免费导出中文复核清单，中英文离线报告另购",
       "status": "live",
       "date": "2026-12-31",
       "url": "https://feedlatch.pages.dev/zh?src=indiezh",
@@ -1607,6 +1904,90 @@
       "comments": 0
     },
     {
+      "slug": "cda3fbbbe152",
+      "board": "main",
+      "name": "实况照片清点单",
+      "intro": "实况照片清点工具，按文件夹列出同名图片和MOV，分开列出只找到图片或视频的文件，Mac上用Chrome可免费离线清点，另售4.90元iCloud照片下载教程包",
+      "introMarkdown": "实况照片清点工具，按文件夹列出同名图片和MOV，分开列出只找到图片或视频的文件，Mac上用Chrome可免费离线清点，另售4.90元iCloud照片下载教程包",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/#mov",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e5447ee99e52",
+      "board": "main",
+      "name": "订单查重",
+      "intro": "订单查重工具，三张示例表共5行，导出的Excel里有2行汇总、1行重复、2行待核，可追到文件名和原行号，电脑离线版免费，按列名做示例29元，仅询价",
+      "introMarkdown": "订单查重工具，三张示例表共5行，导出的Excel里有2行汇总、1行重复、2行待核，可追到文件名和原行号，电脑离线版免费，按列名做示例29元，仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/#shop",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6c1104d1e90d",
+      "board": "main",
+      "name": "供应商名称核对表",
+      "intro": "Excel供应商名称核对表，认过的简称才合并，没认的先标黄，8家供应商、16个简称和20笔明细可免费填，改四列的名称和顺序9.90元，仅询价",
+      "introMarkdown": "Excel供应商名称核对表，认过的简称才合并，没认的先标黄，8家供应商、16个简称和20笔明细可免费填，改四列的名称和顺序9.90元，仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/#suppliers",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c58c93ee7858",
+      "board": "main",
+      "name": "六列变分组柱图",
+      "intro": "离线制图工具，粘贴从Excel或WPS复制的六列数据，最多12行，生成三排柱状图，可免费导出PNG。改列序和配色19.90元，未上架仅询价",
+      "introMarkdown": "离线制图工具，粘贴从Excel或WPS复制的六列数据，最多12行，生成三排柱状图，可免费导出PNG。改列序和配色19.90元，未上架仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/#bars",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "123c35cae52f",
+      "board": "main",
+      "name": "两级评审跟踪表",
+      "intro": "Excel评审跟踪表，改到V3却只复核了V2，总表会提醒重看新版，互审和终审各可填12条，免费下载。改表头加逾期标记9.90元，未上架仅询价",
+      "introMarkdown": "Excel评审跟踪表，改到V3却只复核了V2，总表会提醒重看新版，互审和终审各可填12条，免费下载。改表头加逾期标记9.90元，未上架仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/#review",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f43058f7c0cd",
+      "board": "main",
+      "name": "凭证差额速查",
+      "intro": "Excel凭证差额表，借贷总额相同，也能按凭证号找出哪张借方多了200元，免费版30行。按列序定做最多300行9.90元，未上架仅询价",
+      "introMarkdown": "Excel凭证差额表，借贷总额相同，也能按凭证号找出哪张借方多了200元，免费版30行。按列序定做最多300行9.90元，未上架仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/#voucher",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "58eb8eb4eb6c",
       "board": "main",
       "name": "映湾投屏 CastBay",
@@ -1842,8 +2223,8 @@
       "slug": "3b13a2033bfd",
       "board": "main",
       "name": "灵码英语朗读宝",
-      "intro": "成人英语跟读微信小程序，每天五句实用英语，支持原声示范、逐句录音、回听、发音评分与单词词色反馈；部分免费，完整练习可在微信搜索产品全名使用",
-      "introMarkdown": "成人英语跟读微信小程序，每天五句实用英语，支持原声示范、逐句录音、回听、发音评分与单词词色反馈；部分免费，完整练习可在微信搜索产品全名使用 - [官方网站评分实机图](https://ld.joyfulyears.cn/assets/readaloud-score-99.jpg)",
+      "intro": "成人英语听说微信小程序，随身听支持中英双语同步精听、短故事与有声书；每日五句，逐句跟读、录音回听、四维发音评分和词色反馈；部分免费",
+      "introMarkdown": "成人英语听说微信小程序，随身听支持中英双语同步精听、短故事与有声书；每日五句，逐句跟读、录音回听、四维发音评分和词色反馈；部分免费 - [随身听指南](https://ld.joyfulyears.cn/guides/radio-listening/) - [官方网站评分实机图](https://ld.joyfulyears.cn/assets/readaloud-score-99.jpg)",
       "status": "live",
       "date": "2026-12-30",
       "url": "https://ld.joyfulyears.cn/",
@@ -5180,20 +5561,6 @@
       "date": "2026-12-27",
       "url": "https://www.xiaostarfire.cn/creators/sideline-lab/products/match-clock/",
       "author": "边线工坊",
-      "authorLinks": [],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6f1bf6c028df",
-      "board": "main",
-      "name": "对版 · 双面小卡试印台",
-      "intro": "A4 双面小卡对位工具，点选正面即可找到对应背图位置，末页没排满也保留空格，免登录免费打印黑白编号测试页",
-      "introMarkdown": "A4 双面小卡对位工具，点选正面即可找到对应背图位置，末页没排满也保留空格，免登录免费打印黑白编号测试页 - [更多介绍](https://chanpinpai.com/products/duiban)",
-      "status": "live",
-      "date": "2026-12-27",
-      "url": "https://duiban-print.plushpark1024.chatgpt.site",
-      "author": "对版",
       "authorLinks": [],
       "likes": 0,
       "comments": 0
@@ -16812,8 +17179,8 @@
       "slug": "f6474221f39d",
       "board": "main",
       "name": "Personalized Songs",
-      "intro": "写下对方名字和你们的故事，生成一首原创定制歌曲当礼物；歌词免费可改、不填邮箱，90 秒试听通常免费，满意再一次性 $5.99 下载两版完整歌曲",
-      "introMarkdown": "写下对方名字和你们的故事，生成一首原创定制歌曲当礼物；歌词免费可改、不填邮箱，90 秒试听通常免费，满意再一次性 $5.99 下载两版完整歌曲",
+      "intro": "输入名字和共同回忆定制歌曲，免注册可免费生成最多 8 版可编辑歌词，首次免费试听 90 秒演唱片段。完整歌曲 8.99 美元起，套餐均低于 25 美元，一次付费，无需订阅",
+      "introMarkdown": "输入名字和共同回忆定制歌曲，免注册可免费生成最多 8 版可编辑歌词，首次免费试听 90 秒演唱片段。完整歌曲 8.99 美元起，套餐均低于 25 美元，一次付费，无需订阅",
       "status": "live",
       "date": "2026-12-04",
       "url": "https://personalizedsongs.app/",
@@ -24220,14 +24587,14 @@
       "comments": 0
     },
     {
-      "slug": "218bf1b403ff",
+      "slug": "6bad8b97a570",
       "board": "main",
-      "name": "ShotMap",
+      "name": "ClipArray（原 ShotMap）",
       "intro": "macOS 视频拼图工具，自动或手动选帧，批量导出带时间码的分镜图，视频在本机处理；免费、MIT 开源，macOS 13+",
-      "introMarkdown": "macOS 视频拼图工具，自动或手动选帧，批量导出带时间码的分镜图，视频在本机处理；免费、MIT 开源，macOS 13+ - [源码与下载](https://github.com/ixiehao/ShotMap)",
+      "introMarkdown": "macOS 视频拼图工具，自动或手动选帧，批量导出带时间码的分镜图，视频在本机处理；免费、MIT 开源，macOS 13+ - [源码与下载](https://github.com/ixiehao/ClipArray)",
       "status": "live",
       "date": "2026-11-02",
-      "url": "https://ixiehao.github.io/ShotMap/zh/",
+      "url": "https://ixiehao.github.io/ClipArray/zh/",
       "author": "ixiehao",
       "authorLinks": [
         {
@@ -25700,450 +26067,28 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "6f0a48b113e8",
-      "board": "main",
-      "name": "Space Simulator Online",
-      "intro": "浏览器 3D 太阳系与太空探索模拟器，基于 NASA/JPL 真实星历与原生 WebGL2/WebGPU 渲染 6,000+ 系外行星、TESS 凌星光变曲线实验室、N 体星系碰撞与 110 个梅西耶深空天体，支持中英等 10 种语言，免费免安装无需注册",
-      "introMarkdown": "浏览器 3D 太阳系与太空探索模拟器，基于 NASA/JPL 真实星历与原生 WebGL2/WebGPU 渲染 6,000+ 系外行星、TESS 凌星光变曲线实验室、N 体星系碰撞与 110 个梅西耶深空天体，支持中英等 10 种语言，免费免安装无需注册 - [更多介绍](https://dev.to/wudao0123/building-a-browser-solar-system-explorer-with-nasa-data-and-raw-webgl2-5bkj)",
-      "status": "live",
-      "date": "2026-10-26",
-      "url": "https://spacesimulator.online/",
-      "author": "Run Cheng",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/WuDao0123"
-        },
-        {
-          "label": "博客",
-          "url": "https://dev.to/wudao0123"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "688a2eac02fe",
-      "board": "main",
-      "name": "ReelMorph",
-      "intro": "面向内容创作者及普通用户的 AI 照片转视频工具，上传照片并描述想要的动态效果，或选择预设特效，用自己的照片创作热门同款视频",
-      "introMarkdown": "面向内容创作者及普通用户的 AI 照片转视频工具，上传照片并描述想要的动态效果，或选择预设特效，用自己的照片创作热门同款视频",
-      "status": "live",
-      "date": "2026-10-26",
-      "url": "https://reelmorph.app/",
-      "author": "Miracle",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zhoulianbo"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "381b6d2c11fe",
-      "board": "main",
-      "name": "CarWrapDesign",
-      "intro": "帮助车主和汽车爱好者将车衣创意转化为可视化方案，选择支持车型版本，使用免费的浏览器编辑器或 AI 生成器创作图案，在 3D 车辆上比较五种表面效果，并保存、分享、发布或下载设计成果",
-      "introMarkdown": "帮助车主和汽车爱好者将车衣创意转化为可视化方案，选择支持车型版本，使用免费的浏览器编辑器或 AI 生成器创作图案，在 3D 车辆上比较五种表面效果，并保存、分享、发布或下载设计成果",
-      "status": "live",
-      "date": "2026-10-26",
-      "url": "https://carwrapdesign.app/",
-      "author": "Miracle",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zhoulianbo"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4e021d528d3c",
-      "board": "main",
-      "name": "YIX",
-      "intro": "AI 图像与视频创作网站，在同一工作台完成图像生成、视频生成、修图、老照片修复和商品视觉制作；生成按积分付费，提供免费提示词工具，注册不赠送积分",
-      "introMarkdown": "AI 图像与视频创作网站，在同一工作台完成图像生成、视频生成、修图、老照片修复和商品视觉制作；生成按积分付费，提供免费提示词工具，注册不赠送积分",
-      "status": "live",
-      "date": "2026-10-26",
-      "url": "https://yix.ai",
-      "author": "Jiguang",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/indielucas"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e87a6594c74f",
-      "board": "main",
-      "name": "Wave Radar",
-      "intro": "美股、A股、港股研究工具，全市场扫描 75 个技术信号并给出每个信号在 7000 多只股票上的历史胜率，附期权 Gamma 敞口、合理估值、13F 和社区恐惧贪婪指数；免费账号可用全市场筛选器",
-      "introMarkdown": "美股、A股、港股研究工具，全市场扫描 75 个技术信号并给出每个信号在 7000 多只股票上的历史胜率，附期权 Gamma 敞口、合理估值、13F 和社区恐惧贪婪指数；免费账号可用全市场筛选器 - [每日复盘](https://waveradar.us/zh/daily)",
-      "status": "live",
-      "date": "2026-10-26",
-      "url": "https://waveradar.us",
-      "author": "hankok",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/hankok"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "648ea4c02a19",
-      "board": "main",
-      "name": "Ideoy",
-      "intro": "用一张自拍重制本周热门梗视频模板，AI 生成竖屏短视频；免费增值，仅限成年人，输出内容标注 AI 生成",
-      "introMarkdown": "用一张自拍重制本周热门梗视频模板，AI 生成竖屏短视频；免费增值，仅限成年人，输出内容标注 AI 生成",
-      "status": "live",
-      "date": "2026-10-26",
-      "url": "https://ideoy.ai",
-      "author": "zhangwenhao66",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zhangwenhao66"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1275fa64517a",
-      "board": "main",
-      "name": "关津",
-      "intro": "外贸单证工具站，报关单 PDF 转 Excel、装柜计算、发票装箱单生成、单据核对等 15 个工具，浏览器本地处理，免费无需注册",
-      "introMarkdown": "外贸单证工具站，报关单 PDF 转 Excel、装柜计算、发票装箱单生成、单据核对等 15 个工具，浏览器本地处理，免费无需注册",
-      "status": "live",
-      "date": "2026-10-26",
-      "url": "https://guanjin.app/",
-      "author": "关津",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/bjianhang"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a0c96a6d2b51",
-      "board": "main",
-      "name": "安星纪工具站",
-      "intro": "在线处理图片、按 Excel 清单批量改名和核对文件是否收齐；另提供 Windows 截图粘贴存图、剪贴板日记及操作手册生成工具，在线功能需登录开通会员，桌面工具提供 3 天试用、单款 10 元激活",
-      "introMarkdown": "在线处理图片、按 Excel 清单批量改名和核对文件是否收齐；另提供 Windows 截图粘贴存图、剪贴板日记及操作手册生成工具，在线功能需登录开通会员，桌面工具提供 3 天试用、单款 10 元激活",
-      "status": "live",
-      "date": "2026-10-26",
-      "url": "https://anxingjilab.com/",
-      "author": "重庆安星纪科技有限公司",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/MonsterJay"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "65fee6a6e16c",
-      "board": "main",
-      "name": "Quick Image Kit",
-      "intro": "免费图片处理工具，把图片压缩到指定 KB、裁剪、转换格式，支持 JPG/PNG/WebP，全部在浏览器本地处理，不上传、无需注册",
-      "introMarkdown": "免费图片处理工具，把图片压缩到指定 KB、裁剪、转换格式，支持 JPG/PNG/WebP，全部在浏览器本地处理，不上传、无需注册",
-      "status": "live",
-      "date": "2026-10-26",
-      "url": "https://quickimagekit.com",
-      "author": "刘峰",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/mainliufeng"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "210e7eeded0e",
-      "board": "main",
-      "name": "apkgo / apkgo cloud",
-      "intro": "一次上传，并发发布到国内主流安卓应用商店，并支持鸿蒙与 iOS（App Store）上架；开源 CLI（PolyForm Noncommercial）：https://github.com/KevinGong2013/apkgo",
-      "introMarkdown": "一次上传，并发发布到国内主流安卓应用商店，并支持鸿蒙与 iOS（App Store）上架；开源 CLI（PolyForm Noncommercial）：https://github.com/KevinGong2013/apkgo - [上手指南](https://apkgo.baici.tech/onboarding)",
-      "status": "live",
-      "date": "2026-10-25",
-      "url": "https://apkgo.baici.tech",
-      "author": "KevinGong2013",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/KevinGong2013"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "dd94ebd0efac",
-      "board": "main",
-      "name": "ShotTide",
-      "intro": "AI 视频创作工作台，可规划和编辑分镜，生成图片与视频，添加中英文旁白和字幕并导出 MP4。支持中英文界面，适合产品展示、社交短视频和视觉故事",
-      "introMarkdown": "AI 视频创作工作台，可规划和编辑分镜，生成图片与视频，添加中英文旁白和字幕并导出 MP4。支持中英文界面，适合产品展示、社交短视频和视觉故事",
-      "status": "live",
-      "date": "2026-10-25",
-      "url": "https://shottide.com/",
-      "author": "Jianyu Chen",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/CJianYu"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3c018cacba06",
-      "board": "main",
-      "name": "审美工程",
-      "intro": "写给 AIGC 创作者与产品团队的 12 篇开源方法随笔，讨论审美判断怎样被描述、落实和检查，CC BY 4.0，附 llms.txt 方便交给 AI 阅读",
-      "introMarkdown": "写给 AIGC 创作者与产品团队的 12 篇开源方法随笔，讨论审美判断怎样被描述、落实和检查，CC BY 4.0，附 llms.txt 方便交给 AI 阅读 - [更多介绍](https://github.com/leenlbma/aesthetic-engineering)",
-      "status": "live",
-      "date": "2026-10-25",
-      "url": "https://leenlbma.github.io/aesthetic-engineering/",
-      "author": "LeenMa",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/leenlbma"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c3a5cc29f68c",
-      "board": "main",
-      "name": "Command Reopen",
-      "intro": "Mac 实用小工具，让原生 Cmd+Tab 切换时恢复最小化窗口，并在窗口全部关闭时重新打开窗口；无需辅助功能和录屏权限，14 天免费试用，$9.99 买断或 $5.99/年",
-      "introMarkdown": "Mac 实用小工具，让原生 Cmd+Tab 切换时恢复最小化窗口，并在窗口全部关闭时重新打开窗口；无需辅助功能和录屏权限，14 天免费试用，$9.99 买断或 $5.99/年 - [App Store](https://apps.apple.com/us/app/command-reopen-fix-cmd-tab/id6757333924)",
-      "status": "live",
-      "date": "2026-10-25",
-      "url": "https://commandreopen.com/",
-      "author": "Feng",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Feng6611"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "352ccc1a3984",
-      "board": "main",
-      "name": "Aitoword",
-      "intro": "文档转换工具（免费），完全在浏览器本地运行，把 AI 回答、Markdown 文本或 .md / .txt 文件转成可编辑 Word，保留标题、表格和 LaTeX 公式，提供三套排版预设，无需注册登录",
-      "introMarkdown": "文档转换工具（免费），完全在浏览器本地运行，把 AI 回答、Markdown 文本或 .md / .txt 文件转成可编辑 Word，保留标题、表格和 LaTeX 公式，提供三套排版预设，无需注册登录",
-      "status": "live",
-      "date": "2026-10-25",
-      "url": "https://aitoword.online/",
-      "author": "259007",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/259007"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "28ca9f902dea",
-      "board": "main",
-      "name": "Time Overlay",
-      "intro": "浏览器本地倒计时叠加层生成器，导出透明 PNG 序列或带 alpha 的 WebM，给 OBS、Premiere 和 DaVinci 用，无需上传视频、无需注册",
-      "introMarkdown": "浏览器本地倒计时叠加层生成器，导出透明 PNG 序列或带 alpha 的 WebM，给 OBS、Premiere 和 DaVinci 用，无需上传视频、无需注册",
-      "status": "live",
-      "date": "2026-10-25",
-      "url": "https://timeoverlay.co/",
-      "author": "Yansoul",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Yansoul"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6f3ec74559ae",
-      "board": "main",
-      "name": "VideoDance",
-      "intro": "AI 视频和图片生成网站，用文字或参考图生成视频和图片，可选 Seedance、Kling、Veo 等模型",
-      "introMarkdown": "AI 视频和图片生成网站，用文字或参考图生成视频和图片，可选 Seedance、Kling、Veo 等模型",
-      "status": "live",
-      "date": "2026-10-25",
-      "url": "https://videodance.co/",
-      "author": "Yansoul",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Yansoul"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c203f35dbc30",
-      "board": "main",
-      "name": "YouTube GIF Comments",
-      "intro": "浏览器本地的视频转 GIF 和 GIF 压缩工具，附带 YouTube GIF 评论教程，无需注册、不上传文件",
-      "introMarkdown": "浏览器本地的视频转 GIF 和 GIF 压缩工具，附带 YouTube GIF 评论教程，无需注册、不上传文件",
-      "status": "live",
-      "date": "2026-10-25",
-      "url": "https://youtubegifcomments.com/",
-      "author": "Yansoul",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Yansoul"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6774112c34ae",
-      "board": "main",
-      "name": "DoCube",
-      "intro": "本地优先的个人知识库，把 PDF、EPUB、网页、Markdown 和视频收进同一库，阅读中完成标注、文档链接、全文搜索与间隔复习；支持 Mac / iPhone / iPad，免费最多 5 篇文档，Pro 一次性买断",
-      "introMarkdown": "本地优先的个人知识库，把 PDF、EPUB、网页、Markdown 和视频收进同一库，阅读中完成标注、文档链接、全文搜索与间隔复习；支持 Mac / iPhone / iPad，免费最多 5 篇文档，Pro 一次性买断 - [App Store](https://apps.apple.com/app/id6470183496)",
-      "status": "live",
-      "date": "2026-10-25",
-      "url": "https://docube.venglyph.com/",
-      "author": "杭州文旭互动科技",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/TripleTre"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "861a93cf0cda",
-      "board": "main",
-      "name": "MCLQE",
-      "intro": "开源的 Minecraft 启动器，自动下载游戏与 Java、支持微软正版登录和离线账号、一键安装 Fabric/Forge 与 Modrinth 模组，Windows 解压即用",
-      "introMarkdown": "开源的 Minecraft 启动器，自动下载游戏与 Java、支持微软正版登录和离线账号、一键安装 Fabric/Forge 与 Modrinth 模组，Windows 解压即用",
-      "status": "live",
-      "date": "2026-10-24",
-      "url": "https://github.com/yezi-fak/MCLQE",
-      "author": "椰子",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yezi-fak"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0cae37025db0",
-      "board": "main",
-      "name": "seedance 3.0",
-      "intro": "图片、视频、音频混合输入合成一条视频，并可只替换片中商品或人物、保留原运镜；可切换 Seedance、Kling、Veo 等模型；第三方站点，非字节跳动官方产品",
-      "introMarkdown": "图片、视频、音频混合输入合成一条视频，并可只替换片中商品或人物、保留原运镜；可切换 Seedance、Kling、Veo 等模型；第三方站点，非字节跳动官方产品",
-      "status": "live",
-      "date": "2026-10-24",
-      "url": "https://seedance3.si/",
-      "author": "aivideolab12",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/aivideolab12"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "651f6f6249ee",
-      "board": "main",
-      "name": "PalaPili",
-      "intro": "AI 图像和视频创作工具网站，支持快速生成图片、视频，无限画布创作，持续迭代版本树创作",
-      "introMarkdown": "AI 图像和视频创作工具网站，支持快速生成图片、视频，无限画布创作，持续迭代版本树创作 - [更多介绍](https://palapili.com/studio)",
-      "status": "live",
-      "date": "2026-10-24",
-      "url": "https://palapili.com/",
-      "author": "Shawn",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ShawnHacks"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9013d008cac4",
-      "board": "main",
-      "name": "AI Image Combiner",
-      "intro": "上传 2–5 张照片，用文字把人物、商品或背景组合到同一场景；有同框、家庭合照和商品场景提示词模板，首次免注册免费试用一次，下载无本站水印，之后登录继续使用，更多额度付费",
-      "introMarkdown": "上传 2–5 张照片，用文字把人物、商品或背景组合到同一场景；有同框、家庭合照和商品场景提示词模板，首次免注册免费试用一次，下载无本站水印，之后登录继续使用，更多额度付费",
-      "status": "live",
-      "date": "2026-10-24",
-      "url": "https://ai-image-combiner.com/",
-      "author": "chenaiqifei",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/chenaiqifei"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d1c1e238064f",
-      "board": "main",
-      "name": "漫匣 Manxia",
-      "intro": "注重书籍质感的 Flutter 漫画阅读器，3D 书架与插件阅读室，支持本地导入和离线阅读",
-      "introMarkdown": "注重书籍质感的 Flutter 漫画阅读器，3D 书架与插件阅读室，支持本地导入和离线阅读",
-      "status": "live",
-      "date": "2026-10-24",
-      "url": "https://github.com/LexianLix/manxia",
-      "author": "LexianLix",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/LexianLix"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "d0ce47767d9c",
+      "board": "game",
+      "name": "年到万家",
+      "intro": "3D 新春网页游戏，在九座城里找 144 盏灯，每城点亮三盏就能集一枚印记。可邀朋友一起在西湖划船、挂灯，手机和电脑都能免费玩，无需注册（AI 辅助开发）",
+      "introMarkdown": "3D 新春网页游戏，在九座城里找 144 盏灯，每城点亮三盏就能集一枚印记。可邀朋友一起在西湖划船、挂灯，手机和电脑都能免费玩，无需注册（AI 辅助开发） - [更多介绍](https://github.com/iamzhahui/new-year-homecoming)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://nian.iamzhahui.cn/",
+      "author": "iamzhahui",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/iamzhahui"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "1e910767ea0e",
       "board": "game",
@@ -27313,9 +27258,9 @@
       "slug": "d956e12a3e03",
       "board": "game",
       "name": "精灵奇想物语",
-      "intro": "像素抓宠放置页游，手机和电脑均可游客试玩；支持画中画的电脑浏览器里能直接拖球抓宠，关页后有时长上限的离线巡游；免费删档内测，结束清档，正式开放重新开始，AI 辅助开发",
-      "introMarkdown": "像素抓宠放置页游，手机和电脑均可游客试玩；支持画中画的电脑浏览器里能直接拖球抓宠，关页后有时长上限的离线巡游；免费删档内测，结束清档，正式开放重新开始，AI 辅助开发",
-      "status": "developing",
+      "intro": "像素抓宠放置页游，图鉴收录 829 种精灵，能挂机刷闪光，也能把进化前后的精灵编进同一队爬塔。手机和电脑都能直接试玩，免费公测中，AI 辅助开发",
+      "introMarkdown": "像素抓宠放置页游，图鉴收录 829 种精灵，能挂机刷闪光，也能把进化前后的精灵编进同一队爬塔。手机和电脑都能直接试玩，免费公测中，AI 辅助开发",
+      "status": "live",
       "date": "2026-12-19",
       "url": "https://koudaiclick.com/",
       "author": "卷死得了工作室",
@@ -31439,6 +31384,44 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "b1ec4038f861",
+      "board": "programmer",
+      "name": "Tidegrid Mono",
+      "intro": "开源编程字体，把 Monaspace 的 Texture Healing 引入 JetBrains Mono，让 m、w 借用相邻字符的留白，代码仍按列对齐。附可离线试排的 HTML，支持 VS Code 和 Cursor",
+      "introMarkdown": "开源编程字体，把 Monaspace 的 Texture Healing 引入 JetBrains Mono，让 m、w 借用相邻字符的留白，代码仍按列对齐。附可离线试排的 HTML，支持 VS Code 和 Cursor - [中文说明](https://github.com/tianfanghan/tidegrid-mono/blob/master/README.zh-CN.md)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://github.com/tianfanghan/tidegrid-mono",
+      "author": "Tianfang Han",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/tianfanghan"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "410c44d32667",
+      "board": "programmer",
+      "name": "Soul",
+      "intro": "轻量的 Wayland 桌面，含程序坞、菜单栏、窗口平铺、多个桌面和 12 套主题；约 4300 行 Python 加一个 C 文件，保存规则文件桌面立刻改变，打开的窗口不会关闭；目前 alpha 版，可在 Wayland 桌面中开一个窗口用 uvx soul-desktop run 试用",
+      "introMarkdown": "轻量的 Wayland 桌面，含程序坞、菜单栏、窗口平铺、多个桌面和 12 套主题；约 4300 行 Python 加一个 C 文件，保存规则文件桌面立刻改变，打开的窗口不会关闭；目前 alpha 版，可在 Wayland 桌面中开一个窗口用 uvx soul-desktop run 试用",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://github.com/congzhangzh/soul-desktop",
+      "author": "congzhangzh",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/congzhangzh"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "9e7c087e126f",
       "board": "programmer",
