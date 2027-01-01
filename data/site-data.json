@@ -1,16 +1,185 @@
 {
   "meta": {
-    "contentSyncedAt": "2027-01-01T08:06:19.133Z",
-    "statsSyncedAt": "2027-01-01T08:06:19.133Z",
-    "upstreamSha": "6f428c93da1e1e5e9a1142317856c0de98005924",
+    "contentSyncedAt": "2027-01-01T15:11:26.222Z",
+    "statsSyncedAt": "2027-01-01T15:11:26.222Z",
+    "upstreamSha": "be80ebe3b60b0fbb2433045a57f036856286e4a6",
     "counts": {
-      "main": 1378,
-      "game": 290,
-      "programmer": 660,
-      "total": 2328
+      "main": 1398,
+      "game": 291,
+      "programmer": 666,
+      "total": 2355
     }
   },
   "main": [
+    {
+      "slug": "a8c202f04eca",
+      "board": "main",
+      "name": "灵根 Linggen",
+      "intro": "iPhone 和 Mac 上的 AI 私人助理，说过的事她记得，记忆存在你自己的设备上；能看账单、放你自己的音乐、陪你玩一个修仙故事，用自己的模型免费（iPhone 版仅中国大陆以外的 App Store 上架）",
+      "introMarkdown": "iPhone 和 Mac 上的 AI 私人助理，说过的事她记得，记忆存在你自己的设备上；能看账单、放你自己的音乐、陪你玩一个修仙故事，用自己的模型免费（iPhone 版仅中国大陆以外的 App Store 上架）",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://linggen.dev/zh?from=cn-indie-list",
+      "author": "小满",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/linggen"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "726b09889ac2",
+      "board": "main",
+      "name": "KixTest",
+      "intro": "免费在线设备测试，22 个工具在浏览器本地运行不上传、免注册，含麦克风测试、摄像头测试、会议一键检查、扬声器左右声道、键盘、鼠标双击、屏幕坏点、刷新率、手柄漂移、触摸屏等，测出问题有分步骤排障，支持 5 种语言",
+      "introMarkdown": "免费在线设备测试，22 个工具在浏览器本地运行不上传、免注册，含麦克风测试、摄像头测试、会议一键检查、扬声器左右声道、键盘、鼠标双击、屏幕坏点、刷新率、手柄漂移、触摸屏等，测出问题有分步骤排障，支持 5 种语言",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://kixtest.com",
+      "author": "AI星码",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/qq8099"
+        },
+        {
+          "label": "博客",
+          "url": "https://aixmb.com"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "fa1c7d5b95b7",
+      "board": "main",
+      "name": "Wopally Studio",
+      "intro": "在线生图与改图工具，点开样图就能查看完整提示词，可上传最多 7 张参考图来调整主体、构图和光线",
+      "introMarkdown": "在线生图与改图工具，点开样图就能查看完整提示词，可上传最多 7 张参考图来调整主体、构图和光线 - [查看样图和参数](https://wopally.cn/explore)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://wopally.cn/",
+      "author": "Wopally",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/00-ld"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5b1bea7d80d8",
+      "board": "main",
+      "name": "Separatit",
+      "intro": "免费开源的乐器跟练工具，在本机把电脑正在播放的声音分为人声、贝斯、鼓和其他乐器，单听一轨扒谱或静音一轨跟练，支持 Apple 芯片 Mac 和 Windows x64 测试版",
+      "introMarkdown": "免费开源的乐器跟练工具，在本机把电脑正在播放的声音分为人声、贝斯、鼓和其他乐器，单听一轨扒谱或静音一轨跟练，支持 Apple 芯片 Mac 和 Windows x64 测试版 - [18 秒分轨试听](https://openstring.fyi/zh/stem-separation-demo)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://openstring.fyi/zh/",
+      "author": "NolanLai",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/nolangz"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "2ca57252a153",
+      "board": "main",
+      "name": "Wise Invest",
+      "intro": "中文投资教程与计算工具，用复利计算器逐年看定投本金和收益，用补仓计算器算新均价和回本涨幅，还能对比同样 100 美元投向六类资产的历史表现",
+      "introMarkdown": "中文投资教程与计算工具，用[复利计算器](https://www.wise-invest.org/tools/compound-calculator)逐年看定投本金和收益，用[补仓计算器](https://www.wise-invest.org/tools/average-down)算新均价和回本涨幅，还能对比[同样 100 美元投向六类资产的历史表现](https://www.wise-invest.org/tools/asset-growth)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://www.wise-invest.org/",
+      "author": "WiseInvest513",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/WiseInvest513"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b9df558c7d38",
+      "board": "main",
+      "name": "WiseTicks",
+      "intro": "纳指 100 和标普 500 基金对比工具，可查场外 QDII 代销限额和数据日期，按场内 ETF 溢价率排序，用同一笔预算试算场内外买入成本",
+      "introMarkdown": "纳指 100 和标普 500 基金对比工具，可查[场外 QDII 代销限额](https://www.wise-etf.com/today/qdii-limits)和数据日期，按[场内 ETF 溢价率](https://www.wise-etf.com/etf?sort=premium&direction=desc)排序，用同一笔预算[试算场内外买入成本](https://www.wise-etf.com/tools/cost)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://www.wise-etf.com/",
+      "author": "WiseInvest513",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/WiseInvest513"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "1c24e8d9f930",
+      "board": "main",
+      "name": "MV Buddy 歌词视频工具",
+      "intro": "给自己的 MP3 逐句标记歌词时间，或粘贴 LRC 整体校时，在浏览器本地免费导出 MP4 歌词视频和 SRT 字幕，无需注册（MP3 限 5 分钟、24 MB，另有按积分付费的 AI 创作台）",
+      "introMarkdown": "给自己的 MP3 逐句标记歌词时间，或粘贴 LRC 整体校时，在浏览器本地免费导出 MP4 歌词视频和 SRT 字幕，无需注册（MP3 限 5 分钟、24 MB，另有按积分付费的 AI 创作台）",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://mvbuddy.com/zh-CN/",
+      "author": "MV Buddy 团队",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7c03b9c00107",
+      "board": "main",
+      "name": "知否博客",
+      "intro": "中文长文博客平台，支持 Markdown 写作，文章自动沉淀为个人 AI 知识库并提供带出处问答，支持 MCP 接入、独立域名、一键导出与老博客搬家，原生提供 Sitemap、RSS、/llms.txt 和 JSON-LD",
+      "introMarkdown": "中文长文博客平台，支持 Markdown 写作，文章自动沉淀为个人 AI 知识库并提供带出处问答，支持 MCP 接入、独立域名、一键导出与老博客搬家，原生提供 Sitemap、RSS、/llms.txt 和 JSON-LD - [更多介绍](https://zhifouzhifou.cn/about)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://zhifouzhifou.cn",
+      "author": "知否博客团队",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/webjohnjiang"
+        },
+        {
+          "label": "博客",
+          "url": "https://zhifouzhifou.cn/t/zhifou"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ffcbdd7231ed",
+      "board": "main",
+      "name": "复报价清单",
+      "intro": "Excel/WPS 询价单比对工具，按料号找出单位、数量和交期变化，重号另列复核。每表 15 行免费试用，浏览器本地处理",
+      "introMarkdown": "Excel/WPS 询价单比对工具，按料号找出单位、数量和交期变化，重号另列复核。每表 15 行免费试用，浏览器本地处理",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://qingdan-compare.delightfulcacao129.chatgpt.site/",
+      "author": "清单工坊",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "aae840121fc5",
       "board": "main",
@@ -1739,6 +1908,34 @@
       "comments": 0
     },
     {
+      "slug": "4f5b4b3f8dfd",
+      "board": "main",
+      "name": "订单对账助手",
+      "intro": "按单号核对订单和收款，查漏单、差额和两张原表的行号。每表最多 5000 行，电脑离线版 19 元",
+      "introMarkdown": "按单号核对订单和收款，查漏单、差额和两张原表的行号。每表最多 5000 行，电脑离线版 19 元",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://mbd.pub/o/bread/YZaakplwaw==",
+      "author": "表格打样间",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6ad3982fd6ff",
+      "board": "main",
+      "name": "名单批量出图",
+      "intro": "用 Excel 名单批量做姓名卡，按组打包，同名也有独立编号。每批最多 200 张，电脑离线版 29 元",
+      "introMarkdown": "用 Excel 名单批量做姓名卡，按组打包，同名也有独立编号。每批最多 200 张，电脑离线版 29 元",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://mbd.pub/o/bread/YZaakplxZw==",
+      "author": "表格打样间",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "4435d8f8447a",
       "board": "main",
       "name": "证件防盗水印与身份证A4合成",
@@ -2142,6 +2339,62 @@
       "status": "live",
       "date": "2026-12-30",
       "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=oldest",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4798344550d5",
+      "board": "main",
+      "name": "按天排单号",
+      "intro": "粘一列日期，按天从 001 开始编号。电脑离线网页每次免费排 200 行，500 行 Excel 版 9.90 元仅询价",
+      "introMarkdown": "粘一列日期，按天从 001 开始编号。电脑离线网页每次免费排 200 行，500 行 Excel 版 9.90 元仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=daily",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "5a1dc3f7c229",
+      "board": "main",
+      "name": "各厂发货汇总",
+      "intro": "一张送货单一行，先查同厂重复单号，再按厂合计件数和金额。电脑离线网页免费，每次最多 300 单",
+      "introMarkdown": "一张送货单一行，先查同厂重复单号，再按厂合计件数和金额。电脑离线网页免费，每次最多 300 单",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=factory",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7e6c3ffc2ae9",
+      "board": "main",
+      "name": "一行填一张表",
+      "intro": "复制 2 至 6 列文字，每行生成一个 Excel 文件。电脑离线网页免费，最多 30 行。按空白样图另排一款 15 元仅询价",
+      "introMarkdown": "复制 2 至 6 列文字，每行生成一个 Excel 文件。电脑离线网页免费，最多 30 行。按空白样图另排一款 15 元仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=eachform",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f222c23c7aac",
+      "board": "main",
+      "name": "问卷查错",
+      "intro": "查漏答和没用过却打分的行，列出原因。仅查匿名编号、是否用过、评分三列。电脑离线网页免费查 1000 行，改选项和分值范围 9.90 元仅询价",
+      "introMarkdown": "查漏答和没用过却打分的行，列出原因。仅查匿名编号、是否用过、评分三列。电脑离线网页免费查 1000 行，改选项和分值范围 9.90 元仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=survey",
       "author": "数码工具使用资料店",
       "authorLinks": [],
       "likes": 0,
@@ -4956,6 +5209,34 @@
       "comments": 0
     },
     {
+      "slug": "0f798fd18caf",
+      "board": "main",
+      "name": "星幕年会开场图",
+      "intro": "年会大屏开场图制作工具，改标题选配色，免费导出 1920 × 1080 无水印图片，也能试播倒计时和颁奖",
+      "introMarkdown": "年会大屏开场图制作工具，改标题选配色，免费导出 1920 × 1080 无水印图片，也能试播倒计时和颁奖",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://xingmu-stage.luckycairn256.chatgpt.site/",
+      "author": "星幕",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "14119762b37a",
+      "board": "main",
+      "name": "运费核对台",
+      "intro": "单票快递费计算器，按首重和续重算出应付金额，显示续重档数和与账单的差额，无需输入单号。两款网页工具均无需登录，数据在浏览器本地处理，站内另有收费的离线定制服务，使用 Codex 辅助开发",
+      "introMarkdown": "单票快递费计算器，按首重和续重算出应付金额，显示续重档数和与账单的差额，无需输入单号。两款网页工具均无需登录，数据在浏览器本地处理，站内另有收费的离线定制服务，使用 Codex 辅助开发",
+      "status": "live",
+      "date": "2026-12-28",
+      "url": "https://yunfei-check.luckycairn256.chatgpt.site/",
+      "author": "星幕",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "07e5fe0b58ca",
       "board": "main",
       "name": "拾光批量桌牌",
@@ -6696,6 +6977,25 @@
       "status": "live",
       "date": "2026-12-26",
       "url": "https://distant-salmon-7w78.here.now/",
+      "author": "半格",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Dreamt-Deer-Waking-Fish"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "659d60fa31e9",
+      "board": "main",
+      "name": "半格分卷",
+      "intro": "为老师把同一份题库排成 A、B 两套 Word 试卷。多选题打乱后，教师表能反查原题和选项。免登录免费排 8 题，400 题离线版一次 4.90 元",
+      "introMarkdown": "为老师把同一份题库排成 A、B 两套 Word 试卷。多选题打乱后，教师表能反查原题和选项。免登录免费排 8 题，400 题离线版一次 4.90 元",
+      "status": "live",
+      "date": "2026-12-26",
+      "url": "https://ground-citrus-vk9r.here.now/",
       "author": "半格",
       "authorLinks": [
         {
@@ -19984,6 +20284,44 @@
       "comments": 0
     },
     {
+      "slug": "b299c01670d1",
+      "board": "main",
+      "name": "Happy Studio",
+      "intro": "桌面端 AI 音乐影像工作室，输入一句想法就能生成剧本、主题曲、角色定妆、分镜镜头与成片；支持 macOS 与 Windows，开源 MIT（需自备阿里云百炼 API Key）",
+      "introMarkdown": "桌面端 AI 音乐影像工作室，输入一句想法就能生成剧本、主题曲、角色定妆、分镜镜头与成片；支持 macOS 与 Windows，开源 MIT（需自备阿里云百炼 API Key）",
+      "status": "live",
+      "date": "2026-11-26",
+      "url": "https://happy-studio.pages.dev/",
+      "author": "严毓焕",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/Ivan666jjj"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "973c7178777c",
+      "board": "main",
+      "name": "壮美岭南 · 南方风物图鉴",
+      "intro": "一张地图看遍南方山海，覆盖广西 14 个地级市与南方 13 省区市 49 个目的地，带 AI 小导游、联网搜索和一键导出旅游攻略",
+      "introMarkdown": "一张地图看遍南方山海，覆盖广西 14 个地级市与南方 13 省区市 49 个目的地，带 AI 小导游、联网搜索和一键导出旅游攻略",
+      "status": "live",
+      "date": "2026-11-26",
+      "url": "https://lingnan-atlas.pages.dev/",
+      "author": "严毓焕",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/Ivan666jjj"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "3a869cbf6ee0",
       "board": "main",
       "name": "AI Img2Img",
@@ -25547,6 +25885,25 @@
   ],
   "game": [
     {
+      "slug": "80294e13f11f",
+      "board": "game",
+      "name": "爱豆请就位·练习生访谈",
+      "intro": "扮演偶像练习生回答三道现场访谈题，体验四种结局，网页可免费试玩，微信小游戏《爱豆请就位》完整版还可排课训练、参加月评和争取出道",
+      "introMarkdown": "扮演偶像练习生回答三道现场访谈题，体验四种结局，网页可免费试玩，微信小游戏《爱豆请就位》完整版还可排课训练、参加月评和争取出道 - [更多介绍](https://idoldebut.cc/zh-Hans/game/)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://idoldebut.cc/zh-Hans/onair/",
+      "author": "J.K. Studio",
+      "authorLinks": [
+        {
+          "label": "微博",
+          "url": "https://weibo.com/u/5405647094"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "6f014e3e9518",
       "board": "game",
       "name": "方格指挥部",
@@ -30898,6 +31255,82 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "2368dbe4ad01",
+      "board": "programmer",
+      "name": "PromptParcel",
+      "intro": "代码分包工具，给大模型发代码前，按 token 预算把完整文件分成多份 Markdown，逐份预览哪些文件能放下",
+      "introMarkdown": "代码分包工具，给大模型发代码前，按 token 预算把完整文件分成多份 Markdown，逐份预览哪些文件能放下 - [源码](https://github.com/p1z2h3H/promptparcel)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://p1z2h3h.github.io/promptparcel/?lang=zh",
+      "author": "p1z2h3H",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/p1z2h3H"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c08d3898e2f1",
+      "board": "programmer",
+      "name": "Codex Token Timeline",
+      "intro": "Codex 本地日志查看器，逐轮对照输入、缓存和输出，一键定位未缓存输入增加最多的两条相邻记录",
+      "introMarkdown": "Codex 本地日志查看器，逐轮对照输入、缓存和输出，一键定位未缓存输入增加最多的两条相邻记录 - [源码](https://github.com/p1z2h3H/codex-token-timeline)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://p1z2h3h.github.io/codex-token-timeline/?lang=zh",
+      "author": "p1z2h3H",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/p1z2h3H"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4fee40c2d166",
+      "board": "programmer",
+      "name": "PathReef",
+      "intro": "跨平台文件名检查工具，Git 克隆成功却无法检出时，可直接检查 Git 树或 ZIP 目录，找出大小写冲突和 Windows 保留名",
+      "introMarkdown": "跨平台文件名检查工具，Git 克隆成功却无法检出时，可直接检查 Git 树或 ZIP 目录，找出大小写冲突和 Windows 保留名 - [源码](https://github.com/p1z2h3H/pathreef)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://p1z2h3h.github.io/pathreef/?lang=zh",
+      "author": "p1z2h3H",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/p1z2h3H"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4d489dc456e1",
+      "board": "programmer",
+      "name": "Cetus",
+      "intro": "开源 Mac 应用，给 Claude Code、Codex 等 Agent 一个长期目标，让它自己排期干活、核对效果、修订工作规则（beta），要你拍板的事可以在 Mac 或 iPhone 上批准。需先装好并登录至少一个 Agent CLI，仅支持 Apple 芯片、macOS 13 及以上",
+      "introMarkdown": "开源 Mac 应用，给 Claude Code、Codex 等 Agent 一个长期目标，让它自己排期干活、核对效果、修订工作规则（beta），要你拍板的事可以在 Mac 或 iPhone 上批准。需先装好并登录至少一个 Agent CLI，仅支持 Apple 芯片、macOS 13 及以上 - [官网](https://cetus.run)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://github.com/williamjinq/cetus",
+      "author": "williamjinq",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/williamjinq"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "9ec9c04367f2",
       "board": "programmer",
@@ -43645,6 +44078,44 @@
       "status": "live",
       "date": "2019-04-11",
       "url": "https://spacevim.org/",
+      "author": "Wang Shidong",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/wsdjeg"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "49da69b67a5b",
+      "board": "programmer",
+      "name": "chat.nvim",
+      "intro": "在 Neovim 里直接与 AI 对话的插件，支持工具调用、SSE 流式回复与定时任务",
+      "introMarkdown": "在 Neovim 里直接与 AI 对话的插件，支持工具调用、SSE 流式回复与定时任务 - [更多介绍](https://wsdjeg.net/integrate-ai-chat-into-neovim/)",
+      "status": "live",
+      "date": "2019-04-11",
+      "url": "https://nvim.chat",
+      "author": "Wang Shidong",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/wsdjeg"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6b1804144ca8",
+      "board": "programmer",
+      "name": "Nova",
+      "intro": "chat.nvim 的 Android 客户端，手机也能连上你自建的对话服务端",
+      "introMarkdown": "chat.nvim 的 Android 客户端，手机也能连上你自建的对话服务端 - [更多介绍](https://wsdjeg.net/introducing-nova/)",
+      "status": "live",
+      "date": "2019-04-11",
+      "url": "https://github.com/wsdjeg/Nova",
       "author": "Wang Shidong",
       "authorLinks": [
         {
