@@ -1,16 +1,30 @@
 {
   "meta": {
-    "contentSyncedAt": "2027-01-01T15:11:26.222Z",
-    "statsSyncedAt": "2027-01-01T15:11:26.222Z",
-    "upstreamSha": "be80ebe3b60b0fbb2433045a57f036856286e4a6",
+    "contentSyncedAt": "2027-01-01T15:41:54.757Z",
+    "statsSyncedAt": "2027-01-01T15:41:54.757Z",
+    "upstreamSha": "b36c377885a55019ba863709ed90a9d5cb6e8b33",
     "counts": {
-      "main": 1398,
+      "main": 1397,
       "game": 291,
       "programmer": 666,
-      "total": 2355
+      "total": 2354
     }
   },
   "main": [
+    {
+      "slug": "95f8e9f8f5c2",
+      "board": "main",
+      "name": "AI Skydive",
+      "intro": "AI 视频与图片生成器，支持从文字或照片生成短视频、编辑图片，并为社交内容选择模型、时长、分辨率和画幅",
+      "introMarkdown": "AI 视频与图片生成器，支持从文字或照片生成短视频、编辑图片，并为社交内容选择模型、时长、分辨率和画幅",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://aiskydive.org/",
+      "author": "Ava Ward",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "a8c202f04eca",
       "board": "main",
@@ -2395,6 +2409,62 @@
       "status": "live",
       "date": "2026-12-30",
       "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=survey",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "bca2d2b22c71",
+      "board": "main",
+      "name": "货号配图",
+      "intro": "按照片文件名匹配货号，生成带缩略图的 Excel。缺图或同号多图留空。电脑离线免费配 50 行货号、60 张图，加两列 9.90 元仅询价",
+      "introMarkdown": "按照片文件名匹配货号，生成带缩略图的 Excel。缺图或同号多图留空。电脑离线免费配 50 行货号、60 张图，加两列 9.90 元仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=skuimg",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b5b7a067c344",
+      "board": "main",
+      "name": "文件编号一起挪",
+      "intro": "电脑离线批量改文件名。比如全选图纸，编号减 2，003 变 001。下载改名副本 ZIP，原件不动。免费，每次最多 200 个文件、共 50 MiB",
+      "introMarkdown": "电脑离线批量改文件名。比如全选图纸，编号减 2，003 变 001。下载改名副本 ZIP，原件不动。免费，每次最多 200 个文件、共 50 MiB",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=renum",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "36f1689a7f6e",
+      "board": "main",
+      "name": "三个月合成一张表",
+      "intro": "电脑 Excel 合并 1 至 3 月出货记录，每月 30 行、共 90 行免费。改分表就能更新总表。300 行版改两个表头 9.90 元仅询价",
+      "introMarkdown": "电脑 Excel 合并 1 至 3 月出货记录，每月 30 行、共 90 行免费。改分表就能更新总表。300 行版改两个表头 9.90 元仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=quarter",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "1cf8fb60f0f1",
+      "board": "main",
+      "name": "PDF 照清单排",
+      "intro": "按文件名清单合并静态 PDF，提示漏选、多选和重复。电脑离线免费，2 至 30 份，最多 300 页、30 MiB。定制 1 条编号规则 9.90 元仅询价",
+      "introMarkdown": "按文件名清单合并静态 PDF，提示漏选、多选和重复。电脑离线免费，2 至 30 份，最多 300 页、30 MiB。定制 1 条编号规则 9.90 元仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=porder",
       "author": "数码工具使用资料店",
       "authorLinks": [],
       "likes": 0,
@@ -25763,120 +25833,6 @@
         {
           "label": "Github",
           "url": "https://github.com/SirMem"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ea5678969963",
-      "board": "main",
-      "name": "ZoopFizz",
-      "intro": "选模板或写提示词，上传照片或输入文字，在同一积分工作区用 Seedance / Veo / Wan 等模型生成 TikTok/Reels 短视频；草稿免费，新验证账号送 100 积分（30 天），月付从 $29.99 起",
-      "introMarkdown": "选模板或写提示词，上传照片或输入文字，在同一积分工作区用 Seedance / Veo / Wan 等模型生成 TikTok/Reels 短视频；草稿免费，新验证账号送 100 积分（30 天），月付从 $29.99 起 - [模型与积分](https://zoopfizz.com/models.md)",
-      "status": "live",
-      "date": "2026-10-28",
-      "url": "https://zoopfizz.com/",
-      "author": "Koroo",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/CClishan"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1e8917948b90",
-      "board": "main",
-      "name": "铝构AI BeamJoin",
-      "intro": "在线铝型材设计工具，用自然语言辅助搭建和修改桌架、工作台、置物架等三维方案，并整理型材切割长度、材料与加工清单，支持 PDF、Excel 导出",
-      "introMarkdown": "在线铝型材设计工具，用自然语言辅助搭建和修改桌架、工作台、置物架等三维方案，并整理型材切割长度、材料与加工清单，支持 PDF、Excel 导出",
-      "status": "live",
-      "date": "2026-10-28",
-      "url": "https://forgepane.com",
-      "author": "Nolan",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/NolanSoloBuilder"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2e91839e9cd9",
-      "board": "main",
-      "name": "Me2Cloud",
-      "intro": "云服务器延迟测试工具，打开网页就能测你家网络到 AWS、阿里云等 17 家云厂商 361 个区域的延迟、抖动和丢包，买服务器前先挑最快的区域，免费开源无需注册",
-      "introMarkdown": "云服务器延迟测试工具，打开网页就能测你家网络到 AWS、阿里云等 17 家云厂商 361 个区域的延迟、抖动和丢包，买服务器前先挑最快的区域，免费开源无需注册",
-      "status": "live",
-      "date": "2026-10-28",
-      "url": "https://m2c.1ms.dog",
-      "author": "yt1988",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yt1988"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f38dce90724b",
-      "board": "main",
-      "name": "Make Dime Dime Baby",
-      "intro": "一张照片生成约 10 秒 9:16 Dime Dime Baby 派对舞蹈短视频，浏览器直接用、不带水印（独立工具，非官方）；新账号 1 条免费，之后 1 条 $9.99、3 条 $24.99",
-      "introMarkdown": "一张照片生成约 10 秒 9:16 Dime Dime Baby 派对舞蹈短视频，浏览器直接用、不带水印（独立工具，非官方）；新账号 1 条免费，之后 1 条 $9.99、3 条 $24.99",
-      "status": "live",
-      "date": "2026-10-28",
-      "url": "https://makedimedimebaby.com",
-      "author": "wujieli",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/wujieli0207"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ee9d27eb18d8",
-      "board": "main",
-      "name": "Squishy Paper",
-      "intro": "免费可打印的纸捏捏（Paper Squishy）手工图纸库，支持 4 种语言，单页包含正反面与剪裁线，可直接下载 PDF 与涂色线稿",
-      "introMarkdown": "免费可打印的纸捏捏（Paper Squishy）手工图纸库，支持 4 种语言，单页包含正反面与剪裁线，可直接下载 PDF 与涂色线稿",
-      "status": "live",
-      "date": "2026-10-28",
-      "url": "https://squishypaper.com/",
-      "author": "Peacoke",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Peacoke"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "334d38d36361",
-      "board": "main",
-      "name": "ReclipMuse",
-      "intro": "上传 1–3 张照片，选择 Hotel Lobby、Burning Bridges、Fireline 等效果，生成 5–30 秒 AI 说唱短视频（独立工具，非官方）；一次性积分包 $4.90 起",
-      "introMarkdown": "上传 1–3 张照片，选择 Hotel Lobby、Burning Bridges、Fireline 等效果，生成 5–30 秒 AI 说唱短视频（独立工具，非官方）；一次性积分包 $4.90 起",
-      "status": "live",
-      "date": "2026-10-28",
-      "url": "https://www.reclipmuse.com",
-      "author": "rudy2steiner",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/rudy2steiner"
         }
       ],
       "likes": 0,
