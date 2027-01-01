@@ -1,16 +1,96 @@
 {
   "meta": {
-    "contentSyncedAt": "2027-01-01T15:41:54.757Z",
-    "statsSyncedAt": "2027-01-01T15:41:54.757Z",
-    "upstreamSha": "b36c377885a55019ba863709ed90a9d5cb6e8b33",
+    "contentSyncedAt": "2027-01-01T18:26:38.542Z",
+    "statsSyncedAt": "2027-01-01T18:26:38.542Z",
+    "upstreamSha": "1b06f149c7a04946517f6479f392496fd7d6112c",
     "counts": {
       "main": 1397,
       "game": 291,
-      "programmer": 666,
-      "total": 2354
+      "programmer": 671,
+      "total": 2359
     }
   },
   "main": [
+    {
+      "slug": "82a218393825",
+      "board": "main",
+      "name": "PhotoMemorial AI",
+      "intro": "两年前在国内给墓园做过一个纪念逝者的产品，后来因为政策原因没做下去。最近发现海外也有不少类似的需求，就又把这个项目捡了起来。最开始只是想帮人补一张没来得及拍的合影，比如女儿结婚时，爸爸已经不在了。后来陆陆续续做了老照片修复、AI 拥抱视频、声音克隆、让照片说话，最近还做了一个免费的 3D 在线纪念花园，方便不在一个城市的家人一起纪念亲人",
+      "introMarkdown": "两年前在国内给墓园做过一个纪念逝者的产品，后来因为政策原因没做下去。最近发现海外也有不少类似的需求，就又把这个项目捡了起来。最开始只是想帮人补一张没来得及拍的合影，比如女儿结婚时，爸爸已经不在了。后来陆陆续续做了[老照片修复](https://photomemorial.ai/zh/restore-old-photos)、[AI 拥抱视频](https://photomemorial.ai/zh/ai-hug-video)、[声音克隆](https://photomemorial.ai/zh/memorial-voice-cloning)、[让照片说话](https://photomemorial.ai/zh/talking-photo)，最近还做了一个免费的 [3D 在线纪念花园](https://photomemorial.ai/zh/online-memorial-website)，方便不在一个城市的家人一起纪念亲人",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://photomemorial.ai/",
+      "author": "aurthur",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/aurthur"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "77b5e39d55ac",
+      "board": "main",
+      "name": "Pair Board 国际象棋双人题卡",
+      "intro": "免费国际象棋制题工具，粘贴 FEN 或选用示例，一张 A4 纸印出两个视角，剪开后一人想进攻、一人找防守。免注册，局面在浏览器内处理，另售 9 美元中英双语教练包",
+      "introMarkdown": "免费国际象棋制题工具，粘贴 FEN 或选用示例，一张 A4 纸印出两个视角，剪开后一人想进攻、一人找防守。免注册，局面在浏览器内处理，另售 9 美元中英双语教练包",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://chess-pair-board.netlify.app/zh/",
+      "author": "The Extra Move",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "b154c61767ef",
+      "board": "main",
+      "name": "NuboTrip",
+      "intro": "免费免注册、飞行模式离线可用的出境通关与漫游避坑工具，输入护照与目的地一屏生成 11 本护照 × 14 国官方免费入境码、8 种矢量电源插头示意图、国际漫游 vs 本地 5G eSIM 省钱测算、全屏双语打车/忌口卡，以及欧盟 EU261（€250–€600）与美航 DOT 航班延误赔付核对",
+      "introMarkdown": "免费免注册、飞行模式离线可用的出境通关与漫游避坑工具，输入护照与目的地一屏生成 11 本护照 × 14 国官方免费入境码、8 种矢量电源插头示意图、国际漫游 vs 本地 5G eSIM 省钱测算、全屏双语打车/忌口卡，以及欧盟 EU261（€250–€600）与美航 DOT 航班延误赔付核对 - [独立手机版](https://nubotrip.com/app-preview/app/)",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://nubotrip.com/?from=cn-indie-list",
+      "author": "YANW-RGB",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/YANW-RGB"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "577c5eeeccc0",
+      "board": "main",
+      "name": "上上上签",
+      "intro": "新年祝福图生成器，选个心愿就能为朋友点亮花灯，保存或转发签图。生日可以留空，填了也只在本机换算生肖，不会印在图上",
+      "introMarkdown": "新年祝福图生成器，选个心愿就能为朋友点亮花灯，保存或转发签图。生日可以留空，填了也只在本机换算生肖，不会印在图上",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://halfgrid.cc/year/",
+      "author": "半格工房",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e21403ba70e9",
+      "board": "main",
+      "name": "爆款雷达",
+      "intro": "Temu 销量追踪工具，在 Chrome 侧栏按商品 ID 记录每天的销量，对比当天与此前六天的日均销量，挑出明天值得复查的商品。网页版支持手动录入和批量导入",
+      "introMarkdown": "Temu 销量追踪工具，在 Chrome 侧栏按商品 ID 记录每天的销量，对比当天与此前六天的日均销量，挑出明天值得复查的商品。网页版支持手动录入和批量导入",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://halfgrid.cc/radar/",
+      "author": "半格工房",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "95f8e9f8f5c2",
       "board": "main",
@@ -2465,6 +2545,48 @@
       "status": "live",
       "date": "2026-12-30",
       "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=porder",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "82cba7f01c7b",
+      "board": "main",
+      "name": "按货号从 Excel 取图",
+      "intro": "电脑离线把 Excel 首张表的 JPG、PNG 浮动图按文字货号命名，打包成 ZIP。免费取 60 张，表格限 20 MiB。加固定前后缀 9.90 元仅询价",
+      "introMarkdown": "电脑离线把 Excel 首张表的 JPG、PNG 浮动图按文字货号命名，打包成 ZIP。免费取 60 张，表格限 20 MiB。加固定前后缀 9.90 元仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=unsku",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "93ebe40edfc9",
+      "board": "main",
+      "name": "扫运单找货架",
+      "intro": "在电脑粘贴运单号和货架号，扫码或输入单号就能查货架，重复扫有提醒。离线免费查 500 条，不查物流。加一列箱号 6.90 元仅询价",
+      "introMarkdown": "在电脑粘贴运单号和货架号，扫码或输入单号就能查货架，重复扫有提醒。离线免费查 500 条，不查物流。加一列箱号 6.90 元仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=binfind",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "6655c417c350",
+      "board": "main",
+      "name": "Word 表格转 Excel",
+      "intro": "电脑离线把一个 .docx 正文里的普通表格转到 Excel，每张表单独一个工作表。免费转 10 张表。相同表头合成一张 9.90 元仅询价",
+      "introMarkdown": "电脑离线把一个 .docx 正文里的普通表格转到 Excel，每张表单独一个工作表。免费转 10 张表。相同表头合成一张 9.90 元仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=docgrid",
       "author": "数码工具使用资料店",
       "authorLinks": [],
       "likes": 0,
@@ -25685,158 +25807,6 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "6ae0294a65b3",
-      "board": "main",
-      "name": "AIVIZENS",
-      "intro": "中文 AI 日报，每天 5 分钟读完，固定拆解两个一人公司（OPC）案例，附当天 AI 要闻与热门开源工具；免费，邮箱订阅，每期也有独立网页可直接读",
-      "introMarkdown": "中文 AI 日报，每天 5 分钟读完，固定拆解两个一人公司（OPC）案例，附当天 AI 要闻与热门开源工具；免费，邮箱订阅，每期也有独立网页可直接读",
-      "status": "live",
-      "date": "2026-10-29",
-      "url": "https://aivizens.com/?utm_source=chinese_independent_developer&utm_medium=submission",
-      "author": "Paul",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/paulfan2200-debug"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "fced20abb2b9",
-      "board": "main",
-      "name": "Pixsolo",
-      "intro": "在线图片设计平台，核心工具是四步做出 App Store / Google Play 上架截图的 App截图套装（150+ 款设备外壳，目前免费导出）；另有 AI 抠图、AI 消除、AI 替换等 8 个 AI 图片工具，以及图片工具箱、设备样机、视频转GIF 等免费的基础工具，需登录",
-      "introMarkdown": "在线图片设计平台，核心工具是四步做出 App Store / Google Play 上架截图的 App截图套装（150+ 款设备外壳，目前免费导出）；另有 AI 抠图、AI 消除、AI 替换等 8 个 AI 图片工具，以及图片工具箱、设备样机、视频转GIF 等免费的基础工具，需登录 - [更多介绍](https://www.pixsolo.com/)",
-      "status": "live",
-      "date": "2026-10-29",
-      "url": "https://www.pixsolo.com/",
-      "author": "cena",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/cena001plus"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "862df657bd25",
-      "board": "main",
-      "name": "HD Image Enhancer",
-      "intro": "免费 AI 图片画质增强工具，放大并锐化模糊照片，无需注册即可使用",
-      "introMarkdown": "免费 AI 图片画质增强工具，放大并锐化模糊照片，无需注册即可使用",
-      "status": "live",
-      "date": "2026-10-29",
-      "url": "https://hdimageenhancer.com/",
-      "author": "zimjin",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zimjin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f01d2131d42a",
-      "board": "main",
-      "name": "馆长（NCurator）",
-      "intro": "用自然语言读取、创建和编辑本地 DOCX、XLSX、PPTX 的开源 AI 办公助手，支持查看文件修改差异、PDF 阅读和本地知识库检索，软件免费、自备模型 API Key，Windows、macOS 可用",
-      "introMarkdown": "用自然语言读取、创建和编辑本地 DOCX、XLSX、PPTX 的开源 AI 办公助手，支持查看文件修改差异、PDF 阅读和本地知识库检索，软件免费、自备模型 API Key，Windows、macOS 可用 - [开源仓库](https://github.com/Yoan98/Ncurator)",
-      "status": "live",
-      "date": "2026-10-29",
-      "url": "https://www.guanzhangai.cn/zh",
-      "author": "Yoan98",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Yoan98"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5aba8c717237",
-      "board": "main",
-      "name": "知周 ZhiZhou",
-      "intro": "中文命理排盘与报告网站，程序按天文历法排盘（含真太阳时换算），把八字、紫微斗数、易经本命卦三套方法放在一起对照，用白话写成报告。价格见价格页，首单 7 天可退",
-      "introMarkdown": "中文命理排盘与报告网站，程序按天文历法排盘（含真太阳时换算），把八字、紫微斗数、易经本命卦三套方法放在一起对照，用白话写成报告。价格见[价格页](https://zhizhou.app/pricing)，首单 7 天可退 - [真太阳时换算器](https://zhizhou.app/true-solar)",
-      "status": "live",
-      "date": "2026-10-29",
-      "url": "https://zhizhou.app/",
-      "author": "goodlettdummett-alt",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/goodlettdummett-alt"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "8c02ba76f241",
-      "board": "main",
-      "name": "闪电全能下载",
-      "intro": "Mac 下载工具，磁力、种子、网页文件和 YouTube、B 站、抖音、小红书视频放在一个窗口下载，复制链接按 ⌘V 即开始，抖音小红书无水印，电影可边下边看，免费开源",
-      "introMarkdown": "Mac 下载工具，磁力、种子、网页文件和 YouTube、B 站、抖音、小红书视频放在一个窗口下载，复制链接按 ⌘V 即开始，抖音小红书无水印，电影可边下边看，免费开源",
-      "status": "live",
-      "date": "2026-10-29",
-      "url": "https://github.com/chenmozhe008/shandian-download",
-      "author": "沉默者之二",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/chenmozhe008"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f7c27932bfe4",
-      "board": "main",
-      "name": "小清",
-      "intro": "Mac 清理工具，识别剪映、达芬奇、Adobe 和 Cursor、Claude Code 等 60 余款剪辑与 AI 工具的缓存，只清能自动重建的部分、不碰项目和对话，一键清理可撤销，免费开源不联网",
-      "introMarkdown": "Mac 清理工具，识别剪映、达芬奇、Adobe 和 Cursor、Claude Code 等 60 余款剪辑与 AI 工具的缓存，只清能自动重建的部分、不碰项目和对话，一键清理可撤销，免费开源不联网",
-      "status": "live",
-      "date": "2026-10-29",
-      "url": "https://github.com/chenmozhe008/qingo",
-      "author": "沉默者之二",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/chenmozhe008"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "26ad5d0f0bcd",
-      "board": "main",
-      "name": "周五追账排序器 Friday Invoice Chase Ranker",
-      "intro": "打开网页粘贴欠款清单，按 Current / 1–30 / 31–60 / 60+ 排出本周五该催的 Top3，本地运行无需注册，免费开源",
-      "introMarkdown": "打开网页粘贴欠款清单，按 Current / 1–30 / 31–60 / 60+ 排出本周五该催的 Top3，本地运行无需注册，免费开源 - [源码](https://github.com/SirMem/friday-invoice-chase-tool)",
-      "status": "live",
-      "date": "2026-10-29",
-      "url": "https://sirmem.github.io/friday-invoice-chase-tool/",
-      "author": "SirMem",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/SirMem"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
@@ -31211,6 +31181,101 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "fe95ab1b8a47",
+      "board": "programmer",
+      "name": "Agent Autotune",
+      "intro": "回放编程智能体的重试日志，调整次数上限，查看能省多少 token、会错过哪些本来能通过的用例",
+      "introMarkdown": "回放编程智能体的重试日志，调整次数上限，查看能省多少 token、会错过哪些本来能通过的用例 - [源码](https://github.com/sqa2022/agent-autotune)",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://sqa2022.github.io/agent-autotune/",
+      "author": "sqa2022",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sqa2022"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "de20c0e55191",
+      "board": "programmer",
+      "name": "Self-Evolving Frontend",
+      "intro": "让 Codex 从你确认过的界面改动中记住样式偏好，下一页复用，指定页面保留例外",
+      "introMarkdown": "让 Codex 从你确认过的界面改动中记住样式偏好，下一页复用，指定页面保留例外 - [源码](https://github.com/sqa2022/self-evolving-frontend)",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://sqa2022.github.io/self-evolving-frontend/",
+      "author": "sqa2022",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sqa2022"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ad80413b56f4",
+      "board": "programmer",
+      "name": "ReproPair",
+      "intro": "把 Playwright 失败记录缩成回归测试，每删一步都检查旧版仍能重现故障、修复版能通过",
+      "introMarkdown": "把 Playwright 失败记录缩成回归测试，每删一步都检查旧版仍能重现故障、修复版能通过",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://github.com/sqa2022/repropair",
+      "author": "sqa2022",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sqa2022"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8e4c1664c469",
+      "board": "programmer",
+      "name": "KVAdmit",
+      "intro": "用 Python 回放大模型请求，比较不同 KV 缓存策略的命中率、写入次数和预填充开销，无需 GPU",
+      "introMarkdown": "用 Python 回放大模型请求，比较不同 KV 缓存策略的命中率、写入次数和预填充开销，无需 GPU",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://github.com/sqa2022/kvadmit",
+      "author": "sqa2022",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/sqa2022"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "43e6a36dc407",
+      "board": "programmer",
+      "name": "节奏训练",
+      "intro": "面向音乐自学者的节奏训练工具，自由定义练习内容，哪里不会练哪里：击拍练习、听写练习、AI对话练习、单键节奏游戏",
+      "introMarkdown": "面向音乐自学者的节奏训练工具，自由定义练习内容，哪里不会练哪里：击拍练习、听写练习、AI对话练习、单键节奏游戏 - [功能演示](https://github.com/Emmet-Ray/a-rhythm-trainer/blob/main/demo/README.md)",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://github.com/Emmet-Ray/a-rhythm-trainer",
+      "author": "Emmet-Ray",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Emmet-Ray"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "2368dbe4ad01",
       "board": "programmer",
