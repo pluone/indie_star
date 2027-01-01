@@ -1,16 +1,92 @@
 {
   "meta": {
-    "contentSyncedAt": "2027-01-01T03:36:04.420Z",
-    "statsSyncedAt": "2027-01-01T03:36:04.420Z",
-    "upstreamSha": "7271548ded21a83b68ec28a5e0352aaa470a7502",
+    "contentSyncedAt": "2027-01-01T08:06:19.133Z",
+    "statsSyncedAt": "2027-01-01T08:06:19.133Z",
+    "upstreamSha": "6f428c93da1e1e5e9a1142317856c0de98005924",
     "counts": {
-      "main": 1404,
-      "game": 288,
-      "programmer": 653,
-      "total": 2345
+      "main": 1378,
+      "game": 290,
+      "programmer": 660,
+      "total": 2328
     }
   },
   "main": [
+    {
+      "slug": "aae840121fc5",
+      "board": "main",
+      "name": "角色卡生成器",
+      "intro": "写小说时从 11 栏里选出需要的人物设定，导出 Word 或人物卡 PNG。模板免费，按关键词用 AI 生成每次消耗 1 积分",
+      "introMarkdown": "写小说时从 11 栏里选出需要的人物设定，导出 Word 或人物卡 PNG。模板免费，按关键词用 AI 生成每次消耗 1 积分",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://xiaolr.work/tools/character-card-generator/",
+      "author": "XiaoLr",
+      "authorLinks": [
+        {
+          "label": "褪白之庭",
+          "url": "https://xiaolr.work/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ff728ac3b509",
+      "board": "main",
+      "name": "小说人物提取",
+      "intro": "在浏览器本地读入 TXT 或 Markdown，按章节核对人名、别名和原句，挑选摘录整理成人物册或酒馆 V2 角色卡",
+      "introMarkdown": "在浏览器本地读入 TXT 或 Markdown，按章节核对人名、别名和原句，挑选摘录整理成人物册或酒馆 V2 角色卡",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://xiaolr.work/tools/novel-character-extractor/",
+      "author": "XiaoLr",
+      "authorLinks": [
+        {
+          "label": "褪白之庭",
+          "url": "https://xiaolr.work/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "552302735084",
+      "board": "main",
+      "name": "WhatsApp 外贸翻译助手",
+      "intro": "外贸跟单时，在电脑 Chrome 或 Edge 的 WhatsApp 网页版看询盘中文对照、转写翻译客户语音，中文拟好回复后预览外语再发送（经第三方翻译，文字免注册试用 10 次，支付宝月付 20 元）",
+      "introMarkdown": "外贸跟单时，在电脑 Chrome 或 Edge 的 WhatsApp 网页版看询盘中文对照、转写翻译客户语音，中文拟好回复后预览外语再发送（经第三方翻译，文字免注册试用 10 次，支付宝月付 20 元）",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://translate.maxentro.cloud",
+      "author": "Gregory Shek",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/searan9999-star"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "83de2c6872b2",
+      "board": "main",
+      "name": "Rustype",
+      "intro": "开源离线拼音输入法，支持简繁切换、中英混输和拼写纠错，打字时能直接查看声调和词义，适用于 Windows、macOS 和 Linux",
+      "introMarkdown": "开源离线拼音输入法，支持简繁切换、中英混输和拼写纠错，打字时能直接查看声调和词义，适用于 Windows、macOS 和 Linux - [使用示例和源码](https://github.com/poopsterbate/Rustype)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://github.com/poopsterbate/Rustype/releases/latest",
+      "author": "poopsterbate",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/poopsterbate"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "c2487f36c05d",
       "board": "main",
@@ -618,6 +694,34 @@
       "status": "live",
       "date": "2026-12-31",
       "url": "https://etorchard-csv.activecherry16.chatgpt.site/stocktake/?lang=zh-Hans&example=yes",
+      "author": "ET Orchard Tools",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c4480ccc9831",
+      "board": "main",
+      "name": "CSV Merge & Review 订单比对",
+      "intro": "合并多份 CSV 时按订单号找出改过数量或状态的记录，保留两版供核对，完全重复的行另列，可导出 Excel。繁中示例可直接试，每批 100 行内免费",
+      "introMarkdown": "合并多份 CSV 时按订单号找出改过数量或状态的记录，保留两版供核对，完全重复的行另列，可导出 Excel。繁中示例可直接试，每批 100 行内免费",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://etorchard-csv.activecherry16.chatgpt.site/?example=yes&lang=zh-Hant",
+      "author": "ET Orchard Tools",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3e7838e1e64e",
+      "board": "main",
+      "name": "Barcode Tally 条码盘点表",
+      "intro": "用 Shopify 商品 CSV 对照门店扫码记录，同一 SKU 的新旧条码合并计数，一码对应多款商品时先暂停导出。繁中版免费，按单店导出实盘表，不改店内库存",
+      "introMarkdown": "用 Shopify 商品 CSV 对照门店扫码记录，同一 SKU 的新旧条码合并计数，一码对应多款商品时先暂停导出。繁中版免费，按单店导出实盘表，不改店内库存",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://etorchard-csv.activecherry16.chatgpt.site/barcode-count/tw/",
       "author": "ET Orchard Tools",
       "authorLinks": [],
       "likes": 0,
@@ -1982,6 +2086,62 @@
       "status": "live",
       "date": "2026-12-30",
       "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/#voucher",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e126d510a981",
+      "board": "main",
+      "name": "照片按文件名排进 Word",
+      "intro": "把照片排进 Word，电脑 Chrome 离线免费，最多30张JPG或PNG，按文件名自动配题注，每页1张或2张，加项目名和日期9.90元仅询价",
+      "introMarkdown": "把照片排进 Word，电脑 Chrome 离线免费，最多30张JPG或PNG，按文件名自动配题注，每页1张或2张，加项目名和日期9.90元仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=captions",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "7b328d6866d5",
+      "board": "main",
+      "name": "一份出货数生成两份周报",
+      "intro": "出货周报工具，填一次两周件数就能导出 Excel 和一页 PPT，3组用电脑 Chrome 离线免费，4或5组代做两份文件19.90元仅询价",
+      "introMarkdown": "出货周报工具，填一次两周件数就能导出 Excel 和一页 PPT，3组用电脑 Chrome 离线免费，4或5组代做两份文件19.90元仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=week",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "bcde9d55a010",
+      "board": "main",
+      "name": "排班表转日历",
+      "intro": "把已排好的早晚夜休转成日历文件，跨午夜也能用，最多31天用电脑 Chrome 离线免费，改班名和时段9.90元仅询价",
+      "introMarkdown": "把已排好的早晚夜休转成日历文件，跨午夜也能用，最多31天用电脑 Chrome 离线免费，改班名和时段9.90元仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=roster",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "450595e26e24",
+      "board": "main",
+      "name": "一笔回款抵了哪几单",
+      "intro": "约好先还旧单时，算每单还欠多少，不自动入账，单客户30单30笔回款用电脑 Chrome 离线免费，调表头顺序19.90元仅询价",
+      "introMarkdown": "约好先还旧单时，算每单还欠多少，不自动入账，单客户30单30笔回款用电脑 Chrome 离线免费，调表头顺序19.90元仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=oldest",
       "author": "数码工具使用资料店",
       "authorLinks": [],
       "likes": 0,
@@ -6588,8 +6748,8 @@
       "slug": "29d79e616984",
       "board": "main",
       "name": "改片对照",
-      "intro": "做了个给剪辑师用的离线小工具。比如旧稿第18秒的镜头挪到了新稿第12秒，不用再反复拖进度条找，可以把两版对应的时间点、截图和修改结果记在一起，下次打开保存的项目接着复验，也能导出图文回执、CSV 和 JSON。视频不上传，免费试玩，完整版 6.9 元买断（AI 辅助开发）",
-      "introMarkdown": "做了个给剪辑师用的离线小工具。比如旧稿第18秒的镜头挪到了新稿第12秒，不用再反复拖进度条找，可以把两版对应的时间点、截图和修改结果记在一起，下次打开保存的项目接着复验，也能导出图文回执、CSV 和 JSON。视频不上传，免费试玩，完整版 6.9 元买断（AI 辅助开发）",
+      "intro": "做了个给剪辑师用的离线小工具。比如旧稿第18秒的镜头挪到了新稿第12秒，不用再反复拖进度条找，可以把两版对应的时间点、截图和修改结果记在一起，下次打开保存的项目接着复验，也能导出图文回执、CSV 和 JSON。视频不上传，免费试玩，完整版 6.9 元买断（AI 辅助开发）；现在可以直接在浏览器里用内置样片试，看看修改前后不同时间点的对应截图和图文回执，不用下载或注册",
+      "introMarkdown": "做了个给剪辑师用的离线小工具。比如旧稿第18秒的镜头挪到了新稿第12秒，不用再反复拖进度条找，可以把两版对应的时间点、截图和修改结果记在一起，下次打开保存的项目接着复验，也能导出图文回执、CSV 和 JSON。视频不上传，免费试玩，完整版 6.9 元买断（AI 辅助开发）；现在可以直接在浏览器里用内置样片试，看看修改前后不同时间点的对应截图和图文回执，不用下载或注册 - [免费体验新版](https://reviewpair-try.dingzhengyuan5.chatgpt.site)",
       "status": "live",
       "date": "2026-12-26",
       "url": "https://zhuankuai.com/o/bread/uz3GlRglg",
@@ -8260,6 +8420,25 @@
       "status": "live",
       "date": "2026-12-24",
       "url": "https://invoice-row-check.reassuringpineapple64.chatgpt.site/",
+      "author": "EFANCY LLC",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/efancyllc"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "edb36f212e4a",
+      "board": "main",
+      "name": "Last Bonus Day 赠券排期",
+      "intro": "赠券到期日历，勾选每周能去的日子，排除没空的日期，按剩余次数和最短间隔倒推最晚哪天要去第一次。中英双语，可导出日历文件",
+      "introMarkdown": "赠券到期日历，勾选每周能去的日子，排除没空的日期，按剩余次数和最短间隔倒推最晚哪天要去第一次。中英双语，可导出日历文件 - [更多介绍](https://github.com/efancyllc/last-bonus-day)",
+      "status": "live",
+      "date": "2026-12-24",
+      "url": "https://efancyllc.github.io/last-bonus-day/",
       "author": "EFANCY LLC",
       "authorLinks": [
         {
@@ -25364,712 +25543,47 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "072959367a88",
-      "board": "main",
-      "name": "airapvideo",
-      "intro": "人声 + 照片生成 9:16 对口型说唱短视频（独立工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "人声 + 照片生成 9:16 对口型说唱短视频（独立工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://ai-rap-video.asia",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "26bb684b3cc8",
-      "board": "main",
-      "name": "Alors on Danse AI",
-      "intro": "两张照片生成约 15 秒白棚双人舞短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "两张照片生成约 15 秒白棚双人舞短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://tryalorsondanse.video",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6b4e4efb6eee",
-      "board": "main",
-      "name": "Bad Times AI",
-      "intro": "一张照片生成约 15 秒 9:16 争吵/对口型舞蹈短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "一张照片生成约 15 秒 9:16 争吵/对口型舞蹈短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://badtimesai.cc",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "30cbb2ef5dad",
-      "board": "main",
-      "name": "bbywowguy AI",
-      "intro": "一张照片生成约 10 秒 9:16 quince/concha 梗短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "一张照片生成约 10 秒 9:16 quince/concha 梗短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://bbywowguyai.cc",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a06193827c6b",
-      "board": "main",
-      "name": "Burning Bridges AI",
-      "intro": "1–2 张照片生成派对模板短视频，银杯与 Where she at 两套素材（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "1–2 张照片生成派对模板短视频，银杯与 Where she at 两套素材（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://burningbridgesvideoai.com",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "268e27dc8425",
-      "board": "main",
-      "name": "Cat in the Hat AI",
-      "intro": "一张照片生成约 10 秒 9:16 门铃万圣节恶搞短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "一张照片生成约 10 秒 9:16 门铃万圣节恶搞短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://catinthehat.cc",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2b2d0b5f9897",
-      "board": "main",
-      "name": "ChatGTT",
-      "intro": "一张照片生成约 10–13 秒 9:16 信用卡拒付梗短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "一张照片生成约 10–13 秒 9:16 信用卡拒付梗短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://chatgtt.cc",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7bad21bdcf02",
-      "board": "main",
-      "name": "Cheba Man AI",
-      "intro": "一张全身照生成约 15–17 秒红色舞台 Tecktonik 短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "一张全身照生成约 15–17 秒红色舞台 Tecktonik 短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://chebamanai.cc",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "2e227d3aa43c",
-      "board": "main",
-      "name": "Choosin Texas AI",
-      "intro": "一张照片生成约 15 秒 9:16 emo 屋顶翻唱短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "一张照片生成约 15 秒 9:16 emo 屋顶翻唱短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://choosintexas.run",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "0162fabf968a",
-      "board": "main",
-      "name": "Chuttamalle Dance AI",
-      "intro": "授权人像生成约 15 秒 9:16 生成式舞蹈短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "授权人像生成约 15 秒 9:16 生成式舞蹈短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://trychuttamalle.app",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "f77f46e38453",
-      "board": "main",
-      "name": "coralineai",
-      "intro": "一张自拍生成约 10 秒 9:16 纽扣眼人偶变身短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "一张自拍生成约 10 秒 9:16 纽扣眼人偶变身短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://coralineai.run",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d7d97d69b098",
-      "board": "main",
-      "name": "Corpse Bride AI",
-      "intro": "一张照片生成约 10 秒 9:16 鬼新娘/新郎墓园共舞短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "一张照片生成约 10 秒 9:16 鬼新娘/新郎墓园共舞短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://corpsebride.cc",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6adb31bca3e8",
-      "board": "main",
-      "name": "Devil Wears Prada AI",
-      "intro": "一张照片生成约 15 秒 9:16 街头造型焕新短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "一张照片生成约 15 秒 9:16 街头造型焕新短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://pradaai.cc",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e2a1818b0baf",
-      "board": "main",
-      "name": "Flying Roadster AI",
-      "intro": "一张自拍生成约 10–12 秒夜坡垂直喷气翻转短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "一张自拍生成约 10–12 秒夜坡垂直喷气翻转短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://flyingcarai.cc",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "30c0cb74c2f7",
-      "board": "main",
-      "name": "Hotel Lobby AI",
-      "intro": "两张照片生成约 15 秒酒店大堂双人短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "两张照片生成约 15 秒酒店大堂双人短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://tryhotellobby.app",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "764976def7ad",
-      "board": "main",
-      "name": "Hug In Heaven AI",
-      "intro": "两张照片生成约 12–15 秒天堂楼梯重逢纪念短片，18+（独立纪念工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "两张照片生成约 12–15 秒天堂楼梯重逢纪念短片，18+（独立纪念工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://huginheaven.cc",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "4ab34f9b6f25",
-      "board": "main",
-      "name": "JeanPhilAI",
-      "intro": "一张照片生成约 12–15 秒金发波波头加小胡子短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "一张照片生成约 12–15 秒金发波波头加小胡子短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://jeanphilai.cc",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "98fe4f3db219",
-      "board": "main",
-      "name": "Kiss Cam AI",
-      "intro": "1–2 张照片生成约 10 秒体育场 kiss-cam 短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "1–2 张照片生成约 10 秒体育场 kiss-cam 短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://coldplayaffairai.cc",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9ab77e2a7ea8",
-      "board": "main",
-      "name": "Raindance AI",
-      "intro": "两张照片生成约 15 秒码头多镜头短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "两张照片生成约 15 秒码头多镜头短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://raindanceai.click",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "aa9f11719438",
-      "board": "main",
-      "name": "RemixMeme",
-      "intro": "用照片生成舞蹈、宠物和搞笑梗短视频，内置模板直接用（独立工具，非官方）",
-      "introMarkdown": "用照片生成舞蹈、宠物和搞笑梗短视频，内置模板直接用（独立工具，非官方）",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://remixmeme.com",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3a0fc416ebf5",
-      "board": "main",
-      "name": "Rumpelstiltskin Dance AI",
-      "intro": "1–2 张照片生成谷仓踮脚舞蹈短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "1–2 张照片生成谷仓踮脚舞蹈短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://rumpelstiltskindance.video",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "a9993ee2dc98",
-      "board": "main",
-      "name": "ShanShenBu AI",
-      "intro": "一张照片生成约 13–15 秒 9:16 闪身步舞蹈短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "一张照片生成约 13–15 秒 9:16 闪身步舞蹈短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://shanshenbuai.cc",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "33fd20603b91",
-      "board": "main",
-      "name": "Unforgettable Car AI",
-      "intro": "一张自拍生成约 10 秒 9:16 纸牌揭车短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "一张自拍生成约 10 秒 9:16 纸牌揭车短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://unforgettablecarai.cc",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "158bcd0a682a",
-      "board": "main",
-      "name": "Venom Car AI",
-      "intro": "一张车照片生成约 15 秒黑液车库组装短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "一张车照片生成约 15 秒黑液车库组装短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://venomcarai.cc",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1a553018c1d0",
-      "board": "main",
-      "name": "venommakeup AI",
-      "intro": "一张照片生成约 10 秒 9:16 万圣节半脸黑液短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "一张照片生成约 10 秒 9:16 万圣节半脸黑液短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://venommakeup.cc",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "03d54d66a191",
-      "board": "main",
-      "name": "Victoria Secret AI",
-      "intro": "一张照片生成约 10 秒 9:16 天使翅膀走秀短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "一张照片生成约 10 秒 9:16 天使翅膀走秀短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://victoriasecretai.cc",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "64978ca5b380",
-      "board": "main",
-      "name": "White Chicks AI",
-      "intro": "1–2 张照片生成约 10–12 秒 9:16 夜景敞篷车对唱短视频，支持双人或宠物（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "1–2 张照片生成约 10–12 秒 9:16 夜景敞篷车对唱短视频，支持双人或宠物（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://whitechicks.cc",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1a1362517c45",
-      "board": "main",
-      "name": "wywmysweetie AI",
-      "intro": "一张照片生成约 13 秒 9:16 jersey-club 舞蹈短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "introMarkdown": "一张照片生成约 13 秒 9:16 jersey-club 舞蹈短视频（独立粉丝工具，非官方）；一次性积分包 $8.88 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://wywmysweetie.run",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "cc6d53afb3cc",
-      "board": "main",
-      "name": "ZombieHug",
-      "intro": "两张照片生成竖屏僵尸爱情故事短视频，多镜头带音效（独立粉丝工具，非官方）；按条付费 $6.99 起",
-      "introMarkdown": "两张照片生成竖屏僵尸爱情故事短视频，多镜头带音效（独立粉丝工具，非官方）；按条付费 $6.99 起",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://aizombie.app",
-      "author": "xianyu110",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xianyu110"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "423d3e59cf22",
-      "board": "main",
-      "name": "回想册 Idea Rewind",
-      "intro": "碎片笔记 App，随手记录文字、照片、录音和视频，用多个收纳箱交叉归类，再以卡片回顾、继续写旧想法；本地记录无需注册，基础功能免费、可选 Pro。iOS 已上线，Android 正在 Google Play 封测",
-      "introMarkdown": "碎片笔记 App，随手记录文字、照片、录音和视频，用多个收纳箱交叉归类，再以卡片回顾、继续写旧想法；本地记录无需注册，基础功能免费、可选 Pro。iOS 已上线，Android 正在 Google Play 封测 - [App Store](https://apps.apple.com/cn/app/id6806823786)",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://indieshade.com/products/recollect/",
-      "author": "影下独作 IndieShade",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/indieshade"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "70d0d1cf8140",
-      "board": "main",
-      "name": "风言写作",
-      "intro": "面向长篇小说与网文连载的本地写作软件，随正文呈现相关人物与世界观设定，支持设定属性追踪、卷章管理和同一局域网手机续写；书稿保存在自己的电脑，基础创作免费、无需注册",
-      "introMarkdown": "面向长篇小说与网文连载的本地写作软件，随正文呈现相关人物与世界观设定，支持设定属性追踪、卷章管理和同一局域网手机续写；书稿保存在自己的电脑，基础创作免费、无需注册",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://www.linkwrite.cn",
-      "author": "fengyandefeng",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/fengyandefeng"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9e253de6eded",
-      "board": "main",
-      "name": "Spaceora",
-      "intro": "AI 家居与花园设计工具，上传一张房间或庭院照片即可生成室内改造、虚拟布置、景观和后院设计效果，并可根据 USDA 种植区推荐植物；提供免费使用次数，生成结果用于设计构思而非精确施工图",
-      "introMarkdown": "AI 家居与花园设计工具，上传一张房间或庭院照片即可生成室内改造、虚拟布置、景观和后院设计效果，并可根据 USDA 种植区推荐植物；提供免费使用次数，生成结果用于设计构思而非精确施工图",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://spaceora.app/",
-      "author": "Zin",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/zina26"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "eddfd0082a1b",
-      "board": "main",
-      "name": "OpenMontage Drama Studio",
-      "intro": "可自己部署的 AI 短剧工作台，剧本→角色→场景→道具→分镜→配音→剪辑一条线走完，角色和场景参考图跨镜头复用保持人物一致；Docker Compose 部署，接任意 OpenAI 兼容大模型，图像视频走 Seedream/Seedance（付费 API）或自己的 ComfyUI，AGPL-3.0 开源",
-      "introMarkdown": "可自己部署的 AI 短剧工作台，剧本→角色→场景→道具→分镜→配音→剪辑一条线走完，角色和场景参考图跨镜头复用保持人物一致；Docker Compose 部署，接任意 OpenAI 兼容大模型，图像视频走 Seedream/Seedance（付费 API）或自己的 ComfyUI，AGPL-3.0 开源 - [在线体验](https://openmontage.dtok.io)",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://github.com/charliewwdev/OpenMontage",
-      "author": "Charlie W",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/charliewwdev"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "1feb138ccc4c",
-      "board": "main",
-      "name": "MacMix",
-      "intro": "Mac 菜单栏音量混音器，支持按应用独立调节音量、自定义 EQ 和多设备输出；基础功能免费，高级功能 ¥29.99 一次性买断，代码全部开源（GPL-3.0）",
-      "introMarkdown": "Mac 菜单栏音量混音器，支持按应用独立调节音量、自定义 EQ 和多设备输出；基础功能免费，高级功能 ¥29.99 一次性买断，代码全部开源（GPL-3.0） - [GitHub](https://github.com/ljmng7/MacMix)",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://macmix.jazminli.com",
-      "author": "Jazmín",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ljmng7"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "64ccf2fcb5e9",
-      "board": "main",
-      "name": "Lumno",
-      "intro": "浏览器命令栏与新标签页扩展，任意网页一个快捷键同时搜索标签页、书签和历史记录，支持拼音搜中文、40+ 网站站内搜索和直接问 ChatGPT/DeepSeek 等 AI；免费开源（GPL-3.0），本地处理无需注册，支持 Chrome / Edge / Firefox",
-      "introMarkdown": "浏览器命令栏与新标签页扩展，任意网页一个快捷键同时搜索标签页、书签和历史记录，支持拼音搜中文、40+ 网站站内搜索和直接问 ChatGPT/DeepSeek 等 AI；免费开源（GPL-3.0），本地处理无需注册，支持 Chrome / Edge / Firefox - [GitHub](https://github.com/kubai087/lumno-extension)",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://lumno.kubai.design/",
-      "author": "枯白啃设计",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/kubai087"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6a9d27c12ff8",
-      "board": "main",
-      "name": "涟漪",
-      "intro": "安卓上的戒短视频与防沉迷小工具（自己管手或家长管孩子看手机都能用）。自带晚间专注时段与短视频每日时长上限；收紧规则立刻生效，放松规则或卸载得先等 15 分钟～2 小时冷静期或由家长/亲友输入解锁码（支持防卸载、防改系统时间，以及可选的本机无线调试高级保护，杀后台或重启手机都能自己恢复，不影响电话和闹钟）。免费无广告，数据纯本地",
-      "introMarkdown": "安卓上的戒短视频与防沉迷小工具（自己管手或家长管孩子看手机都能用）。自带晚间专注时段与短视频每日时长上限；收紧规则立刻生效，放松规则或卸载得先等 15 分钟～2 小时冷静期或由家长/亲友输入解锁码（支持防卸载、防改系统时间，以及可选的本机无线调试高级保护，杀后台或重启手机都能自己恢复，不影响电话和闹钟）。免费无广告，数据纯本地 - [安装包下载](https://github.com/ripplefocus/ripplefocus.github.io/releases/latest)",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://ripplefocus.github.io/",
-      "author": "tumingke0",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/tumingke0"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "30d3b160407f",
-      "board": "main",
-      "name": "DiskWise",
-      "intro": "Mac 磁盘清理工具，把整块盘画成一个环，每一段写明是什么、删了会怎样；node_modules、Xcode、Docker 和 AI 工具缓存能按项目列出来，删除只进废纸篓、随时可撤销；免费开源、无订阅、不联网",
-      "introMarkdown": "Mac 磁盘清理工具，把整块盘画成一个环，每一段写明是什么、删了会怎样；node_modules、Xcode、Docker 和 AI 工具缓存能按项目列出来，删除只进废纸篓、随时可撤销；免费开源、无订阅、不联网 - [App Store](https://apps.apple.com/cn/app/id6813265402)",
-      "status": "live",
-      "date": "2026-10-27",
-      "url": "https://github.com/DreamOfXM/diskwise",
-      "author": "DreamOfXM",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/DreamOfXM"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "6f014e3e9518",
+      "board": "game",
+      "name": "方格指挥部",
+      "intro": "单人领土策略游戏，在迷雾中侦察、分兵和争夺据点，战后可回看关键回合，用同一张地图再试另一种打法。支持中文、英语和日语",
+      "introMarkdown": "单人领土策略游戏，在迷雾中侦察、分兵和争夺据点，战后可回看关键回合，用同一张地图再试另一种打法。支持中文、英语和日语",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://xiaolr.work/games/grid-war-neon-command/",
+      "author": "XiaoLr",
+      "authorLinks": [
+        {
+          "label": "褪白之庭",
+          "url": "https://xiaolr.work/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "135378b5b28c",
+      "board": "game",
+      "name": "深渊时途",
+      "intro": "地城探索角色扮演游戏，创建旅人、与伙伴同行，在食水和照明耗尽前决定继续深入还是返回城镇。可导出存档接着玩",
+      "introMarkdown": "地城探索角色扮演游戏，创建旅人、与伙伴同行，在食水和照明耗尽前决定继续深入还是返回城镇。可导出存档接着玩",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://xiaolr.work/games/abyss-time/",
+      "author": "XiaoLr",
+      "authorLinks": [
+        {
+          "label": "褪白之庭",
+          "url": "https://xiaolr.work/"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "d0ce47767d9c",
       "board": "game",
@@ -31385,6 +30899,101 @@
   ],
   "programmer": [
     {
+      "slug": "9ec9c04367f2",
+      "board": "programmer",
+      "name": "HarBeacon",
+      "intro": "HAR 瀑布图分析工具，在浏览器本地找出最慢的请求，导出耗时报告时省去域名、路径和请求内容",
+      "introMarkdown": "HAR 瀑布图分析工具，在浏览器本地找出最慢的请求，导出耗时报告时省去域名、路径和请求内容 - [源码](https://github.com/Jedi-ming/harbeacon)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://jedi-ming.github.io/harbeacon/",
+      "author": "Jedi-ming",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Jedi-ming"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "eb44060ca913",
+      "board": "programmer",
+      "name": "CronHuddle",
+      "intro": "Cron 排期检查工具，填入表达式和预计耗时，查看一天里哪些任务撞车、跨夜备份占了多久、最早几点能空出半小时",
+      "introMarkdown": "Cron 排期检查工具，填入表达式和预计耗时，查看一天里哪些任务撞车、跨夜备份占了多久、最早几点能空出半小时 - [源码](https://github.com/Jedi-ming/cronhuddle)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://jedi-ming.github.io/cronhuddle/",
+      "author": "Jedi-ming",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Jedi-ming"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "011031c13b74",
+      "board": "programmer",
+      "name": "TermFlare",
+      "intro": "终端演示图生成器，把命令和输出粘进去，下载能嵌进 README 的 SVG 动画，无需录屏或执行命令",
+      "introMarkdown": "终端演示图生成器，把命令和输出粘进去，下载能嵌进 README 的 SVG 动画，无需录屏或执行命令 - [源码](https://github.com/Jedi-ming/termflare)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://jedi-ming.github.io/termflare/",
+      "author": "Jedi-ming",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Jedi-ming"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "eaf31350110c",
+      "board": "programmer",
+      "name": "VibeGit",
+      "intro": "Git 工作区快照工具，交给 AI 改代码前保存尚未提交的改动和未跟踪文件，改坏后可以取回单个文件或回到检查点",
+      "introMarkdown": "Git 工作区快照工具，交给 AI 改代码前保存尚未提交的改动和未跟踪文件，改坏后可以取回单个文件或回到检查点 - [本地演示](https://github.com/Jedi-ming/vibegit#try-the-demo)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://github.com/Jedi-ming/vibegit",
+      "author": "Jedi-ming",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Jedi-ming"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "e77c18158e74",
+      "board": "programmer",
+      "name": "TraceDiff",
+      "intro": "本地运行对比工具，把两次执行的调用图、每步耗时和输入输出放在一起看，还能标出改过却没跑到的 Python 代码行。单文件 HTML 可离线查看，无需数据库",
+      "introMarkdown": "本地运行对比工具，把两次执行的调用图、每步耗时和输入输出放在一起看，还能标出改过却没跑到的 Python 代码行。单文件 HTML 可离线查看，无需数据库 - [交互实测：64 条查询排名没变，为什么重建了 9,957 节？](https://windsup516.github.io/TraceDiff/field/)",
+      "status": "live",
+      "date": "2027-01-01",
+      "url": "https://github.com/windsup516/TraceDiff",
+      "author": "windsup516",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/windsup516"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
       "slug": "b1ec4038f861",
       "board": "programmer",
       "name": "Tidegrid Mono",
@@ -31483,6 +31092,25 @@
       "status": "live",
       "date": "2026-12-31",
       "url": "https://github.com/shengtenghou4-star/agent-context-diff",
+      "author": "Shengteng Hou",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/shengtenghou4-star"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "f36de6b8edfd",
+      "board": "programmer",
+      "name": "Loop Watch",
+      "intro": "OpenCode 插件。遇到代理反复重跑同一套测试，在会话里输入 /loop-recover，把最近的失败线索交还给代理",
+      "introMarkdown": "OpenCode 插件。遇到代理反复重跑同一套测试，在会话里输入 `/loop-recover`，把最近的失败线索交还给代理 - [社区修复案例](https://github.com/shengtenghou4-star/opencode-loop-watch/pull/2)",
+      "status": "live",
+      "date": "2026-12-31",
+      "url": "https://github.com/shengtenghou4-star/opencode-loop-watch",
       "author": "Shengteng Hou",
       "authorLinks": [
         {
@@ -37344,6 +36972,25 @@
       "status": "live",
       "date": "2026-10-09",
       "url": "https://api.linktoagi.com/",
+      "author": "LinkAGI",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/16871233"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "fee3c607c53a",
+      "board": "programmer",
+      "name": "LinkAGI 缓存费用计算器",
+      "intro": "输入总量、读缓存比例和输出长度，按 LinkAGI 的 Pro 或 Pro+ 单价分别算出三笔费用。中英文网页，免登录，可离线，不用上传日志",
+      "introMarkdown": "输入总量、读缓存比例和输出长度，按 LinkAGI 的 Pro 或 Pro+ 单价分别算出三笔费用。中英文网页，免登录，可离线，不用上传日志 - [源码与计价说明](https://github.com/16871233/linkagi-api-starter)",
+      "status": "live",
+      "date": "2026-10-09",
+      "url": "https://16871233.github.io/linkagi-api-starter/cache-cost.html",
       "author": "LinkAGI",
       "authorLinks": [
         {
