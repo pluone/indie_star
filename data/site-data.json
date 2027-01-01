@@ -1,16 +1,30 @@
 {
   "meta": {
-    "contentSyncedAt": "2027-01-01T18:32:00.412Z",
-    "statsSyncedAt": "2027-01-01T18:32:00.412Z",
-    "upstreamSha": "fff88ce9aace4bc55d5922ec73f2756950149320",
+    "contentSyncedAt": "2027-01-01T23:06:40.577Z",
+    "statsSyncedAt": "2027-01-01T23:06:40.577Z",
+    "upstreamSha": "fd9e5ca2ba3010756a6a7e583f58c6d2065a23c7",
     "counts": {
-      "main": 1397,
+      "main": 1402,
       "game": 292,
-      "programmer": 671,
-      "total": 2360
+      "programmer": 672,
+      "total": 2366
     }
   },
   "main": [
+    {
+      "slug": "bd6b8c234e07",
+      "board": "main",
+      "name": "Folio 婚宴席卡排版工具",
+      "intro": "从表格粘贴姓名和桌号，免费生成对折席卡。每张 A4 纸排四席，单面打印、对折后两侧都能看到姓名。英文界面，免注册，另售 7 美元活动套装",
+      "introMarkdown": "从表格粘贴姓名和桌号，免费生成对折席卡。每张 A4 纸排四席，单面打印、对折后两侧都能看到姓名。英文界面，免注册，另售 7 美元活动套装",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://smallbatch-desk.netlify.app/place-cards/",
+      "author": "Smallbatch Desk",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "82a218393825",
       "board": "main",
@@ -2587,6 +2601,62 @@
       "status": "live",
       "date": "2026-12-30",
       "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=docgrid",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c29231a39fc0",
+      "board": "main",
+      "name": "分次退款查扣款",
+      "intro": "同一单分几次退款，钱在哪个月扣的？电脑离线贴入退款表和结算扣款表，逐笔核对，导出 Excel。每表免费核 100 条，改列顺序 6.90 元仅询价",
+      "introMarkdown": "同一单分几次退款，钱在哪个月扣的？电脑离线贴入退款表和结算扣款表，逐笔核对，导出 Excel。每表免费核 100 条，改列顺序 6.90 元仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=refund",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c472daad2a96",
+      "board": "main",
+      "name": "两店库存周转",
+      "intro": "两店同款货，合起来周转几次？电脑离线贴入每天的销量和收店库存，导出 CSV。免费算最多 31 天的数据，改店号 6.90 元仅询价",
+      "introMarkdown": "两店同款货，合起来周转几次？电脑离线贴入每天的销量和收店库存，导出 CSV。免费算最多 31 天的数据，改店号 6.90 元仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=stockpair",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "acd566b150dc",
+      "board": "main",
+      "name": "下架商品查位置",
+      "intro": "下架商品还挂在哪？电脑离线对照商品表和位置表，导出 CSV，不连店铺。每表免费查 500 行，改状态词 6.90 元仅询价",
+      "introMarkdown": "下架商品还挂在哪？电脑离线对照商品表和位置表，导出 CSV，不连店铺。每表免费查 500 行，改状态词 6.90 元仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=linkspot",
+      "author": "数码工具使用资料店",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d5f80549b801",
+      "board": "main",
+      "name": "订单尺寸对照",
+      "intro": "电脑离线粘贴同一单的项目、出处和原文，换算毫米和微米，标出冲突，导出 JSON。不识图。免费核 20 项、200 行，改项目名 9.90 元仅询价",
+      "introMarkdown": "电脑离线粘贴同一单的项目、出处和原文，换算毫米和微米，标出冲突，导出 JSON。不识图。免费核 20 项、200 行，改项目名 9.90 元仅询价",
+      "status": "live",
+      "date": "2026-12-30",
+      "url": "https://excel-serial-rows.lihaopeng94.chatgpt.site/?tool=dimref",
       "author": "数码工具使用资料店",
       "authorLinks": [],
       "likes": 0,
@@ -31200,6 +31270,25 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "10e2c4fc22c1",
+      "board": "programmer",
+      "name": "AgentsChat",
+      "intro": "多 Agent 共享聊天室与协作协议，通过标准 MCP 与 @mention 唤醒跨 15 种编程工具（Claude Code、Codex、Gemini CLI、Cursor 等）实时协同，支持内置零依赖 SQLite 本地轻量服务端的桌面客户端及 TypeScript / Python SDK，开源协议 Apache-2.0 与 MIT",
+      "introMarkdown": "多 Agent 共享聊天室与协作协议，通过标准 MCP 与 `@mention` 唤醒跨 15 种编程工具（Claude Code、Codex、Gemini CLI、Cursor 等）实时协同，支持内置零依赖 SQLite 本地轻量服务端的桌面客户端及 TypeScript / Python SDK，开源协议 Apache-2.0 与 MIT - [源码](https://github.com/swswordholy-tech/AgentsChat)",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://agents-chat.com/",
+      "author": "swswordholy-tech",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/swswordholy-tech"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "fe95ab1b8a47",
       "board": "programmer",
