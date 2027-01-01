@@ -1,13 +1,13 @@
 {
   "meta": {
-    "contentSyncedAt": "2027-01-01T18:26:38.542Z",
-    "statsSyncedAt": "2027-01-01T18:26:38.542Z",
-    "upstreamSha": "1b06f149c7a04946517f6479f392496fd7d6112c",
+    "contentSyncedAt": "2027-01-01T18:32:00.412Z",
+    "statsSyncedAt": "2027-01-01T18:32:00.412Z",
+    "upstreamSha": "fff88ce9aace4bc55d5922ec73f2756950149320",
     "counts": {
       "main": 1397,
-      "game": 291,
+      "game": 292,
       "programmer": 671,
-      "total": 2359
+      "total": 2360
     }
   },
   "main": [
@@ -25810,6 +25810,25 @@
     }
   ],
   "game": [
+    {
+      "slug": "bface04aec65",
+      "board": "game",
+      "name": "HealthPets",
+      "intro": "iPhone 宠物养成游戏，授权读取「健康」中的步数后，走路就能让宠物长大，还能沿 10 条插画小径收集 40 件宝藏。英文界面，免费游玩，有可选内购和激励广告。仅在中国大陆以外的 App Store 上架，包括新加坡、马来西亚及港澳台地区。宠物插画和动画帧由 AI 生成",
+      "introMarkdown": "iPhone 宠物养成游戏，授权读取「健康」中的步数后，走路就能让宠物长大，还能沿 10 条插画小径收集 40 件宝藏。英文界面，免费游玩，有可选内购和激励广告。仅在中国大陆以外的 App Store 上架，包括新加坡、马来西亚及港澳台地区。宠物插画和动画帧由 AI 生成",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://apps.apple.com/hk/app/healthpets/id6833379830",
+      "author": "Ivan Loh",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/IvanLohCK"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "80294e13f11f",
       "board": "game",
