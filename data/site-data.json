@@ -1,16 +1,190 @@
 {
   "meta": {
-    "contentSyncedAt": "2027-01-02T01:48:28.560Z",
-    "statsSyncedAt": "2027-01-02T01:48:28.560Z",
-    "upstreamSha": "fd9e5ca2ba3010756a6a7e583f58c6d2065a23c7",
+    "contentSyncedAt": "2027-01-02T08:06:55.983Z",
+    "statsSyncedAt": "2027-01-02T08:06:55.983Z",
+    "upstreamSha": "60e75ba70e015223fa051ed37323d08a70de0e21",
     "counts": {
-      "main": 1402,
-      "game": 292,
-      "programmer": 672,
-      "total": 2366
+      "main": 1390,
+      "game": 294,
+      "programmer": 676,
+      "total": 2360
     }
   },
   "main": [
+    {
+      "slug": "a553eba680fc",
+      "board": "main",
+      "name": "SaraCloud Tools",
+      "intro": "给人不在美国的创业者用的美国 LLC 工具站，按顺序讲清注册、EIN、开户、收款和每年报税。可在浏览器里生成 Form 5472 报税文件，并查 185 个国家和地区能用哪些收款平台，免费、无需注册，另有 9.99 美元的美国地址类型检测",
+      "introMarkdown": "给人不在美国的创业者用的美国 LLC 工具站，按顺序讲清注册、EIN、开户、收款和每年报税。可在浏览器里生成 Form 5472 报税文件，并查 185 个国家和地区能用哪些收款平台，免费、无需注册，另有 9.99 美元的美国地址类型检测",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://tools.saracloud.app/zh",
+      "author": "CloudZou",
+      "authorLinks": [
+        {
+          "label": "Github",
+          "url": "https://github.com/CloudZou"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "3f26505029b4",
+      "board": "main",
+      "name": "Axis Desk 双人镜头连续性检查器",
+      "intro": "给拍摄和剪辑用的离线预演工具。拖动机位或切换画面翻转，看看切镜后两人是否互换左右。下载仓库里的 index.html 即可打开，内置 8 个例子，支持中文和英文，免费，无需上传原片",
+      "introMarkdown": "给拍摄和剪辑用的离线预演工具。拖动机位或切换画面翻转，看看切镜后两人是否互换左右。下载仓库里的 index.html 即可打开，内置 8 个例子，支持中文和英文，免费，无需上传原片",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://github.com/pzydjthrq-bit/axis-desk",
+      "author": "Axis Desk",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "c1d8fd127d5e",
+      "board": "main",
+      "name": "CaptionPull",
+      "intro": "YouTube 视频转文字稿工具，粘贴链接几秒拿到带时间戳的全文，可复制或下载 TXT、SRT、VTT，每天 3 条免费、不用注册",
+      "introMarkdown": "YouTube 视频转文字稿工具，粘贴链接几秒拿到带时间戳的全文，可复制或下载 TXT、SRT、VTT，每天 3 条免费、不用注册",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://captionpull.com",
+      "author": "Simon",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "d82f4e1ae41b",
+      "board": "main",
+      "name": "食谱日记本",
+      "intro": "支持 iOS 和微信小程序。把小红书、抖音、哔哩哔哩（B站）、快手、Instagram 和 TikTok 的做饭视频整理成食材用量和图文步骤，还能把拿手菜做成菜单，发给家人在线点菜。还能按冰箱现有食材匹配已存菜谱，一键汇总采购清单",
+      "introMarkdown": "支持 iOS 和微信小程序。把小红书、抖音、哔哩哔哩（B站）、快手、Instagram 和 TikTok 的做饭视频整理成食材用量和图文步骤，还能把拿手菜做成菜单，发给家人在线点菜。还能按冰箱现有食材匹配已存菜谱，一键汇总采购清单",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://apps.apple.com/cn/app/id6805721067",
+      "author": "Arron",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "ecc772743b60",
+      "board": "main",
+      "name": "接单报价计算器",
+      "intro": "给按项目收费的自由职业者算改稿费。填入原价、平台抽成和工时，就能看到多改一轮后每小时还剩多少钱，以及维持目标时薪要补收多少。支持人民币，可免费下载给客户的报价单，无需注册",
+      "introMarkdown": "给按项目收费的自由职业者算改稿费。填入原价、平台抽成和工时，就能看到多改一轮后每小时还剩多少钱，以及维持目标时薪要补收多少。支持人民币，可免费下载给客户的报价单，无需注册",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://aimakemoney.io/zh/tools/freelance-rate-calculator#project-quote",
+      "author": "AI Make Money",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "323c0c3e2b49",
+      "board": "main",
+      "name": "CoordMap",
+      "intro": "面向全球用户的英文地理与时间查询工具，支持经纬度查询、坐标转换、海拔查询、世界时钟、日出日落查询，免费无需注册",
+      "introMarkdown": "面向全球用户的英文地理与时间查询工具，支持经纬度查询、坐标转换、海拔查询、世界时钟、日出日落查询，免费无需注册",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://www.coordmap.com/",
+      "author": "落落",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "02234e54c41c",
+      "board": "main",
+      "name": "YesToolbox",
+      "intro": "免费在线小工具合集，可以做证件照并排成相纸、给照片里的人脸打码、合并和签名 PDF、检测二手电脑的键盘和屏幕坏点，还有线上掷筊，共 70 多个。PDF 和照片在浏览器里处理，不上传，免注册，支持简繁中文等 34 种语言",
+      "introMarkdown": "免费在线小工具合集，可以做证件照并排成相纸、给照片里的人脸打码、合并和签名 PDF、检测二手电脑的键盘和屏幕坏点，还有线上掷筊，共 70 多个。PDF 和照片在浏览器里处理，不上传，免注册，支持简繁中文等 34 种语言",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://yestoolbox.com/zh-cn/",
+      "author": "chowtind",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/chowtind"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "4dd0162de8c6",
+      "board": "main",
+      "name": "Image to Video AI",
+      "intro": "上传一张照片、写一句动作描述，就能生成短视频的在线 AI 工具",
+      "introMarkdown": "上传一张照片、写一句动作描述，就能生成短视频的在线 AI 工具",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://image-to-video-ai.net/",
+      "author": "Chloe Bennett",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "8c25a4171f6c",
+      "board": "main",
+      "name": "TypeMosaic",
+      "intro": "免费中文打字练习，支持拼音、注音和仓颉，选字上屏后才计分。老师可以把同一篇限时练习做成链接或二维码发给全班，学生无需注册",
+      "introMarkdown": "免费中文打字练习，支持拼音、注音和仓颉，选字上屏后才计分。老师可以把同一篇限时练习做成链接或二维码发给全班，学生无需注册 - [更多介绍](https://typemosaic.com/zh-hans/chinese-typing-for-teachers/)",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://typemosaic.com/zh-hans/chinese-typing-test/",
+      "author": "zollero",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/zollero"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "9c5e960f6cc7",
+      "board": "main",
+      "name": "Ever Play - HiFi 高清网盘音乐播放器",
+      "intro": "在 iPhone / iPad 上播放自己的 FLAC、DSD 等无损音乐，可连接本地文件、网盘、SMB/WebDAV、Navidrome 和飞牛音乐曲库，支持离线下载、CarPlay 和外接 DAC 输出设置。免费下载，含 App 内购买；需要 iOS / iPadOS 15 或更高版本",
+      "introMarkdown": "在 iPhone / iPad 上播放自己的 FLAC、DSD 等无损音乐，可连接本地文件、网盘、SMB/WebDAV、Navidrome 和飞牛音乐曲库，支持离线下载、CarPlay 和外接 DAC 输出设置。免费下载，含 App 内购买；需要 iOS / iPadOS 15 或更高版本 - [官网](https://appgreat.com/Fancy/)",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://apps.apple.com/cn/app/ever-play-hifi-%E9%AB%98%E6%B8%85%E7%BD%91%E7%9B%98%E9%9F%B3%E4%B9%90%E6%92%AD%E6%94%BE%E5%99%A8/id1202642773",
+      "author": "张超",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/eximpression"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "1f456c7ca64d",
+      "board": "main",
+      "name": "只改这里",
+      "intro": "图片改稿核对工具，圈出修改范围，对比原稿、改稿和返修稿，提醒已确认的区域再次变动，导出带坐标的返修说明。同尺寸图片，浏览器本地处理，免费免登录",
+      "introMarkdown": "图片改稿核对工具，圈出修改范围，对比原稿、改稿和返修稿，提醒已确认的区域再次变动，导出带坐标的返修说明。同尺寸图片，浏览器本地处理，免费免登录",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://only-here-review.delightfulcacao129.chatgpt.site/",
+      "author": "清单工坊",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "bd6b8c234e07",
       "board": "main",
@@ -25440,446 +25614,42 @@
       ],
       "likes": 0,
       "comments": 0
-    },
-    {
-      "slug": "8f81db52b02f",
-      "board": "main",
-      "name": "TrustBible Bible Word Counter",
-      "intro": "KJV 与和合本全文词频统计，输出命中经文、旧约/新约分部计数并支持 CSV 导出；中英双语界面，无需注册，按字面字符匹配、不做神学解释",
-      "introMarkdown": "KJV 与和合本全文词频统计，输出命中经文、旧约/新约分部计数并支持 CSV 导出；中英双语界面，无需注册，按字面字符匹配、不做神学解释",
-      "status": "live",
-      "date": "2026-11-01",
-      "url": "https://trustbible.org/zh-cn/bible-word-counter/",
-      "author": "Jeff Song",
-      "authorLinks": [
-        {
-          "label": "About",
-          "url": "https://trustbible.org/en/about/"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "b4defa8690cc",
-      "board": "main",
-      "name": "旅伴 TripMate",
-      "intro": "家庭出游 AI 行程工具，按目的地、预算和同行需求整理可编辑的每日安排、交通与费用，网页和 Windows 可导出 PDF；支持网页、Windows 和安卓（Beta），游客预览第 1 天，AI 生成使用额度",
-      "introMarkdown": "家庭出游 AI 行程工具，按目的地、预算和同行需求整理可编辑的每日安排、交通与费用，网页和 Windows 可导出 PDF；支持网页、Windows 和安卓（Beta），游客预览第 1 天，AI 生成使用额度 - [介绍与下载](https://github.com/xuantingjiang39/TripMate)",
-      "status": "live",
-      "date": "2026-11-01",
-      "url": "https://111.230.133.155/",
-      "author": "xuantingjiang39",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/xuantingjiang39"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d7b1e4c15996",
-      "board": "main",
-      "name": "听笺",
-      "intro": "粘贴中英文文章或导入公众号链接，自动提炼 AI 文字要点，点击后生成语音，先听重点再听原文，支持倍速播放、七天账号记录和跨设备续听",
-      "introMarkdown": "粘贴中英文文章或导入公众号链接，自动提炼 AI 文字要点，点击后生成语音，先听重点再听原文，支持倍速播放、七天账号记录和跨设备续听",
-      "status": "live",
-      "date": "2026-11-01",
-      "url": "https://tingjian.art/",
-      "author": "clarkloveProduct",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/clarkloveProduct"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "39de2a23a160",
-      "board": "main",
-      "name": "DisconfirmAI",
-      "intro": "AI 投资研究与阅读平台，下结论前先找可能推翻自己判断的证据。每天整理公开来源的 AI 与投资资讯，每条附原文链接；可以对着财报和数据做研究，让雷达按你写下的条件定时扫描变化，也能写下自己的投资体系，另有 AI 100 榜单和产业地图。阅读和投资体系永久免费，注册送 400 积分，不提供买卖建议",
-      "introMarkdown": "AI 投资研究与阅读平台，下结论前先找可能推翻自己判断的证据。每天整理公开来源的 AI 与投资资讯，每条附原文链接；可以对着财报和数据做研究，让雷达按你写下的条件定时扫描变化，也能写下自己的投资体系，另有 AI 100 榜单和产业地图。阅读和投资体系永久免费，注册送 400 积分，不提供买卖建议",
-      "status": "live",
-      "date": "2026-11-01",
-      "url": "https://disconfirmai.com/zh",
-      "author": "tumingke0",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/tumingke0"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "fdca13a04ff2",
-      "board": "main",
-      "name": "Kyna Player",
-      "intro": "Windows 视频播放器，支持 GPU 播放、DLSS 画质增强和 AI 字幕工具",
-      "introMarkdown": "Windows 视频播放器，支持 GPU 播放、DLSS 画质增强和 AI 字幕工具",
-      "status": "live",
-      "date": "2026-11-01",
-      "url": "https://kyna.fynxlab.com/",
-      "author": "z4none",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/z4none"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c95f943e1094",
-      "board": "main",
-      "name": "Logo Animation AI",
-      "intro": "上传静态 Logo，选择动效模板或用文字描述效果，生成用于品牌展示、视频片头和社交媒体的 Logo 动画，无需掌握剪辑或关键帧",
-      "introMarkdown": "上传静态 Logo，选择动效模板或用文字描述效果，生成用于品牌展示、视频片头和社交媒体的 Logo 动画，无需掌握剪辑或关键帧",
-      "status": "live",
-      "date": "2026-11-01",
-      "url": "https://logoanimationai.com/",
-      "author": "kian",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/BossChow"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6b9dfe107ce7",
-      "board": "main",
-      "name": "Pic2SVG",
-      "intro": "上传普通图片（JPG/PNG 等），转成可编辑的 SVG 路径，浏览器本地运行、文件不上传，2 MB 以内免费无需注册，另附 SVG 结构检查器",
-      "introMarkdown": "上传普通图片（JPG/PNG 等），转成可编辑的 SVG 路径，浏览器本地运行、文件不上传，2 MB 以内免费无需注册，另附 SVG 结构检查器 - [SVG checker](https://pic2svg.com/svg-cut-file-checker/)",
-      "status": "live",
-      "date": "2026-11-01",
-      "url": "https://pic2svg.com/",
-      "author": "szj2ys",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/szj2ys"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "772ccc1c9e94",
-      "board": "main",
-      "name": "Big Walk Guide",
-      "intro": "Big Walk 非官方中英攻略，浏览器内信号码规划器、坐标查询与谜题 walkthrough，免费无需注册",
-      "introMarkdown": "Big Walk 非官方中英攻略，浏览器内信号码规划器、坐标查询与谜题 walkthrough，免费无需注册",
-      "status": "live",
-      "date": "2026-11-01",
-      "url": "https://thebigwalk.world/en/protocols",
-      "author": "szj2ys",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/szj2ys"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "7a03796e361f",
-      "board": "main",
-      "name": "imgmov Image Prep",
-      "intro": "浏览器内图片预处理工具，为 AI 视频首帧裁剪或补边到指定比例，本地导出 JPEG / PNG，免费、无需注册",
-      "introMarkdown": "浏览器内图片预处理工具，为 AI 视频首帧裁剪或补边到指定比例，本地导出 JPEG / PNG，免费、无需注册",
-      "status": "live",
-      "date": "2026-11-01",
-      "url": "https://imgmov.com/resize-image-for-ai-video",
-      "author": "szj2ys",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/szj2ys"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "3690a7c37bca",
-      "board": "main",
-      "name": "Roam Radio",
-      "intro": "全球网络电台目录与播放器，按国家、音乐流派、语言或在 3D 地球上找台，浏览器直接收听，每个电台有独立详情页，免费无需注册",
-      "introMarkdown": "全球网络电台目录与播放器，按国家、音乐流派、语言或在 3D 地球上找台，浏览器直接收听，每个电台有独立详情页，免费无需注册",
-      "status": "live",
-      "date": "2026-11-01",
-      "url": "https://roamradios.com/",
-      "author": "Li Wen",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/wenliabc2007"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "6eac9a2b1560",
-      "board": "main",
-      "name": "湾区 AI 日历",
-      "intro": "粤港澳大湾区 AI 活动与赛事日历，把深圳、广州、中国香港、东莞、珠海的 AI 大会、行业沙龙和黑客松按城市和日期排好，每天核对一次，每场都带主办方与官方报名入口，可一键订阅到手机日历",
-      "introMarkdown": "粤港澳大湾区 AI 活动与赛事日历，把深圳、广州、中国香港、东莞、珠海的 AI 大会、行业沙龙和黑客松按城市和日期排好，每天核对一次，每场都带主办方与官方报名入口，可一键订阅到手机日历",
-      "status": "live",
-      "date": "2026-11-01",
-      "url": "https://wqai.ltd/",
-      "author": "湾区AI日历",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/tgchtggn29-bit"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "e42f9a67c59b",
-      "board": "main",
-      "name": "Magic Resume",
-      "intro": "开源 AI 简历工作台，支持实时预览、按目标岗位获取建议，逐条采纳或跳过 AI 修改；提供中英文、可自定义模板及 PDF/JSON 导出，云端版提供免费和付费计划",
-      "introMarkdown": "开源 AI 简历工作台，支持实时预览、按目标岗位获取建议，逐条采纳或跳过 AI 修改；提供中英文、可自定义模板及 PDF/JSON 导出，云端版提供免费和付费计划 - [源码](https://github.com/Magic-Resume/Magic-Resume)",
-      "status": "live",
-      "date": "2026-11-01",
-      "url": "https://www.magic-resume.cn/",
-      "author": "LinMoQC",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/LinMoQC"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "5eea0e78ba74",
-      "board": "main",
-      "name": "ReferralCodes Canada",
-      "intro": "加拿大推荐码与注册奖励目录，查找、比较并分享各种服务的推荐码，了解奖励详情、资格要求和分享规则，帮助用户在加拿大获取更多优惠",
-      "introMarkdown": "加拿大推荐码与注册奖励目录，查找、比较并分享各种服务的推荐码，了解奖励详情、资格要求和分享规则，帮助用户在加拿大获取更多优惠",
-      "status": "live",
-      "date": "2026-11-01",
-      "url": "https://referralcodescanada.com/",
-      "author": "Linky",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/Linky-AIinlink"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "51d73e3e647f",
-      "board": "main",
-      "name": "KanaCraft 卡娜日语 / 卡娜英语",
-      "intro": "面向中文用户的日语与英语自学网站，日语从零基础五十音与听写入门，覆盖 JLPT N5–N1 词汇和教材词书，英语用打字、听写、卡片与连连看背单词并带语法知识库，覆盖四六级、考研与雅思托福词库；基础功能免费、会员可选 — 浏览器即可用，适配手机、平板与电脑",
-      "introMarkdown": "面向中文用户的日语与英语自学网站，日语从零基础五十音与听写入门，覆盖 JLPT N5–N1 词汇和教材词书，英语用打字、听写、卡片与连连看背单词并带语法知识库，覆盖四六级、考研与雅思托福词库；基础功能免费、会员可选 — 浏览器即可用，适配手机、平板与电脑 - [卡娜英语](https://english.kanacraft.cn/)",
-      "status": "live",
-      "date": "2026-10-31",
-      "url": "https://kanacraft.cn/library",
-      "author": "18841144913",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/18841144913"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9a187eb438cb",
-      "board": "main",
-      "name": "豆门",
-      "intro": "面向拼豆爱好者的图纸识别与制作 App，导入现成图纸或照片后核对网格与颜色，编辑导出并记录制作进度；免费、无需注册，支持 iOS / iPadOS 与 Android",
-      "introMarkdown": "面向拼豆爱好者的图纸识别与制作 App，导入现成图纸或照片后核对网格与颜色，编辑导出并记录制作进度；免费、无需注册，支持 iOS / iPadOS 与 Android - [原创图纸与入门教程](https://doumen.work/blog/beginner-guide/)",
-      "status": "live",
-      "date": "2026-10-31",
-      "url": "https://doumen.work/",
-      "author": "ceasarXuu",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/ceasarXuu"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d3e429a0b93d",
-      "board": "main",
-      "name": "ChanScout",
-      "intro": "中文 Telegram 公开资源目录，收录可核验的频道、群组与机器人，支持分类浏览与持续核验，免费使用",
-      "introMarkdown": "中文 Telegram 公开资源目录，收录可核验的频道、群组与机器人，支持分类浏览与持续核验，免费使用",
-      "status": "live",
-      "date": "2026-10-31",
-      "url": "https://chanscout.com/",
-      "author": "Jun Dong",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/dj05305"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "af478b438e36",
-      "board": "main",
-      "name": "BGX",
-      "intro": "AI 抠图工具，内置 U2Net / ISNet / BRIA RMBG 等 9 个模型，全部在浏览器本地推理、图片不上传，可导出透明 PNG、白底 JPG 或 WebP，另有 Windows 桌面版可离线使用，免费无需注册",
-      "introMarkdown": "AI 抠图工具，内置 U2Net / ISNet / BRIA RMBG 等 9 个模型，全部在浏览器本地推理、图片不上传，可导出透明 PNG、白底 JPG 或 WebP，另有 Windows 桌面版可离线使用，免费无需注册 - [开源仓库](https://github.com/isixe/bgx)",
-      "status": "live",
-      "date": "2026-10-31",
-      "url": "https://bgx.itea.dev/",
-      "author": "isixe",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/isixe"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "c2ba4995d430",
-      "board": "main",
-      "name": "bg2x",
-      "intro": "AI 图片无损放大工具，Real-ESRGAN / Swin2SR / Real-CUGAN 共 10 个模型本地推理，最高 4 倍放大、GPU 加速、批量导出 ZIP，图片不上传、首次下载模型后可离线，免费开源",
-      "introMarkdown": "AI 图片无损放大工具，Real-ESRGAN / Swin2SR / Real-CUGAN 共 10 个模型本地推理，最高 4 倍放大、GPU 加速、批量导出 ZIP，图片不上传、首次下载模型后可离线，免费开源 - [开源仓库](https://github.com/isixe/bg2x)",
-      "status": "live",
-      "date": "2026-10-31",
-      "url": "https://bg2x.itea.dev/",
-      "author": "isixe",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/isixe"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "d496462f2d29",
-      "board": "main",
-      "name": "IPZOR",
-      "intro": "IP 地址查询与网络检测工具，查公网 IP、大致地区、ASN 和运营网络，还能对比网站出口、DNS、WebRTC 检测结果，每条数据都标明来源，免费无需注册",
-      "introMarkdown": "IP 地址查询与网络检测工具，查公网 IP、大致地区、ASN 和运营网络，还能对比网站出口、DNS、WebRTC 检测结果，每条数据都标明来源，免费无需注册",
-      "status": "live",
-      "date": "2026-10-30",
-      "url": "https://ipzor.com/",
-      "author": "yehyakin",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yehyakin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "ee0c3de78ee8",
-      "board": "main",
-      "name": "HKDone 香港办事指南",
-      "intro": "给内地短期访港用户的办事指南，整理 33 项香港银行开户、电话卡、支付和交通服务的办理条件、所需材料和步骤，没有香港身份证也能提前准备",
-      "introMarkdown": "给内地短期访港用户的办事指南，整理 33 项香港银行开户、电话卡、支付和交通服务的办理条件、所需材料和步骤，没有香港身份证也能提前准备",
-      "status": "live",
-      "date": "2026-10-30",
-      "url": "https://hkdone.com/",
-      "author": "yehyakin",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yehyakin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "38beff120bc0",
-      "board": "main",
-      "name": "VAQIRA · 独立产品收入榜",
-      "intro": "独立开发者真实收入排行榜，每个数字都附创始人公开的原文出处，不估算、不换算，每天更新，数据按 CC BY 4.0 开放下载",
-      "introMarkdown": "独立开发者真实收入排行榜，每个数字都附创始人公开的原文出处，不估算、不换算，每天更新，数据按 CC BY 4.0 开放下载 - [收录规则](https://vaqira.com/method/)",
-      "status": "live",
-      "date": "2026-10-30",
-      "url": "https://vaqira.com/",
-      "author": "yehyakin",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/yehyakin"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "9c2580821d51",
-      "board": "main",
-      "name": "食愿小灶",
-      "intro": "面向两个人或一家人的家庭餐食协作微信小程序，一起选菜、安排每餐、调整备菜用量、整理采购清单；微信搜索「食愿小灶」使用",
-      "introMarkdown": "面向两个人或一家人的家庭餐食协作微信小程序，一起选菜、安排每餐、调整备菜用量、整理采购清单；微信搜索「食愿小灶」使用 - [更多介绍与小程序码](https://github.com/pydaxing/shiyuan#readme)",
-      "status": "live",
-      "date": "2026-10-30",
-      "url": "https://github.com/pydaxing/shiyuan#readme",
-      "author": "pydaxing",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/pydaxing"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
-    },
-    {
-      "slug": "46d0ef9db5d3",
-      "board": "main",
-      "name": "WPAForge",
-      "intro": "Android 上的 Wi-Fi 网络审计工具，在手机本地逐条试出你自己路由器的 WPA/WPA2 口令，每条候选都真实发起一次关联、以 4-Way Handshake 是否完成为判据而非靠猜，附带 WPS 拆半攻击与离线 .cap/.hc22000 校验",
-      "introMarkdown": "Android 上的 Wi-Fi 网络审计工具，在手机本地逐条试出你自己路由器的 WPA/WPA2 口令，每条候选都真实发起一次关联、以 4-Way Handshake 是否完成为判据而非靠猜，附带 WPS 拆半攻击与离线 .cap/.hc22000 校验 - [开源仓库](https://github.com/wlmosv-png/wpaforge)",
-      "status": "live",
-      "date": "2026-10-30",
-      "url": "https://wlmosv.dpdns.org/wpaforge/",
-      "author": "wlmosv",
-      "authorLinks": [
-        {
-          "label": "Github",
-          "url": "https://github.com/wlmosv-png"
-        }
-      ],
-      "likes": 0,
-      "comments": 0
     }
   ],
   "game": [
+    {
+      "slug": "b0f292177083",
+      "board": "game",
+      "name": "DubNightLive",
+      "intro": "免费、独立的浏览器配音游戏，和朋友共享一个麦克风，为短动画配音、改写台词并导出 MP4",
+      "introMarkdown": "免费、独立的浏览器配音游戏，和朋友共享一个麦克风，为短动画配音、改写台词并导出 MP4",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://dubnightlive.me/",
+      "author": "Ethan",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "988a86621208",
+      "board": "game",
+      "name": "Lolopip",
+      "intro": "给 2–3 岁孩子的认知小游戏，在 Kindle 自带浏览器里打开，大人念题、孩子点图，不用越狱。中英双语，免费、无广告、免注册。目前只在电脑模拟里测过，没在真机上测过",
+      "introMarkdown": "给 2–3 岁孩子的认知小游戏，在 Kindle 自带浏览器里打开，大人念题、孩子点图，不用越狱。中英双语，免费、无广告、免注册。目前只在电脑模拟里测过，没在真机上测过",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://www.lolopip.com/",
+      "author": "Lolopip",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/Mot699"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "bface04aec65",
       "board": "game",
@@ -26385,8 +26155,8 @@
       "slug": "cd92064e30fc",
       "board": "game",
       "name": "移植游戏",
-      "intro": "老 Java 手机游戏的非官方移植版，浏览器里直接玩，免费免注册，含原版素材",
-      "introMarkdown": "老 Java 手机游戏的非官方移植版，浏览器里直接玩，免费免注册，含原版素材 - [更多介绍](https://github.com/xianliflc/java_port_games)",
+      "intro": "老 Java 手机游戏的非官方多平台移植版（Windows、macOS、Linux、Android、网页），可下载也可在线玩，免费免注册，含原版素材",
+      "introMarkdown": "老 Java 手机游戏的非官方多平台移植版（Windows、macOS、Linux、Android、网页），可下载也可在线玩，免费免注册，含原版素材 - [更多介绍](https://github.com/xianliflc/java_port_games)",
       "status": "live",
       "date": "2026-12-28",
       "url": "https://xianliflc.github.io/java_port_games/",
@@ -31270,6 +31040,77 @@
     }
   ],
   "programmer": [
+    {
+      "slug": "ef7266c59f85",
+      "board": "programmer",
+      "name": "SKU Check",
+      "intro": "用 Python 在本机检查 CSV 的缺失货号、重复记录和同号冲突，保留前导零并列出原表记录号",
+      "introMarkdown": "用 Python 在本机检查 CSV 的缺失货号、重复记录和同号冲突，保留前导零并列出原表记录号",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://github.com/genesis-sheet-lab/genesis-sku-check",
+      "author": "genesis-sheet-lab",
+      "authorLinks": [],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "782adbedfbe4",
+      "board": "programmer",
+      "name": "StochEdge",
+      "intro": "面向开发者的闭源大模型 API 网关，覆盖 Claude 5.6/5.5/Fable、GPT-6 与 Gemini 4，原生兼容 Anthropic /v1/messages、OpenAI /v1/responses 与 /v1/chat/completions、Gemini /v1beta 三协议，Claude / GPT 主力 0 注入不换模型，支持 0.025×–0.1× 低价 Prompt 缓存读与人民币支付宝按量计费",
+      "introMarkdown": "面向开发者的闭源大模型 API 网关，覆盖 Claude 5.6/5.5/Fable、GPT-6 与 Gemini 4，原生兼容 Anthropic `/v1/messages`、OpenAI `/v1/responses` 与 `/v1/chat/completions`、Gemini `/v1beta` 三协议，Claude / GPT 主力 0 注入不换模型，支持 0.025×–0.1× 低价 Prompt 缓存读与人民币支付宝按量计费 - [实时价目](https://www.stochedge.com/models)",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://www.stochedge.com/",
+      "author": "StochEdge",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/StochEdge"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "cfd4e090c4d0",
+      "board": "programmer",
+      "name": "gpt-relay-audit",
+      "intro": "开源 GPT /v1/responses 协议审计 CLI，一键校验第三方 API 中转是否存在伪 Responses 转发、推理思考控制失效、工具调用异常或缓存缺失，支持离线自测",
+      "introMarkdown": "开源 GPT `/v1/responses` 协议审计 CLI，一键校验第三方 API 中转是否存在伪 Responses 转发、推理思考控制失效、工具调用异常或缓存缺失，支持离线自测 - [审计说明](https://docs.stochedge.com/audits/gpt-pseudo-degradation)",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://github.com/StochEdge/gpt-relay-audit",
+      "author": "StochEdge",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/StochEdge"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
+    {
+      "slug": "a7d5ecd5ea6f",
+      "board": "programmer",
+      "name": "llm-api-guide",
+      "intro": "Claude Code、Codex CLI、OpenCode、Cline、Cherry Studio 等主流 AI 编程客户端接入配置与协议验真脚本合集，开源免依赖",
+      "introMarkdown": "Claude Code、Codex CLI、OpenCode、Cline、Cherry Studio 等主流 AI 编程客户端接入配置与协议验真脚本合集，开源免依赖 - [官方文档](https://docs.stochedge.com)",
+      "status": "live",
+      "date": "2027-01-02",
+      "url": "https://github.com/StochEdge/llm-api-guide",
+      "author": "StochEdge",
+      "authorLinks": [
+        {
+          "label": "GitHub",
+          "url": "https://github.com/StochEdge"
+        }
+      ],
+      "likes": 0,
+      "comments": 0
+    },
     {
       "slug": "10e2c4fc22c1",
       "board": "programmer",
